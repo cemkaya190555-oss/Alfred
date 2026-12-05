@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T22:00:19+00:00",
+ "guncelleme": "2026-12-05T22:58:50+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 43579.34,
-   "degisim": 0.0
+   "deger": 42884.67,
+   "degisim": -0.0
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 43579.34,
+   "fiyat": 42884.67,
    "para": "USD",
-   "degisim": 0.0
+   "degisim": -0.0
   },
   "EREGL.IS": {
    "fiyat": 30.24,
@@ -69,7 +69,7 @@
    "degisim": 0.0
   },
   "ETH-USD": {
-   "fiyat": 1338.01,
+   "fiyat": 1320.3,
    "para": "USD",
    "degisim": -0.0
   },
@@ -119,9 +119,9 @@
    "degisim": 0.0
   },
   "SOL-USD": {
-   "fiyat": 57.13,
+   "fiyat": 56.17,
    "para": "USD",
-   "degisim": -0.0
+   "degisim": 0.0
   },
   "THYAO.IS": {
    "fiyat": 317.25,
@@ -144,9 +144,9 @@
    "degisim": -0.04
   },
   "XRP-USD": {
-   "fiyat": 0.741,
+   "fiyat": 0.73,
    "para": "USD",
-   "degisim": 0.0
+   "degisim": -0.0
   },
   "XU100.IS": {
    "fiyat": 10922.46,
@@ -171,6 +171,78 @@
  },
  "haberler": [
   {
+   "baslik": "Vaxcyte yöneticisi Jim Wassil, 112.835 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/vaxcyte-yoneticisi-jim-wassil-112835-dolarlk-hisse-satt-93CH-4184268",
+   "kaynak": "Investing TR",
+   "ts": 1796510840000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "AIRO Group Holdings COO, vergi yükümlülükleri için 25.784 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/airo-group-holdings-coo-vergi-yukumlulukleri-icin-25784-dolarlk-hisse-satt-93CH-4184267",
+   "kaynak": "Investing TR",
+   "ts": 1796509916000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Teladoc Health yöneticisi vergi yükümlülüğü için hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/teladoc-health-yoneticisi-vergi-yukumlulugu-icin-hisse-satt-93CH-4184266",
+   "kaynak": "Investing TR",
+   "ts": 1796509053000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Teladoc Health yöneticisi 57.023 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/teladoc-health-yoneticisi-57023-dolarlk-hisse-satt-93CH-4184265",
+   "kaynak": "Investing TR",
+   "ts": 1796509018000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Teladoc Health CEO’su Charles Divita, 142.037 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/teladoc-health-ceosu-charles-divita-142037-dolarlk-hisse-satt-93CH-4184264",
+   "kaynak": "Investing TR",
+   "ts": 1796508186000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Teladoc Health yöneticisi Carlos Nueno, 140.000 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/teladoc-health-yoneticisi-carlos-nueno-140000-dolarlk-hisse-satt-93CH-4184263",
+   "kaynak": "Investing TR",
+   "ts": 1796508171000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Oklo’nun CFO’su 370.189 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/oklonun-cfosu-370189-dolarlk-hisse-satt-93CH-4184262",
+   "kaynak": "Investing TR",
+   "ts": 1796508136000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Karat Packaging CEO’su Alan Yu, şirketten 1,14 milyon dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/karat-packaging-ceosu-alan-yu-sirketten-114-milyon-dolarlk-hisse-satn-ald-93CH-4184261",
+   "kaynak": "Investing TR",
+   "ts": 1796508111000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "Teladoc Health yöneticisi Fernando Rodrigues 117.810 dolarlık hisse sattı",
    "link": "https://tr.investing.com/news/insider-trading-news/teladoc-health-yoneticisi-fernando-rodrigues-117810-dolarlk-hisse-satt-93CH-4184260",
    "kaynak": "Investing TR",
@@ -194,78 +266,6 @@
    "kaynak": "CNBC",
    "ts": 1796506426000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Paycom’un satış direktörü 247.800 dolarlık hisse senedi sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/paycomun-sats-direktoru-247800-dolarlk-hisse-senedi-satt-93CH-4184258",
-   "kaynak": "Investing TR",
-   "ts": 1796506340000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Sprout Social yönetim kurulu başkanı 120.414 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/sprout-social-yonetim-kurulu-baskan-120414-dolarlk-hisse-satt-93CH-4184257",
-   "kaynak": "Investing TR",
-   "ts": 1796506339000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Huntington Bancshares yöneticisi 290.777 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/huntington-bancshares-yoneticisi-290777-dolarlk-hisse-satt-93CH-4184256",
-   "kaynak": "Investing TR",
-   "ts": 1796506311000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Vivmark Residential CFO, 963.900 dolar değerinde hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/vivmark-residential-cfo-963900-dolar-degerinde-hisse-satt-93CH-4184255",
-   "kaynak": "Investing TR",
-   "ts": 1796505430000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Pegasystems yöneticisi Dianne Ledingham, 29.321 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/pegasystems-yoneticisi-dianne-ledingham-29321-dolarlk-hisse-satt-93CH-4184254",
-   "kaynak": "Investing TR",
-   "ts": 1796505403000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Meloni, 2027 seçimleri öncesi 2,5 milyar euroluk enerji paketi hazırlıyor",
-   "link": "https://tr.investing.com/news/economy-news/meloni-2027-secimleri-oncesi-25-milyar-euroluk-enerji-paketi-hazrlyor-4184252",
-   "kaynak": "Investing TR",
-   "ts": 1796505217000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Sprout Social CTO Aaron Rankin, şirkete ait 7.641 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/sprout-social-cto-aaron-rankin-sirkete-ait-7641-dolarlk-hisse-satt-93CH-4184248",
-   "kaynak": "Investing TR",
-   "ts": 1796504558000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Barclays, 2027 için 10 ABD politika sürprizi sıraladı",
-   "link": "https://tr.investing.com/news/economy-news/barclays-2027-icin-10-abd-politika-surprizi-sralad-4184250",
-   "kaynak": "Investing TR",
-   "ts": 1796504552000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
