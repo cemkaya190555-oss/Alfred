@@ -1,0 +1,153 @@
+{
+  "app_url": "https://cemkaya190555-oss.github.io/Asistan/",
+  "okx": {
+    "trader": "Efe",
+    "link": "https://okx.com/ul/LoEShnj",
+    "uniqueCode": ""
+  },
+  "izleme": [
+    {
+      "sembol": "AAPL",
+      "ad": "Apple",
+      "piyasa": "ABD"
+    },
+    {
+      "sembol": "MSFT",
+      "ad": "Microsoft",
+      "piyasa": "ABD"
+    },
+    {
+      "sembol": "NVDA",
+      "ad": "NVIDIA",
+      "piyasa": "ABD"
+    },
+    {
+      "sembol": "GOOGL",
+      "ad": "Alphabet",
+      "piyasa": "ABD"
+    },
+    {
+      "sembol": "AMZN",
+      "ad": "Amazon",
+      "piyasa": "ABD"
+    },
+    {
+      "sembol": "META",
+      "ad": "Meta",
+      "piyasa": "ABD"
+    },
+    {
+      "sembol": "TSLA",
+      "ad": "Tesla",
+      "piyasa": "ABD"
+    },
+    {
+      "sembol": "THYAO.IS",
+      "ad": "Türk Hava Yolları",
+      "piyasa": "BIST"
+    },
+    {
+      "sembol": "ASELS.IS",
+      "ad": "Aselsan",
+      "piyasa": "BIST"
+    },
+    {
+      "sembol": "BIMAS.IS",
+      "ad": "BİM",
+      "piyasa": "BIST"
+    },
+    {
+      "sembol": "KCHOL.IS",
+      "ad": "Koç Holding",
+      "piyasa": "BIST"
+    },
+    {
+      "sembol": "TUPRS.IS",
+      "ad": "Tüpraş",
+      "piyasa": "BIST"
+    },
+    {
+      "sembol": "GARAN.IS",
+      "ad": "Garanti BBVA",
+      "piyasa": "BIST"
+    },
+    {
+      "sembol": "EREGL.IS",
+      "ad": "Ereğli Demir Çelik",
+      "piyasa": "BIST"
+    }
+  ],
+  "portfoy": [
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD",
+    "XRP-USD"
+  ],
+  "ozet": [
+    {
+      "sembol": "USDTRY=X",
+      "ad": "USD/TRY"
+    },
+    {
+      "sembol": "EURTRY=X",
+      "ad": "EUR/TRY"
+    },
+    {
+      "sembol": "GRAM_ALTIN",
+      "ad": "Gram altın"
+    },
+    {
+      "sembol": "XU100.IS",
+      "ad": "BIST 100"
+    },
+    {
+      "sembol": "^GSPC",
+      "ad": "S&P 500"
+    },
+    {
+      "sembol": "^IXIC",
+      "ad": "Nasdaq"
+    },
+    {
+      "sembol": "BTC-USD",
+      "ad": "Bitcoin"
+    }
+  ],
+  "haber_kaynaklari": [
+    {
+      "ad": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/rss",
+      "bolge": "tr"
+    },
+    {
+      "ad": "AA Ekonomi",
+      "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi",
+      "bolge": "tr"
+    },
+    {
+      "ad": "Investing TR",
+      "url": "https://tr.investing.com/rss/news.rss",
+      "bolge": "tr"
+    },
+    {
+      "ad": "CNBC",
+      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "bolge": "dunya"
+    },
+    {
+      "ad": "CNBC Finance",
+      "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+      "bolge": "dunya"
+    },
+    {
+      "ad": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/rssindex",
+      "bolge": "dunya"
+    },
+    {
+      "ad": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "bolge": "kripto"
+    }
+  ]
+}
