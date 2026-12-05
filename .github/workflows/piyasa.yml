@@ -1,0 +1,26 @@
+name: Piyasa ve haberler
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: veri-yaz
+  cancel-in-progress: false
+jobs:
+  piyasa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Haberleri ve fiyatları çek
+        run: python3 piyasa.py
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "asistan-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/
+          git diff --cached --quiet && exit 0
+          git commit -m "veri: piyasa"
+          git pull --rebase && git push
