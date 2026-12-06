@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-06T22:01:57+00:00",
+ "guncelleme": "2026-12-06T22:59:55+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 50.9999,
-   "degisim": 0.03
+   "deger": 50.9839,
+   "degisim": 0.0
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1507,
-   "degisim": 0.01
+   "deger": 55.1736,
+   "degisim": 0.05
   },
   {
    "ad": "Gram altın",
-   "deger": 6203.42,
-   "degisim": 0.36
+   "deger": 6201.47,
+   "degisim": 0.33
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46138.98,
-   "degisim": 7.25
+   "deger": 45769.67,
+   "degisim": 6.4
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.635,
+   "fiyat": 5.625,
    "para": "USD",
-   "degisim": 5.32
+   "degisim": 5.13
   },
   "BIMAS.IS": {
    "fiyat": 373.0,
@@ -69,9 +69,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 46138.98,
+   "fiyat": 45769.67,
    "para": "USD",
-   "degisim": 7.25
+   "degisim": 6.4
   },
   "CCOLA.IS": {
    "fiyat": 81.25,
@@ -99,14 +99,14 @@
    "degisim": 0.27
   },
   "ETH-USD": {
-   "fiyat": 1431.33,
+   "fiyat": 1425.05,
    "para": "USD",
-   "degisim": 7.79
+   "degisim": 7.32
   },
   "EURTRY=X": {
-   "fiyat": 55.1507,
+   "fiyat": 55.1736,
    "para": "TRY",
-   "degisim": 0.01
+   "degisim": 0.05
   },
   "GARAN.IS": {
    "fiyat": 139.5,
@@ -114,9 +114,9 @@
    "degisim": -0.36
   },
   "GBPTRY=X": {
-   "fiyat": 66.1835,
+   "fiyat": 66.1667,
    "para": "TRY",
-   "degisim": 0.09
+   "degisim": 0.06
   },
   "GC=F": {
    "fiyat": 3783.3,
@@ -159,9 +159,9 @@
    "degisim": 0.0
   },
   "MINA-USD": {
-   "fiyat": 0.0398,
+   "fiyat": 0.0402,
    "para": "USD",
-   "degisim": 5.55
+   "degisim": 6.61
   },
   "MSFT": {
    "fiyat": 450.0,
@@ -189,9 +189,9 @@
    "degisim": -12.06
   },
   "SOL-USD": {
-   "fiyat": 61.25,
+   "fiyat": 60.56,
    "para": "USD",
-   "degisim": 8.32
+   "degisim": 7.1
   },
   "THYAO.IS": {
    "fiyat": 317.25,
@@ -209,9 +209,9 @@
    "degisim": 2.53
   },
   "USDTRY=X": {
-   "fiyat": 50.9999,
+   "fiyat": 50.9839,
    "para": "TRY",
-   "degisim": 0.03
+   "degisim": 0.0
   },
   "VEYAS.IS": {
    "fiyat": 75.75,
@@ -219,9 +219,9 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.7689,
+   "fiyat": 0.7644,
    "para": "USD",
-   "degisim": 4.42
+   "degisim": 3.81
   },
   "XU100.IS": {
    "fiyat": 10922.46,
@@ -244,9 +244,9 @@
    "degisim": -2.37
   },
   "GRAM_ALTIN": {
-   "fiyat": 6203.42,
+   "fiyat": 6201.47,
    "para": "TRY",
-   "degisim": 0.36
+   "degisim": 0.33
   }
  },
  "usdtry_gecmis": {
@@ -1188,9 +1188,27 @@
   "2026-12-02": 50.8555,
   "2026-12-03": 50.8845,
   "2026-12-04": 50.9838,
-  "2026-12-06": 50.9903
+  "2026-12-06": 50.9709
  },
  "haberler": [
+  {
+   "baslik": "Peapack-Gladstone CEO’su Douglas Kennedy, şirkete ait 17 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/peapackgladstone-ceosu-douglas-kennedy-sirkete-ait-17-dolarlk-hisse-satt-93CH-4184391",
+   "kaynak": "Investing TR",
+   "ts": 1796596321000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Essential Utilities başkanı Colleen Arnold, 150.800 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/essential-utilities-baskan-colleen-arnold-150800-dolarlk-hisse-satt-93CH-4184390",
+   "kaynak": "Investing TR",
+   "ts": 1796596310000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "I’ve studied over 200 kids—these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
    "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
@@ -1199,6 +1217,15 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Yum Brands CEO’su Christopher Turner 39.712 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/yum-brands-ceosu-christopher-turner-39712-dolarlk-hisse-satt-93CH-4184389",
+   "kaynak": "Investing TR",
+   "ts": 1796593625000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
   },
   {
    "baslik": "Aura Minerals yöneticisi 2 milyon dolarlık hisse satışı gerçekleştirdi",
@@ -1300,24 +1327,6 @@
    "puan": 5
   },
   {
-   "baslik": "Teradyne yönetim kurulu üyesi 40.313 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/teradyne-yonetim-kurulu-uyesi-40313-dolarlk-hisse-satt-93CH-4184374",
-   "kaynak": "Investing TR",
-   "ts": 1796585525000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Citi, fon yöneticilerinin 2026 yıl sonuna kadar ne aldığını açıkladı",
-   "link": "https://tr.investing.com/news/stock-market-news/citi-fon-yoneticilerinin-2026-yl-sonuna-kadar-ne-aldgn-acklad-4184373",
-   "kaynak": "Investing TR",
-   "ts": 1796585410000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
    "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
    "kaynak": "CoinDesk",
@@ -1325,15 +1334,6 @@
    "bolge": "kripto",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Progressive yöneticisi 645.589 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/progressive-yoneticisi-645589-dolarlk-hisse-satt-93CH-4184368",
-   "kaynak": "Investing TR",
-   "ts": 1796581023000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
