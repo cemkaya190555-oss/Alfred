@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T11:05:50+00:00",
+ "guncelleme": "2026-12-06T12:01:29+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45176.0,
-   "degisim": 5.02
+   "deger": 44917.25,
+   "degisim": 4.41
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.528,
+   "fiyat": 5.512,
    "para": "USD",
-   "degisim": 0.0
+   "degisim": -0.0
   },
   "BIMAS.IS": {
    "fiyat": 373.0,
@@ -69,9 +69,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 45176.0,
+   "fiyat": 44917.25,
    "para": "USD",
-   "degisim": 5.02
+   "degisim": 4.41
   },
   "CCOLA.IS": {
    "fiyat": 81.25,
@@ -99,9 +99,9 @@
    "degisim": 0.0
   },
   "ETH-USD": {
-   "fiyat": 1417.2,
+   "fiyat": 1403.53,
    "para": "USD",
-   "degisim": 0.0
+   "degisim": -0.0
   },
   "EURTRY=X": {
    "fiyat": 55.1637,
@@ -189,9 +189,9 @@
    "degisim": -0.0
   },
   "SOL-USD": {
-   "fiyat": 60.08,
+   "fiyat": 59.94,
    "para": "USD",
-   "degisim": -0.0
+   "degisim": 0.0
   },
   "THYAO.IS": {
    "fiyat": 317.25,
@@ -219,7 +219,7 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.7531,
+   "fiyat": 0.7463,
    "para": "USD",
    "degisim": 0.0
   },
@@ -1191,6 +1191,87 @@
  },
  "haberler": [
   {
+   "baslik": "Yirmi metreyi aşan dev dalgalar Nazare kasabasının geçim kaynağını sağlıyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yirmi-metreyi-asan-dev-dalgalar-nazare-kasabasinin-gecim-kaynagini-sagliyor/4149511",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796558256000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Milyarderlerin servisi tüm zamanların rekorunu kırdı",
+   "link": "https://www.bloomberght.com/milyarderlerin-servisi-tum-zamanlarin-rekorunu-kirdi-3796718",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796557301000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "2. Palandöken Ekonomi Forumu'nda küresel ekonomide risk, getiri ve güven konuşuldu",
+   "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-kuresel-ekonomide-risk-getiri-ve-guven-konusuldu/4149490",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796557186000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Elektrik dağıtım ekiplerinin zorlu çalışma koşullarına yönelik farkındalığın artırılması hedefleniyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/elektrik-dagitim-ekiplerinin-zorlu-calisma-kosullarina-yonelik-farkindaligin-artirilmasi-hedefleniyor/4149484",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796556312000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "DTE Energy’nin yönetim kurulu başkanı 1,38 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/dte-energynin-yonetim-kurulu-baskan-138-milyon-dolarlk-hisse-satt-93CH-4184341",
+   "kaynak": "Investing TR",
+   "ts": 1796555841000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "InvestingPro Adil Değer sinyalinin ardından Rimini Street yüzde 63 yükseldi",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-adil-deger-sinyalinin-ardndan-rimini-street-yuzde-63-yukseldi-93CH-4184340",
+   "kaynak": "Investing TR",
+   "ts": 1796555537000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "InvestingPro’nun Adil Değer modeli, CNL’deki %44’lük düşüşü önceden tespit etti",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-cnldeki-44luk-dususu-onceden-tespit-etti-93CH-4184339",
+   "kaynak": "Investing TR",
+   "ts": 1796555043000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Nvidia, Megaspeed işlemleri nedeniyle muhasebe düzeltmesiyle karşı karşıya",
+   "link": "https://tr.investing.com/news/company-news/nvidia-megaspeed-islemleri-nedeniyle-muhasebe-duzeltmesiyle-kars-karsya-4184337",
+   "kaynak": "Investing TR",
+   "ts": 1796554697000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "L.B. Foster’ın üst düzey yöneticisi Gregory Lippard 517.829 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lb-fostern-ust-duzey-yoneticisi-gregory-lippard-517829-dolarlk-hisse-satt-93CH-4184336",
+   "kaynak": "Investing TR",
+   "ts": 1796554051000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "Viva Industries, Rainmaker Worldwide hisselerinden 120.000 dolar değerinde satın aldı",
    "link": "https://tr.investing.com/news/insider-trading-news/viva-industries-rainmaker-worldwide-hisselerinden-120000-dolar-degerinde-satn-ald-93CH-4184335",
    "kaynak": "Investing TR",
@@ -1216,6 +1297,15 @@
    "bolge": "kripto",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "2. Palandöken Ekonomi Forumu'nda \"Türk Dünyası Ekonomi ve Yatırım Oturumu\" düzenlendi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-turk-dunyasi-ekonomi-ve-yatirim-oturumu-duzenlendi/4149431",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796552640000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Ukrayna insansız hava araçları Rus fabrikasını vurdu, sınır ötesi saldırılar yoğunlaştı",
@@ -1299,15 +1389,6 @@
    "puan": 0
   },
   {
-   "baslik": "Kuzey Kore, Kim’in Pekin ziyaretinin ardından Çin ile güçlenen bağları övdü",
-   "link": "https://tr.investing.com/news/economy-news/kuzey-kore-kimin-pekin-ziyaretinin-ardndan-cin-ile-guclenen-baglar-ovdu-4184325",
-   "kaynak": "Investing TR",
-   "ts": 1796545192000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Bal arısı zehrinden yapılan kremler 36 ülkeye ihraç ediliyor",
    "link": "https://www.aa.com.tr/tr/ekonomi/bal-arisi-zehrinden-yapilan-kremler-36-ulkeye-ihrac-ediliyor/4149344",
    "kaynak": "AA Ekonomi",
@@ -1371,24 +1452,6 @@
    "puan": 0
   },
   {
-   "baslik": "Ceribell yöneticisi Josef Parvizi, 736.981 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ceribell-yoneticisi-josef-parvizi-736981-dolarlk-hisse-satt-93CH-4184324",
-   "kaynak": "Investing TR",
-   "ts": 1796544159000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Talen Energy yöneticisi 5,6 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/talen-energy-yoneticisi-56-milyon-dolarlk-hisse-satt-93CH-4184323",
-   "kaynak": "Investing TR",
-   "ts": 1796544145000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Ormanları koruma kalkanı yeni bütçeyle daha da güçlendirilecek",
    "link": "https://www.aa.com.tr/tr/ekonomi/ormanlari-koruma-kalkani-yeni-butceyle-daha-da-guclendirilecek/4149328",
    "kaynak": "AA Ekonomi",
@@ -1414,24 +1477,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Iron Mountain CEO’su 4,08 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/iron-mountain-ceosu-408-milyon-dolarlk-hisse-satt-93CH-4184321",
-   "kaynak": "Investing TR",
-   "ts": 1796543265000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Talen Energy yöneticisi 5,66 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/talen-energy-yoneticisi-566-milyon-dolarlk-hisse-satt-93CH-4184319",
-   "kaynak": "Investing TR",
-   "ts": 1796543243000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "ABD Savunma Bakanı Hegseth, Kongre'yi 1,5 trilyon dolarlık savunma bütçesini onaylamaya çağırdı",
@@ -1884,15 +1929,6 @@
    "puan": 0
   },
   {
-   "baslik": "SEDDK'den mali ve teknik yeterliliği sağlayan reasürörlere ilişkin genelge",
-   "link": "https://www.aa.com.tr/tr/ekonomi/seddkden-mali-ve-teknik-yeterliligi-saglayan-reasurorlere-iliskin-genelge/4148706",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796460477000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Tek kullanımlık plastikler aşamalı olarak yasaklanıyor",
    "link": "https://www.bloomberght.com/tek-kullanimlik-plastikler-asamali-olarak-yasaklaniyor-3796695",
    "kaynak": "Bloomberg HT",
@@ -1936,33 +1972,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Güneş enerjisiyle tarımı buluşturan proje Afrika'ya taşınıyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/gunes-enerjisiyle-tarimi-bulusturan-proje-afrikaya-tasiniyor/4148659",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796458268000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Avusturyalı teknoloji şirketi Türkiye'de hidroelektrik sektöründe pompaj depolama projelerine odaklanacak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avusturyali-teknoloji-sirketi-turkiyede-hidroelektrik-sektorunde-pompaj-depolama-projelerine-odaklanacak/4148654",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796458232000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "ABD'nin sürpriz istihdam verilerinin ardından dikkatler Fed'in faiz kararına çevrildi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abdnin-surpriz-istihdam-verilerinin-ardindan-dikkatler-fedin-faiz-kararina-cevrildi/4148653",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796458178000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 8
   },
   {
    "baslik": "ABD hisse senedi piyasalarında haftanın 5 günü 23 saat işlem dönemi başlıyor",
@@ -2257,15 +2266,6 @@
    "link": "https://www.bloomberght.com/trump-huang-olmadan-nvidia-olmazdi-3796678",
    "kaynak": "Bloomberg HT",
    "ts": 1796402283000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Cumhurbaşkanı Erdoğan, Aliyev ile telefonda görüştü",
-   "link": "https://www.bloomberght.com/cumhurbaskani-erdogan-aliyev-ile-telefonda-gorustu-3796677",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796400360000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
