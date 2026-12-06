@@ -1,19 +1,19 @@
 {
- "guncelleme": "2026-12-06T19:11:59+00:00",
+ "guncelleme": "2026-12-06T20:08:19+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 50.9681,
+   "deger": 50.9691,
    "degisim": -0.03
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1352,
-   "degisim": -0.02
+   "deger": 55.1489,
+   "degisim": 0.0
   },
   {
    "ad": "Gram altın",
-   "deger": 6199.55,
+   "deger": 6199.67,
    "degisim": 0.3
   },
   {
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46098.02,
-   "degisim": 7.16
+   "deger": 46701.16,
+   "degisim": 8.56
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.683,
+   "fiyat": 5.718,
    "para": "USD",
-   "degisim": 6.21
+   "degisim": 6.87
   },
   "BIMAS.IS": {
    "fiyat": 373.0,
@@ -69,9 +69,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 46098.02,
+   "fiyat": 46701.16,
    "para": "USD",
-   "degisim": 7.16
+   "degisim": 8.56
   },
   "CCOLA.IS": {
    "fiyat": 81.25,
@@ -99,14 +99,14 @@
    "degisim": 0.27
   },
   "ETH-USD": {
-   "fiyat": 1444.78,
+   "fiyat": 1452.0,
    "para": "USD",
-   "degisim": 8.8
+   "degisim": 9.35
   },
   "EURTRY=X": {
-   "fiyat": 55.1352,
+   "fiyat": 55.1489,
    "para": "TRY",
-   "degisim": -0.02
+   "degisim": 0.0
   },
   "GARAN.IS": {
    "fiyat": 139.5,
@@ -114,9 +114,9 @@
    "degisim": -0.36
   },
   "GBPTRY=X": {
-   "fiyat": 66.1357,
+   "fiyat": 66.1835,
    "para": "TRY",
-   "degisim": 0.02
+   "degisim": 0.09
   },
   "GC=F": {
    "fiyat": 3783.3,
@@ -159,9 +159,9 @@
    "degisim": 0.0
   },
   "MINA-USD": {
-   "fiyat": 0.0403,
+   "fiyat": 0.0409,
    "para": "USD",
-   "degisim": 6.88
+   "degisim": 8.47
   },
   "MSFT": {
    "fiyat": 450.0,
@@ -189,9 +189,9 @@
    "degisim": -12.06
   },
   "SOL-USD": {
-   "fiyat": 61.67,
+   "fiyat": 62.09,
    "para": "USD",
-   "degisim": 9.07
+   "degisim": 9.81
   },
   "THYAO.IS": {
    "fiyat": 317.25,
@@ -209,7 +209,7 @@
    "degisim": 2.53
   },
   "USDTRY=X": {
-   "fiyat": 50.9681,
+   "fiyat": 50.9691,
    "para": "TRY",
    "degisim": -0.03
   },
@@ -219,9 +219,9 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.7687,
+   "fiyat": 0.7778,
    "para": "USD",
-   "degisim": 4.39
+   "degisim": 5.63
   },
   "XU100.IS": {
    "fiyat": 10922.46,
@@ -244,7 +244,7 @@
    "degisim": -2.37
   },
   "GRAM_ALTIN": {
-   "fiyat": 6199.55,
+   "fiyat": 6199.67,
    "para": "TRY",
    "degisim": 0.3
   }
@@ -1188,9 +1188,45 @@
   "2026-12-02": 50.8555,
   "2026-12-03": 50.8845,
   "2026-12-04": 50.9838,
-  "2026-12-06": 50.9681
+  "2026-12-06": 50.9689
  },
  "haberler": [
+  {
+   "baslik": "ECB’li Moulin: Aralık’ta faiz artışı ’muhtemelen gerekli’",
+   "link": "https://tr.investing.com/news/economy-news/ecbli-moulin-aralkta-faiz-arts-muhtemelen-gerekli-4184378",
+   "kaynak": "Investing TR",
+   "ts": 1796586372000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Teradyne yönetim kurulu üyesi 40.313 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/teradyne-yonetim-kurulu-uyesi-40313-dolarlk-hisse-satt-93CH-4184374",
+   "kaynak": "Investing TR",
+   "ts": 1796585525000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Citi, fon yöneticilerinin 2026 yıl sonuna kadar ne aldığını açıkladı",
+   "link": "https://tr.investing.com/news/stock-market-news/citi-fon-yoneticilerinin-2026-yl-sonuna-kadar-ne-aldgn-acklad-4184373",
+   "kaynak": "Investing TR",
+   "ts": 1796585410000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+   "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+   "kaynak": "CoinDesk",
+   "ts": 1796585400000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
   {
    "baslik": "Progressive yöneticisi 645.589 dolarlık hisse sattı",
    "link": "https://tr.investing.com/news/insider-trading-news/progressive-yoneticisi-645589-dolarlk-hisse-satt-93CH-4184368",
@@ -1314,33 +1350,6 @@
    "kaynak": "CNBC",
    "ts": 1796573354000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Community West Bancshares yöneticisi 155.675 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/community-west-bancshares-yoneticisi-155675-dolarlk-hisse-satn-ald-93CH-4184361",
-   "kaynak": "Investing TR",
-   "ts": 1796572913000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Synaptics yöneticisi Vikram Gupta, 298.186 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/synaptics-yoneticisi-vikram-gupta-298186-dolarlk-hisse-satt-93CH-4184360",
-   "kaynak": "Investing TR",
-   "ts": 1796572008000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "XRP 10% oranında yükseldi",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/xrp-10-orannda-yukseldi-4184358",
-   "kaynak": "Investing TR",
-   "ts": 1796570890000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1889,15 +1898,6 @@
    "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
    "kaynak": "CoinDesk",
    "ts": 1796487048000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-   "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-   "kaynak": "CNBC",
-   "ts": 1796484215000,
    "bolge": "kripto",
    "onemli": false,
    "puan": 1
