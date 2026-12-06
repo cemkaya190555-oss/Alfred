@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-06T14:04:46+00:00",
+ "guncelleme": "2026-12-06T15:00:23+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
    "deger": 50.9624,
-   "degisim": 0.15
+   "degisim": -0.04
   },
   {
    "ad": "EUR/TRY",
@@ -14,7 +14,7 @@
   {
    "ad": "Gram altın",
    "deger": 6198.85,
-   "degisim": 0.48
+   "degisim": 0.29
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45862.94,
-   "degisim": 6.61
+   "deger": 45963.29,
+   "degisim": 6.85
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.594,
+   "fiyat": 5.619,
    "para": "USD",
-   "degisim": 4.55
+   "degisim": 5.02
   },
   "BIMAS.IS": {
    "fiyat": 373.0,
@@ -69,9 +69,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 45862.94,
+   "fiyat": 45963.29,
    "para": "USD",
-   "degisim": 6.61
+   "degisim": 6.85
   },
   "CCOLA.IS": {
    "fiyat": 81.25,
@@ -99,9 +99,9 @@
    "degisim": 0.27
   },
   "ETH-USD": {
-   "fiyat": 1418.18,
+   "fiyat": 1424.65,
    "para": "USD",
-   "degisim": 6.8
+   "degisim": 7.29
   },
   "EURTRY=X": {
    "fiyat": 55.1637,
@@ -159,9 +159,9 @@
    "degisim": 0.0
   },
   "MINA-USD": {
-   "fiyat": 0.0379,
+   "fiyat": 0.0394,
    "para": "USD",
-   "degisim": 0.51
+   "degisim": 4.49
   },
   "MSFT": {
    "fiyat": 450.0,
@@ -189,9 +189,9 @@
    "degisim": -12.06
   },
   "SOL-USD": {
-   "fiyat": 60.77,
+   "fiyat": 61.07,
    "para": "USD",
-   "degisim": 7.47
+   "degisim": 8.01
   },
   "THYAO.IS": {
    "fiyat": 317.25,
@@ -211,7 +211,7 @@
   "USDTRY=X": {
    "fiyat": 50.9624,
    "para": "TRY",
-   "degisim": 0.15
+   "degisim": -0.04
   },
   "VEYAS.IS": {
    "fiyat": 75.75,
@@ -219,9 +219,9 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.7673,
+   "fiyat": 0.7706,
    "para": "USD",
-   "degisim": 4.2
+   "degisim": 4.65
   },
   "XU100.IS": {
    "fiyat": 10922.46,
@@ -246,7 +246,7 @@
   "GRAM_ALTIN": {
    "fiyat": 6198.85,
    "para": "TRY",
-   "degisim": 0.48
+   "degisim": 0.29
   }
  },
  "usdtry_gecmis": {
@@ -1187,24 +1187,79 @@
   "2026-12-01": 50.8289,
   "2026-12-02": 50.8555,
   "2026-12-03": 50.8845,
-  "2026-12-04": 50.9838
+  "2026-12-04": 50.9838,
+  "2026-12-06": 50.9624
  },
  "haberler": [
+  {
+   "baslik": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
+   "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+   "kaynak": "CNBC",
+   "ts": 1796569199000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+   "link": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
+   "kaynak": "CNBC",
+   "ts": 1796568904000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Oxford/Frey: Yapay zeka profesyonel hizmetlerde ücretleri baskılayabilir",
+   "link": "https://www.bloomberght.com/oxfordfrey-yapay-zeka-profesyonel-hizmetlerde-ucretleri-baskilayabilir-3796723",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796567951000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Türkiye'den Suriye'ye 500 megavat elektrik hattı",
+   "link": "https://www.bloomberght.com/turkiye-den-suriye-ye-500-megavat-elektrik-hatti-3796722",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796567426000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
+   "link": "https://www.cnbc.com/2026/12/06/student-loan-repayment-new-graduates.html",
+   "kaynak": "CNBC",
+   "ts": 1796567402000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+   "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+   "kaynak": "CNBC",
+   "ts": 1796566773000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Asya Kalkınma Bankası'ndan bugüne kadar Türkiye'ye 3,1 milyar dolar finansman",
+   "link": "https://www.bloomberght.com/asya-kalkinma-bankasi-ndan-bugune-kadar-turkiye-ye-3-1-milyar-dolar-finansman-3796721",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796565927000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
   {
    "baslik": "2. Palandöken Ekonomi Forumu, güçlü bir diyalog ve işbirliği platformu haline geldi",
    "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumu-guclu-bir-diyalog-ve-isbirligi-platformu-haline-geldi/4149594",
    "kaynak": "AA Ekonomi",
    "ts": 1796565464000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
-   "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
-   "kaynak": "CNBC",
-   "ts": 1796565181000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1607,6 +1662,15 @@
   {
    "baslik": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
    "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+   "kaynak": "CNBC",
+   "ts": 1796536801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+   "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
    "kaynak": "CNBC",
    "ts": 1796536801000,
    "bolge": "dunya",
@@ -2091,15 +2155,6 @@
    "puan": 0
   },
   {
-   "baslik": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-   "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-   "kaynak": "CNBC",
-   "ts": 1796450401000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
    "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
    "kaynak": "CoinDesk",
@@ -2163,15 +2218,6 @@
    "puan": 1
   },
   {
-   "baslik": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-   "kaynak": "CNBC",
-   "ts": 1796424595000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
    "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
    "kaynak": "CNBC",
@@ -2181,10 +2227,10 @@
    "puan": 0
   },
   {
-   "baslik": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-   "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "baslik": "Business leaders warn AI boom could be leaving Black Americans behind",
+   "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
    "kaynak": "CNBC",
-   "ts": 1796421816000,
+   "ts": 1796419444000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -2195,15 +2241,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796418530000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-   "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-   "kaynak": "CNBC",
-   "ts": 1796417492000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -2231,42 +2268,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796412826000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-   "kaynak": "CNBC",
-   "ts": 1796411298000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Almanya'dan İsrail'e silah ihracatına onay",
-   "link": "https://www.bloomberght.com/almanya-dan-israil-e-silah-ihracatina-onay-3796682",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796408149000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "VFS'den Rekabet Kurumu soruşturmasına ilişkin açıklama",
-   "link": "https://www.bloomberght.com/vfs-den-rekabet-kurumu-sorusturmasina-iliskin-aciklama-3796680",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796404415000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-   "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-   "kaynak": "CoinDesk",
-   "ts": 1796404264000,
-   "bolge": "kripto",
    "onemli": false,
    "puan": 0
   }
