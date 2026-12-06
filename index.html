@@ -13,7 +13,7 @@
 <title>Kişisel Asistan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday: calm pocket planner, dense but friendly
    IDEA a metro map of your day: each life area is a coloured line, each plan a station
@@ -189,6 +189,33 @@ h2.row{display:flex}
 .ocn{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--up);color:#fff;font-weight:800;font-size:14px;margin-right:8px}
 .oc2{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 16px;margin-top:6px}@media(min-width:620px){.oc2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .oc2 h4{margin:8px 0 2px;font-size:14px}.oc2 ul{margin:0;padding-left:18px;font-size:14px;color:var(--mut)}
+.kd{position:relative;height:clamp(360px,62vh,560px);margin:22px calc(-1*max(16px,env(safe-area-inset-left,0px)));overflow:hidden;background:#02030a}
+.kd canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hud{--hb:#070a12;--hl:#9fb1d4;--hm:#5d6b86;font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;color:#dfe7f5;background:var(--hb);margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:calc(env(safe-area-inset-top,0px) + 10px) 14px 24px;min-height:100svh}
+body.hudon,body.hudon main{background:#070a12}body.hudon nav.nav{background:rgba(7,10,18,.9);border-color:#1a2233}body.hudon .nav a{color:#5d6b86}body.hudon .nav a.on{color:#eef3ff}body.hudon .fab{background:#eef3ff;color:#070a12}body.hudon .top{display:none}body.hudon main{padding-top:0}
+.hud .hb{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.1em;color:var(--hm);border-bottom:1px solid #1a2233;padding:6px 0 10px;flex-wrap:wrap}
+.hud .hb b{color:#eef3ff;letter-spacing:.2em}.hud .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#e9eef8;margin-right:8px;vertical-align:1px}.hud .dot.r{background:#ff4d5e}
+.hud .fps{margin-left:auto;color:#ff6b78;white-space:nowrap}.hud .hbt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.hset{background:none;border:1px solid #243049;color:var(--hl);font:inherit;font-size:10px;letter-spacing:.14em;padding:6px 8px;border-radius:4px;cursor:pointer;min-height:32px}
+.hud .hb2{display:flex;justify-content:space-between;gap:10px;padding:10px 0 4px;font-size:10px;letter-spacing:.12em;color:var(--hm)}
+.hud .hb2 b{display:block;color:#eef3ff;font-size:13px;letter-spacing:.14em}.hud .hb2>div:first-child{min-width:0}.hud .hb2 small{display:block;margin-top:3px}
+.hud .lg i{font-style:normal;margin-right:6px}.hud .g{color:#2bd47d}.hud .r{color:#ff4d5e}.hud .y{color:#9fb1d4}.hud .d{color:#ffd23f}
+.hud .hv{text-align:right}.hud .hv b{color:#eef3ff}.hvb{height:3px;background:#2b5cff;margin-top:6px;width:150px;margin-left:auto}.hvb i{display:block;height:100%;background:#e9eef8}
+.stage{position:relative;height:clamp(380px,64vh,560px)}.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.sig{list-style:none;margin:0;padding:0;position:absolute;left:0;top:6%;bottom:6%;display:flex;flex-direction:column;justify-content:space-between;z-index:1;pointer-events:none}
+.sig li{font-size:10px;letter-spacing:.12em;color:#eef3ff;position:relative}.sig li em{font-style:normal;color:var(--hm)}
+.sig li::before{content:'';display:inline-block;width:10px;height:2px;background:currentColor;opacity:.5;vertical-align:3px;margin-right:6px}
+.sig li i{display:block;height:3px;margin:4px 0 0 16px;border-radius:2px}
+.sig .up i{background:#2bd47d}.sig .dn i{background:#ff4d5e}.sig .yl i{background:#ffd23f}.sig .nt i{background:#3a4764}
+.sig .ld{position:absolute;left:100%;top:6px;width:clamp(40px,14vw,110px);height:1px;background:#ffd23f;margin-left:8px}.sig .ld::after{content:'';position:absolute;right:-6px;top:-5px;width:11px;height:11px;border-radius:50%;background:#ffd23f;box-shadow:0 0 12px #ffd23f}
+.tags{position:absolute;right:0;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:8px;z-index:1}
+.tg{min-width:96px;padding:6px 8px;border:1px solid #1f2940;border-radius:4px;background:rgba(10,15,26,.72);font-size:10px;line-height:1.25;text-align:right;backdrop-filter:blur(2px)}.tg b{display:block;font-size:9px;letter-spacing:.16em;color:#5d6b86;font-weight:600}.tg span{display:block;font-size:13px;font-weight:600;color:#eef3ff;white-space:nowrap}.tg em{font-style:normal;font-size:10px;color:#9fb1d4;letter-spacing:.06em}
+.tg.tgR{background:#ff4d5e;color:#1c0306}.tg.tgY{background:#ffc53d;color:#1a1200}.tg.tgG{background:#2bd47d;color:#03140b}
+.hl{border-top:1px solid #1a2233;margin-top:6px}.hl h3{font-size:11px;letter-spacing:.2em;color:var(--hm);margin:16px 0 6px;font-weight:600}
+.hr{display:grid;grid-template-columns:52px 3px minmax(0,1fr) 36px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #121a28}
+.hr time{font-size:13px;font-weight:800;color:#eef3ff}.hr time.r{color:#ff4d5e}.hr>i{height:22px;border-radius:2px;background:var(--c)}
+.hr .bd{color:#dfe7f5;font:inherit;font-size:13px;padding:4px 0}.hr .bd small{color:var(--hm);font-size:10px;letter-spacing:.1em;margin-left:6px}
+.hr.ok .bd{color:var(--hm);text-decoration:line-through}.hc{width:32px;height:32px;border:1px solid #2a3550;border-radius:4px;background:none;color:#2bd47d;font-weight:800;cursor:pointer}
+.hm{color:var(--hm);font-size:11px;letter-spacing:.14em}.hud .note{font-family:Figtree,sans-serif}
 .an{background:var(--card);border-radius:18px;padding:14px;margin-bottom:10px}
 .an .row b{font-size:19px;font-weight:800}
 .gr{font-size:13px;font-weight:800;border-radius:8px;padding:3px 9px;color:#fff;white-space:nowrap}
@@ -332,7 +359,7 @@ kaydet();
 
 /* ---------- uzaktaki veriler (GitHub Actions botlarının yazdığı) ---------- */
 const D={okx:null,piyasa:null,cfg:null,okxOrnek:false,piyasaOrnek:false,kripto:{},claude:null,rapor:null};
-async function kriptoCek(){const ks=[...new Set(S.portfoy.varliklar.filter(v=>v.tur==='kripto'&&!['USDT','USDC','FDUSD','DAI','TUSD','USDE','PYUSD'].includes(String(v.sembol).toUpperCase())).map(v=>String(v.sembol).toUpperCase().trim()+'USDT'))];
+async function kriptoCek(){const ks=[...new Set(S.portfoy.varliklar.filter(v=>(v.tur==='kripto'||(v.tur==='vadeli'&&(v.dayanak||'kripto')==='kripto'))&&!['USDT','USDC','FDUSD','DAI','TUSD','USDE','PYUSD'].includes(String(v.sembol).toUpperCase())).map(v=>String(v.sembol).toUpperCase().trim()+'USDT'))];
  await Promise.allSettled(ks.map(async k=>{const r=await fetch('https://api.binance.com/api/v3/ticker/24hr?symbol='+k,{cache:'no-store'});if(!r.ok)return;const j=await r.json();D.kripto[k]={p:+j.lastPrice,d:+j.priceChangePercent}}))}
 function ornekOkx(){const n=Date.now(),h=36e5;return{guncelleme:new Date(n-4*6e4).toISOString(),trader:'Efe',
  acik:[{subPosId:'o1',instId:'BTC-USDT-SWAP',posSide:'long',lever:'10',openAvgPx:'96850',markPx:'98120',uplRatio:'0.1311',margin:'250',openTime:String(n-5*h)},
@@ -341,7 +368,7 @@ function ornekOkx(){const n=Date.now(),h=36e5;return{guncelleme:new Date(n-4*6e4
   {subPosId:'o4',instId:'BTC-USDT-SWAP',posSide:'short',lever:'10',openAvgPx:'99100',closeAvgPx:'99840',pnlRatio:'-0.0747',openTime:String(n-80*h),closeTime:String(n-70*h)}],
  olaylar:[{ts:n-5*h,tip:'acti',instId:'BTC-USDT-SWAP',posSide:'long',lever:'10',fiyat:'96850'},{ts:n-26*h,tip:'acti',instId:'ETH-USDT-SWAP',posSide:'short',lever:'5',fiyat:'3640'},{ts:n-30*h,tip:'kapatti',instId:'SOL-USDT-SWAP',posSide:'long',lever:'8',fiyat:'221.9',pnlRatio:'0.3578'}]}}
 function ornekPiyasa(){const n=Date.now(),h=36e5;return{guncelleme:new Date(n-50*6e4).toISOString(),
- fiyatlar:{'USDTRY=X':{fiyat:42.71,para:'TRY',degisim:0.12},'EURTRY=X':{fiyat:49.65,para:'TRY',degisim:0.2},'GBPTRY=X':{fiyat:56.9,para:'TRY',degisim:-0.1},'GRAM_ALTIN':{fiyat:5890,para:'TRY',degisim:-0.4},'NVDA':{fiyat:182.4,para:'USD',degisim:1.1},'THYAO.IS':{fiyat:312.5,para:'TRY',degisim:-0.6},'KCHOL.IS':{fiyat:168.2,para:'TRY',degisim:0.4},'BTC-USD':{fiyat:98120,para:'USD',degisim:1.9},'ETH-USD':{fiyat:3672,para:'USD',degisim:2.4}},
+ fiyatlar:{'USDTRY=X':{fiyat:42.71,para:'TRY',degisim:0.12},'EURTRY=X':{fiyat:49.65,para:'TRY',degisim:0.2},'GBPTRY=X':{fiyat:56.9,para:'TRY',degisim:-0.1},'GRAM_ALTIN':{fiyat:5890,para:'TRY',degisim:-0.4},'NVDA':{fiyat:182.4,para:'USD',degisim:1.1},'THYAO.IS':{fiyat:312.5,para:'TRY',degisim:-0.6},'KCHOL.IS':{fiyat:168.2,para:'TRY',degisim:0.4},'BTC-USD':{fiyat:98120,para:'USD',degisim:1.9},'ETH-USD':{fiyat:3672,para:'USD',degisim:2.4},'^IXIC':{fiyat:23140,para:'USD',degisim:.42},'GC=F':{fiyat:4210,para:'USD',degisim:-.35}},
  ozet:[{ad:'USD/TRY',deger:42.71,degisim:0.12},{ad:'Gram altın',deger:5890,degisim:-0.4},{ad:'BIST 100',deger:10820,degisim:0.85},{ad:'S&P 500',deger:6810,degisim:0.31},{ad:'Bitcoin',deger:98120,degisim:1.9}],
  haberler:[{baslik:'Örnek başlık: Piyasalar merkez bankası faiz kararını bekliyor',kaynak:'Örnek kaynak',ts:n-h,bolge:'tr',onemli:true,link:'#'},
   {baslik:'Sample headline: Fed officials signal patience on rate cuts',kaynak:'Sample feed',ts:n-2*h,bolge:'dunya',onemli:true,link:'#'},
@@ -396,13 +423,23 @@ const ornekNot=()=>S.ornek?'<div class="note"><span><b>Örnek verilerle açıld�
 /* ---------- görünümler ---------- */
 const P={seg:'hafta',hafta:0,gun:bugun(),pseg:'butce',hf:'tum',af:'tum',egz:''};
 function vBugun(){
- const d=new Date(),k=ymd(d),L=gunListe(k),sm=pad(d.getHours())+':'+pad(d.getMinutes());
- const sir=L.find(x=>x.bas&&x.bas>=sm&&!x.tamam);
- head(GUNU[wd(d)-1]+', '+d.getDate()+' '+AY[d.getMonth()],L.length?`${L.length} durak${sir?' · sıradaki '+sir.bas+' '+sir.baslik:' · günün planı bitti'}`:'Bugün için plan yok');
+ const d=new Date(),k=ymd(d),L=gunListe(k),sm=pad(d.getHours())+':'+pad(d.getMinutes()),sir=L.find(x=>x.bas&&x.bas>=sm&&!x.tamam);
+ head('','');
  const yak=S.items.filter(x=>x.tarih&&!x.bitti&&x.tarih!==k&&fark(x.tarih,k)<=14).sort((a,b)=>a.tarih<b.tarih?-1:1);
- return ornekNot()+lejant+metro(L,k,sir)+
- (yak.length?'<h2>Yaklaşan teslimler ve sınavlar</h2>'+yak.slice(0,6).map(x=>kalanRow(x,k)).join(''):'')+
- '<h2>Özet</h2><div class="grid2">'+kartButce()+kartPortfoy()+kartTrade()+kartSpor(k)+kartPiyasa()+'</div>';
+ const n=(v,d=1)=>Number(v).toLocaleString('tr-TR',{maximumFractionDigits:d});
+ const f=D.piyasa?.fiyatlar||{};
+ const PZ=[['NASDAQ','^IXIC',''],['BTC','BTC-USD','$'],['ONS ALTIN','GC=F','$'],['GRAM ALTIN','GRAM_ALTIN','₺'],['DOLAR','USDTRY=X','₺'],['ETH','ETH-USD','$']];
+ const tg=PZ.map(([ad,k,b])=>{const o=f[k];if(!o)return `<div class="tg"><b>${ad}</b><span>—</span></div>`;const v=o.fiyat,d0=o.degisim;
+  const fy=v>=1000?n(v,0):v>=100?n(v,1):n(v,2);return `<div class="tg"><b>${ad}</b><span>${b==='$'?'$':''}${fy}${b==='₺'?' ₺':''}</span><em>${d0>0?'+':''}${n(d0,2)}%</em></div>`}).join('');
+ return `<section class="hud">
+ <div class="hb"><span class="hbt"><b>● ALFRED</b> · ÇEKİRDEK · 7 KANAL</span><span class="fps"><i class="dot r"></i><span id="hFps">60</span> FPS</span><button class="hset" data-a="git" data-v="ayar" aria-label="Ayarlar">AYAR</button></div>
+ <div class="hb2"><div><b>${GUNU[wd(d)-1].toLocaleUpperCase('tr-TR')} ${d.getDate()} ${AY[d.getMonth()].toLocaleUpperCase('tr-TR')}</b><small>${L.length} DURAK · ${sir?'SIRADAKİ '+esc(sir.bas)+' '+esc(sir.baslik).toLocaleUpperCase('tr-TR'):'GÜNÜN PLANI TAMAM'}</small></div>
+  <div class="hv"><small>SPIN <span id="hSp">0.0</span>°</small><small>PİYASA · ${D.piyasa?.guncelleme?once(Date.parse(D.piyasa.guncelleme)).toLocaleUpperCase('tr-TR'):'—'}</small></div></div>
+ <div class="stage"><canvas id="kdC" aria-label="Dönen iplik torusu" role="img"></canvas>
+  <div class="tags">${tg}</div></div>
+ <div class="hl"><h3>— BUGÜN</h3>${L.length?L.map(x=>`<div class="hr ${x.tamam?'ok':''}"><time>${esc(x.bas||'--:--')}</time><i class="k-${kat(x.tur)}"></i><button class="bd" data-a="${x.src==='item'?'duzenle':x.src==='spor'?'sporBasla':'logGor'}" data-id="${x.id}" data-t="${k}">${esc(x.baslik)}</button>${x.src==='item'?`<button class="hc" data-a="tamam" data-id="${x.id}" data-t="${k}" aria-label="Tamamlandı">${x.tamam?'✓':''}</button>`:'<span></span>'}</div>`).join(''):'<p class="hm">PLAN YOK · SAĞ ALTTAKİ + İLE EKLE</p>'}
+ ${yak.length?`<h3>— YAKLAŞAN</h3>${yak.slice(0,6).map(x=>{const g=fark(x.tarih,k);return `<div class="hr"><time class="${g<=2?'r':''}">${g}G</time><i class="k-${kat(x.tur)}"></i><button class="bd" data-a="duzenle" data-id="${x.id}">${esc(x.baslik)} <small>${TUR[x.tur].toLocaleUpperCase('tr-TR')}</small></button><span></span></div>`}).join('')}`:''}</div>
+ ${ornekNot()}</section>`;
 }
 function kartTrade(){const o=D.okx;if(!o)return '';const a=o.acik||[],e=olaylar()[0],n=yeniSay();
  return `<div class="card"><h3>${esc(traderAd())} · OKX<a href="#trade">${n?n+' yeni':'Aç'} ›</a></h3><div class="row"><div><div class="big">${a.length}</div><div class="mut sm">açık pozisyon</div></div><div style="text-align:right">${e?`<b>${esc(olayMetni(e))}</b><div class="mut sm">${once(e.ts)}</div>`:'<span class="mut sm">Henüz hareket yok</span>'}</div></div>${D.okxOrnek?'<p class="mut sm" style="margin:10px 0 0">Örnek veri · bot kurulunca gerçek işlemler gelir</p>':''}</div>`}
@@ -478,7 +515,7 @@ function vAntrenman(){
 }
 
 /* ---------- portföy ---------- */
-const VT={kripto:['Kripto','#7c5cff'],abd:['ABD hisse','var(--okul)'],bist:['BIST hisse','var(--is)'],altin:['Altın','var(--plan)'],doviz:['Döviz','var(--spor)'],diger:['Diğer','var(--mut)']};
+const VT={kripto:['Kripto','#7c5cff'],abd:['ABD hisse','var(--okul)'],bist:['BIST hisse','var(--is)'],altin:['Altın','var(--plan)'],doviz:['Döviz','var(--spor)'],diger:['Diğer','var(--mut)'],vadeli:['Vadeli','#ff8a3d']};
 const ALTIN={gram:['Gram altın',1],bilezik22:['22 ayar bilezik (gram)',0.916],ceyrek:['Çeyrek altın',1.6038],yarim:['Yarım altın',3.2076],tam:['Tam altın',6.4152],cumhuriyet:['Cumhuriyet altını',6.615],ons:['Ons altın',31.1035]};
 const DOVIZ={USD:'USDTRY=X',EUR:'EURTRY=X',GBP:'GBPTRY=X'};
 const num=x=>{x=String(x??'').trim().replace(/\s|₺|\$/g,'');if(x.includes(','))x=x.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(x))x=x.replace(/\./g,'');return x===''?'':+x};
@@ -496,17 +533,25 @@ function fiyatBul(v){const f=D.piyasa?.fiyatlar||{},u=usd(),s=String(v.sembol||'
 function kurAt(k){const g=D.piyasa?.usdtry_gecmis;if(!k||!g)return null;const ks=Object.keys(g).sort();if(!ks.length)return null;let r=g[ks[0]];for(const d of ks){if(d<=k)r=g[d];else break}return r}
 const lotUSD=v=>{const c=+v.maliyet||0;if(!c)return 0;if(v.mPara==='USD')return c;const k=+v.kur||kurAt(v.tarih)||usd();return k?c/k:0};
 const lotlar=v=>v.alimlar&&v.alimlar.length?v.alimlar:[{miktar:+v.miktar||0,maliyet:v.maliyet,mPara:v.mPara,tarih:v.tarih,kur:v.kur}];
-const anahtar=v=>[v.sahip,v.sahip==='aile'?(v.kisi||'Aile'):'',v.tur,String(v.sembol).toUpperCase()].join('|');
+const anahtar=v=>v.tur==='vadeli'?'vadeli|'+(v.id||Math.random()):[v.sahip,v.sahip==='aile'?(v.kisi||'Aile'):'',v.tur,String(v.sembol).toUpperCase()].join('|');
 function topla(v){const L=v.alimlar;if(!L||!L.length)return v;if(L.length===1){Object.assign(v,L[0]);delete v.alimlar}else{v.miktar=+L.reduce((a,x)=>a+(+x.miktar||0),0).toPrecision(12);const c=L.reduce((a,x)=>a+(+x.maliyet||0),0);v.maliyet=c||'';v.mPara=L[0].mPara;v.tarih=L.map(x=>x.tarih).filter(Boolean).sort()[0]||'';}v.maliyetTip='birim';v.alisFiyat=v.maliyet&&v.miktar?+(v.maliyet/v.miktar).toPrecision(8):'';return v}
 function birlestir(h,o){h.alimlar=[...lotlar(h),{miktar:o.miktar,maliyet:o.maliyet,mPara:o.mPara,tarih:o.tarih||''}];if(o.fiyatElle&&!h.fiyatElle)h.fiyatElle=o.fiyatElle;delete h.ornek;return topla(h)}
 const maliyetUSD0=v=>{const c=+v.maliyet||0;if(!c)return 0;if(v.mPara==='USD')return c;const k=+v.kur||kurAt(v.tarih)||usd();return k?c/k:0};
 const maliyetUSD=v=>v.alimlar&&v.alimlar.length?v.alimlar.reduce((a,x)=>a+lotUSD(x),0):maliyetUSD0(v);
-function pHesap(L){let top=0,gun=0,kz=0,km=0;const eksik=[];const satir=L.map(v=>{const f=fiyatBul(v),deger=f?f.tl*(+v.miktar||0):null,m=maliyetUSD(v)*usd();
+function vadeliHesap(v){const u=usd(),f=fiyatBul({...v,tur:v.dayanak||'kripto'});if(!f||!u)return null;
+ const p=f.tl/u,g=+v.giris||0,lev=Math.max(1,+v.kaldirac||1),yn=v.yon==='short'?-1:1,q=v.birim==='usdt'&&g?(+v.miktar||0)/g:(+v.miktar||0),mar=g*q/lev,pnl=(p-g)*q*yn;
+ const liq=g*(yn>0?1-1/lev+0.005:1+1/lev-0.005),gunU=f.deg!=null?yn*q*(p-p/(1+f.deg/100)):0;
+ return {p,q,mar,pnl,roe:mar?pnl/mar*100:null,liq:lev>1?liq:null,gunU,deg:f.deg,canli:f.canli,elle:f.elle}}
+function pHesap(L){let top=0,gun=0,kz=0,km=0;const eksik=[];const satir=L.map(v=>{if(v.tur==='vadeli'){const h=vadeliHesap(v),u=usd();if(!h){eksik.push(v);return {v,f:null,deger:null,m:0}}
+  const deger=(h.mar+h.pnl)*u,m=h.mar*u;top+=deger;gun+=h.gunU*u;kz+=deger-m;km+=m;return {v,f:{tl:h.p*u,deg:h.deg,canli:h.canli},deger,m,h}}
+ const f=fiyatBul(v),deger=f?f.tl*(+v.miktar||0):null,m=maliyetUSD(v)*usd();
  if(deger==null)eksik.push(v);else{top+=deger;if(f.deg!=null)gun+=deger-deger/(1+f.deg/100);if(m){kz+=deger-m;km+=m}}return {v,f,deger,m}});return {satir,top,gun,kz,km,eksik}}
 const AED=3.6725;
 const para=n=>{if(n==null||isNaN(n))return '—';const u=usd(),m=S.portfoy.para;if(m==='USD'&&u)return '$'+Math.round(n/u).toLocaleString('tr-TR');if(m==='AED'&&u)return Math.round(n/u*AED).toLocaleString('tr-TR')+' AED';return Math.round(n).toLocaleString('tr-TR')+' ₺'};
 const isaret=n=>(n>0?'+':n<0?'−':'')+para(Math.abs(n));
-function vRow(r){const v=r.v,kzp=r.m&&r.deger!=null?(r.deger/r.m-1)*100:null;
+function vRow(r){const v=r.v;if(v.tur==='vadeli'){const h=r.h;
+ return `<button class="pv" data-a="vDuz" data-id="${v.id}"><i style="background:${v.yon==='short'?'var(--dn)':'var(--up)'}"></i><span><b>${esc(v.sembol)} <span class="${v.yon==='short'?'dn':'up'}">${v.yon==='short'?'Short':'Long'} ${esc(v.kaldirac||1)}x</span></b><small>Giriş $${sayi(v.giris,4)}${h?' · güncel $'+sayi(h.p,h.p<10?4:2)+(h.liq?' · tasfiye ~$'+sayi(h.liq,h.liq<10?4:2):''):''}${h?.canli?' · canlı':''}</small></span><span class="r"><b class="${h&&h.pnl<0?'dn':'up'}">${h?(h.pnl<0?'−':'+')+'$'+sayi(Math.abs(h.pnl),2):'fiyat yok'}</b><small>${h?'ROE <span class="'+(h.roe<0?'dn':'up')+'">'+yuzde(h.roe)+'</span> · marjin $'+sayi(h.mar,0):''}</small></span></button>`}
+ const kzp=r.m&&r.deger!=null?(r.deger/r.m-1)*100:null;
  return `<button class="pv" data-a="vDuz" data-id="${v.id}"><i style="background:${VT[v.tur][1]}"></i><span><b>${esc(vAd(v))}</b><small>${sayi(v.miktar,6)} ${v.tur==='diger'?'adet':v.tur==='doviz'?esc(v.sembol):v.tur==='altin'?(v.sembol==='bilezik22'||v.sembol==='gram'?'gram':'adet'):'adet'}${r.f?' · '+(['kripto','abd'].includes(v.tur)&&usd()?'$'+sayi(r.f.tl/usd(),r.f.tl/usd()<10?4:2):sayi(r.f.tl,r.f.tl<10?4:2)+' ₺'):''}${r.v.alisFiyat?' · ort. '+(r.v.mPara==='USD'?'$':'')+sayi(r.v.alisFiyat,4)+(r.v.mPara==='USD'?'':' ₺'):''}${r.f?.canli?' · canlı':''}${r.f?.elle?' · elle':''}</small></span><span class="r"><b>${r.deger==null?'fiyat yok':para(r.deger)}</b><small>${r.f?.deg!=null?`<span class="${r.f.deg>=0?'up':'dn'}">${yuzde(r.f.deg)}</span> bugün`:''}${kzp!=null?` · K/Z <span class="${kzp>=0?'up':'dn'}">${yuzde(kzp)}</span>`:''}</small></span></button>`}
 function dagilim(H){const g={};H.satir.forEach(r=>{if(r.deger)g[r.v.tur]=(g[r.v.tur]||0)+r.deger});const e=Object.entries(g).sort((a,b)=>b[1]-a[1]);if(!e.length||!H.top)return '';
  return `<div class="stk">${e.map(([t,x])=>`<i style="width:${x/H.top*100}%;background:${VT[t][1]}"></i>`).join('')}</div>`+e.map(([t,x])=>`<div class="brow"><span><i class="dt" style="background:${VT[t][1]}"></i>${VT[t][0]}</span><span class="mut">%${sayi(x/H.top*100,1)}</span><span>${para(x)}</span></div>`).join('')}
@@ -553,16 +598,21 @@ function formVarlik(v,sahip){v=v||{sahip:sahip||'ben',tur:'kripto',sembol:'',mik
  <label class="f" id="vAw">Altın türü<select id="vA">${Object.entries(ALTIN).map(([k,[a]])=>`<option value="${k}" ${v.sembol===k?'selected':''}>${a}</option>`).join('')}</select></label>
  <label class="f" id="vDw">Döviz<select id="vD">${Object.keys(DOVIZ).map(k=>`<option ${v.sembol===k?'selected':''}>${k}</option>`).join('')}</select></label>
  <div class="two"><label class="f">Miktar<input id="vM" inputmode="decimal" value="${esc(v.miktar)}" placeholder="0,05"></label><label class="f"><span id="vFl">Fiyatı elle gir</span><input id="vF" inputmode="decimal" value="${esc(v.fiyatElle||'')}" placeholder="boş = otomatik"></label></div>
- <input type="hidden" id="vCt" value="${v.maliyet&&v.maliyetTip==='toplam'?'toplam':'birim'}"><div class="seg" style="margin-bottom:12px"><button class="${v.maliyet&&v.maliyetTip==='toplam'?'':'on'}" data-a="vCtip" data-s="birim">Ortalama alış fiyatı</button><button class="${v.maliyet&&v.maliyetTip==='toplam'?'on':''}" data-a="vCtip" data-s="toplam">Toplam maliyet</button></div>
- <div class="two"><label class="f"><span id="vCl">Ortalama alış fiyatı ($)</span><input id="vC" inputmode="decimal" value="${esc(v.maliyet?(v.maliyetTip==='toplam'?v.maliyet:(v.alisFiyat??(v.miktar?+(v.maliyet/v.miktar).toPrecision(8):''))):'')}" placeholder="isteğe bağlı"></label><label class="f" id="vTw">Alış tarihi<input id="vTd" type="date" value="${esc(v.tarih||'')}"></label></div>
+ <div id="vVw" hidden><input type="hidden" id="fY" value="${v.yon||'long'}"><input type="hidden" id="fB" value="${v.birim||'coin'}">
+ <div class="seg" style="margin-bottom:12px"><button class="${v.yon!=='short'?'on':''}" data-a="fYon" data-s="long">Long</button><button class="${v.yon==='short'?'on':''}" data-a="fYon" data-s="short">Short</button></div>
+ <div class="two"><label class="f">Kaldıraç (x)<input id="fL" inputmode="decimal" value="${esc(v.kaldirac||'')}" placeholder="10"></label><label class="f">Giriş fiyatı ($)<input id="fG" inputmode="decimal" value="${esc(v.giris||'')}" placeholder="64000"></label></div>
+ <div class="seg" style="margin-bottom:12px"><button class="${v.birim!=='usdt'?'on':''}" data-a="fBir" data-s="coin">Büyüklük: adet</button><button class="${v.birim==='usdt'?'on':''}" data-a="fBir" data-s="usdt">Büyüklük: USDT</button></div>
+ <label class="f">Dayanak varlık<select id="fD"><option value="kripto" ${v.dayanak!=='abd'?'selected':''}>Kripto (BTC, ETH…)</option><option value="abd" ${v.dayanak==='abd'?'selected':''}>ABD hisse / ETF</option></select></label></div>
+ <input type="hidden" id="vCt\" value="${v.maliyet&&v.maliyetTip==='toplam'?'toplam':'birim'}"><div class="seg" id="vCseg" style="margin-bottom:12px"><button class="${v.maliyet&&v.maliyetTip==='toplam'?'':'on'}" data-a="vCtip" data-s="birim">Ortalama alış fiyatı</button><button class="${v.maliyet&&v.maliyetTip==='toplam'?'on':''}" data-a="vCtip" data-s="toplam">Toplam maliyet</button></div>
+ <div class="two" id="vCrow"><label class="f"><span id="vCl">Ortalama alış fiyatı ($)</span><input id="vC" inputmode="decimal" value="${esc(v.maliyet?(v.maliyetTip==='toplam'?v.maliyet:(v.alisFiyat??(v.miktar?+(v.maliyet/v.miktar).toPrecision(8):''))):'')}" placeholder="isteğe bağlı"></label><label class="f" id="vTw">Alış tarihi<input id="vTd" type="date" value="${esc(v.tarih||'')}"></label></div>
  <p class="mut sm" id="vIp"></p>
- ${v.id?`<h3 style="margin:10px 0 6px;font-size:16px">Alımlar (${lotlar(v).length})</h3>${lotlar(v).map((l,i)=>`<div class="row" style="padding:8px 0;border-bottom:1px solid var(--line)"><span class="sm">${l.tarih?tarihYaz(l.tarih)+' · ':''}${sayi(l.miktar,6)} × ${l.maliyet&&l.miktar?(l.mPara==='USD'?'$':'')+sayi(l.maliyet/l.miktar,4)+(l.mPara==='USD'?'':' ₺'):'maliyet yok'}</span>${v.alimlar&&v.alimlar.length>1?`<button class="btn" style="min-height:34px;padding:4px 10px" data-a="lotSil" data-id="${v.id}" data-i="${i}">Sil</button>`:''}</div>`).join('')}<div class="btns"><button class="btn" data-a="lotEkle" data-id="${v.id}">+ Yeni alım ekle</button></div>`:''}
+ ${v.id&&v.tur!=='vadeli'?`<h3 style="margin:10px 0 6px;font-size:16px">Alımlar (${lotlar(v).length})</h3>${lotlar(v).map((l,i)=>`<div class="row" style="padding:8px 0;border-bottom:1px solid var(--line)"><span class="sm">${l.tarih?tarihYaz(l.tarih)+' · ':''}${sayi(l.miktar,6)} × ${l.maliyet&&l.miktar?(l.mPara==='USD'?'$':'')+sayi(l.maliyet/l.miktar,4)+(l.mPara==='USD'?'':' ₺'):'maliyet yok'}</span>${v.alimlar&&v.alimlar.length>1?`<button class="btn" style="min-height:34px;padding:4px 10px" data-a="lotSil" data-id="${v.id}" data-i="${i}">Sil</button>`:''}</div>`).join('')}<div class="btns"><button class="btn" data-a="lotEkle" data-id="${v.id}">+ Yeni alım ekle</button></div>`:''}
  <div class="btns"><button class="btn pri" data-a="vKaydet" data-id="${v.id||''}">Kaydet</button>${v.id?`<button class="btn red" data-a="vSil" data-id="${v.id}">Sil</button>`:''}<button class="btn" data-a="kapat">Kapat</button></div>`);vGoster(v.tur);kilitle(v)}
 function cEtiket(){const t=$('#vT').value,ut=['kripto','abd'].includes(t),b=$('#vCt').value==='birim';$('#vCl').textContent=(b?'Ortalama alış fiyatı':'Toplam maliyet')+(ut?' ($)':' (₺)')}
-function vGoster(t){const ut=['kripto','abd'].includes(t);cEtiket();$('#vTw').hidden=ut;$('#vSw').hidden=['altin','doviz'].includes(t);$('#vAw').hidden=t!=='altin';$('#vDw').hidden=t!=='doviz';
+function vGoster(t){const ut=['kripto','abd'].includes(t),vd=t==='vadeli';cEtiket();$('#vVw').hidden=!vd;$('#vCseg').hidden=vd;$('#vCrow').hidden=vd;$('#vTw').hidden=ut;$('#vSw').hidden=['altin','doviz'].includes(t);$('#vAw').hidden=t!=='altin';$('#vDw').hidden=t!=='doviz';
  $('#vSl').textContent=t==='diger'?'Ad':'Sembol';$('#vSm').placeholder={kripto:'BTC',abd:'AAPL',bist:'THYAO',diger:'Vadeli mevduat, araç, arsa…'}[t]||'';
  $('#vFl').textContent=t==='diger'?'Güncel birim değer (₺)':ut?'Fiyatı elle gir ($)':'Fiyatı elle gir (₺)';$('#vF').placeholder=t==='diger'?'250000':'boş = otomatik';
- $('#vIp').textContent=(ut?'Fiyatı dolar olarak yaz (borsadaki ortalama giriş fiyatın). ':'Fiyatı ₺ olarak yaz; alış tarihindeki dolar kuruyla çevrilip kâr-zarar dolar bazında hesaplanır. ')+({kripto:'Binance’teki adı yaz (BTC, ETH, SOL). Fiyat canlı gelir.',abd:'Hisse kodunu yaz. İzleme listesinde yoksa config.json › "portfoy" listesine ekle.',bist:'Kodu .IS olmadan yaz (THYAO). İzleme listesinde yoksa config.json › "portfoy" listesine "THYAO.IS" diye ekle.',altin:'Gram altın fiyatından hesaplanır; çeyrek/yarım/tam yaklaşık has ağırlıkla hesaplanır, kuyumcu fiyatı farklı olabilir.',doviz:'Miktarı döviz cinsinden yaz (ör. 1500 USD).',diger:'Mevduat, araç, arsa gibi; değeri sen güncellersin.'}[t]||'')}
+ $('#vIp').textContent=(ut?'Fiyatı dolar olarak yaz (borsadaki ortalama giriş fiyatın). ':'Fiyatı ₺ olarak yaz; alış tarihindeki dolar kuruyla çevrilip kâr-zarar dolar bazında hesaplanır. ')+({kripto:'Binance’teki adı yaz (BTC, ETH, SOL). Fiyat canlı gelir.',abd:'Hisse kodunu yaz. İzleme listesinde yoksa config.json › "portfoy" listesine ekle.',bist:'Kodu .IS olmadan yaz (THYAO). İzleme listesinde yoksa config.json › "portfoy" listesine "THYAO.IS" diye ekle.',altin:'Gram altın fiyatından hesaplanır; çeyrek/yarım/tam yaklaşık has ağırlıkla hesaplanır, kuyumcu fiyatı farklı olabilir.',doviz:'Miktarı döviz cinsinden yaz (ör. 1500 USD).',diger:'Mevduat, araç, arsa gibi; değeri sen güncellersin.'}[t]||'');if(vd){$('#vSl').textContent='Sembol';$('#vSm').placeholder='BTC';$('#vFl').textContent='Fiyatı elle gir ($)';$('#vIp').textContent='Vadeli pozisyon: marjin = giriş × miktar ÷ kaldıraç. Kâr-zarar, ROE ve yaklaşık tasfiye fiyatı canlı fiyatla hesaplanır (izole marjin varsayımı; borsanın tasfiye fiyatı biraz farklı olabilir).'}}
 function kilitle(v){if(!(v.alimlar&&v.alimlar.length>1))return;['#vM','#vC','#vTd','#vSm','#vA','#vD'].forEach(q=>{const e=$(q);if(e)e.disabled=true});$$('[data-a=vTur],[data-a=vCtip]').forEach(b=>b.disabled=true);$('#vIp').textContent='Bu varlık birden fazla alımdan oluşuyor; miktar ve ortalama aşağıdaki alımlardan hesaplanıyor. Değiştirmek için alımı sil ya da yeni alım ekle.'}
 
 /* ---------- bütçe ---------- */
@@ -703,6 +753,39 @@ function raporKart(){const r=D.rapor;if(!r)return '';
   ${(f.kaynaklar||[]).length?`<p class="sm" style="margin:8px 0 0">${f.kaynaklar.map(k=>`<a href="${esc(k.link)}" target="_blank" rel="noopener">${esc(k.ad)}</a>`).join(' · ')}</p>`:''}</div>`).join('')+
  (r.uyari?`<p class="mut sm">${esc(r.uyari)}</p>`:'')+'<h2>Kural tabanlı tarama</h2>'}
 
+/* ---------- iplik torusu ---------- */
+let kdRaf=0;
+function kdBaslat(){cancelAnimationFrame(kdRaf);const c=$('#kdC');if(!c)return;const x=c.getContext('2d');let W=0,H=0,cx=0,cy=0,K=0;
+ const NS=300,NP=36,ND=800,TW=Math.PI*2;const iplik=[],dugum=[],kivilcim=[];
+ for(let i=0;i<NS;i++){const u0=Math.random()*TW,tw=(Math.random()-.5)*1.4,a=.06+Math.random()*.16;iplik.push({u0,tw,a,ph:Math.random()*TW})}
+ for(let i=0;i<ND;i++)dugum.push({u:Math.random()*TW,v:Math.random()*TW,s:.002+Math.random()*.006,r:Math.random()<.08?1.8:1});
+ for(let i=0;i<70;i++)kivilcim.push({u:Math.random()*TW,v:Math.random()*TW,l:.08+Math.random()*.22});
+ const boyut=()=>{const d=Math.min(2,devicePixelRatio||1);W=c.clientWidth;H=c.clientHeight;if(!W)return;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);cx=W*.38;cy=H*.5;K=Math.min(W*.24,H*.25)};
+ boyut();
+ // boynuz torus: R=r → merkezde sıkışma
+ const nok=(u,v,rot,tilt)=>{const R=1,r=1,cv=Math.cos(v);let X=(R+r*cv)*Math.cos(u),Y=(R+r*cv)*Math.sin(u),Z=r*Math.sin(v);
+  let x1=X*Math.cos(rot)-Y*Math.sin(rot),y1=X*Math.sin(rot)+Y*Math.cos(rot);
+  // ekseni ekrana yatay çevir: torus yandan, hafif eğik
+  const PH=.3;const bx=Z,by=y1,bz=x1;const ax=bx*Math.cos(PH)+bz*Math.sin(PH),az=-bx*Math.sin(PH)+bz*Math.cos(PH),ay=by;const y2=ay*Math.cos(tilt)-az*Math.sin(tilt),z2=ay*Math.sin(tilt)+az*Math.cos(tilt);
+  const p=3.2/(3.2+z2*.5);return [cx+ax*K*p,cy+y2*K*.92*p,z2]};
+ const az=matchMedia('(prefers-reduced-motion: reduce)').matches;let son=0,fr=0,ft=0;
+ const kare=now=>{if(!c.isConnected)return;if(!W){boyut();kdRaf=requestAnimationFrame(kare);return}
+  const dt=son?Math.min(48,now-son):16;son=now;fr++;if(now-ft>1000){const e=$('#hFps');if(e)e.textContent=fr;fr=0;ft=now}
+  const rot=now*.00012,tilt=.32,fl=now*.00035;const sp=$('#hSp');if(sp)sp.textContent=((rot*57.3)%360).toFixed(1);
+  x.globalCompositeOperation='source-over';x.fillStyle='#070a12';x.fillRect(0,0,W,H);
+  const g=x.createRadialGradient(cx,cy,0,cx,cy,K*1.6);g.addColorStop(0,'rgba(120,150,230,.10)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
+  x.globalCompositeOperation='lighter';x.lineWidth=.7;
+  for(const t of iplik){x.beginPath();let ilk=true,zs=0;for(let k=0;k<=NP;k++){const v=k/NP*TW,u=t.u0+t.tw*Math.sin(v+t.ph+fl)+rot*0;const [X,Y,Z]=nok(u,v,rot,tilt);zs+=Z;if(ilk){x.moveTo(X,Y);ilk=false}else x.lineTo(X,Y)}
+   const dz=zs/(NP+1);x.strokeStyle=`rgba(${200+dz*20|0},${212+dz*15|0},255,${t.a*(.75+dz*.35)})`;x.stroke()}
+  for(const p of dugum){if(!az)p.v+=p.s*dt*.12;const [X,Y,Z]=nok(p.u,p.v,rot,tilt);const al=.35+Z*.4;x.fillStyle=`rgba(235,242,255,${Math.max(.08,al)})`;x.fillRect(X,Y,p.r*1.2,p.r*1.2)}
+  for(const q of kivilcim){const [X,Y,Z]=nok(q.u,q.v,rot,tilt);if(Z<-.2)continue;const vx=X-cx,vy=Y-cy,m=Math.hypot(vx,vy)||1;x.strokeStyle='rgba(220,232,255,.35)';x.lineWidth=.6;x.beginPath();x.moveTo(X,Y);x.lineTo(X+vx/m*K*q.l,Y+vy/m*K*q.l);x.stroke();x.fillStyle='rgba(235,242,255,.8)';x.fillRect(X+vx/m*K*q.l-1,Y+vy/m*K*q.l-1,2,2)}
+  // merkez: parlak X ve karanlık yarık
+  const cg=x.createRadialGradient(cx,cy,0,cx,cy,K*.5);cg.addColorStop(0,'rgba(240,246,255,.3)');cg.addColorStop(1,'rgba(240,246,255,0)');x.fillStyle=cg;x.beginPath();x.ellipse(cx,cy,K*.45,K*.1,0,0,TW);x.fill();
+  x.globalCompositeOperation='source-over';x.fillStyle='#03050a';x.beginPath();x.ellipse(cx,cy,K*.06,K*.17,0,0,TW);x.fill();
+  if(!az)kdRaf=requestAnimationFrame(kare)};
+ kdRaf=requestAnimationFrame(kare);
+ if(window._kdRo)window._kdRo.disconnect();window._kdRo=new ResizeObserver(boyut);window._kdRo.observe(c)}
+
 /* ---------- trade ---------- */
 function vTrade(){const o=D.okx||{},a=o.acik||[],g=o.gecmis||[],ev=olaylar(),son=S.gorulen.okx||0;
  if(!D.okxOrnek&&ev.length){S.gorulen.okx=ev[0].ts;kaydet();rozet()}
@@ -825,7 +908,13 @@ const A={
  vSahip:(d,b)=>{$('#vS').value=d.s;$$('[data-a=vSahip]').forEach(x=>x.classList.toggle('on',x===b));$('#vKw').hidden=d.s!=='aile'},
  vCtip:(d,b)=>{$('#vCt').value=d.s;$$('[data-a=vCtip]').forEach(x=>x.classList.toggle('on',x===b));cEtiket()},
  vTur:(d,b)=>{$('#vT').value=d.s;b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));vGoster(d.s)},
- vKaydet:d=>{const t=$('#vT').value,sm=t==='altin'?$('#vA').value:t==='doviz'?$('#vD').value:$('#vSm').value.trim(),m=num($('#vM').value),f=num($('#vF').value);
+ fYon:(d,b)=>{$('#fY').value=d.s;$$('[data-a=fYon]').forEach(x=>x.classList.toggle('on',x===b))},
+ fBir:(d,b)=>{$('#fB').value=d.s;$$('[data-a=fBir]').forEach(x=>x.classList.toggle('on',x===b))},
+ vKaydet:d=>{if($('#vT').value==='vadeli'){const sm=$('#vSm').value.trim().toUpperCase().replace(/[-\/]?USDT?$/,''),m=num($('#vM').value),g=num($('#fG').value),l=num($('#fL').value)||1;
+  if(!sm){toast('Sembol yaz');return}if(!m||m<=0){toast('Miktarı yaz');return}if(!g||g<=0){toast('Giriş fiyatını yaz');return}
+  const o={sahip:$('#vS').value,kisi:$('#vS').value==='aile'?($('#vK').value.trim()||'Aile'):'',tur:'vadeli',sembol:sm,yon:$('#fY').value,kaldirac:l,giris:g,miktar:m,birim:$('#fB').value,dayanak:$('#fD').value,fiyatElle:num($('#vF').value)||''};
+  const v=d.id&&S.portfoy.varliklar.find(x=>x.id===d.id);if(v){Object.assign(v,o);delete v.ornek}else S.portfoy.varliklar.push({id:uid(),...o});kaydet();kapat();kriptoCek().then(()=>render());render();toast('Vadeli pozisyon kaydedildi');return}
+  const t=$('#vT').value,sm=t==='altin'?$('#vA').value:t==='doviz'?$('#vD').value:$('#vSm').value.trim(),m=num($('#vM').value),f=num($('#vF').value);
   if(!sm){toast(t==='diger'?'Ad yaz':'Sembol yaz');return}if(m===''||isNaN(m)||m<=0){toast('Miktarı yaz');return}if(t==='diger'&&!f){toast('Güncel değeri yaz');return}
   const o={sahip:$('#vS').value,kisi:$('#vS').value==='aile'?($('#vK').value.trim()||'Aile'):'',tur:t,sembol:['kripto','abd','bist'].includes(t)?sm.toUpperCase().replace(/\.IS$/,''):sm,miktar:m,fiyatElle:f||'',maliyetTip:$('#vCt').value,alisFiyat:$('#vCt').value==='birim'&&num($('#vC').value)?num($('#vC').value):'',maliyet:(num($('#vC').value)||0)*($('#vCt').value==='birim'?m:1)||'',mPara:['kripto','abd'].includes(t)?'USD':'TRY',tarih:['kripto','abd'].includes(t)?'':($('#vTd').value||bugun())};
   const v=d.id&&S.portfoy.varliklar.find(x=>x.id===d.id);let msg='Kaydedildi';
@@ -877,8 +966,8 @@ const VIEWS={bugun:vBugun,plan:vPlan,spor:vSpor,piyasa:vPiyasa,haber:vHaber,ayar
 function head(t,s){$('#ttl').textContent=t;$('#stl').textContent=s||''}
 function rozet(){const n=yeniSay(),b=$('#bdg');b.hidden=!n||(V==='piyasa'&&P.pseg==='trade');b.textContent=n}
 function render(sessiz){if(sessiz&&$('#ov').hidden===false)return;const y=window.scrollY;
- $('#v').innerHTML=(VIEWS[V]||vBugun)();$$('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===V));
- $('#fab').hidden=!['bugun','plan'].includes(V);rozet();if(V==='spor'&&!S.aktif)grafik();if(V==='piyasa'){pGrafik();cGrafik()}tik();if(sessiz)window.scrollTo(0,y)}
+ document.body.classList.toggle('hudon',V==='bugun');$('#v').innerHTML=(VIEWS[V]||vBugun)();$$('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===V));
+ $('#fab').hidden=!['bugun','plan'].includes(V);rozet();if(V==='spor'&&!S.aktif)grafik();if(V==='piyasa'){pGrafik();cGrafik()}if(V==='bugun')kdBaslat();tik();if(sessiz)window.scrollTo(0,y)}
 function tik(){const t=$('#tmr');if(!t||!S.aktif)return;const k=S.aktif.dinlenme-Date.now();if(k<=0){if(!t.hidden){t.hidden=true;try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}}return}t.hidden=false;$('#tmrS').textContent=Math.floor(k/6e4)+':'+pad(Math.floor(k/1e3)%60)}
 function rota(){let h=location.hash.slice(1);if(h==='trade'){P.pseg='trade';h='piyasa';try{history.replaceState(null,'','#piyasa')}catch(e){}}V=VIEWS[h]?h:'bugun';kapat();render();window.scrollTo(0,0)}
 window.addEventListener('hashchange',rota);
