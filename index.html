@@ -30,6 +30,7 @@ h1{font-size:clamp(32px,8vw,44px);text-wrap:balance}h2{font-size:22px;margin:28p
 button,input,select,textarea{font:inherit;color:inherit}
 a{color:inherit}
 [hidden]{display:none!important}
+input:disabled,button:disabled{opacity:.5}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -493,7 +494,13 @@ function fiyatBul(v){const f=D.piyasa?.fiyatlar||{},u=usd(),s=String(v.sembol||'
  if(v.tur==='doviz'){const y=f[DOVIZ[s]];if(y)return {tl:y.fiyat,deg:y.degisim}}
  return null}
 function kurAt(k){const g=D.piyasa?.usdtry_gecmis;if(!k||!g)return null;const ks=Object.keys(g).sort();if(!ks.length)return null;let r=g[ks[0]];for(const d of ks){if(d<=k)r=g[d];else break}return r}
-const maliyetUSD=v=>{const c=+v.maliyet||0;if(!c)return 0;if(v.mPara==='USD')return c;const k=+v.kur||kurAt(v.tarih)||usd();return k?c/k:0};
+const lotUSD=v=>{const c=+v.maliyet||0;if(!c)return 0;if(v.mPara==='USD')return c;const k=+v.kur||kurAt(v.tarih)||usd();return k?c/k:0};
+const lotlar=v=>v.alimlar&&v.alimlar.length?v.alimlar:[{miktar:+v.miktar||0,maliyet:v.maliyet,mPara:v.mPara,tarih:v.tarih,kur:v.kur}];
+const anahtar=v=>[v.sahip,v.sahip==='aile'?(v.kisi||'Aile'):'',v.tur,String(v.sembol).toUpperCase()].join('|');
+function topla(v){const L=v.alimlar;if(!L||!L.length)return v;if(L.length===1){Object.assign(v,L[0]);delete v.alimlar}else{v.miktar=+L.reduce((a,x)=>a+(+x.miktar||0),0).toPrecision(12);const c=L.reduce((a,x)=>a+(+x.maliyet||0),0);v.maliyet=c||'';v.mPara=L[0].mPara;v.tarih=L.map(x=>x.tarih).filter(Boolean).sort()[0]||'';}v.maliyetTip='birim';v.alisFiyat=v.maliyet&&v.miktar?+(v.maliyet/v.miktar).toPrecision(8):'';return v}
+function birlestir(h,o){h.alimlar=[...lotlar(h),{miktar:o.miktar,maliyet:o.maliyet,mPara:o.mPara,tarih:o.tarih||''}];if(o.fiyatElle&&!h.fiyatElle)h.fiyatElle=o.fiyatElle;delete h.ornek;return topla(h)}
+const maliyetUSD0=v=>{const c=+v.maliyet||0;if(!c)return 0;if(v.mPara==='USD')return c;const k=+v.kur||kurAt(v.tarih)||usd();return k?c/k:0};
+const maliyetUSD=v=>v.alimlar&&v.alimlar.length?v.alimlar.reduce((a,x)=>a+lotUSD(x),0):maliyetUSD0(v);
 function pHesap(L){let top=0,gun=0,kz=0,km=0;const eksik=[];const satir=L.map(v=>{const f=fiyatBul(v),deger=f?f.tl*(+v.miktar||0):null,m=maliyetUSD(v)*usd();
  if(deger==null)eksik.push(v);else{top+=deger;if(f.deg!=null)gun+=deger-deger/(1+f.deg/100);if(m){kz+=deger-m;km+=m}}return {v,f,deger,m}});return {satir,top,gun,kz,km,eksik}}
 const AED=3.6725;
@@ -549,12 +556,14 @@ function formVarlik(v,sahip){v=v||{sahip:sahip||'ben',tur:'kripto',sembol:'',mik
  <input type="hidden" id="vCt" value="${v.maliyet&&v.maliyetTip==='toplam'?'toplam':'birim'}"><div class="seg" style="margin-bottom:12px"><button class="${v.maliyet&&v.maliyetTip==='toplam'?'':'on'}" data-a="vCtip" data-s="birim">Ortalama alış fiyatı</button><button class="${v.maliyet&&v.maliyetTip==='toplam'?'on':''}" data-a="vCtip" data-s="toplam">Toplam maliyet</button></div>
  <div class="two"><label class="f"><span id="vCl">Ortalama alış fiyatı ($)</span><input id="vC" inputmode="decimal" value="${esc(v.maliyet?(v.maliyetTip==='toplam'?v.maliyet:(v.alisFiyat??(v.miktar?+(v.maliyet/v.miktar).toPrecision(8):''))):'')}" placeholder="isteğe bağlı"></label><label class="f" id="vTw">Alış tarihi<input id="vTd" type="date" value="${esc(v.tarih||'')}"></label></div>
  <p class="mut sm" id="vIp"></p>
- <div class="btns"><button class="btn pri" data-a="vKaydet" data-id="${v.id||''}">Kaydet</button>${v.id?`<button class="btn red" data-a="vSil" data-id="${v.id}">Sil</button>`:''}<button class="btn" data-a="kapat">Kapat</button></div>`);vGoster(v.tur)}
+ ${v.id?`<h3 style="margin:10px 0 6px;font-size:16px">Alımlar (${lotlar(v).length})</h3>${lotlar(v).map((l,i)=>`<div class="row" style="padding:8px 0;border-bottom:1px solid var(--line)"><span class="sm">${l.tarih?tarihYaz(l.tarih)+' · ':''}${sayi(l.miktar,6)} × ${l.maliyet&&l.miktar?(l.mPara==='USD'?'$':'')+sayi(l.maliyet/l.miktar,4)+(l.mPara==='USD'?'':' ₺'):'maliyet yok'}</span>${v.alimlar&&v.alimlar.length>1?`<button class="btn" style="min-height:34px;padding:4px 10px" data-a="lotSil" data-id="${v.id}" data-i="${i}">Sil</button>`:''}</div>`).join('')}<div class="btns"><button class="btn" data-a="lotEkle" data-id="${v.id}">+ Yeni alım ekle</button></div>`:''}
+ <div class="btns"><button class="btn pri" data-a="vKaydet" data-id="${v.id||''}">Kaydet</button>${v.id?`<button class="btn red" data-a="vSil" data-id="${v.id}">Sil</button>`:''}<button class="btn" data-a="kapat">Kapat</button></div>`);vGoster(v.tur);kilitle(v)}
 function cEtiket(){const t=$('#vT').value,ut=['kripto','abd'].includes(t),b=$('#vCt').value==='birim';$('#vCl').textContent=(b?'Ortalama alış fiyatı':'Toplam maliyet')+(ut?' ($)':' (₺)')}
 function vGoster(t){const ut=['kripto','abd'].includes(t);cEtiket();$('#vTw').hidden=ut;$('#vSw').hidden=['altin','doviz'].includes(t);$('#vAw').hidden=t!=='altin';$('#vDw').hidden=t!=='doviz';
  $('#vSl').textContent=t==='diger'?'Ad':'Sembol';$('#vSm').placeholder={kripto:'BTC',abd:'AAPL',bist:'THYAO',diger:'Vadeli mevduat, araç, arsa…'}[t]||'';
  $('#vFl').textContent=t==='diger'?'Güncel birim değer (₺)':ut?'Fiyatı elle gir ($)':'Fiyatı elle gir (₺)';$('#vF').placeholder=t==='diger'?'250000':'boş = otomatik';
  $('#vIp').textContent=(ut?'Fiyatı dolar olarak yaz (borsadaki ortalama giriş fiyatın). ':'Fiyatı ₺ olarak yaz; alış tarihindeki dolar kuruyla çevrilip kâr-zarar dolar bazında hesaplanır. ')+({kripto:'Binance’teki adı yaz (BTC, ETH, SOL). Fiyat canlı gelir.',abd:'Hisse kodunu yaz. İzleme listesinde yoksa config.json › "portfoy" listesine ekle.',bist:'Kodu .IS olmadan yaz (THYAO). İzleme listesinde yoksa config.json › "portfoy" listesine "THYAO.IS" diye ekle.',altin:'Gram altın fiyatından hesaplanır; çeyrek/yarım/tam yaklaşık has ağırlıkla hesaplanır, kuyumcu fiyatı farklı olabilir.',doviz:'Miktarı döviz cinsinden yaz (ör. 1500 USD).',diger:'Mevduat, araç, arsa gibi; değeri sen güncellersin.'}[t]||'')}
+function kilitle(v){if(!(v.alimlar&&v.alimlar.length>1))return;['#vM','#vC','#vTd','#vSm','#vA','#vD'].forEach(q=>{const e=$(q);if(e)e.disabled=true});$$('[data-a=vTur],[data-a=vCtip]').forEach(b=>b.disabled=true);$('#vIp').textContent='Bu varlık birden fazla alımdan oluşuyor; miktar ve ortalama aşağıdaki alımlardan hesaplanıyor. Değiştirmek için alımı sil ya da yeni alım ekle.'}
 
 /* ---------- bütçe ---------- */
 const KAT={gider:['İş Bankası kredi kartı','Garanti kredi kartı','Eminevim','Kira','Faturalar','Market','Yemek','Ulaşım','Eğitim','Sağlık','Giyim','Eğlence','Abonelik','Spor','Kredi / borç','Aile','Diğer'],gelir:['Maaş','Ek gelir','Burs','Yatırım geliri','Hediye','Diğer']};
@@ -819,7 +828,12 @@ const A={
  vKaydet:d=>{const t=$('#vT').value,sm=t==='altin'?$('#vA').value:t==='doviz'?$('#vD').value:$('#vSm').value.trim(),m=num($('#vM').value),f=num($('#vF').value);
   if(!sm){toast(t==='diger'?'Ad yaz':'Sembol yaz');return}if(m===''||isNaN(m)||m<=0){toast('Miktarı yaz');return}if(t==='diger'&&!f){toast('Güncel değeri yaz');return}
   const o={sahip:$('#vS').value,kisi:$('#vS').value==='aile'?($('#vK').value.trim()||'Aile'):'',tur:t,sembol:['kripto','abd','bist'].includes(t)?sm.toUpperCase().replace(/\.IS$/,''):sm,miktar:m,fiyatElle:f||'',maliyetTip:$('#vCt').value,alisFiyat:$('#vCt').value==='birim'&&num($('#vC').value)?num($('#vC').value):'',maliyet:(num($('#vC').value)||0)*($('#vCt').value==='birim'?m:1)||'',mPara:['kripto','abd'].includes(t)?'USD':'TRY',tarih:['kripto','abd'].includes(t)?'':($('#vTd').value||bugun())};
-  const v=d.id&&S.portfoy.varliklar.find(x=>x.id===d.id);if(v){Object.assign(v,o);delete v.ornek}else S.portfoy.varliklar.push({id:uid(),...o});kaydet();kapat();if(t==='kripto')kriptoCek().then(()=>render());render();toast('Kaydedildi')},
+  const v=d.id&&S.portfoy.varliklar.find(x=>x.id===d.id);let msg='Kaydedildi';
+  if(v){if(v.alimlar&&v.alimlar.length>1){Object.assign(v,{sahip:o.sahip,kisi:o.kisi,fiyatElle:o.fiyatElle})}else{Object.assign(v,o)}delete v.ornek}
+  else{const h=S.portfoy.varliklar.find(x=>!x.ornek&&anahtar(x)===anahtar(o));if(h){birlestir(h,o);msg=vAd(h)+' mevcut pozisyona eklendi; ortalama güncellendi'}else S.portfoy.varliklar.push({id:uid(),...o})}
+  kaydet();kapat();if(t==='kripto')kriptoCek().then(()=>render());render();toast(msg)},
+ lotSil:(d,b)=>{if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Sil?';return}const v=S.portfoy.varliklar.find(x=>x.id===d.id);if(!v)return;v.alimlar.splice(+d.i,1);topla(v);kaydet();formVarlik(v);render(true)},
+ lotEkle:d=>{const v=S.portfoy.varliklar.find(x=>x.id===d.id);if(!v)return;formVarlik({sahip:v.sahip,kisi:v.kisi,tur:v.tur,sembol:v.sembol,miktar:'',maliyet:'',mPara:v.mPara})},
  vSil:(d,b)=>{if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Emin misin? Sil';return}S.portfoy.varliklar=S.portfoy.varliklar.filter(x=>x.id!==d.id);kaydet();kapat();render()},hf:d=>{P.hf=d.s;render()},af:d=>{P.af=d.s;render()},
  ornekSil:()=>{S.items=S.items.filter(x=>!x.ornek);S.butce.islemler=S.butce.islemler.filter(x=>!x.ornek);S.butce.sabit=S.butce.sabit.filter(x=>!x.ornek);if(S.ornek)S.butce.limitler={};S.portfoy.varliklar=S.portfoy.varliklar.filter(x=>!x.ornek);Object.keys(S.portfoy.gecmis).forEach(k=>{if(S.portfoy.gecmis[k].ornek)delete S.portfoy.gecmis[k]});S.spor.logs=S.spor.logs.filter(x=>!x.ornek);Object.keys(S.ekran.gunler).forEach(k=>{S.ekran.gunler[k]=S.ekran.gunler[k].filter(x=>!x.ornek);if(!S.ekran.gunler[k].length)delete S.ekran.gunler[k]});S.ornek=false;kaydet();render();toast('Örnekler temizlendi. Spor programı şablon olarak kaldı.')},
  sporBasla:d=>{if(S.aktif){location.hash='#spor';return}const p=S.spor.program.find(x=>x.id===d.id)||S.spor.program[0];if(!p){toast('Önce program ekle');return}
@@ -872,6 +886,7 @@ setInterval(tik,1000);
 setInterval(()=>{if(document.visibilityState==='visible')veriYenile()},120000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')veriYenile()});
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai')&&!location.hostname.includes('claudeusercontent'))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+{const g={},yeni=[];S.portfoy.varliklar.forEach(v=>{const k=anahtar(v);if(g[k]&&!g[k].ornek&&!v.ornek)birlestir(g[k],v);else{g[k]=v;yeni.push(v)}});if(yeni.length!==S.portfoy.varliklar.length){S.portfoy.varliklar=yeni;kaydet()}}
 rota();veriYenile();
 }
 </script>
