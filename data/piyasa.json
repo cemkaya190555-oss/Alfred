@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T15:00:23+00:00",
+ "guncelleme": "2026-12-06T16:00:21+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45963.29,
-   "degisim": 6.85
+   "deger": 46342.85,
+   "degisim": 7.73
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.619,
+   "fiyat": 5.704,
    "para": "USD",
-   "degisim": 5.02
+   "degisim": 6.6
   },
   "BIMAS.IS": {
    "fiyat": 373.0,
@@ -69,9 +69,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 45963.29,
+   "fiyat": 46342.85,
    "para": "USD",
-   "degisim": 6.85
+   "degisim": 7.73
   },
   "CCOLA.IS": {
    "fiyat": 81.25,
@@ -99,9 +99,9 @@
    "degisim": 0.27
   },
   "ETH-USD": {
-   "fiyat": 1424.65,
+   "fiyat": 1435.18,
    "para": "USD",
-   "degisim": 7.29
+   "degisim": 8.08
   },
   "EURTRY=X": {
    "fiyat": 55.1637,
@@ -159,9 +159,9 @@
    "degisim": 0.0
   },
   "MINA-USD": {
-   "fiyat": 0.0394,
+   "fiyat": 0.0401,
    "para": "USD",
-   "degisim": 4.49
+   "degisim": 6.35
   },
   "MSFT": {
    "fiyat": 450.0,
@@ -189,9 +189,9 @@
    "degisim": -12.06
   },
   "SOL-USD": {
-   "fiyat": 61.07,
+   "fiyat": 61.66,
    "para": "USD",
-   "degisim": 8.01
+   "degisim": 9.05
   },
   "THYAO.IS": {
    "fiyat": 317.25,
@@ -219,9 +219,9 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.7706,
+   "fiyat": 0.7773,
    "para": "USD",
-   "degisim": 4.65
+   "degisim": 5.56
   },
   "XU100.IS": {
    "fiyat": 10922.46,
@@ -1192,6 +1192,51 @@
  },
  "haberler": [
   {
+   "baslik": "XRP 10% oranında yükseldi",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/xrp-10-orannda-yukseldi-4184358",
+   "kaynak": "Investing TR",
+   "ts": 1796570890000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Trump Fed’den ’devasa’ faiz indirimi talep etti, konut piyasasını ’öldürdü’ diye suçladı",
+   "link": "https://tr.investing.com/news/most-popular-news/trump-fedden-devasa-faiz-indirimi-talep-etti-konut-piyasasn-olu-ilan-etti-4184357",
+   "kaynak": "Investing TR",
+   "ts": 1796570806000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Ukrayna ve IMF, 1,6 milyar dolarlık savaş dönemi yardımı için anlaşmaya vardı",
+   "link": "https://tr.investing.com/news/economy-news/ukrayna-ve-imf-16-milyar-dolarlk-savas-donemi-yardm-icin-anlasmaya-vard-4184356",
+   "kaynak": "Investing TR",
+   "ts": 1796570601000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Adalet Bakanı: Nvidia ve Huang’ın suç işlediğine dair kanıt yok",
+   "link": "https://tr.investing.com/news/economy-news/adalet-bakan-nvidia-ve-huangn-suc-isledigine-dair-kant-yok-4184354",
+   "kaynak": "Investing TR",
+   "ts": 1796570528000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "AI is changing the labor market — even if it’s not killing jobs",
+   "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "kaynak": "CNBC",
+   "ts": 1796569605000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
    "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
    "kaynak": "CNBC",
@@ -1208,6 +1253,15 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Gladstone Commercial yöneticisi 100.364 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/gladstone-commercial-yoneticisi-100364-dolarlk-hisse-satt-93CH-4184352",
+   "kaynak": "Investing TR",
+   "ts": 1796568425000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
   },
   {
    "baslik": "Oxford/Frey: Yapay zeka profesyonel hizmetlerde ücretleri baskılayabilir",
@@ -1363,15 +1417,6 @@
    "puan": 1
   },
   {
-   "baslik": "Bitcoin 10% oranında yükseldi",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-10-orannda-yukseldi-4184344",
-   "kaynak": "Investing TR",
-   "ts": 1796560269000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Asya Kalkınma Bankası bugüne kadar Türkiye'ye 3,1 milyar dolar finansman sağladı",
    "link": "https://www.aa.com.tr/tr/ekonomi/asya-kalkinma-bankasi-bugune-kadar-turkiyeye-3-1-milyar-dolar-finansman-sagladi/4149526",
    "kaynak": "AA Ekonomi",
@@ -1388,15 +1433,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Schumer 2028’de emekliye ayrılacak, liderlik mücadelesini kazandı",
-   "link": "https://tr.investing.com/news/general-news/schumer-2028de-emekliye-ayrlacak-liderlik-mucadelesini-kazand-4184342",
-   "kaynak": "Investing TR",
-   "ts": 1796559034000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Emtia piyasalarında kripto para satışı etkisi",
@@ -1448,33 +1484,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/elektrik-dagitim-ekiplerinin-zorlu-calisma-kosullarina-yonelik-farkindaligin-artirilmasi-hedefleniyor/4149484",
    "kaynak": "AA Ekonomi",
    "ts": 1796556312000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "DTE Energy’nin yönetim kurulu başkanı 1,38 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dte-energynin-yonetim-kurulu-baskan-138-milyon-dolarlk-hisse-satt-93CH-4184341",
-   "kaynak": "Investing TR",
-   "ts": 1796555841000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "InvestingPro Adil Değer sinyalinin ardından Rimini Street yüzde 63 yükseldi",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpro-adil-deger-sinyalinin-ardndan-rimini-street-yuzde-63-yukseldi-93CH-4184340",
-   "kaynak": "Investing TR",
-   "ts": 1796555537000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "InvestingPro’nun Adil Değer modeli, CNL’deki %44’lük düşüşü önceden tespit etti",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-cnldeki-44luk-dususu-onceden-tespit-etti-93CH-4184339",
-   "kaynak": "Investing TR",
-   "ts": 1796555043000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1953,15 +1962,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796475913000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "AI is changing the labor market — even if it’s not killing jobs",
-   "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "kaynak": "CNBC",
-   "ts": 1796475601000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
