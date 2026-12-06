@@ -512,7 +512,7 @@ function vPort(sahip){const L=S.portfoy.varliklar.filter(v=>v.sahip===sahip),H=p
  <div class="big" style="font-size:clamp(34px,10vw,48px);margin-top:4px">${para(H.top)}</div>
  <div class="kv" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div>Bugün<b class="${H.gun>=0?'up':'dn'}">${isaret(H.gun)}</b></div><div>Toplam K/Z ($ bazında)<b class="${H.kz>=0?'up':'dn'}">${H.km?isaret(H.kz):'—'}</b>${H.km?`<span class="${H.kz>=0?'up':'dn'}">${yuzde(H.kz/H.km*100)}</span>`:''}</div></div><div class="row sm" style="margin-top:10px"><span class="mut">${sahip==='ben'?'Ben + aile toplam':'Benimle toplam'}</span><b>${para(ben+aile)}</b></div>
  <div class="fig" id="pfig" style="height:150px" data-s="${sahip}"><svg></svg></div></div>
- ${H.eksik.length?`<div class="note"><span><b>Fiyatı bulunamayan:</b> ${H.eksik.map(v=>esc(vAd(v))).join(', ')}. ABD/BIST hissesiyse config.json › "portfoy" listesine ekle ya da kaydı açıp fiyatı elle gir.</span></div>`:''}
+ ${H.eksik.length?`<div class="note"><span><b>Fiyatı bulunamayan:</b> ${H.eksik.map(v=>esc(vAd(v))).join(', ')}. Listeyi kopyalayıp Claude’a gönder; fiyat listesine ekleyeyim. Ya da kaydı açıp fiyatı elle gir.</span><button class="btn" data-a="eksikKop" data-s="${sahip}">Listeyi kopyala</button></div>`:''}
  ${L.length?`<h2>Dağılım</h2><div class="card">${dagilim(H)}</div>`+liste:'<div class="empty" style="margin-top:14px">Henüz varlık yok.</div>'}
  <div class="btns" style="margin-top:14px"><button class="btn pri full" data-a="vYeni" data-s="${sahip}">+ ${sahip==='ben'?'Varlık ekle':'Aile varlığı ekle'}</button></div>
  <div class="btns"><button class="btn" data-a="ozet">Claude’a gönder (analiz için kopyala)</button></div>
@@ -781,6 +781,7 @@ const A={
  piseg:d=>{P.pseg=d.s;render()},
  ozet:async()=>{const m=ozetMetni();let ok=false;try{await navigator.clipboard.writeText(m);ok=true}catch(e){}
   ac(`<h2>${ok?'Kopyalandı':'Özet hazır'}</h2><p class="mut">${ok?'Şimdi Claude sohbetine dön ve mesaj kutusuna yapıştır.':'Aşağıdaki metni basılı tutup tümünü seç ve kopyala, sonra Claude’a yapıştır.'}</p><textarea class="in" id="ozT" rows="12" readonly style="font-size:13px">${esc(m)}</textarea><div class="btns"><button class="btn pri" data-a="ozKop">Tekrar kopyala</button><button class="btn" data-a="kapat">Kapat</button></div>`)},
+ eksikKop:async d=>{const L=pHesap(S.portfoy.varliklar.filter(v=>v.sahip===d.s)).eksik.filter(v=>['abd','bist','kripto'].includes(v.tur)).map(v=>{const x=String(v.sembol).toUpperCase();return v.tur==='bist'?x+'.IS':v.tur==='kripto'?x+'-USD':x});const m='Fiyat listesine ekle: '+[...new Set(L)].join(', ');try{await navigator.clipboard.writeText(m);toast('Kopyalandı, Claude’a yapıştır')}catch(e){ac(`<h2>Eksik semboller</h2><textarea class="in" rows="5" readonly>${esc(m)}</textarea><div class="btns"><button class="btn" data-a="kapat">Kapat</button></div>`)}},
  ozKop:async()=>{const tA=$('#ozT');try{await navigator.clipboard.writeText(tA.value);toast('Kopyalandı')}catch(e){tA.focus();tA.select();toast('Metni seçip kopyala')}},hseg:d=>{P.hseg=d.s;render()},
  ay:d=>{P.ay=ayEkle(P.ay,+d.n);render()},butceAc:()=>{P.pseg='butce';location.hash='#piyasa';render()},
  txYeni:d=>formTx(null,d.s),txDuz:d=>{const x=S.butce.islemler.find(y=>y.id===d.id);if(x)formTx(x)},sbDuz:d=>{const x=S.butce.sabit.find(y=>y.id===d.id);if(x)formTx(x)},
