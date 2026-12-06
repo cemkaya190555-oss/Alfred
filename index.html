@@ -359,7 +359,7 @@ kaydet();
 
 /* ---------- uzaktaki veriler (GitHub Actions botlarının yazdığı) ---------- */
 const D={okx:null,piyasa:null,cfg:null,okxOrnek:false,piyasaOrnek:false,kripto:{},claude:null,rapor:null};
-async function kriptoCek(){const ks=[...new Set(S.portfoy.varliklar.filter(v=>(v.tur==='kripto'||(v.tur==='vadeli'&&(v.dayanak||'kripto')==='kripto'))&&!['USDT','USDC','FDUSD','DAI','TUSD','USDE','PYUSD'].includes(String(v.sembol).toUpperCase())).map(v=>String(v.sembol).toUpperCase().trim()+'USDT'))];
+async function kriptoCek(){const ks=[...new Set(['BTCUSDT','ETHUSDT'].concat(S.portfoy.varliklar.filter(v=>(v.tur==='kripto'||(v.tur==='vadeli'&&(v.dayanak||'kripto')==='kripto'))&&!['USDT','USDC','FDUSD','DAI','TUSD','USDE','PYUSD'].includes(String(v.sembol).toUpperCase())).map(v=>String(v.sembol).toUpperCase().trim()+'USDT')))];
  await Promise.allSettled(ks.map(async k=>{const r=await fetch('https://api.binance.com/api/v3/ticker/24hr?symbol='+k,{cache:'no-store'});if(!r.ok)return;const j=await r.json();D.kripto[k]={p:+j.lastPrice,d:+j.priceChangePercent}}))}
 function ornekOkx(){const n=Date.now(),h=36e5;return{guncelleme:new Date(n-4*6e4).toISOString(),trader:'Efe',
  acik:[{subPosId:'o1',instId:'BTC-USDT-SWAP',posSide:'long',lever:'10',openAvgPx:'96850',markPx:'98120',uplRatio:'0.1311',margin:'250',openTime:String(n-5*h)},
@@ -429,8 +429,9 @@ function vBugun(){
  const n=(v,d=1)=>Number(v).toLocaleString('tr-TR',{maximumFractionDigits:d});
  const f=D.piyasa?.fiyatlar||{};
  const PZ=[['NASDAQ','^IXIC',''],['BTC','BTC-USD','$'],['ONS ALTIN','GC=F','$'],['GRAM ALTIN','GRAM_ALTIN','₺'],['DOLAR','USDTRY=X','₺'],['ETH','ETH-USD','$']];
- const tg=PZ.map(([ad,k,b])=>{const o=f[k];if(!o)return `<div class="tg"><b>${ad}</b><span>—</span></div>`;const v=o.fiyat,d0=o.degisim;
-  const fy=v>=1000?n(v,0):v>=100?n(v,1):n(v,2);return `<div class="tg"><b>${ad}</b><span>${b==='$'?'$':''}${fy}${b==='₺'?' ₺':''}</span><em>${d0>0?'+':''}${n(d0,2)}%</em></div>`}).join('');
+ const canli={'BTC-USD':D.kripto.BTCUSDT,'ETH-USD':D.kripto.ETHUSDT};
+ const tg=PZ.map(([ad,k,b])=>{const cz=canli[k],o=cz?{fiyat:cz.p,degisim:cz.d}:f[k];if(!o)return `<div class="tg"><b>${ad}</b><span>—</span></div>`;const v=o.fiyat,d0=o.degisim;
+  const fy=v>=1000?n(v,0):v>=100?n(v,1):n(v,2);return `<div class="tg"><b>${ad}</b><span>${b==='$'?'$':''}${fy}${b==='₺'?' ₺':''}</span><em>${Math.abs(d0)<.005?'0,00':(d0>0?'+':'−')+Math.abs(d0).toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})}%</em></div>`}).join('');
  return `<section class="hud">
  <div class="hb"><span class="hbt"><b>● ALFRED</b> · ÇEKİRDEK · 7 KANAL</span><span class="fps"><i class="dot r"></i><span id="hFps">60</span> FPS</span><button class="hset" data-a="git" data-v="ayar" aria-label="Ayarlar">AYAR</button></div>
  <div class="hb2"><div><b>${GUNU[wd(d)-1].toLocaleUpperCase('tr-TR')} ${d.getDate()} ${AY[d.getMonth()].toLocaleUpperCase('tr-TR')}</b><small>${L.length} DURAK · ${sir?'SIRADAKİ '+esc(sir.bas)+' '+esc(sir.baslik).toLocaleUpperCase('tr-TR'):'GÜNÜN PLANI TAMAM'}</small></div>

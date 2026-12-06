@@ -112,15 +112,24 @@ def haberler(kaynaklar, getir_=getir, simdi=None):
 
 # ---------------- fiyatlar ----------------
 def yahoo(sembol, getir_=getir):
+    """Günlük kapanışlar (her gün için tek değer) + son eleman canlı fiyat."""
     url = ("https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(sembol)
            + "?range=1y&interval=1d")
     j = json.loads(getir_(url))
     r = j["chart"]["result"][0]
-    kapanis = [c for c in r["indicators"]["quote"][0]["close"] if c is not None]
     meta = r.get("meta", {})
-    if meta.get("regularMarketPrice"):
-        if not kapanis or abs(kapanis[-1] - meta["regularMarketPrice"]) > 1e-9:
-            kapanis.append(meta["regularMarketPrice"])
+    ts = r.get("timestamp") or []
+    cl = r["indicators"]["quote"][0]["close"]
+    gun = {}
+    if ts:
+        for t, c in zip(ts, cl):
+            if c is not None:  # aynı güne düşen tekrar eden mumları tek güne indir
+                gun[datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d")] = c
+        kapanis = [gun[k] for k in sorted(gun)]
+    else:
+        kapanis = [c for c in cl if c is not None]
+    if meta.get("regularMarketPrice") and kapanis:
+        kapanis[-1] = meta["regularMarketPrice"]
     return kapanis, meta
 
 
