@@ -325,6 +325,7 @@ function yukle(){try{const r=localStorage.getItem(KEY);if(r)return JSON.parse(r)
 let S=yukle()||ornekDurum();
 if(!S.portfoy)S.portfoy={varliklar:[],gecmis:{},para:'TRY'};
 if(!S.butce)S.butce={islemler:[],sabit:[],limitler:{}};
+if(!S.portfoy.usdGecis){S.portfoy.para='USD';S.portfoy.usdGecis=1}
 const kaydet=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 kaydet();
 
@@ -490,7 +491,9 @@ function fiyatBul(v){const f=D.piyasa?.fiyatlar||{},u=usd(),s=String(v.sembol||'
  if(v.tur==='altin'){const g=f.GRAM_ALTIN;if(g)return {tl:g.fiyat*(ALTIN[v.sembol]||[0,1])[1],deg:g.degisim}}
  if(v.tur==='doviz'){const y=f[DOVIZ[s]];if(y)return {tl:y.fiyat,deg:y.degisim}}
  return null}
-function pHesap(L){let top=0,gun=0,kz=0,km=0;const eksik=[];const satir=L.map(v=>{const f=fiyatBul(v),deger=f?f.tl*(+v.miktar||0):null,m=(+v.maliyet||0)*(v.mPara==='USD'?usd():1);
+function kurAt(k){const g=D.piyasa?.usdtry_gecmis;if(!k||!g)return null;const ks=Object.keys(g).sort();if(!ks.length)return null;let r=g[ks[0]];for(const d of ks){if(d<=k)r=g[d];else break}return r}
+const maliyetUSD=v=>{const c=+v.maliyet||0;if(!c)return 0;if(v.mPara==='USD')return c;const k=+v.kur||kurAt(v.tarih)||usd();return k?c/k:0};
+function pHesap(L){let top=0,gun=0,kz=0,km=0;const eksik=[];const satir=L.map(v=>{const f=fiyatBul(v),deger=f?f.tl*(+v.miktar||0):null,m=maliyetUSD(v)*usd();
  if(deger==null)eksik.push(v);else{top+=deger;if(f.deg!=null)gun+=deger-deger/(1+f.deg/100);if(m){kz+=deger-m;km+=m}}return {v,f,deger,m}});return {satir,top,gun,kz,km,eksik}}
 const AED=3.6725;
 const para=n=>{if(n==null||isNaN(n))return '—';const u=usd(),m=S.portfoy.para;if(m==='USD'&&u)return '$'+Math.round(n/u).toLocaleString('tr-TR');if(m==='AED'&&u)return Math.round(n/u*AED).toLocaleString('tr-TR')+' AED';return Math.round(n).toLocaleString('tr-TR')+' ₺'};
@@ -507,7 +510,7 @@ function vPort(sahip){const L=S.portfoy.varliklar.filter(v=>v.sahip===sahip),H=p
  else liste=Object.keys(VT).map(t=>{const R2=H.satir.filter(r=>r.v.tur===t);return R2.length?`<h2>${VT[t][0]}</h2>${R2.sort((a,b)=>(b.deger||0)-(a.deger||0)).map(vRow).join('')}`:''}).join('');
  return `<div class="card k-spor" style="margin-top:8px"><div class="row"><span class="mut sm">${sahip==='ben'?'Toplam portföyüm':'Aile varlıkları'}</span><button class="btn" style="min-height:36px;padding:6px 12px" data-a="pPara">${{TRY:'₺',USD:'$',AED:'AED'}[S.portfoy.para]||'₺'} değiştir</button></div>
  <div class="big" style="font-size:clamp(34px,10vw,48px);margin-top:4px">${para(H.top)}</div>
- <div class="kv" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div>Bugün<b class="${H.gun>=0?'up':'dn'}">${isaret(H.gun)}</b></div><div>Toplam K/Z<b class="${H.kz>=0?'up':'dn'}">${H.km?isaret(H.kz):'—'}</b>${H.km?`<span class="${H.kz>=0?'up':'dn'}">${yuzde(H.kz/H.km*100)}</span>`:''}</div></div><div class="row sm" style="margin-top:10px"><span class="mut">${sahip==='ben'?'Ben + aile toplam':'Benimle toplam'}</span><b>${para(ben+aile)}</b></div>
+ <div class="kv" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div>Bugün<b class="${H.gun>=0?'up':'dn'}">${isaret(H.gun)}</b></div><div>Toplam K/Z ($ bazında)<b class="${H.kz>=0?'up':'dn'}">${H.km?isaret(H.kz):'—'}</b>${H.km?`<span class="${H.kz>=0?'up':'dn'}">${yuzde(H.kz/H.km*100)}</span>`:''}</div></div><div class="row sm" style="margin-top:10px"><span class="mut">${sahip==='ben'?'Ben + aile toplam':'Benimle toplam'}</span><b>${para(ben+aile)}</b></div>
  <div class="fig" id="pfig" style="height:150px" data-s="${sahip}"><svg></svg></div></div>
  ${H.eksik.length?`<div class="note"><span><b>Fiyatı bulunamayan:</b> ${H.eksik.map(v=>esc(vAd(v))).join(', ')}. ABD/BIST hissesiyse config.json › "portfoy" listesine ekle ya da kaydı açıp fiyatı elle gir.</span></div>`:''}
  ${L.length?`<h2>Dağılım</h2><div class="card">${dagilim(H)}</div>`+liste:'<div class="empty" style="margin-top:14px">Henüz varlık yok.</div>'}
@@ -534,13 +537,13 @@ function formVarlik(v,sahip){v=v||{sahip:sahip||'ben',tur:'kripto',sembol:'',mik
  <label class="f" id="vAw">Altın türü<select id="vA">${Object.entries(ALTIN).map(([k,[a]])=>`<option value="${k}" ${v.sembol===k?'selected':''}>${a}</option>`).join('')}</select></label>
  <label class="f" id="vDw">Döviz<select id="vD">${Object.keys(DOVIZ).map(k=>`<option ${v.sembol===k?'selected':''}>${k}</option>`).join('')}</select></label>
  <div class="two"><label class="f">Miktar<input id="vM" inputmode="decimal" value="${esc(v.miktar)}" placeholder="0,05"></label><label class="f"><span id="vFl">Fiyatı elle gir (₺)</span><input id="vF" inputmode="decimal" value="${esc(v.fiyatElle||'')}" placeholder="boş = otomatik"></label></div>
- <div class="two"><label class="f">Toplam alış maliyeti<input id="vC" inputmode="decimal" value="${esc(v.maliyet)}" placeholder="isteğe bağlı"></label><label class="f">Maliyet birimi<select id="vCP"><option ${v.mPara!=='USD'?'selected':''}>TRY</option><option ${v.mPara==='USD'?'selected':''}>USD</option></select></label></div>
+ <div class="two"><label class="f"><span id="vCl">Toplam alış maliyeti ($)</span><input id="vC" inputmode="decimal" value="${esc(v.maliyet)}" placeholder="isteğe bağlı"></label><label class="f" id="vTw">Alış tarihi<input id="vTd" type="date" value="${esc(v.tarih||'')}"></label></div>
  <p class="mut sm" id="vIp"></p>
  <div class="btns"><button class="btn pri" data-a="vKaydet" data-id="${v.id||''}">Kaydet</button>${v.id?`<button class="btn red" data-a="vSil" data-id="${v.id}">Sil</button>`:''}<button class="btn" data-a="kapat">Kapat</button></div>`);vGoster(v.tur)}
-function vGoster(t){$('#vSw').hidden=['altin','doviz'].includes(t);$('#vAw').hidden=t!=='altin';$('#vDw').hidden=t!=='doviz';
+function vGoster(t){const ut=['kripto','abd'].includes(t);$('#vCl').textContent=ut?'Toplam alış maliyeti ($)':'Toplam alış maliyeti (₺)';$('#vTw').hidden=ut;$('#vSw').hidden=['altin','doviz'].includes(t);$('#vAw').hidden=t!=='altin';$('#vDw').hidden=t!=='doviz';
  $('#vSl').textContent=t==='diger'?'Ad':'Sembol';$('#vSm').placeholder={kripto:'BTC',abd:'AAPL',bist:'THYAO',diger:'Vadeli mevduat, araç, arsa…'}[t]||'';
  $('#vFl').textContent=t==='diger'?'Güncel birim değer (₺)':'Fiyatı elle gir (₺)';$('#vF').placeholder=t==='diger'?'250000':'boş = otomatik';
- $('#vIp').textContent={kripto:'Binance’teki adı yaz (BTC, ETH, SOL). Fiyat canlı gelir.',abd:'Hisse kodunu yaz. İzleme listesinde yoksa config.json › "portfoy" listesine ekle.',bist:'Kodu .IS olmadan yaz (THYAO). İzleme listesinde yoksa config.json › "portfoy" listesine "THYAO.IS" diye ekle.',altin:'Gram altın fiyatından hesaplanır; çeyrek/yarım/tam yaklaşık has ağırlıkla hesaplanır, kuyumcu fiyatı farklı olabilir.',doviz:'Miktarı döviz cinsinden yaz (ör. 1500 USD).',diger:'Mevduat, araç, arsa gibi; değeri sen güncellersin.'}[t]||''}
+ $('#vIp').textContent=(ut?'Maliyeti dolar olarak yaz. ':'Maliyeti ₺ olarak yaz; alış tarihindeki dolar kuruyla çevrilip kâr-zarar dolar bazında hesaplanır. ')+({kripto:'Binance’teki adı yaz (BTC, ETH, SOL). Fiyat canlı gelir.',abd:'Hisse kodunu yaz. İzleme listesinde yoksa config.json › "portfoy" listesine ekle.',bist:'Kodu .IS olmadan yaz (THYAO). İzleme listesinde yoksa config.json › "portfoy" listesine "THYAO.IS" diye ekle.',altin:'Gram altın fiyatından hesaplanır; çeyrek/yarım/tam yaklaşık has ağırlıkla hesaplanır, kuyumcu fiyatı farklı olabilir.',doviz:'Miktarı döviz cinsinden yaz (ör. 1500 USD).',diger:'Mevduat, araç, arsa gibi; değeri sen güncellersin.'}[t]||'')}
 
 /* ---------- bütçe ---------- */
 const KAT={gider:['Kira','Faturalar','Market','Yemek','Ulaşım','Eğitim','Sağlık','Giyim','Eğlence','Abonelik','Spor','Kredi / borç','Aile','Diğer'],gelir:['Maaş','Ek gelir','Burs','Yatırım geliri','Hediye','Diğer']};
@@ -799,7 +802,7 @@ const A={
  vTur:(d,b)=>{$('#vT').value=d.s;b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));vGoster(d.s)},
  vKaydet:d=>{const t=$('#vT').value,sm=t==='altin'?$('#vA').value:t==='doviz'?$('#vD').value:$('#vSm').value.trim(),m=num($('#vM').value),f=num($('#vF').value);
   if(!sm){toast(t==='diger'?'Ad yaz':'Sembol yaz');return}if(m===''||isNaN(m)||m<=0){toast('Miktarı yaz');return}if(t==='diger'&&!f){toast('Güncel değeri yaz');return}
-  const o={sahip:$('#vS').value,kisi:$('#vS').value==='aile'?($('#vK').value.trim()||'Aile'):'',tur:t,sembol:['kripto','abd','bist'].includes(t)?sm.toUpperCase().replace(/\.IS$/,''):sm,miktar:m,fiyatElle:f||'',maliyet:num($('#vC').value)||'',mPara:$('#vCP').value};
+  const o={sahip:$('#vS').value,kisi:$('#vS').value==='aile'?($('#vK').value.trim()||'Aile'):'',tur:t,sembol:['kripto','abd','bist'].includes(t)?sm.toUpperCase().replace(/\.IS$/,''):sm,miktar:m,fiyatElle:f||'',maliyet:num($('#vC').value)||'',mPara:['kripto','abd'].includes(t)?'USD':'TRY',tarih:['kripto','abd'].includes(t)?'':($('#vTd').value||bugun())};
   const v=d.id&&S.portfoy.varliklar.find(x=>x.id===d.id);if(v){Object.assign(v,o);delete v.ornek}else S.portfoy.varliklar.push({id:uid(),...o});kaydet();kapat();if(t==='kripto')kriptoCek().then(()=>render());render();toast('Kaydedildi')},
  vSil:(d,b)=>{if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Emin misin? Sil';return}S.portfoy.varliklar=S.portfoy.varliklar.filter(x=>x.id!==d.id);kaydet();kapat();render()},hf:d=>{P.hf=d.s;render()},af:d=>{P.af=d.s;render()},
  ornekSil:()=>{S.items=S.items.filter(x=>!x.ornek);S.butce.islemler=S.butce.islemler.filter(x=>!x.ornek);S.butce.sabit=S.butce.sabit.filter(x=>!x.ornek);if(S.ornek)S.butce.limitler={};S.portfoy.varliklar=S.portfoy.varliklar.filter(x=>!x.ornek);Object.keys(S.portfoy.gecmis).forEach(k=>{if(S.portfoy.gecmis[k].ornek)delete S.portfoy.gecmis[k]});S.spor.logs=S.spor.logs.filter(x=>!x.ornek);Object.keys(S.ekran.gunler).forEach(k=>{S.ekran.gunler[k]=S.ekran.gunler[k].filter(x=>!x.ornek);if(!S.ekran.gunler[k].length)delete S.ekran.gunler[k]});S.ornek=false;kaydet();render();toast('Örnekler temizlendi. Spor programı şablon olarak kaldı.')},

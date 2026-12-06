@@ -255,6 +255,19 @@ def calis(ayarlar, getir_=getir, simdi=None):
         g = [x / 31.1035 * y for x, y in zip(a[0][-2:], u[0][-2:])]
         fiyatlar["GRAM_ALTIN"] = {"fiyat": round(g[-1], 2), "para": "TRY", "degisim": round((g[-1] / g[-2] - 1) * 100, 2)}
 
+    # USD/TRY kur geçmişi: TL maliyetleri alış tarihindeki kurla dolara çevirmek için
+    kur_gecmis = {}
+    for aralik, adim in (("10y", "1wk"), ("2y", "1d")):
+        try:
+            j = json.loads(getir_("https://query1.finance.yahoo.com/v8/finance/chart/USDTRY%3DX?range="
+                                  + aralik + "&interval=" + adim))
+            r = j["chart"]["result"][0]
+            for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]):
+                if c:
+                    kur_gecmis[datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d")] = round(c, 4)
+        except Exception as e:
+            print("Kur geçmişi alınamadı", aralik, e)
+
     liste = []
     for s in ayarlar.get("izleme", []):
         v = al(s["sembol"])
@@ -266,7 +279,7 @@ def calis(ayarlar, getir_=getir, simdi=None):
     os.makedirs(os.path.dirname(CIKTI), exist_ok=True)
     with open(CIKTI, "w", encoding="utf-8") as f:
         json.dump({"guncelleme": datetime.fromtimestamp(simdi, timezone.utc).isoformat(timespec="seconds"),
-                   "ozet": ozet, "fiyatlar": fiyatlar, "haberler": h, "analiz": {"liste": liste}, "kaynak_durum": durum},
+                   "ozet": ozet, "fiyatlar": fiyatlar, "usdtry_gecmis": dict(sorted(kur_gecmis.items())), "haberler": h, "analiz": {"liste": liste}, "kaynak_durum": durum},
                   f, ensure_ascii=False, indent=1)
     print(f"Yazıldı: {len(h)} haber, {len(ozet)} özet, {len(liste)} hisse.")
 
