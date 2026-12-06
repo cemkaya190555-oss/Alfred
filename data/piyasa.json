@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T05:24:52+00:00",
+ "guncelleme": "2026-12-06T06:34:39+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,7 +33,7 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 43997.04,
+   "deger": 43929.09,
    "degisim": 0.0
   }
  ],
@@ -59,7 +59,7 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 43997.04,
+   "fiyat": 43929.09,
    "para": "USD",
    "degisim": 0.0
   },
@@ -69,9 +69,9 @@
    "degisim": 0.0
   },
   "ETH-USD": {
-   "fiyat": 1388.61,
+   "fiyat": 1393.8,
    "para": "USD",
-   "degisim": 0.0
+   "degisim": -0.0
   },
   "EURTRY=X": {
    "fiyat": 55.1637,
@@ -92,6 +92,16 @@
    "fiyat": 3783.3,
    "para": "USD",
    "degisim": -0.0
+  },
+  "GDXW": {
+   "fiyat": 32.34,
+   "para": "USD",
+   "degisim": -0.0
+  },
+  "GOOG": {
+   "fiyat": 281.75,
+   "para": "USD",
+   "degisim": -2.08
   },
   "GOOGL": {
    "fiyat": 285.39,
@@ -118,8 +128,18 @@
    "para": "USD",
    "degisim": 0.0
   },
+  "OKTA": {
+   "fiyat": 228.41,
+   "para": "USD",
+   "degisim": -0.0
+  },
+  "SECZ": {
+   "fiyat": 5.69,
+   "para": "USD",
+   "degisim": -0.0
+  },
   "SOL-USD": {
-   "fiyat": 58.89,
+   "fiyat": 58.69,
    "para": "USD",
    "degisim": 0.0
   },
@@ -144,7 +164,7 @@
    "degisim": -0.04
   },
   "XRP-USD": {
-   "fiyat": 0.741,
+   "fiyat": 0.7424,
    "para": "USD",
    "degisim": 0.0
   },
@@ -170,6 +190,69 @@
   }
  },
  "haberler": [
+  {
+   "baslik": "TİGEM 375 reforme küçükbaş satacak",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tigem-375-reforme-kucukbas-satacak/4149278",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796537631000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "National Bank Holdings yöneticisi 35.528 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/national-bank-holdings-yoneticisi-35528-dolarlk-hisse-satt-93CH-4184308",
+   "kaynak": "Investing TR",
+   "ts": 1796536907000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+   "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+   "kaynak": "CNBC",
+   "ts": 1796536801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+   "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+   "kaynak": "CNBC",
+   "ts": 1796536801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Palo Alto Networks yöneticisi 38 milyon dolardan fazla hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/palo-alto-networks-yoneticisi-38-milyon-dolardan-fazla-hisse-satt-93CH-4184307",
+   "kaynak": "Investing TR",
+   "ts": 1796536066000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Royalty Pharma’nın üst yöneticisi 1,76 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/royalty-pharmann-ust-yoneticisi-176-milyon-dolarlk-hisse-satt-93CH-4184306",
+   "kaynak": "Investing TR",
+   "ts": 1796536042000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Bitcoin 44.000 dolar civarında seyrediyor: Güvenlik güncellemeleri ve artan kayıplar piyasayı etkiliyor",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-guvenlik-yenileme-ve-artan-kayplarn-golgesinde-44000-dolar-civarnda-seyrediyor-4184304",
+   "kaynak": "Investing TR",
+   "ts": 1796535247000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "Putin’in ilkbahara kadar Ukrayna barış anlaşmasını değerlendirmesi beklenmiyor",
    "link": "https://tr.investing.com/news/economy-news/putinin-ilkbahara-kadar-ukrayna-bars-anlasmasn-degerlendirmesi-beklenmiyor-4184302",
@@ -216,49 +299,13 @@
    "puan": 2
   },
   {
-   "baslik": "Teknoloji satışı alım fırsatı yaratıyor mu? UBS temel riskleri vurguladı",
+   "baslik": "Teknoloji satışı alım fırsatı yaratıyor mu? UBS önemli riskleri vurguladı",
    "link": "https://tr.investing.com/news/stock-market-news/teknoloji-hisselerindeki-sats-frsatlar-yaratyor-mu-ubs-temel-riskleri-vurgulad-4184293",
    "kaynak": "Investing TR",
    "ts": 1796526075000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Ciena CEO Gary Smith, şirkete ait 859.935 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ciena-ceo-gary-smith-sirkete-ait-859935-dolarlk-hisse-satt-93CH-4184292",
-   "kaynak": "Investing TR",
-   "ts": 1796524314000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Keskin teknoloji satışının ardından Çinli fon yöneticileri yapay zekanın ötesine geçiyor",
-   "link": "https://tr.investing.com/news/stock-market-news/keskin-teknoloji-satsnn-ardndan-cinli-fon-yoneticileri-yapay-zekann-otesine-geciyor-4184287",
-   "kaynak": "Investing TR",
-   "ts": 1796521415000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Pentagon, cephane ikmalini sağlamak için 45 milyar dolar talep ediyor",
-   "link": "https://tr.investing.com/news/economy-news/pentagon-cephane-ikmalini-saglamak-icin-45-milyar-dolar-talep-ediyor-4184285",
-   "kaynak": "Investing TR",
-   "ts": 1796519241000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Exodus Movement CFO, 19.345 dolarlık hisse senedi sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/exodus-movement-cfo-19345-dolarlk-hisse-senedi-satt-93CH-4184284",
-   "kaynak": "Investing TR",
-   "ts": 1796518939000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
@@ -1008,15 +1055,6 @@
    "puan": 0
   },
   {
-   "baslik": "Trump, TSMC'nin ABD'deki toplam yatırımının 365 milyar dolara ulaştığını açıkladı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/trump-tsmcnin-abddeki-toplam-yatiriminin-365-milyar-dolara-ulastigini-acikladi/4148479",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796420839000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu, \"Platin Global 100 Ödülleri\" etkinliğinde konuştu",
    "link": "https://www.aa.com.tr/tr/ekonomi/cumhurbaskanligi-yatirim-ve-finans-ofisi-baskani-daglioglu-platin-global-100-odulleri-etkinliginde-konustu/4148478",
    "kaynak": "AA Ekonomi",
@@ -1062,15 +1100,6 @@
    "puan": 0
   },
   {
-   "baslik": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-   "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-   "kaynak": "CNBC",
-   "ts": 1796417556000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
    "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
    "kaynak": "CNBC",
@@ -1105,15 +1134,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
-   "link": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
-   "kaynak": "CNBC",
-   "ts": 1796414017000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Lagarde, Dünya Ekonomik Forumu'nun yeni başkanı seçildi",
