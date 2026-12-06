@@ -247,6 +247,8 @@ body.hudon,body.hudon main{background:#070a12}body.hudon nav.nav{background:rgba
 .timer{position:sticky;bottom:calc(76px + env(safe-area-inset-bottom,0px));background:var(--spor);color:#fff;border-radius:18px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;z-index:5;margin-top:12px}
 .timer b{font-size:26px;font-variant-numeric:tabular-nums}
 .timer button{background:rgb(255 255 255/.2);color:#fff;border:0;border-radius:12px;padding:8px 12px;font-weight:800;min-height:40px;cursor:pointer}
+.grp{background:var(--card);border-radius:18px;margin-bottom:10px;overflow:hidden}.gh{display:grid;grid-template-columns:10px minmax(0,1fr) auto 14px;gap:12px;align-items:center;width:100%;text-align:left;background:none;border:0;color:inherit;font:inherit;padding:14px;cursor:pointer}.gh>i{width:10px;height:10px;border-radius:3px}.gh b{display:block;font-size:16px}.gh small{display:block;color:var(--mut);font-size:13px;margin-top:2px}.gh .r{text-align:right}.gh em{font-style:normal;color:var(--mut);font-size:20px;transform:rotate(90deg);transition:transform .2s;text-align:center}.grp.kp .gh em{transform:none}.gb{padding:0 8px 4px}.gb .pv{background:var(--bg);margin-bottom:6px}
+.lgs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}.lg{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid var(--line);color:inherit;font:inherit;font-size:13px;padding:5px 10px;border-radius:99px;cursor:pointer;min-height:32px}.lg i{width:8px;height:8px;border-radius:50%}.lg.off{opacity:.4}.ayr{padding:8px 0;border-top:1px solid var(--line)}.ayr b .sm{margin-left:6px}.lnk{background:none;border:0;color:var(--mut);font:inherit;font-size:14px;font-weight:600;cursor:pointer;padding:6px 0}
 .fig{position:relative;height:220px;margin-top:8px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .fig text{font-size:13px;fill:var(--mut);paint-order:stroke;stroke:var(--card);stroke-width:4px}
 .lg2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:left}
@@ -565,11 +567,12 @@ function vRow(r){const v=r.v;if(v.tur==='vadeli'){const h=r.h;
 function dagilim(H){const g={};H.satir.forEach(r=>{if(r.deger)g[r.v.tur]=(g[r.v.tur]||0)+r.deger});const e=Object.entries(g).sort((a,b)=>b[1]-a[1]);if(!e.length||!H.top)return '';
  return `<div class="stk">${e.map(([t,x])=>`<i style="width:${x/H.top*100}%;background:${VT[t][1]}"></i>`).join('')}</div>`+e.map(([t,x])=>`<div class="brow"><span><i class="dt" style="background:${VT[t][1]}"></i>${VT[t][0]}</span><span class="mut">%${sayi(x/H.top*100,1)}</span><span>${para(x)}</span></div>`).join('')}
 function vPort(sahip){const L=S.portfoy.varliklar.filter(v=>v.sahip===sahip),H=pHesap(L);
- if(!D.piyasaOrnek&&H.top>0&&!H.eksik.length){const g=S.portfoy.gecmis[bugun()]||{};if(g.ornek)delete g.ornek;g[sahip]=Math.round(H.top);S.portfoy.gecmis[bugun()]=g;kaydet()}
+ if(!D.piyasaOrnek&&H.top>0&&!H.eksik.length){const g=S.portfoy.gecmis[bugun()]||{};if(g.ornek)delete g.ornek;g[sahip]=Math.round(H.top);const tt={};H.satir.forEach(r=>{if(r.deger)tt[r.v.tur]=Math.round((tt[r.v.tur]||0)+r.deger)});g[sahip+'T']=tt;S.portfoy.gecmis[bugun()]=g;kaydet()}
  const ben=pHesap(S.portfoy.varliklar.filter(v=>v.sahip==='ben')).top,aile=pHesap(S.portfoy.varliklar.filter(v=>v.sahip==='aile')).top;
  let liste='';
- if(sahip==='aile'){const kisiler=[...new Set(L.map(v=>v.kisi||'Aile'))];liste=kisiler.map(k=>{const R2=H.satir.filter(r=>(r.v.kisi||'Aile')===k),t=R2.reduce((s,r)=>s+(r.deger||0),0);return `<h2 class="row">${esc(k)}<span class="mut sm">${para(t)}</span></h2>${R2.sort((a,b)=>(b.deger||0)-(a.deger||0)).map(vRow).join('')}`}).join('')}
- else liste=Object.keys(VT).map(t=>{const R2=H.satir.filter(r=>r.v.tur===t);return R2.length?`<h2>${VT[t][0]}</h2>${R2.sort((a,b)=>(b.deger||0)-(a.deger||0)).map(vRow).join('')}`:''}).join('');
+ if(sahip==='aile'){const kisiler=[...new Set(L.map(v=>v.kisi||'Aile'))];liste=kisiler.map(k=>grup(sahip+'|k|'+k,esc(k),'var(--mut)',H.satir.filter(r=>(r.v.kisi||'Aile')===k))).join('')}
+ else liste=Object.keys(VT).map(t=>{const R2=H.satir.filter(r=>r.v.tur===t);return R2.length?grup(sahip+'|t|'+t,VT[t][0],VT[t][1],R2):''}).join('');
+ liste=`<h2 class="row">Varlıklar<button class="lnk sm" data-a="grpHep" data-s="${sahip}">${Object.keys(S.portfoy.kapali||{}).some(k=>k.startsWith(sahip+'|'))?'Tümünü aç':'Tümünü kapat'}</button></h2>`+liste;
  return `<div class="card k-spor" style="margin-top:8px"><div class="row"><span class="mut sm">${sahip==='ben'?'Toplam portföyüm':'Aile varlıkları'}</span><button class="btn" style="min-height:36px;padding:6px 12px" data-a="pPara">${{TRY:'₺',USD:'$',AED:'AED'}[S.portfoy.para]||'₺'} değiştir</button></div>
  <div class="big" style="font-size:clamp(34px,10vw,48px);margin-top:4px">${para(H.top)}</div>
  <div class="kv" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div>Bugün<b class="${H.gun>=0?'up':'dn'}">${isaret(H.gun)}</b></div><div>Toplam K/Z ($ bazında)<b class="${H.kz>=0?'up':'dn'}">${H.km?isaret(H.kz):'—'}</b>${H.km?`<span class="${H.kz>=0?'up':'dn'}">${yuzde(H.kz/H.km*100)}</span>`:''}</div></div><div class="row sm" style="margin-top:10px"><span class="mut">${sahip==='ben'?'Ben + aile toplam':'Benimle toplam'}</span><b>${para(ben+aile)}</b></div>
@@ -579,7 +582,26 @@ function vPort(sahip){const L=S.portfoy.varliklar.filter(v=>v.sahip===sahip),H=p
  <div class="btns" style="margin-top:14px"><button class="btn pri full" data-a="vYeni" data-s="${sahip}">+ ${sahip==='ben'?'Varlık ekle':'Aile varlığı ekle'}</button></div>
  <div class="btns"><button class="btn" data-a="ozet">Claude’a gönder (analiz için kopyala)</button></div>
  ${sahip==='aile'?toplamKart():''}
+ ${ayKart(sahip)}
  <p class="mut sm">Varlık ve miktarların sadece bu telefonda saklanır. Kripto fiyatları Binance’ten canlı, diğerleri saatlik bottan gelir.</p>`}
+function grup(key,ad,renk,R2){const kp=!!(S.portfoy.kapali||{})[key],t=R2.reduce((a,r)=>a+(r.deger||0),0),m=R2.reduce((a,r)=>a+(r.deger!=null?r.m||0:0),0),kz=R2.reduce((a,r)=>a+(r.deger!=null&&r.m?r.deger-r.m:0),0);
+ return `<div class="grp${kp?' kp':''}"><button class="gh" data-a="grpAc" data-k="${esc(key)}" aria-expanded="${!kp}"><i style="background:${renk}"></i><span><b>${ad}</b><small>${R2.length} varlık</small></span><span class="r"><b>${para(t)}</b><small>${m?`K/Z <span class="${kz>=0?'up':'dn'}">${yuzde(kz/m*100)}</span>`:''}</small></span><em>›</em></button>${kp?'':`<div class="gb">${R2.sort((a,b)=>(b.deger||0)-(a.deger||0)).map(vRow).join('')}</div>`}</div>`}
+function ayVeri(sahip){const G=S.portfoy.gecmis,ay={};Object.keys(G).sort().forEach(k=>{const g=G[k];if(g&&g[sahip]>0)ay[k.slice(0,7)]=g});return Object.keys(ay).sort().slice(-12).map(a=>({a,top:ay[a][sahip],t:ay[a][sahip+'T']||null}))}
+function ayKart(sahip){const A=ayVeri(sahip);if(!A.length)return '';const tur=[...new Set(A.flatMap(x=>Object.keys(x.t||{})))].filter(t=>VT[t]);const gz=S.portfoy.ayGizli||{};
+ const leg=[['top','Toplam','var(--ink)'],...tur.map(t=>[t,VT[t][0],VT[t][1]])].map(([k,ad,c])=>`<button class="lg${gz[k]?' off':''}" data-a="ayLg" data-k="${k}"><i style="background:${c}"></i>${ad}</button>`).join('');
+ const satir=[...A].reverse().map((x,i,R)=>{const o=R[i+1],d=o?(x.top/o.top-1)*100:null,[y,m]=x.a.split('-');return `<div class="row ayr"><span>${AY[+m-1]} ${y}</span><b>${para(x.top)} ${d!=null?`<span class="sm ${d>=0?'up':'dn'}">${yuzde(d)}</span>`:''}</b></div>`}).join('');
+ return `<h2>Aylık gelişim</h2><div class="card"><div class="lgs">${leg}</div><div class="fig" id="afig" style="height:200px" data-s="${sahip}"><svg></svg></div>${A.length<2?'<p class="mut sm" style="margin:6px 0 0">Her ayın son değeri bir nokta olur; çizgiler ikinci aydan itibaren oluşur.</p>':''}<div style="margin-top:10px">${satir}</div></div>`}
+function aGrafik(){const f=$('#afig');if(!f)return;const s=f.querySelector('svg'),sh=f.dataset.s,A=ayVeri(sh),gz=S.portfoy.ayGizli||{};
+ const tur=[...new Set(A.flatMap(x=>Object.keys(x.t||{})))].filter(t=>VT[t]&&!gz[t]);
+ const ser=[...(gz.top?[]:[{c:'var(--ink)',w:3,v:A.map(x=>x.top)}]),...tur.map(t=>({c:VT[t][1],w:2,v:A.map(x=>x.t?(x.t[t]||0):null)}))];
+ const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const all=ser.flatMap(z=>z.v).filter(v=>v!=null);if(!all.length){s.innerHTML='';return}
+  const L=6,R=6,T=10,B=22,mx=Math.max(...all)*1.05||1,n=A.length,x=i=>n<2?W/2:L+i*(W-L-R)/(n-1),y=v=>T+(1-v/mx)*(H-T-B);
+  let h=`<line x1="0" x2="${W}" y1="${H-B}" y2="${H-B}" stroke="var(--line)"/>`;
+  ser.forEach(z=>{let d='',st=false;z.v.forEach((v,i)=>{if(v==null){st=false;return}d+=(st?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);st=true});h+=`<path d="${d}" fill="none" stroke="${z.c}" stroke-width="${z.w}" stroke-linejoin="round" stroke-linecap="round"/>`+z.v.map((v,i)=>v==null?'':`<circle cx="${x(i)}" cy="${y(v)}" r="${z.w+0.5}" fill="${z.c}"/>`).join('')});
+  const ad=a=>AY[+a.slice(5)-1].slice(0,3);
+  A.forEach((p,i)=>{if(n<=6||i%2===(n-1)%2)h+=`<text x="${x(i)}" y="${H-4}" text-anchor="${n<2?'middle':i===0?'start':i===n-1?'end':'middle'}">${ad(p.a)}</text>`});
+  s.innerHTML=h};
+ draw();if(window._ro3)window._ro3.disconnect();window._ro3=new ResizeObserver(draw);window._ro3.observe(s)}
 function toplamKart(){const B=pHesap(S.portfoy.varliklar.filter(v=>v.sahip==='ben')),A=pHesap(S.portfoy.varliklar.filter(v=>v.sahip==='aile')),T=B.top+A.top,km=B.km+A.km,kz=B.kz+A.kz;
  const g={};[...B.satir,...A.satir].forEach(r=>{if(r.deger)g[r.v.tur]=(g[r.v.tur]||0)+r.deger});const e=Object.entries(g).sort((a,b)=>b[1]-a[1]);
  return `<h2>Ben + ailem</h2><div class="card"><div class="mut sm">Toplam portföy değeri</div><div class="big" style="margin:4px 0 10px">${para(T)}</div>
@@ -904,7 +926,7 @@ const A={
  eksikKop:async d=>{const L=pHesap(S.portfoy.varliklar.filter(v=>v.sahip===d.s)).eksik.filter(v=>['abd','bist','kripto'].includes(v.tur)).map(v=>{const x=String(v.sembol).toUpperCase();return v.tur==='bist'?x+'.IS':v.tur==='kripto'?x+'-USD':x});const m='Fiyat listesine ekle: '+[...new Set(L)].join(', ');try{await navigator.clipboard.writeText(m);toast('Kopyalandı, Claude’a yapıştır')}catch(e){ac(`<h2>Eksik semboller</h2><textarea class="in" rows="5" readonly>${esc(m)}</textarea><div class="btns"><button class="btn" data-a="kapat">Kapat</button></div>`)}},
  tAy:d=>{P.tAy=ayEkle(P.tAy,+d.n);const t=bugun();P.tGun=P.tAy===t.slice(0,7)?t:P.tAy+'-01';render(true)},
  tGun:d=>{P.tGun=d.t;render(true)},
- tEkle:()=>formItem(null,'plan',P.tGun),bEkle:()=>formItem(null,'plan',bugun()),
+ tEkle:()=>formItem(null,'plan',P.tGun),grpAc:d=>{const k=S.portfoy.kapali=S.portfoy.kapali||{};if(k[d.k])delete k[d.k];else k[d.k]=1;kaydet();render(true)},grpHep:d=>{const k=S.portfoy.kapali=S.portfoy.kapali||{},ks=[...document.querySelectorAll('.gh')].map(b=>b.dataset.k);if(Object.keys(k).some(x=>x.startsWith(d.s+'|')))ks.forEach(x=>delete k[x]);else ks.forEach(x=>k[x]=1);kaydet();render(true)},ayLg:d=>{const g=S.portfoy.ayGizli=S.portfoy.ayGizli||{};if(g[d.k])delete g[d.k];else g[d.k]=1;kaydet();render(true)},bEkle:()=>formItem(null,'plan',bugun()),
  ozKop:async()=>{const tA=$('#ozT');try{await navigator.clipboard.writeText(tA.value);toast('Kopyalandı')}catch(e){tA.focus();tA.select();toast('Metni seçip kopyala')}},hseg:d=>{P.hseg=d.s;render()},
  ay:d=>{P.ay=ayEkle(P.ay,+d.n);render()},butceAc:()=>{P.pseg='butce';location.hash='#piyasa';render()},
  txYeni:d=>formTx(null,d.s),txDuz:d=>{const x=S.butce.islemler.find(y=>y.id===d.id);if(x)formTx(x)},sbDuz:d=>{const x=S.butce.sabit.find(y=>y.id===d.id);if(x)formTx(x)},
@@ -989,7 +1011,7 @@ function head(t,s){$('#ttl').textContent=t;$('#stl').textContent=s||''}
 function rozet(){const n=yeniSay(),b=$('#bdg');b.hidden=!n||(V==='piyasa'&&P.pseg==='trade');b.textContent=n}
 function render(sessiz){if(sessiz&&$('#ov').hidden===false)return;const y=window.scrollY;
  document.body.classList.toggle('hudon',V==='bugun');$('#v').innerHTML=(VIEWS[V]||vBugun)();$$('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===V));
- $('#fab').hidden=!['bugun','plan'].includes(V);rozet();if(V==='spor'&&!S.aktif)grafik();if(V==='piyasa'){pGrafik();cGrafik()}if(V==='bugun')kdBaslat();tik();if(sessiz)window.scrollTo(0,y)}
+ $('#fab').hidden=!['bugun','plan'].includes(V);rozet();if(V==='spor'&&!S.aktif)grafik();if(V==='piyasa'){pGrafik();cGrafik();aGrafik()}if(V==='bugun')kdBaslat();tik();if(sessiz)window.scrollTo(0,y)}
 function tik(){const t=$('#tmr');if(!t||!S.aktif)return;const k=S.aktif.dinlenme-Date.now();if(k<=0){if(!t.hidden){t.hidden=true;try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}}return}t.hidden=false;$('#tmrS').textContent=Math.floor(k/6e4)+':'+pad(Math.floor(k/1e3)%60)}
 function rota(){let h=location.hash.slice(1);if(h==='trade'){P.pseg='trade';h='piyasa';try{history.replaceState(null,'','#piyasa')}catch(e){}}V=VIEWS[h]?h:'bugun';kapat();render();window.scrollTo(0,0)}
 window.addEventListener('hashchange',rota);
