@@ -1,19 +1,19 @@
 {
- "guncelleme": "2026-12-06T20:08:19+00:00",
+ "guncelleme": "2026-12-06T21:04:05+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 50.9691,
+   "deger": 50.9692,
    "degisim": -0.03
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1489,
-   "degisim": 0.0
+   "deger": 55.1675,
+   "degisim": 0.04
   },
   {
    "ad": "Gram altın",
-   "deger": 6199.67,
+   "deger": 6199.68,
    "degisim": 0.3
   },
   {
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46701.16,
-   "degisim": 8.56
+   "deger": 46607.25,
+   "degisim": 8.34
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.718,
+   "fiyat": 5.702,
    "para": "USD",
-   "degisim": 6.87
+   "degisim": 6.57
   },
   "BIMAS.IS": {
    "fiyat": 373.0,
@@ -69,9 +69,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 46701.16,
+   "fiyat": 46607.25,
    "para": "USD",
-   "degisim": 8.56
+   "degisim": 8.34
   },
   "CCOLA.IS": {
    "fiyat": 81.25,
@@ -99,14 +99,14 @@
    "degisim": 0.27
   },
   "ETH-USD": {
-   "fiyat": 1452.0,
+   "fiyat": 1447.07,
    "para": "USD",
-   "degisim": 9.35
+   "degisim": 8.98
   },
   "EURTRY=X": {
-   "fiyat": 55.1489,
+   "fiyat": 55.1675,
    "para": "TRY",
-   "degisim": 0.0
+   "degisim": 0.04
   },
   "GARAN.IS": {
    "fiyat": 139.5,
@@ -159,9 +159,9 @@
    "degisim": 0.0
   },
   "MINA-USD": {
-   "fiyat": 0.0409,
+   "fiyat": 0.0403,
    "para": "USD",
-   "degisim": 8.47
+   "degisim": 6.88
   },
   "MSFT": {
    "fiyat": 450.0,
@@ -209,7 +209,7 @@
    "degisim": 2.53
   },
   "USDTRY=X": {
-   "fiyat": 50.9691,
+   "fiyat": 50.9692,
    "para": "TRY",
    "degisim": -0.03
   },
@@ -219,9 +219,9 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.7778,
+   "fiyat": 0.7755,
    "para": "USD",
-   "degisim": 5.63
+   "degisim": 5.31
   },
   "XU100.IS": {
    "fiyat": 10922.46,
@@ -244,7 +244,7 @@
    "degisim": -2.37
   },
   "GRAM_ALTIN": {
-   "fiyat": 6199.67,
+   "fiyat": 6199.68,
    "para": "TRY",
    "degisim": 0.3
   }
@@ -1188,9 +1188,45 @@
   "2026-12-02": 50.8555,
   "2026-12-03": 50.8845,
   "2026-12-04": 50.9838,
-  "2026-12-06": 50.9689
+  "2026-12-06": 50.9681
  },
  "haberler": [
+  {
+   "baslik": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+   "link": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+   "kaynak": "CNBC",
+   "ts": 1796589392000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Axios: NSA yapay zeka şirketlerinden yavaşlamalarını istedi",
+   "link": "https://www.bloomberght.com/axios-nsa-yapay-zeka-sirketlerinden-yavaslamalarini-istedi-3796726",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796588895000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+   "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+   "kaynak": "CNBC",
+   "ts": 1796588586000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Tesla’nın robotaksileri milyarlarca dolarlık bir nakit makinesine dönüşebilir mi?",
+   "link": "https://tr.investing.com/news/stock-market-news/teslann-robotaksileri-milyarlarca-dolarlk-bir-nakit-makinesine-donusebilir-mi-4184380",
+   "kaynak": "Investing TR",
+   "ts": 1796587598000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
   {
    "baslik": "ECB’li Moulin: Aralık’ta faiz artışı ’muhtemelen gerekli’",
    "link": "https://tr.investing.com/news/economy-news/ecbli-moulin-aralkta-faiz-arts-muhtemelen-gerekli-4184378",
@@ -1309,6 +1345,15 @@
    "puan": 2
   },
   {
+   "baslik": "2. Palandöken Ekonomi Forumu'nda sermayede insanın konumu konuşuldu",
+   "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-sermayede-insanin-konumu-konusuldu/4149728",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796576265000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "ABD Başkanı Trump'tan Fed toplantısı öncesi faiz indirimi çağrısı",
    "link": "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trumptan-fed-toplantisi-oncesi-faiz-indirimi-cagrisi/4149715",
    "kaynak": "AA Ekonomi",
@@ -1316,15 +1361,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 5
-  },
-  {
-   "baslik": "Provident Financial Services’in üst düzey yöneticisi hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/provident-financial-servicesin-ust-duzey-yoneticisi-hisse-satt-93CH-4184362",
-   "kaynak": "Investing TR",
-   "ts": 1796574719000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
@@ -1341,15 +1377,6 @@
    "kaynak": "AA Ekonomi",
    "ts": 1796573541000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "5 big things we're watching in the stock market in the week ahead",
-   "link": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-   "kaynak": "CNBC",
-   "ts": 1796573354000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1930,15 +1957,6 @@
    "puan": 0
   },
   {
-   "baslik": "Bakan Şimşek: 2027'nin başında parti grubumuz birçok alanda reformu Meclise sunacak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027nin-basinda-parti-grubumuz-bircok-alanda-reformu-meclise-sunacak/4148991",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796482044000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "How new student loan limits could upend a growing healthcare profession",
    "link": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
    "kaynak": "CNBC",
@@ -2252,24 +2270,6 @@
    "bolge": "kripto",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "kaynak": "CNBC",
-   "ts": 1796424558000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Business leaders warn AI boom could be leaving Black Americans behind",
-   "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-   "kaynak": "CNBC",
-   "ts": 1796419444000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
