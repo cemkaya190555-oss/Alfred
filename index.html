@@ -548,7 +548,7 @@ function vGoster(t){const ut=['kripto','abd'].includes(t);cEtiket();$('#vTw').hi
  $('#vIp').textContent=(ut?'Fiyatı dolar olarak yaz (borsadaki ortalama giriş fiyatın). ':'Fiyatı ₺ olarak yaz; alış tarihindeki dolar kuruyla çevrilip kâr-zarar dolar bazında hesaplanır. ')+({kripto:'Binance’teki adı yaz (BTC, ETH, SOL). Fiyat canlı gelir.',abd:'Hisse kodunu yaz. İzleme listesinde yoksa config.json › "portfoy" listesine ekle.',bist:'Kodu .IS olmadan yaz (THYAO). İzleme listesinde yoksa config.json › "portfoy" listesine "THYAO.IS" diye ekle.',altin:'Gram altın fiyatından hesaplanır; çeyrek/yarım/tam yaklaşık has ağırlıkla hesaplanır, kuyumcu fiyatı farklı olabilir.',doviz:'Miktarı döviz cinsinden yaz (ör. 1500 USD).',diger:'Mevduat, araç, arsa gibi; değeri sen güncellersin.'}[t]||'')}
 
 /* ---------- bütçe ---------- */
-const KAT={gider:['Kira','Faturalar','Market','Yemek','Ulaşım','Eğitim','Sağlık','Giyim','Eğlence','Abonelik','Spor','Kredi / borç','Aile','Diğer'],gelir:['Maaş','Ek gelir','Burs','Yatırım geliri','Hediye','Diğer']};
+const KAT={gider:['İş Bankası kredi kartı','Garanti kredi kartı','Eminevim','Kira','Faturalar','Market','Yemek','Ulaşım','Eğitim','Sağlık','Giyim','Eğlence','Abonelik','Spor','Kredi / borç','Aile','Diğer'],gelir:['Maaş','Ek gelir','Burs','Yatırım geliri','Hediye','Diğer']};
 const BP=()=>S.ayar.butcePara||'TRY';const BS={TRY:'₺',USD:'$',AED:'AED'};
 const tl=n=>{const v=Math.round(n||0).toLocaleString('tr-TR');return BP()==='USD'?'$'+v:v+' '+BS[BP()]};
 const ayAd=a=>{const [y,m]=a.split('-').map(Number);return AY[m-1]+' '+y};
@@ -581,7 +581,8 @@ function formTx(x,tip){const sb=x&&x.gun!=null;x=x||{tip:tip||'gider',kat:'',tut
  ${sb?`<div class="two"><label class="f">Ayın kaçında<input id="tG" type="number" min="1" max="31" value="${x.gun}"></label><label class="f">Başlangıç ayı<input id="tB" type="month" value="${esc(x.bas)}"></label></div><label class="f">Ad<input id="tN" value="${esc(x.ad||'')}"></label>`
  :`<label class="f">Tarih<input id="tD" type="date" value="${esc(x.tarih)}"></label><label class="f">Not<input id="tN" value="${esc(x.not||'')}" placeholder="isteğe bağlı"></label>${x.id?'':'<label class="f" style="display:flex;gap:10px;align-items:center;color:var(--ink)"><input type="checkbox" id="tR" style="width:22px;height:22px;min-height:0;margin:0"> Her ay tekrarla (maaş, kira, fatura…)</label>'}`}
  <div class="btns"><button class="btn pri" data-a="${sb?'sbKaydet':'txKaydet'}" data-id="${x.id||''}">Kaydet</button>${x.id?`<button class="btn red" data-a="${sb?'sbSil':'txSil'}" data-id="${x.id}">Sil</button>`:''}${sb?`<button class="btn" data-a="sbDur" data-id="${x.id}">Bu aydan sonra durdur</button>`:''}<button class="btn" data-a="kapat">Kapat</button></div>`)}
-const katChips=(tip,sec)=>KAT[tip].map(k=>`<button class="${k===sec?'on':''}" data-a="tKat" data-s="${esc(k)}">${esc(k)}</button>`).join('');
+const katListe=tip=>[...new Set([...KAT[tip],...((S.butce.ozelKat||{})[tip]||[]),...S.butce.islemler.filter(x=>x.tip===tip).map(x=>x.kat),...S.butce.sabit.filter(x=>x.tip===tip).map(x=>x.kat)])];
+const katChips=(tip,sec)=>katListe(tip).map(k=>`<button class="${k===sec?'on':''}" data-a="tKat" data-s="${esc(k)}">${esc(k)}</button>`).join('')+`<button data-a="katYeni" data-s="${tip}">+ Yeni kategori</button>`;
 
 /* ---------- Claude'a gönderilecek özet ---------- */
 function ozetMetni(){const L=[],t=bugun(),d=pYmd(t),u=usd(),pr=S.ayar.profil||{};
@@ -784,6 +785,8 @@ const A={
  ay:d=>{P.ay=ayEkle(P.ay,+d.n);render()},butceAc:()=>{P.pseg='butce';location.hash='#piyasa';render()},
  txYeni:d=>formTx(null,d.s),txDuz:d=>{const x=S.butce.islemler.find(y=>y.id===d.id);if(x)formTx(x)},sbDuz:d=>{const x=S.butce.sabit.find(y=>y.id===d.id);if(x)formTx(x)},
  tTip:(d,b)=>{$('#tT').value=d.s;$$('[data-a=tTip]').forEach(x=>x.classList.toggle('on',x===b));$('#tK').value='';$('#tKc').innerHTML=katChips(d.s,'')},
+ katYeni:d=>{const box=$('#tKc');if($('#kYeni'))return;box.insertAdjacentHTML('afterend',`<div class="two" id="kYeniW" style="margin:-4px 0 12px"><input class="in" id="kYeni" placeholder="Kategori adı"><button class="btn pri" data-a="katEkle" data-s="${d.s}">Ekle</button></div>`);$('#kYeni').focus()},
+ katEkle:d=>{const a=$('#kYeni').value.trim();if(!a)return;const o=S.butce.ozelKat=S.butce.ozelKat||{};o[d.s]=[...new Set([...(o[d.s]||[]),a])];kaydet();$('#kYeniW').remove();$('#tKc').innerHTML=katChips(d.s,a);$('#tK').value=a},
  tKat:(d,b)=>{$('#tK').value=d.s;b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))},
  txKaydet:d=>{const t=num($('#tA').value),k=$('#tK').value,tip=$('#tT').value;if(!t||t<=0){toast('Tutarı yaz');return}if(!k){toast('Kategori seç');return}
   const tar=$('#tD').value||bugun(),o={tip,kat:k,tutar:t,tarih:tar,not:$('#tN').value.trim()};
