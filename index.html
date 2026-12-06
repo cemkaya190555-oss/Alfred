@@ -13,7 +13,7 @@
 <title>Kişisel Asistan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600;800&family=Michroma&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday: calm pocket planner, dense but friendly
    IDEA a metro map of your day: each life area is a coloured line, each plan a station
@@ -195,7 +195,7 @@ h2.row{display:flex}
 body.hudon,body.hudon main{background:#070a12}body.hudon nav.nav{background:rgba(7,10,18,.9);border-color:#1a2233}body.hudon .nav a{color:#5d6b86}body.hudon .nav a.on{color:#eef3ff}body.hudon .fab{background:#eef3ff;color:#070a12}body.hudon .top{display:none}body.hudon main{padding-top:0}
 .hud .hb{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.1em;color:var(--hm);border-bottom:1px solid #1a2233;padding:6px 0 10px;flex-wrap:wrap}
 .hud .hb b{color:#eef3ff;letter-spacing:.2em}.hud .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#e9eef8;margin-right:8px;vertical-align:1px}.hud .dot.r{background:#ff4d5e}
-.hud .fps{margin-left:auto;color:#ff6b78;white-space:nowrap}.hud .hbt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.hset{background:none;border:1px solid #243049;color:var(--hl);font:inherit;font-size:10px;letter-spacing:.14em;padding:6px 8px;border-radius:4px;cursor:pointer;min-height:32px}
+.hud .alf{font-family:Michroma,"JetBrains Mono",sans-serif;font-size:19px;letter-spacing:.38em;color:#eef3ff;font-weight:400;text-shadow:0 0 14px rgba(170,195,255,.35)}.hud .fps{margin-left:auto;color:#ff6b78;white-space:nowrap}.hud .hbt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.hset{background:none;border:1px solid #243049;color:var(--hl);font:inherit;font-size:10px;letter-spacing:.14em;padding:6px 8px;border-radius:4px;cursor:pointer;min-height:32px}
 .hud .hb2{display:flex;justify-content:space-between;gap:10px;padding:10px 0 4px;font-size:10px;letter-spacing:.12em;color:var(--hm)}
 .hud .hb2 b{display:block;color:#eef3ff;font-size:13px;letter-spacing:.14em}.hud .hb2>div:first-child{min-width:0}.hud .hb2 small{display:block;margin-top:3px}
 .hud .lg i{font-style:normal;margin-right:6px}.hud .g{color:#2bd47d}.hud .r{color:#ff4d5e}.hud .y{color:#9fb1d4}.hud .d{color:#ffd23f}
@@ -440,7 +440,7 @@ function vBugun(){
  const tg=PZ.map(([ad,k,b])=>{const cz=canli[k],o=cz?{fiyat:cz.p,degisim:cz.d}:f[k];if(!o)return `<div class="tg"><b>${ad}</b><span>—</span></div>`;const v=o.fiyat,d0=o.degisim;
   const fy=v>=1000?n(v,0):v>=100?n(v,1):n(v,2);return `<div class="tg"><b>${ad}</b><span>${b==='$'?'$':''}${fy}${b==='₺'?' ₺':''}</span><em>${Math.abs(d0)<.005?'0,00':(d0>0?'+':'−')+Math.abs(d0).toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})}%</em></div>`}).join('');
  return `<section class="hud">
- <div class="hb"><span class="hbt"><b>● ALFRED</b> · ÇEKİRDEK · 7 KANAL</span><span class="fps"><i class="dot r"></i><span id="hFps">60</span> FPS</span><button class="hset" data-a="git" data-v="ayar" aria-label="Ayarlar">AYAR</button></div>
+ <div class="hb"><span class="hbt alf">ALFRED</span><span class="fps"><i class="dot r"></i><span id="hFps">60</span> FPS</span><button class="hset" data-a="git" data-v="ayar" aria-label="Ayarlar">AYAR</button></div>
  <div class="hb2"><div><b>${GUNU[wd(d)-1].toLocaleUpperCase('tr-TR')} ${d.getDate()} ${AY[d.getMonth()].toLocaleUpperCase('tr-TR')}</b><small>${L.length} DURAK · ${sir?'SIRADAKİ '+esc(sir.bas)+' '+esc(sir.baslik).toLocaleUpperCase('tr-TR'):'GÜNÜN PLANI TAMAM'}</small></div>
   <div class="hv"><small>SPIN <span id="hSp">0.0</span>°</small><small>PİYASA · ${D.piyasa?.guncelleme?once(Date.parse(D.piyasa.guncelleme)).toLocaleUpperCase('tr-TR'):'—'}</small></div></div>
  <div class="stage"><canvas id="kdC" aria-label="Dönen iplik torusu" role="img"></canvas>
