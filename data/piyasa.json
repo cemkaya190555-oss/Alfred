@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-06T17:03:32+00:00",
+ "guncelleme": "2026-12-06T17:58:28+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 50.9624,
-   "degisim": -0.04
+   "deger": 50.9681,
+   "degisim": -0.03
   },
   {
    "ad": "EUR/TRY",
@@ -13,8 +13,8 @@
   },
   {
    "ad": "Gram altın",
-   "deger": 6198.85,
-   "degisim": 0.29
+   "deger": 6199.55,
+   "degisim": 0.3
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46609.52,
-   "degisim": 8.35
+   "deger": 46377.17,
+   "degisim": 7.81
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.721,
+   "fiyat": 5.675,
    "para": "USD",
-   "degisim": 6.92
+   "degisim": 6.06
   },
   "BIMAS.IS": {
    "fiyat": 373.0,
@@ -69,9 +69,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 46609.52,
+   "fiyat": 46377.17,
    "para": "USD",
-   "degisim": 8.35
+   "degisim": 7.81
   },
   "CCOLA.IS": {
    "fiyat": 81.25,
@@ -99,9 +99,9 @@
    "degisim": 0.27
   },
   "ETH-USD": {
-   "fiyat": 1449.25,
+   "fiyat": 1439.14,
    "para": "USD",
-   "degisim": 9.14
+   "degisim": 8.38
   },
   "EURTRY=X": {
    "fiyat": 55.1637,
@@ -114,9 +114,9 @@
    "degisim": -0.36
   },
   "GBPTRY=X": {
-   "fiyat": 66.1692,
+   "fiyat": 66.1951,
    "para": "TRY",
-   "degisim": -0.36
+   "degisim": 0.11
   },
   "GC=F": {
    "fiyat": 3783.3,
@@ -159,9 +159,9 @@
    "degisim": 0.0
   },
   "MINA-USD": {
-   "fiyat": 0.0408,
+   "fiyat": 0.0399,
    "para": "USD",
-   "degisim": 8.2
+   "degisim": 5.82
   },
   "MSFT": {
    "fiyat": 450.0,
@@ -189,9 +189,9 @@
    "degisim": -12.06
   },
   "SOL-USD": {
-   "fiyat": 62.4,
+   "fiyat": 61.75,
    "para": "USD",
-   "degisim": 10.36
+   "degisim": 9.21
   },
   "THYAO.IS": {
    "fiyat": 317.25,
@@ -209,9 +209,9 @@
    "degisim": 2.53
   },
   "USDTRY=X": {
-   "fiyat": 50.9624,
+   "fiyat": 50.9681,
    "para": "TRY",
-   "degisim": -0.04
+   "degisim": -0.03
   },
   "VEYAS.IS": {
    "fiyat": 75.75,
@@ -219,9 +219,9 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.7795,
+   "fiyat": 0.7719,
    "para": "USD",
-   "degisim": 5.86
+   "degisim": 4.82
   },
   "XU100.IS": {
    "fiyat": 10922.46,
@@ -244,9 +244,9 @@
    "degisim": -2.37
   },
   "GRAM_ALTIN": {
-   "fiyat": 6198.85,
+   "fiyat": 6199.55,
    "para": "TRY",
-   "degisim": 0.29
+   "degisim": 0.3
   }
  },
  "usdtry_gecmis": {
@@ -1188,9 +1188,63 @@
   "2026-12-02": 50.8555,
   "2026-12-03": 50.8845,
   "2026-12-04": 50.9838,
-  "2026-12-06": 50.9624
+  "2026-12-06": 50.9681
  },
  "haberler": [
+  {
+   "baslik": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+   "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+   "kaynak": "CNBC",
+   "ts": 1796577696000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "ABD Savunma Bakanından 1,5 trilyon dolarlık bütçeye onay çağrısı",
+   "link": "https://www.bloomberght.com/abd-savunma-bakanindan-1-5-trilyon-dolarlik-butceye-onay-cagrisi-3796725",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796577691000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Trump'tan Fed'e 'Devasa faiz indirimi' çağrısı",
+   "link": "https://www.bloomberght.com/trump-tan-fed-e-faiz-indir-cagrisi-3796724",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796577443000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Standard Chartered, Asya’nın bazı bölgelerinde dijital bankacılığı güvenlik güncellemeleri için askıya aldı",
+   "link": "https://tr.investing.com/news/stock-market-news/standard-chartered-asyann-baz-bolgelerinde-dijital-bankaclg-guvenlik-guncellemeleri-icin-askya-ald-4184366",
+   "kaynak": "Investing TR",
+   "ts": 1796577233000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Gregory M. Shepard, Atlas Energy Solutions hisselerinden 51.449 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/gregory-m-shepard-atlas-energy-solutions-hisselerinden-51449-dolar-degerinde-sats-yapt-93CH-4184364",
+   "kaynak": "Investing TR",
+   "ts": 1796576515000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Green Plains yöneticisi 105.840 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/green-plains-yoneticisi-105840-dolarlk-hisse-satn-ald-93CH-4184363",
+   "kaynak": "Investing TR",
+   "ts": 1796576507000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "ABD Başkanı Trump'tan Fed toplantısı öncesi faiz indirimi çağrısı",
    "link": "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trumptan-fed-toplantisi-oncesi-faiz-indirimi-cagrisi/4149715",
@@ -1264,7 +1318,7 @@
    "puan": 0
   },
   {
-   "baslik": "Trump Fed’den ’devasa’ faiz indirimi talep etti, konut piyasasını ’ölü’ ilan etti",
+   "baslik": "Trump Fed’den ’devasa’ faiz indirimi talep etti, konut piyasasını ’öldürdü’ diye suçladı",
    "link": "https://tr.investing.com/news/most-popular-news/trump-fedden-devasa-faiz-indirimi-talep-etti-konut-piyasasn-olu-ilan-etti-4184357",
    "kaynak": "Investing TR",
    "ts": 1796570806000,
@@ -1316,15 +1370,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Gladstone Commercial yöneticisi 100.364 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/gladstone-commercial-yoneticisi-100364-dolarlk-hisse-satt-93CH-4184352",
-   "kaynak": "Investing TR",
-   "ts": 1796568425000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Oxford/Frey: Yapay zeka profesyonel hizmetlerde ücretleri baskılayabilir",
@@ -1390,15 +1435,6 @@
    "puan": 0
   },
   {
-   "baslik": "Dropbox’ın muhasebe direktörü 47.007 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dropboxn-muhasebe-direktoru-47007-dolarlk-hisse-satt-93CH-4184351",
-   "kaynak": "Investing TR",
-   "ts": 1796564817000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Gazprom: Avrupa'da doğalgazda çekilen gaz miktarı rekor kırdı",
    "link": "https://www.bloomberght.com/gazprom-avrupa-da-dogalgazda-cekilen-gaz-miktari-rekor-kirdi-3796720",
    "kaynak": "Bloomberg HT",
@@ -1406,15 +1442,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Global Water Resources yöneticisi 73.416 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/global-water-resources-yoneticisi-73416-dolarlk-hisse-satn-ald-93CH-4184350",
-   "kaynak": "Investing TR",
-   "ts": 1796563914000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Rusya'da akaryakıt piyasasında zorluklar devam ediyor",
@@ -1498,8 +1525,8 @@
    "puan": 0
   },
   {
-   "baslik": "Milyarderlerin servisi tüm zamanların rekorunu kırdı",
-   "link": "https://www.bloomberght.com/milyarderlerin-servisi-tum-zamanlarin-rekorunu-kirdi-3796718",
+   "baslik": "Milyarderlerin serveti tüm zamanların rekorunu kırdı",
+   "link": "https://www.bloomberght.com/milyarderlerin-serveti-tum-zamanlarin-rekorunu-kirdi-3796718",
    "kaynak": "Bloomberg HT",
    "ts": 1796557301000,
    "bolge": "tr",
@@ -2243,33 +2270,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Resmi Gazete'de bugün (05.12.2026)",
-   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-05122026-3796686",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796418530000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-   "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-   "kaynak": "CoinDesk",
-   "ts": 1796415760000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Zorlu Holding/Burak Aydın: Yapay zekayla 11 milyon dolar tasarruf sağladık",
-   "link": "https://www.bloomberght.com/zorlu-holdingburak-aydin-yapay-zekayla-11-milyon-dolar-tasarruf-sagladik-3796685",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796414311000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   }
  ],
  "analiz": {
