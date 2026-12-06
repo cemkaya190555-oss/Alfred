@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T03:07:42+00:00",
+ "guncelleme": "2026-12-06T04:15:41+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,7 +33,7 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 43829.29,
+   "deger": 44097.24,
    "degisim": 0.0
   }
  ],
@@ -59,7 +59,7 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 43829.29,
+   "fiyat": 44097.24,
    "para": "USD",
    "degisim": 0.0
   },
@@ -69,9 +69,9 @@
    "degisim": 0.0
   },
   "ETH-USD": {
-   "fiyat": 1377.43,
+   "fiyat": 1389.57,
    "para": "USD",
-   "degisim": -0.0
+   "degisim": 0.0
   },
   "EURTRY=X": {
    "fiyat": 55.1637,
@@ -119,9 +119,9 @@
    "degisim": 0.0
   },
   "SOL-USD": {
-   "fiyat": 59.13,
+   "fiyat": 58.91,
    "para": "USD",
-   "degisim": -0.0
+   "degisim": 0.0
   },
   "THYAO.IS": {
    "fiyat": 317.25,
@@ -144,9 +144,9 @@
    "degisim": -0.04
   },
   "XRP-USD": {
-   "fiyat": 0.7402,
+   "fiyat": 0.7421,
    "para": "USD",
-   "degisim": 0.0
+   "degisim": 1.08
   },
   "XU100.IS": {
    "fiyat": 10922.46,
@@ -170,6 +170,24 @@
   }
  },
  "haberler": [
+  {
+   "baslik": "ABD ablukası İran’ın petrol gelirlerini yıl sonuna kadar sıfırlayabilir",
+   "link": "https://tr.investing.com/news/economy-news/abd-ablukas-irann-petrol-gelirlerini-yl-sonuna-kadar-sfrlayabilir-4184296",
+   "kaynak": "Investing TR",
+   "ts": 1796528480000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Teknoloji satışı alım fırsatı yaratıyor mu? UBS temel riskleri vurguladı",
+   "link": "https://tr.investing.com/news/stock-market-news/teknoloji-hisselerindeki-sats-frsatlar-yaratyor-mu-ubs-temel-riskleri-vurgulad-4184293",
+   "kaynak": "Investing TR",
+   "ts": 1796526075000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Ciena CEO Gary Smith, şirkete ait 859.935 dolarlık hisse sattı",
    "link": "https://tr.investing.com/news/insider-trading-news/ciena-ceo-gary-smith-sirkete-ait-859935-dolarlk-hisse-satt-93CH-4184292",
@@ -241,24 +259,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "RGC Resources’ın üst düzey yöneticisi şirketten hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rgc-resourcesn-ust-duzey-yoneticisi-sirketten-hisse-satn-ald-93CH-4184277",
-   "kaynak": "Investing TR",
-   "ts": 1796516198000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "RGC Resources’ın başkan yardımcısı şirket hissesi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rgc-resourcesn-baskan-yardmcs-sirket-hissesi-satn-ald-93CH-4184276",
-   "kaynak": "Investing TR",
-   "ts": 1796516195000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
