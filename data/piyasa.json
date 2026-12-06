@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T07:30:10+00:00",
+ "guncelleme": "2026-12-06T09:07:41+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,7 +33,7 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 43668.1,
+   "deger": 43798.19,
    "degisim": -0.0
   }
  ],
@@ -59,9 +59,9 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.426,
+   "fiyat": 5.435,
    "para": "USD",
-   "degisim": -0.0
+   "degisim": 0.0
   },
   "BIMAS.IS": {
    "fiyat": 373.0,
@@ -69,7 +69,7 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 43668.1,
+   "fiyat": 43798.19,
    "para": "USD",
    "degisim": -0.0
   },
@@ -99,7 +99,7 @@
    "degisim": 0.0
   },
   "ETH-USD": {
-   "fiyat": 1390.37,
+   "fiyat": 1393.72,
    "para": "USD",
    "degisim": 0.0
   },
@@ -159,9 +159,9 @@
    "degisim": 0.0
   },
   "MINA-USD": {
-   "fiyat": 0.0371,
+   "fiyat": 0.0372,
    "para": "USD",
-   "degisim": 0.0
+   "degisim": -1.34
   },
   "MSFT": {
    "fiyat": 450.0,
@@ -189,7 +189,7 @@
    "degisim": -0.0
   },
   "SOL-USD": {
-   "fiyat": 58.77,
+   "fiyat": 58.93,
    "para": "USD",
    "degisim": -0.0
   },
@@ -219,9 +219,9 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.7444,
+   "fiyat": 0.741,
    "para": "USD",
-   "degisim": -0.0
+   "degisim": 0.0
   },
   "XU100.IS": {
    "fiyat": 10922.46,
@@ -1191,6 +1191,222 @@
  },
  "haberler": [
   {
+   "baslik": "Fonlarda kan kaybı sürüyor",
+   "link": "https://www.bloomberght.com/fonlarda-kan-kaybi-suruyor-3796717",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796546913000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Arkas: Denizcilikte önümüzdeki altı ayı planlayamıyoruz",
+   "link": "https://www.bloomberght.com/arkas-denizcilikte-onumuzdeki-alti-ayi-planlayamiyoruz-3796716",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796546248000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Hava yolu yolcu sayısı 11 ayda 234,7 milyona ulaştı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/hava-yolu-yolcu-sayisi-11-ayda-234-7-milyona-ulasti/4149360",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796546132000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Küresel deniz ticaretinde alternatif rotaların payı arttı",
+   "link": "https://www.bloomberght.com/kuresel-deniz-ticaretinde-alternatif-rotalarin-payi-artti-3796715",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796545667000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Kuzey Kore, Kim’in Pekin ziyaretinin ardından Çin ile güçlenen bağları övdü",
+   "link": "https://tr.investing.com/news/economy-news/kuzey-kore-kimin-pekin-ziyaretinin-ardndan-cin-ile-guclenen-baglar-ovdu-4184325",
+   "kaynak": "Investing TR",
+   "ts": 1796545192000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Bal arısı zehrinden yapılan kremler 36 ülkeye ihraç ediliyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bal-arisi-zehrinden-yapilan-kremler-36-ulkeye-ihrac-ediliyor/4149344",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796544874000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Emtia piyasalarında kripto paralardaki satışlar ve zayıf ABD istihdamı değerli metalleri destekledi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/emtia-piyasalarinda-kripto-paralardaki-satislar-ve-zayif-abd-istihdami-degerli-metalleri-destekledi/4149342",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796544802000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Kasımda e-ticarette yakalanan ivmenin yıl sonu kampanyalarıyla aralıkta sürmesi bekleniyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kasimda-e-ticarette-yakalanan-ivmenin-yil-sonu-kampanyalariyla-aralikta-surmesi-bekleniyor/4149340",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796544672000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Türkiye, 25 yılda dünyanın en çok ziyaret edilen 4. ülkesi konumuna yükseldi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-25-yilda-dunyanin-en-cok-ziyaret-edilen-4-ulkesi-konumuna-yukseldi/4149339",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796544649000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Küresel deniz ticaretinin ağırlığı alternatif ticaret koridorlarına kayıyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-deniz-ticaretinin-agirligi-alternatif-ticaret-koridorlarina-kayiyor/4149336",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796544508000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Doğa olayları kaynaklı araç hasarlarında kasko teminatı kilit önemde",
+   "link": "https://www.aa.com.tr/tr/ekonomi/doga-olaylari-kaynakli-arac-hasarlarinda-kasko-teminati-kilit-onemde/4149335",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796544491000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "TBMM Genel Kurulunda \"bütçe maratonu\" yarın başlıyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tbmm-genel-kurulunda-butce-maratonu-yarin-basliyor/4149331",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796544297000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Ceribell yöneticisi Josef Parvizi, 736.981 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ceribell-yoneticisi-josef-parvizi-736981-dolarlk-hisse-satt-93CH-4184324",
+   "kaynak": "Investing TR",
+   "ts": 1796544159000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Talen Energy yöneticisi 5,6 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/talen-energy-yoneticisi-56-milyon-dolarlk-hisse-satt-93CH-4184323",
+   "kaynak": "Investing TR",
+   "ts": 1796544145000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ormanları koruma kalkanı yeni bütçeyle daha da güçlendirilecek",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ormanlari-koruma-kalkani-yeni-butceyle-daha-da-guclendirilecek/4149328",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796544118000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "TBMM'de 2027 yılı bütçe maratonu başlıyor",
+   "link": "https://www.bloomberght.com/tbmm-de-2027-yili-butce-maratonu-basliyor-3796714",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796544024000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Ekonomi ve siyaset gündemi- 06 Aralık 2026",
+   "link": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-06-aralik-2026-3796713",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796543460000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Iron Mountain CEO’su 4,08 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/iron-mountain-ceosu-408-milyon-dolarlk-hisse-satt-93CH-4184321",
+   "kaynak": "Investing TR",
+   "ts": 1796543265000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Talen Energy yöneticisi 5,66 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/talen-energy-yoneticisi-566-milyon-dolarlk-hisse-satt-93CH-4184319",
+   "kaynak": "Investing TR",
+   "ts": 1796543243000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Extreme Networks CEO’su şirkete ait 546.753 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/extreme-networks-ceosu-sirkete-ait-546753-dolarlk-hisse-satt-93CH-4184318",
+   "kaynak": "Investing TR",
+   "ts": 1796543220000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Bitcoin neden Ethereum’dan daha fazla zorlanabilir kuantum güvenlik yükseltmelerinde?",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-kuantum-guvenlik-yukseltmelerinde-neden-ethereumdan-daha-fazla-zorlanabilir-4184320",
+   "kaynak": "Investing TR",
+   "ts": 1796543155000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Motorola Solutions CFO, şirkete ait 9,42 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/motorola-solutions-cfo-sirkete-ait-942-milyon-dolarlk-hisse-satt-93CH-4184317",
+   "kaynak": "Investing TR",
+   "ts": 1796542326000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Limoneira CFO’su şirkete ait 10.853 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/limoneira-cfosu-sirkete-ait-10853-dolarlk-hisse-satt-93CH-4184316",
+   "kaynak": "Investing TR",
+   "ts": 1796541411000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Meta, Avustralya’nın sosyal medya yasağı kapsamında 1,5 milyondan fazla genç hesabını kaldırdı",
+   "link": "https://tr.investing.com/news/company-news/meta-avustralya-sosyal-medya-yasas-kapsamnda-15-milyondan-fazla-genc-hesabn-kaldrd-4184314",
+   "kaynak": "Investing TR",
+   "ts": 1796541021000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "ABD Savunma Bakanı Hegseth, Kongre'yi 1,5 trilyon dolarlık savunma bütçesini onaylamaya çağırdı",
    "link": "https://www.aa.com.tr/tr/ekonomi/abd-savunma-bakani-hegseth-kongreyi-1-5-trilyon-dolarlik-savunma-butcesini-onaylamaya-cagirdi/4149289",
    "kaynak": "AA Ekonomi",
@@ -1200,15 +1416,6 @@
    "puan": 1
   },
   {
-   "baslik": "Raymond James yöneticisi Vincent Campagnoli 818.090 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/raymond-james-yoneticisi-vincent-campagnoli-818090-dolarlk-hisse-satt-93CH-4184309",
-   "kaynak": "Investing TR",
-   "ts": 1796537837000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "TİGEM 375 reforme küçükbaş satacak",
    "link": "https://www.aa.com.tr/tr/ekonomi/tigem-375-reforme-kucukbas-satacak/4149278",
    "kaynak": "AA Ekonomi",
@@ -1216,15 +1423,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "National Bank Holdings yöneticisi 35.528 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/national-bank-holdings-yoneticisi-35528-dolarlk-hisse-satt-93CH-4184308",
-   "kaynak": "Investing TR",
-   "ts": 1796536907000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
@@ -1243,78 +1441,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Palo Alto Networks yöneticisi 38 milyon dolardan fazla hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/palo-alto-networks-yoneticisi-38-milyon-dolardan-fazla-hisse-satt-93CH-4184307",
-   "kaynak": "Investing TR",
-   "ts": 1796536066000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Royalty Pharma’nın üst yöneticisi 1,76 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/royalty-pharmann-ust-yoneticisi-176-milyon-dolarlk-hisse-satt-93CH-4184306",
-   "kaynak": "Investing TR",
-   "ts": 1796536042000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Bitcoin 44.000 dolar civarında seyrediyor: Güvenlik güncellemeleri ve artan kayıplar piyasayı etkiliyor",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-guvenlik-yenileme-ve-artan-kayplarn-golgesinde-44000-dolar-civarnda-seyrediyor-4184304",
-   "kaynak": "Investing TR",
-   "ts": 1796535247000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Putin’in ilkbahara kadar Ukrayna barış anlaşmasını değerlendirmesi beklenmiyor",
-   "link": "https://tr.investing.com/news/economy-news/putinin-ilkbahara-kadar-ukrayna-bars-anlasmasn-degerlendirmesi-beklenmiyor-4184302",
-   "kaynak": "Investing TR",
-   "ts": 1796533721000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Estée Lauder CEO’su şirket hisselerinden 702.960 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/estee-lauder-ceosu-sirket-hisselerinden-702960-dolar-degerinde-sats-yapt-93CH-4184301",
-   "kaynak": "Investing TR",
-   "ts": 1796533325000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Amneal Pharmaceuticals yöneticisi 2,08 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/amneal-pharmaceuticals-yoneticisi-208-milyon-dolarlk-hisse-satt-93CH-4184300",
-   "kaynak": "Investing TR",
-   "ts": 1796532555000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Hegseth, Japonya’yı güvenlik revizyonu öncesinde savunma harcamalarını artırmaya çağırdı",
-   "link": "https://tr.investing.com/news/economy-news/hegseth-japonyay-guvenlik-revizyonu-oncesinde-savunma-harcamalarn-artrmaya-cagrd-4184298",
-   "kaynak": "Investing TR",
-   "ts": 1796530841000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "ABD ablukası İran’ın petrol gelirlerini yıl sonuna kadar sıfırlayabilir",
-   "link": "https://tr.investing.com/news/economy-news/abd-ablukas-irann-petrol-gelirlerini-yl-sonuna-kadar-sfrlayabilir-4184296",
-   "kaynak": "Investing TR",
-   "ts": 1796528480000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
@@ -1749,15 +1875,6 @@
    "puan": 0
   },
   {
-   "baslik": "\"Kültürel hizmetler\" hanehalklarının kültür harcamalarında zirvede",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kulturel-hizmetler-hanehalklarinin-kultur-harcamalarinda-zirvede/4148678",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796459119000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "SSK ve Bağ-Kur prim borçlarına da yapılandırma",
    "link": "https://www.bloomberght.com/ssk-ve-bag-kur-prim-borclarina-da-yapilandirma-3796694",
    "kaynak": "Bloomberg HT",
@@ -1830,33 +1947,6 @@
    "puan": 8
   },
   {
-   "baslik": "COP31 alanı kongre turizmiyle ülke ekonomisine katkı sunacak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/cop31-alani-kongre-turizmiyle-ulke-ekonomisine-katki-sunacak/4148652",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796458174000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "AB'nin serbest ticaret söylemi ile Türkiye'ye yönelik adımları çelişiyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abnin-serbest-ticaret-soylemi-ile-turkiyeye-yonelik-adimlari-celisiyor/4148650",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796458147000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Küresel piyasalar Fed'in faiz kararı ile ABD'deki enflasyon verilerine odaklandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-fedin-faiz-karari-ile-abddeki-enflasyon-verilerine-odaklandi/4148648",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796458116000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 11
-  },
-  {
    "baslik": "ABD hisse senedi piyasalarında haftanın 5 günü 23 saat işlem dönemi başlıyor",
    "link": "https://www.aa.com.tr/tr/ekonomi/abd-hisse-senedi-piyasalarinda-haftanin-5-gunu-23-saat-islem-donemi-basliyor/4148646",
    "kaynak": "AA Ekonomi",
@@ -1866,28 +1956,10 @@
    "puan": 1
   },
   {
-   "baslik": "Türkiye'nin otoyol ağı 2028'de 4 bin kilometreyi aşacak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-otoyol-agi-2028de-4-bin-kilometreyi-asacak/4148642",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796457982000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Dış ticarette usulsüz işleme 18,6 milyar liralık ceza",
    "link": "https://www.bloomberght.com/dis-ticarette-usulsuz-isleme-18-6-milyar-liralik-ceza-3796692",
    "kaynak": "Bloomberg HT",
    "ts": 1796456426000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "EPDK'nin elektrik piyasasına ilişkin kararları Resmi Gazete'de",
-   "link": "https://www.aa.com.tr/tr/ekonomi/epdknin-elektrik-piyasasina-iliskin-kararlari-resmi-gazetede/4148621",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796456104000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1918,15 +1990,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Dış ticaret mevzuatına aykırı davranan firmalara 11 ayda 18,6 milyar lira ek tahakkuk ve ceza uygulandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/dis-ticaret-mevzuatina-aykiri-davranan-firmalara-11-ayda-18-6-milyar-lira-ek-tahakkuk-ve-ceza-uygulandi/4148587",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796453258000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "ABD'ye ait bir F 16 uçağı düştü",
@@ -2055,15 +2118,6 @@
    "puan": 0
   },
   {
-   "baslik": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu, \"Platin Global 100 Ödülleri\" etkinliğinde konuştu",
-   "link": "https://www.aa.com.tr/tr/ekonomi/cumhurbaskanligi-yatirim-ve-finans-ofisi-baskani-daglioglu-platin-global-100-odulleri-etkinliginde-konustu/4148478",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796420833000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Business leaders warn AI boom could be leaving Black Americans behind",
    "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
    "kaynak": "CNBC",
@@ -2086,15 +2140,6 @@
    "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-05122026-3796686",
    "kaynak": "Bloomberg HT",
    "ts": 1796418530000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Enerji dönüşümü ve elektrifikasyon madenciliğin önemini öne çıkarıyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-donusumu-ve-elektrifikasyon-madenciligin-onemini-one-cikariyor/4148457",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796418345000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2222,51 +2267,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796400360000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "ABD'de tüketici güveni beklentileri aştı",
-   "link": "https://www.bloomberght.com/abd-de-tuketici-guveni-beklentileri-asti-3796676",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796399831000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "TCMB: Enflasyonun ana eğilimi Kasım'da geriledi",
-   "link": "https://www.bloomberght.com/tcmb-enflasyonun-ana-egilimi-kasim-da-geriledi-3796674",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796398617000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 6
-  },
-  {
-   "baslik": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-   "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-   "kaynak": "CoinDesk",
-   "ts": 1796397031000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Deutsche Bank/Tarman: 2027'nin en önemli risklerinden biri likidite",
-   "link": "https://www.bloomberght.com/deutsche-banktarman-2027nin-en-onemli-risklerinden-biri-likidite-3796664",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796396551000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
-   "link": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
-   "kaynak": "CNBC",
-   "ts": 1796392832000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   }
