@@ -215,6 +215,13 @@ body.hudon,body.hudon main{background:#070a12}body.hudon nav.nav{background:rgba
 .hr time{font-size:13px;font-weight:800;color:#eef3ff}.hr time.r{color:#ff4d5e}.hr>i{height:22px;border-radius:2px;background:var(--c)}
 .hr .bd{color:#dfe7f5;font:inherit;font-size:13px;padding:4px 0}.hr .bd small{color:var(--hm);font-size:10px;letter-spacing:.1em;margin-left:6px}
 .hr.ok .bd{color:var(--hm);text-decoration:line-through}.hc{width:32px;height:32px;border:1px solid #2a3550;border-radius:4px;background:none;color:#2bd47d;font-weight:800;cursor:pointer}
+.tk{border-top:1px solid #1a2233;margin-top:18px;padding-top:6px}.tk h3{font-size:11px;letter-spacing:.2em;color:var(--hm);margin:16px 0 6px;font-weight:600}
+.tkh{display:flex;align-items:center;justify-content:space-between;padding:10px 0}.tkh b{font-size:13px;letter-spacing:.2em;color:#eef3ff}.tkh .hset{font-size:16px;min-width:40px}
+.tgr{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.tw{font-size:9px;letter-spacing:.14em;color:var(--hm);text-align:center;padding:4px 0}
+.tc{position:relative;aspect-ratio:1;min-height:42px;border:1px solid #141c2c;border-radius:4px;background:#0a0f1a;color:#dfe7f5;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0}
+.tc b{font-size:12px;font-weight:600}.tc .td{display:flex;gap:2px;height:4px}.tc .td i{width:4px;height:4px;border-radius:50%;background:var(--c)}
+.tc em{position:absolute;top:3px;right:3px;width:4px;height:4px;background:#eef3ff;border-radius:1px}
+.tc.bu{border-color:#5d6b86}.tc.bu b{color:#fff}.tc.se{background:#eef3ff;border-color:#eef3ff}.tc.se b{color:#070a12}.tc.sn{box-shadow:inset 0 0 0 1px #ff4d5e}
 .hm{color:var(--hm);font-size:11px;letter-spacing:.14em}.hud .note{font-family:Figtree,sans-serif}
 .an{background:var(--card);border-radius:18px;padding:14px;margin-bottom:10px}
 .an .row b{font-size:19px;font-weight:800}
@@ -250,7 +257,7 @@ body.hudon,body.hudon main{background:#070a12}body.hudon nav.nav{background:rgba
 <main id="v" aria-live="polite"></main>
 
 <nav class="nav" id="nav">
-<a href="#bugun" data-v="bugun"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Bugün</a>
+<a href="#bugun" data-v="bugun"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Ana Sayfa</a>
 <a href="#plan" data-v="plan"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Plan</a>
 <a href="#spor" data-v="spor"><svg viewBox="0 0 24 24"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg>Spor</a>
 <a href="#piyasa" data-v="piyasa"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 16l4-5 4 3 6-8"/></svg>Finans<span class="badge" id="bdg" hidden></span></a>
@@ -440,6 +447,7 @@ function vBugun(){
   <div class="tags">${tg}</div></div>
  <div class="hl"><h3>— BUGÜN</h3>${L.length?L.map(x=>`<div class="hr ${x.tamam?'ok':''}"><time>${esc(x.bas||'--:--')}</time><i class="k-${kat(x.tur)}"></i><button class="bd" data-a="${x.src==='item'?'duzenle':x.src==='spor'?'sporBasla':'logGor'}" data-id="${x.id}" data-t="${k}">${esc(x.baslik)}</button>${x.src==='item'?`<button class="hc" data-a="tamam" data-id="${x.id}" data-t="${k}" aria-label="Tamamlandı">${x.tamam?'✓':''}</button>`:'<span></span>'}</div>`).join(''):'<p class="hm">PLAN YOK · SAĞ ALTTAKİ + İLE EKLE</p>'}
  ${yak.length?`<h3>— YAKLAŞAN</h3>${yak.slice(0,6).map(x=>{const g=fark(x.tarih,k);return `<div class="hr"><time class="${g<=2?'r':''}">${g}G</time><i class="k-${kat(x.tur)}"></i><button class="bd" data-a="duzenle" data-id="${x.id}">${esc(x.baslik)} <small>${TUR[x.tur].toLocaleUpperCase('tr-TR')}</small></button><span></span></div>`}).join('')}`:''}</div>
+ ${takvim()}
  ${ornekNot()}</section>`;
 }
 function kartTrade(){const o=D.okx;if(!o)return '';const a=o.acik||[],e=olaylar()[0],n=yeniSay();
@@ -754,6 +762,18 @@ function raporKart(){const r=D.rapor;if(!r)return '';
   ${(f.kaynaklar||[]).length?`<p class="sm" style="margin:8px 0 0">${f.kaynaklar.map(k=>`<a href="${esc(k.link)}" target="_blank" rel="noopener">${esc(k.ad)}</a>`).join(' · ')}</p>`:''}</div>`).join('')+
  (r.uyari?`<p class="mut sm">${esc(r.uyari)}</p>`:'')+'<h2>Kural tabanlı tarama</h2>'}
 
+/* ---------- aylık takvim ---------- */
+function takvim(){const t=bugun();P.tAy=P.tAy||t.slice(0,7);P.tGun=P.tGun||t;const [y,m]=P.tAy.split('-').map(Number),ilk=new Date(y,m-1,1),gs=new Date(y,m,0).getDate(),bos=wd(ilk)-1;
+ const hucre=[];for(let i=0;i<bos;i++)hucre.push('<span></span>');
+ for(let g=1;g<=gs;g++){const k=P.tAy+'-'+pad(g),L=gunListe(k),ks=[...new Set(L.map(x=>kat(x.tur)))],sinav=L.some(x=>x.tur==='sinav'),tarihli=L.some(x=>x.src==='item'&&!x.gun);
+  hucre.push(`<button class="tc${k===t?' bu':''}${k===P.tGun?' se':''}${sinav?' sn':''}" data-a="tGun" data-t="${k}"><b>${g}</b><span class="td">${ks.slice(0,4).map(c=>`<i class="k-${c}"></i>`).join('')}</span>${tarihli?'<em></em>':''}</button>`)}
+ const sec=pYmd(P.tGun),L=gunListe(P.tGun);
+ return `<div class="tk"><div class="tkh"><button class="hset" data-a="tAy" data-n="-1" aria-label="Önceki ay">‹</button><b>${AY[m-1].toLocaleUpperCase('tr-TR')} ${y}</b><button class="hset" data-a="tAy" data-n="1" aria-label="Sonraki ay">›</button></div>
+ <div class="tgr">${GUN.map(g=>`<span class="tw">${g.toLocaleUpperCase('tr-TR')}</span>`).join('')}${hucre.join('')}</div>
+ <h3>— ${sec.getDate()} ${AY[sec.getMonth()].toLocaleUpperCase('tr-TR')} ${GUNU[wd(sec)-1].toLocaleUpperCase('tr-TR')}</h3>
+ ${L.length?L.map(x=>`<div class="hr ${x.tamam?'ok':''}"><time>${esc(x.bas||'--:--')}</time><i class="k-${kat(x.tur)}"></i><button class="bd" data-a="${x.src==='item'?'duzenle':x.src==='spor'?'sporBasla':'logGor'}" data-id="${x.id}" data-t="${P.tGun}">${esc(x.baslik)} <small>${(x.src==='item'?TUR[x.tur]:'Spor').toLocaleUpperCase('tr-TR')}</small></button><span></span></div>`).join(''):'<p class="hm">BU GÜN ETKİNLİK YOK</p>'}
+ <div class="btns"><button class="hset" data-a="tEkle">+ BU GÜNE EKLE</button></div></div>`}
+
 /* ---------- iplik torusu ---------- */
 let kdRaf=0;
 function kdBaslat(){cancelAnimationFrame(kdRaf);const c=$('#kdC');if(!c)return;const x=c.getContext('2d');let W=0,H=0,cx=0,cy=0,K=0;
@@ -802,7 +822,7 @@ function vTrade(){const o=D.okx||{},a=o.acik||[],g=o.gecmis||[],ev=olaylar(),son
 
 /* ---------- ayarlar ---------- */
 function vAyar(){head('Ayarlar','Bağlantılar, hedefler ve yedek');const a=S.ayar;
- return `<button class="btn" data-a="git" data-v="bugun">${IC.back} Bugün</button>
+ return `<button class="btn" data-a="git" data-v="bugun">${IC.back} Ana Sayfa</button>
  <h2>OKX takibi</h2><label class="f">Trader adı<input id="aT" value="${esc(a.trader)}"></label>
  <label class="f">Trader sayfa linki ya da kodu<input id="aL" value="${esc(a.link)}" placeholder="https://www.okx.com/copy-trading/account/…"></label>
  <p class="mut sm">OKX uygulamasında trader’ın sayfasını aç › Paylaş › Linki kopyala ve buraya yapıştır. Telegram bildirimleri için bota da aynı kodu yaz (kurulum rehberinde).</p>
@@ -884,6 +904,9 @@ const A={
  ozet:async()=>{const m=ozetMetni();let ok=false;try{await navigator.clipboard.writeText(m);ok=true}catch(e){}
   ac(`<h2>${ok?'Kopyalandı':'Özet hazır'}</h2><p class="mut">${ok?'Şimdi Claude sohbetine dön ve mesaj kutusuna yapıştır.':'Aşağıdaki metni basılı tutup tümünü seç ve kopyala, sonra Claude’a yapıştır.'}</p><textarea class="in" id="ozT" rows="12" readonly style="font-size:13px">${esc(m)}</textarea><div class="btns"><button class="btn pri" data-a="ozKop">Tekrar kopyala</button><button class="btn" data-a="kapat">Kapat</button></div>`)},
  eksikKop:async d=>{const L=pHesap(S.portfoy.varliklar.filter(v=>v.sahip===d.s)).eksik.filter(v=>['abd','bist','kripto'].includes(v.tur)).map(v=>{const x=String(v.sembol).toUpperCase();return v.tur==='bist'?x+'.IS':v.tur==='kripto'?x+'-USD':x});const m='Fiyat listesine ekle: '+[...new Set(L)].join(', ');try{await navigator.clipboard.writeText(m);toast('Kopyalandı, Claude’a yapıştır')}catch(e){ac(`<h2>Eksik semboller</h2><textarea class="in" rows="5" readonly>${esc(m)}</textarea><div class="btns"><button class="btn" data-a="kapat">Kapat</button></div>`)}},
+ tAy:d=>{P.tAy=ayEkle(P.tAy,+d.n);const t=bugun();P.tGun=P.tAy===t.slice(0,7)?t:P.tAy+'-01';render(true)},
+ tGun:d=>{P.tGun=d.t;render(true)},
+ tEkle:()=>formItem(null,'plan',P.tGun),
  ozKop:async()=>{const tA=$('#ozT');try{await navigator.clipboard.writeText(tA.value);toast('Kopyalandı')}catch(e){tA.focus();tA.select();toast('Metni seçip kopyala')}},hseg:d=>{P.hseg=d.s;render()},
  ay:d=>{P.ay=ayEkle(P.ay,+d.n);render()},butceAc:()=>{P.pseg='butce';location.hash='#piyasa';render()},
  txYeni:d=>formTx(null,d.s),txDuz:d=>{const x=S.butce.islemler.find(y=>y.id===d.id);if(x)formTx(x)},sbDuz:d=>{const x=S.butce.sabit.find(y=>y.id===d.id);if(x)formTx(x)},
