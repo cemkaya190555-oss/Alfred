@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T06:47:28+00:00",
+ "guncelleme": "2026-12-06T07:15:12+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,14 +33,19 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 43755.95,
-   "degisim": 0.0
+   "deger": 43776.46,
+   "degisim": -0.0
   }
  ],
  "fiyatlar": {
   "AAPL": {
    "fiyat": 345.87,
    "para": "USD",
+   "degisim": 0.0
+  },
+  "AFYON.IS": {
+   "fiyat": 10.48,
+   "para": "TRY",
    "degisim": 0.0
   },
   "AMZN": {
@@ -53,15 +58,40 @@
    "para": "TRY",
    "degisim": 1.97
   },
+  "AVAX-USD": {
+   "fiyat": 5.421,
+   "para": "USD",
+   "degisim": -0.0
+  },
   "BIMAS.IS": {
    "fiyat": 373.0,
    "para": "TRY",
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 43755.95,
+   "fiyat": 43776.46,
    "para": "USD",
-   "degisim": 0.0
+   "degisim": -0.0
+  },
+  "CCOLA.IS": {
+   "fiyat": 81.25,
+   "para": "TRY",
+   "degisim": -1.93
+  },
+  "CVKMD.IS": {
+   "fiyat": 11.77,
+   "para": "TRY",
+   "degisim": -0.0
+  },
+  "ENJSA.IS": {
+   "fiyat": 110.4,
+   "para": "TRY",
+   "degisim": -0.0
+  },
+  "ENPRA.IS": {
+   "fiyat": 40.0,
+   "para": "TRY",
+   "degisim": 4.99
   },
   "EREGL.IS": {
    "fiyat": 30.24,
@@ -69,9 +99,9 @@
    "degisim": 0.0
   },
   "ETH-USD": {
-   "fiyat": 1389.89,
+   "fiyat": 1393.5,
    "para": "USD",
-   "degisim": -0.0
+   "degisim": 4.94
   },
   "EURTRY=X": {
    "fiyat": 55.1637,
@@ -113,10 +143,25 @@
    "para": "TRY",
    "degisim": 0.8
   },
+  "MASFN.IS": {
+   "fiyat": 29.26,
+   "para": "TRY",
+   "degisim": -0.0
+  },
   "META": {
    "fiyat": 625.7,
    "para": "USD",
    "degisim": -0.0
+  },
+  "METEN.IS": {
+   "fiyat": 20.0,
+   "para": "TRY",
+   "degisim": 0.0
+  },
+  "MINA-USD": {
+   "fiyat": 0.0374,
+   "para": "USD",
+   "degisim": -0.81
   },
   "MSFT": {
    "fiyat": 450.0,
@@ -133,13 +178,18 @@
    "para": "USD",
    "degisim": -0.0
   },
+  "SDTTR.IS": {
+   "fiyat": 9.5,
+   "para": "TRY",
+   "degisim": -0.84
+  },
   "SECZ": {
    "fiyat": 5.69,
    "para": "USD",
    "degisim": -0.0
   },
   "SOL-USD": {
-   "fiyat": 58.61,
+   "fiyat": 58.68,
    "para": "USD",
    "degisim": -0.0
   },
@@ -163,15 +213,25 @@
    "para": "TRY",
    "degisim": -0.04
   },
+  "VEYAS.IS": {
+   "fiyat": 75.75,
+   "para": "TRY",
+   "degisim": 5.8
+  },
   "XRP-USD": {
-   "fiyat": 0.7434,
+   "fiyat": 0.7415,
    "para": "USD",
-   "degisim": 0.0
+   "degisim": -0.0
   },
   "XU100.IS": {
    "fiyat": 10922.46,
    "para": "TRY",
    "degisim": -0.0
+  },
+  "YGGYO.IS": {
+   "fiyat": 183.4,
+   "para": "TRY",
+   "degisim": 0.0
   },
   "^GSPC": {
    "fiyat": 7297.07,
@@ -1131,6 +1191,15 @@
  },
  "haberler": [
   {
+   "baslik": "ABD Savunma Bakanı Hegseth, Kongre'yi 1,5 trilyon dolarlık savunma bütçesini onaylamaya çağırdı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-savunma-bakani-hegseth-kongreyi-1-5-trilyon-dolarlik-savunma-butcesini-onaylamaya-cagirdi/4149289",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796539609000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
    "baslik": "Raymond James yöneticisi Vincent Campagnoli 818.090 dolarlık hisse sattı",
    "link": "https://tr.investing.com/news/insider-trading-news/raymond-james-yoneticisi-vincent-campagnoli-818090-dolarlk-hisse-satt-93CH-4184309",
    "kaynak": "Investing TR",
@@ -1982,15 +2051,6 @@
    "kaynak": "CNBC",
    "ts": 1796421816000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Sanayi ve Teknoloji Bakanı Kacır: Avrupa ekonomisinin yükselişinin yolu, Türkiye ile daha güçlü işbirliğinden geçer",
-   "link": "https://www.aa.com.tr/tr/ekonomi/sanayi-ve-teknoloji-bakani-kacir-avrupa-ekonomisinin-yukselisinin-yolu-turkiye-ile-daha-guclu-isbirliginden-gecer/4148480",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796420848000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
