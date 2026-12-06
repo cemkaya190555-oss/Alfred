@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-06T21:04:05+00:00",
+ "guncelleme": "2026-12-06T22:01:57+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 50.9692,
-   "degisim": -0.03
+   "deger": 50.9999,
+   "degisim": 0.03
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1675,
-   "degisim": 0.04
+   "deger": 55.1507,
+   "degisim": 0.01
   },
   {
    "ad": "Gram altın",
-   "deger": 6199.68,
-   "degisim": 0.3
+   "deger": 6203.42,
+   "degisim": 0.36
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46607.25,
-   "degisim": 8.34
+   "deger": 46138.98,
+   "degisim": 7.25
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.702,
+   "fiyat": 5.635,
    "para": "USD",
-   "degisim": 6.57
+   "degisim": 5.32
   },
   "BIMAS.IS": {
    "fiyat": 373.0,
@@ -69,9 +69,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 46607.25,
+   "fiyat": 46138.98,
    "para": "USD",
-   "degisim": 8.34
+   "degisim": 7.25
   },
   "CCOLA.IS": {
    "fiyat": 81.25,
@@ -99,14 +99,14 @@
    "degisim": 0.27
   },
   "ETH-USD": {
-   "fiyat": 1447.07,
+   "fiyat": 1431.33,
    "para": "USD",
-   "degisim": 8.98
+   "degisim": 7.79
   },
   "EURTRY=X": {
-   "fiyat": 55.1675,
+   "fiyat": 55.1507,
    "para": "TRY",
-   "degisim": 0.04
+   "degisim": 0.01
   },
   "GARAN.IS": {
    "fiyat": 139.5,
@@ -159,9 +159,9 @@
    "degisim": 0.0
   },
   "MINA-USD": {
-   "fiyat": 0.0403,
+   "fiyat": 0.0398,
    "para": "USD",
-   "degisim": 6.88
+   "degisim": 5.55
   },
   "MSFT": {
    "fiyat": 450.0,
@@ -189,9 +189,9 @@
    "degisim": -12.06
   },
   "SOL-USD": {
-   "fiyat": 62.09,
+   "fiyat": 61.25,
    "para": "USD",
-   "degisim": 9.81
+   "degisim": 8.32
   },
   "THYAO.IS": {
    "fiyat": 317.25,
@@ -209,9 +209,9 @@
    "degisim": 2.53
   },
   "USDTRY=X": {
-   "fiyat": 50.9692,
+   "fiyat": 50.9999,
    "para": "TRY",
-   "degisim": -0.03
+   "degisim": 0.03
   },
   "VEYAS.IS": {
    "fiyat": 75.75,
@@ -219,9 +219,9 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.7755,
+   "fiyat": 0.7689,
    "para": "USD",
-   "degisim": 5.31
+   "degisim": 4.42
   },
   "XU100.IS": {
    "fiyat": 10922.46,
@@ -244,9 +244,9 @@
    "degisim": -2.37
   },
   "GRAM_ALTIN": {
-   "fiyat": 6199.68,
+   "fiyat": 6203.42,
    "para": "TRY",
-   "degisim": 0.3
+   "degisim": 0.36
   }
  },
  "usdtry_gecmis": {
@@ -1188,9 +1188,72 @@
   "2026-12-02": 50.8555,
   "2026-12-03": 50.8845,
   "2026-12-04": 50.9838,
-  "2026-12-06": 50.9681
+  "2026-12-06": 50.9903
  },
  "haberler": [
+  {
+   "baslik": "I’ve studied over 200 kids—these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
+   "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+   "kaynak": "CNBC",
+   "ts": 1796593866000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Aura Minerals yöneticisi 2 milyon dolarlık hisse satışı gerçekleştirdi",
+   "link": "https://tr.investing.com/news/insider-trading-news/aura-minerals-yoneticisi-2-milyon-dolarlk-hisse-sats-gerceklestirdi-93CH-4184388",
+   "kaynak": "Investing TR",
+   "ts": 1796592749000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Resmi Gazete'de bugün (07.12.2026)",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-07122026-3796727",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796591930000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Yum Brands’ın bölüm CEO’su 46.276 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/yum-brandsn-bolum-ceosu-46276-dolarlk-hisse-satt-93CH-4184386",
+   "kaynak": "Investing TR",
+   "ts": 1796591825000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Dünyanın milyarderleri, sayılarından daha hızlı zenginleşiyor",
+   "link": "https://tr.investing.com/news/economy-news/dunyann-milyarderleri-saylarndan-daha-hzl-zenginlesiyor-4184385",
+   "kaynak": "Investing TR",
+   "ts": 1796591392000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ABD Ulusal Güvenlik Ajansı, yapay zeka destekli kriptografi araştırmalarına kısıtlama getirmeyi değerlendiriyor",
+   "link": "https://tr.investing.com/news/economy-news/abd-ulusal-guvenlik-ajans-yapay-zeka-destekli-kriptografi-arastrmalarna-kstlama-getirmeyi-degerlendiriyor-4184384",
+   "kaynak": "Investing TR",
+   "ts": 1796591341000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Wabtec yöneticisi şirkete ait 775.417 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/wabtec-yoneticisi-sirkete-ait-775417-dolarlk-hisse-satt-93CH-4184382",
+   "kaynak": "Investing TR",
+   "ts": 1796590034000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
    "link": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
@@ -1273,24 +1336,6 @@
    "puan": 2
   },
   {
-   "baslik": "Resmi ziyaret açıklanmadan ABD hükümet uçağı Riga’dan Moskova’ya indi",
-   "link": "https://tr.investing.com/news/general-news/resmi-ziyaret-acklanmadan-abd-hukumet-ucag-rigadan-moskovaya-indi-4184369",
-   "kaynak": "Investing TR",
-   "ts": 1796581006000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Chemung Financial yöneticisi şirkete ait 369.737 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/chemung-financial-yoneticisi-sirkete-ait-369737-dolarlk-hisse-satt-93CH-4184367",
-   "kaynak": "Investing TR",
-   "ts": 1796579215000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
    "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
    "kaynak": "CNBC",
@@ -1316,33 +1361,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 5
-  },
-  {
-   "baslik": "Standard Chartered, Asya’nın bazı bölgelerinde dijital bankacılığı güvenlik güncellemeleri için askıya aldı",
-   "link": "https://tr.investing.com/news/stock-market-news/standard-chartered-asyann-baz-bolgelerinde-dijital-bankaclg-guvenlik-guncellemeleri-icin-askya-ald-4184366",
-   "kaynak": "Investing TR",
-   "ts": 1796577233000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Gregory M. Shepard, Atlas Energy Solutions hisselerinden 51.449 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/gregory-m-shepard-atlas-energy-solutions-hisselerinden-51449-dolar-degerinde-sats-yapt-93CH-4184364",
-   "kaynak": "Investing TR",
-   "ts": 1796576515000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Green Plains yöneticisi 105.840 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/green-plains-yoneticisi-105840-dolarlk-hisse-satn-ald-93CH-4184363",
-   "kaynak": "Investing TR",
-   "ts": 1796576507000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "2. Palandöken Ekonomi Forumu'nda sermayede insanın konumu konuşuldu",
@@ -1385,15 +1403,6 @@
    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
    "kaynak": "CNBC",
    "ts": 1796569605000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
-   "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
-   "kaynak": "CNBC",
-   "ts": 1796569199000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1714,8 +1723,8 @@
    "puan": 0
   },
   {
-   "baslik": "TBMM Genel Kurulunda \"bütçe maratonu\" yarın başlıyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tbmm-genel-kurulunda-butce-maratonu-yarin-basliyor/4149331",
+   "baslik": "TBMM Genel Kurulunda \"bütçe maratonu\" başlıyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tbmm-genel-kurulunda-butce-maratonu-basliyor/4149331",
    "kaynak": "AA Ekonomi",
    "ts": 1796544297000,
    "bolge": "tr",
@@ -2258,15 +2267,6 @@
    "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
    "kaynak": "CoinDesk",
    "ts": 1796428300000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-   "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-   "kaynak": "CoinDesk",
-   "ts": 1796425702000,
    "bolge": "kripto",
    "onemli": false,
    "puan": 1
