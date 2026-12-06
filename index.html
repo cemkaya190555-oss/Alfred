@@ -210,7 +210,7 @@ body.hudon,body.hudon main{background:#070a12}body.hudon nav.nav{background:rgba
 .tags{position:absolute;right:0;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:8px;z-index:1}
 .tg{min-width:96px;padding:6px 8px;border:1px solid #1f2940;border-radius:4px;background:rgba(10,15,26,.72);font-size:10px;line-height:1.25;text-align:right;backdrop-filter:blur(2px)}.tg b{display:block;font-size:9px;letter-spacing:.16em;color:#5d6b86;font-weight:600}.tg span{display:block;font-size:13px;font-weight:600;color:#eef3ff;white-space:nowrap}.tg em{font-style:normal;font-size:10px;color:#9fb1d4;letter-spacing:.06em}
 .tg.tgR{background:#ff4d5e;color:#1c0306}.tg.tgY{background:#ffc53d;color:#1a1200}.tg.tgG{background:#2bd47d;color:#03140b}
-.hl{border-top:1px solid #1a2233;margin-top:6px}.hl h3{font-size:11px;letter-spacing:.2em;color:var(--hm);margin:16px 0 6px;font-weight:600}
+.hl{border-top:1px solid #1a2233;margin-top:6px}.hl h3.hh{display:flex;align-items:center;justify-content:space-between}.hh .hset{letter-spacing:.14em}.hl h3{font-size:11px;letter-spacing:.2em;color:var(--hm);margin:16px 0 6px;font-weight:600}
 .hr{display:grid;grid-template-columns:52px 3px minmax(0,1fr) 36px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #121a28}
 .hr time{font-size:13px;font-weight:800;color:#eef3ff}.hr time.r{color:#ff4d5e}.hr>i{height:22px;border-radius:2px;background:var(--c)}
 .hr .bd{color:#dfe7f5;font:inherit;font-size:13px;padding:4px 0}.hr .bd small{color:var(--hm);font-size:10px;letter-spacing:.1em;margin-left:6px}
@@ -445,7 +445,7 @@ function vBugun(){
   <div class="hv"><small>SPIN <span id="hSp">0.0</span>°</small><small>PİYASA · ${D.piyasa?.guncelleme?once(Date.parse(D.piyasa.guncelleme)).toLocaleUpperCase('tr-TR'):'—'}</small></div></div>
  <div class="stage"><canvas id="kdC" aria-label="Dönen iplik torusu" role="img"></canvas>
   <div class="tags">${tg}</div></div>
- <div class="hl"><h3>— BUGÜN</h3>${L.length?L.map(x=>`<div class="hr ${x.tamam?'ok':''}"><time>${esc(x.bas||'--:--')}</time><i class="k-${kat(x.tur)}"></i><button class="bd" data-a="${x.src==='item'?'duzenle':x.src==='spor'?'sporBasla':'logGor'}" data-id="${x.id}" data-t="${k}">${esc(x.baslik)}</button>${x.src==='item'?`<button class="hc" data-a="tamam" data-id="${x.id}" data-t="${k}" aria-label="Tamamlandı">${x.tamam?'✓':''}</button>`:'<span></span>'}</div>`).join(''):'<p class="hm">PLAN YOK · SAĞ ALTTAKİ + İLE EKLE</p>'}
+ <div class="hl"><h3 class="hh">— BUGÜN<button class="hset" data-a="bEkle">+ EKLE</button></h3>${L.length?L.map(x=>`<div class="hr ${x.tamam?'ok':''}"><time>${esc(x.bas||'--:--')}</time><i class="k-${kat(x.tur)}"></i><button class="bd" data-a="${x.src==='item'?'duzenle':x.src==='spor'?'sporBasla':'logGor'}" data-id="${x.id}" data-t="${k}">${esc(x.baslik)}</button>${x.src==='item'?`<button class="hc" data-a="tamam" data-id="${x.id}" data-t="${k}" aria-label="Tamamlandı">${x.tamam?'✓':''}</button>`:'<span></span>'}</div>`).join(''):'<p class="hm">BUGÜN PLAN YOK</p>'}
  ${yak.length?`<h3>— YAKLAŞAN</h3>${yak.slice(0,6).map(x=>{const g=fark(x.tarih,k);return `<div class="hr"><time class="${g<=2?'r':''}">${g}G</time><i class="k-${kat(x.tur)}"></i><button class="bd" data-a="duzenle" data-id="${x.id}">${esc(x.baslik)} <small>${TUR[x.tur].toLocaleUpperCase('tr-TR')}</small></button><span></span></div>`}).join('')}`:''}</div>
  ${takvim()}
  ${ornekNot()}</section>`;
@@ -767,12 +767,10 @@ function takvim(){const t=bugun();P.tAy=P.tAy||t.slice(0,7);P.tGun=P.tGun||t;con
  const hucre=[];for(let i=0;i<bos;i++)hucre.push('<span></span>');
  for(let g=1;g<=gs;g++){const k=P.tAy+'-'+pad(g),L=gunListe(k),ks=[...new Set(L.map(x=>kat(x.tur)))],sinav=L.some(x=>x.tur==='sinav'),tarihli=L.some(x=>x.src==='item'&&!x.gun);
   hucre.push(`<button class="tc${k===t?' bu':''}${k===P.tGun?' se':''}${sinav?' sn':''}" data-a="tGun" data-t="${k}"><b>${g}</b><span class="td">${ks.slice(0,4).map(c=>`<i class="k-${c}"></i>`).join('')}</span>${tarihli?'<em></em>':''}</button>`)}
- const sec=pYmd(P.tGun),L=gunListe(P.tGun);
+ const L=P.tGun===t?[]:gunListe(P.tGun),sec=pYmd(P.tGun);
  return `<div class="tk"><div class="tkh"><button class="hset" data-a="tAy" data-n="-1" aria-label="Önceki ay">‹</button><b>${AY[m-1].toLocaleUpperCase('tr-TR')} ${y}</b><button class="hset" data-a="tAy" data-n="1" aria-label="Sonraki ay">›</button></div>
  <div class="tgr">${GUN.map(g=>`<span class="tw">${g.toLocaleUpperCase('tr-TR')}</span>`).join('')}${hucre.join('')}</div>
- <h3>— ${sec.getDate()} ${AY[sec.getMonth()].toLocaleUpperCase('tr-TR')} ${GUNU[wd(sec)-1].toLocaleUpperCase('tr-TR')}</h3>
- ${L.length?L.map(x=>`<div class="hr ${x.tamam?'ok':''}"><time>${esc(x.bas||'--:--')}</time><i class="k-${kat(x.tur)}"></i><button class="bd" data-a="${x.src==='item'?'duzenle':x.src==='spor'?'sporBasla':'logGor'}" data-id="${x.id}" data-t="${P.tGun}">${esc(x.baslik)} <small>${(x.src==='item'?TUR[x.tur]:'Spor').toLocaleUpperCase('tr-TR')}</small></button><span></span></div>`).join(''):'<p class="hm">BU GÜN ETKİNLİK YOK</p>'}
- <div class="btns"><button class="hset" data-a="tEkle">+ BU GÜNE EKLE</button></div></div>`}
+ ${L.length?`<h3>— ${sec.getDate()} ${AY[sec.getMonth()].toLocaleUpperCase('tr-TR')} ${GUNU[wd(sec)-1].toLocaleUpperCase('tr-TR')}</h3>`+L.map(x=>`<div class="hr ${x.tamam?'ok':''}"><time>${esc(x.bas||'--:--')}</time><i class="k-${kat(x.tur)}"></i><button class="bd" data-a="${x.src==='item'?'duzenle':x.src==='spor'?'sporBasla':'logGor'}" data-id="${x.id}" data-t="${P.tGun}">${esc(x.baslik)} <small>${(x.src==='item'?TUR[x.tur]:'Spor').toLocaleUpperCase('tr-TR')}</small></button><span></span></div>`).join(''):''}</div>`}
 
 /* ---------- iplik torusu ---------- */
 let kdRaf=0;
@@ -906,7 +904,7 @@ const A={
  eksikKop:async d=>{const L=pHesap(S.portfoy.varliklar.filter(v=>v.sahip===d.s)).eksik.filter(v=>['abd','bist','kripto'].includes(v.tur)).map(v=>{const x=String(v.sembol).toUpperCase();return v.tur==='bist'?x+'.IS':v.tur==='kripto'?x+'-USD':x});const m='Fiyat listesine ekle: '+[...new Set(L)].join(', ');try{await navigator.clipboard.writeText(m);toast('Kopyalandı, Claude’a yapıştır')}catch(e){ac(`<h2>Eksik semboller</h2><textarea class="in" rows="5" readonly>${esc(m)}</textarea><div class="btns"><button class="btn" data-a="kapat">Kapat</button></div>`)}},
  tAy:d=>{P.tAy=ayEkle(P.tAy,+d.n);const t=bugun();P.tGun=P.tAy===t.slice(0,7)?t:P.tAy+'-01';render(true)},
  tGun:d=>{P.tGun=d.t;render(true)},
- tEkle:()=>formItem(null,'plan',P.tGun),
+ tEkle:()=>formItem(null,'plan',P.tGun),bEkle:()=>formItem(null,'plan',bugun()),
  ozKop:async()=>{const tA=$('#ozT');try{await navigator.clipboard.writeText(tA.value);toast('Kopyalandı')}catch(e){tA.focus();tA.select();toast('Metni seçip kopyala')}},hseg:d=>{P.hseg=d.s;render()},
  ay:d=>{P.ay=ayEkle(P.ay,+d.n);render()},butceAc:()=>{P.pseg='butce';location.hash='#piyasa';render()},
  txYeni:d=>formTx(null,d.s),txDuz:d=>{const x=S.butce.islemler.find(y=>y.id===d.id);if(x)formTx(x)},sbDuz:d=>{const x=S.butce.sabit.find(y=>y.id===d.id);if(x)formTx(x)},
