@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T16:00:21+00:00",
+ "guncelleme": "2026-12-06T17:03:32+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46342.85,
-   "degisim": 7.73
+   "deger": 46609.52,
+   "degisim": 8.35
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.704,
+   "fiyat": 5.721,
    "para": "USD",
-   "degisim": 6.6
+   "degisim": 6.92
   },
   "BIMAS.IS": {
    "fiyat": 373.0,
@@ -69,9 +69,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 46342.85,
+   "fiyat": 46609.52,
    "para": "USD",
-   "degisim": 7.73
+   "degisim": 8.35
   },
   "CCOLA.IS": {
    "fiyat": 81.25,
@@ -99,9 +99,9 @@
    "degisim": 0.27
   },
   "ETH-USD": {
-   "fiyat": 1435.18,
+   "fiyat": 1449.25,
    "para": "USD",
-   "degisim": 8.08
+   "degisim": 9.14
   },
   "EURTRY=X": {
    "fiyat": 55.1637,
@@ -159,9 +159,9 @@
    "degisim": 0.0
   },
   "MINA-USD": {
-   "fiyat": 0.0401,
+   "fiyat": 0.0408,
    "para": "USD",
-   "degisim": 6.35
+   "degisim": 8.2
   },
   "MSFT": {
    "fiyat": 450.0,
@@ -189,9 +189,9 @@
    "degisim": -12.06
   },
   "SOL-USD": {
-   "fiyat": 61.66,
+   "fiyat": 62.4,
    "para": "USD",
-   "degisim": 9.05
+   "degisim": 10.36
   },
   "THYAO.IS": {
    "fiyat": 317.25,
@@ -219,9 +219,9 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.7773,
+   "fiyat": 0.7795,
    "para": "USD",
-   "degisim": 5.56
+   "degisim": 5.86
   },
   "XU100.IS": {
    "fiyat": 10922.46,
@@ -1192,6 +1192,69 @@
  },
  "haberler": [
   {
+   "baslik": "ABD Başkanı Trump'tan Fed toplantısı öncesi faiz indirimi çağrısı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trumptan-fed-toplantisi-oncesi-faiz-indirimi-cagrisi/4149715",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796574721000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Provident Financial Services’in üst düzey yöneticisi hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/provident-financial-servicesin-ust-duzey-yoneticisi-hisse-satt-93CH-4184362",
+   "kaynak": "Investing TR",
+   "ts": 1796574719000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+   "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "kaynak": "CoinDesk",
+   "ts": 1796574683000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "2. Palandöken Ekonomi Forumu'nda enerji güvenliği ve iklim hedefleri konuşuldu",
+   "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-enerji-guvenligi-ve-iklim-hedefleri-konusuldu/4149697",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796573541000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "5 big things we're watching in the stock market in the week ahead",
+   "link": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "kaynak": "CNBC",
+   "ts": 1796573354000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Community West Bancshares yöneticisi 155.675 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/community-west-bancshares-yoneticisi-155675-dolarlk-hisse-satn-ald-93CH-4184361",
+   "kaynak": "Investing TR",
+   "ts": 1796572913000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Synaptics yöneticisi Vikram Gupta, 298.186 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/synaptics-yoneticisi-vikram-gupta-298186-dolarlk-hisse-satt-93CH-4184360",
+   "kaynak": "Investing TR",
+   "ts": 1796572008000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "XRP 10% oranında yükseldi",
    "link": "https://tr.investing.com/news/cryptocurrency-news/xrp-10-orannda-yukseldi-4184358",
    "kaynak": "Investing TR",
@@ -1201,7 +1264,7 @@
    "puan": 0
   },
   {
-   "baslik": "Trump Fed’den ’devasa’ faiz indirimi talep etti, konut piyasasını ’öldürdü’ diye suçladı",
+   "baslik": "Trump Fed’den ’devasa’ faiz indirimi talep etti, konut piyasasını ’ölü’ ilan etti",
    "link": "https://tr.investing.com/news/most-popular-news/trump-fedden-devasa-faiz-indirimi-talep-etti-konut-piyasasn-olu-ilan-etti-4184357",
    "kaynak": "Investing TR",
    "ts": 1796570806000,
@@ -1388,33 +1451,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Cardano 10% oranında yükseldi",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/cardano-10-orannda-yukseldi-4184347",
-   "kaynak": "Investing TR",
-   "ts": 1796560450000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Ethereum 11% oranında yükseldi",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/ethereum-11-orannda-yukseldi-4184345",
-   "kaynak": "Investing TR",
-   "ts": 1796560387000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Authentic Brands Group, 25-30 milyar dolarlık New York halka arzı için bankalarla görüşüyor",
-   "link": "https://tr.investing.com/news/stock-market-news/authentic-brands-group-2530-milyar-dolarlk-new-york-halka-arz-icin-bankalarla-gorusuyor-4184346",
-   "kaynak": "Investing TR",
-   "ts": 1796560369000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Asya Kalkınma Bankası bugüne kadar Türkiye'ye 3,1 milyar dolar finansman sağladı",
@@ -1723,15 +1759,6 @@
    "puan": 0
   },
   {
-   "baslik": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-   "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
-   "kaynak": "CNBC",
-   "ts": 1796498189000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Anthropic ve OpenAI internet şifrelemesinde zayıflıklar saptadı",
    "link": "https://www.bloomberght.com/anthropic-ve-openai-internet-sifrelemesinde-zayifliklar-saptadi-3796711",
    "kaynak": "Bloomberg HT",
@@ -1750,7 +1777,7 @@
    "puan": 0
   },
   {
-   "baslik": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+   "baslik": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
    "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
    "kaynak": "CoinDesk",
    "ts": 1796493360000,
@@ -1984,15 +2011,6 @@
    "puan": 4
   },
   {
-   "baslik": "Ticaret Bakanı Bolat: Türkiye, önemli bir üretim ülkesidir ve tedarik üssüdür",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-turkiye-onemli-bir-uretim-ulkesidir-ve-tedarik-ussudur/4148870",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796473361000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
    "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
    "kaynak": "CNBC",
@@ -2033,15 +2051,6 @@
    "link": "https://www.bloomberght.com/erdogan-uretimi-yatirimi-istihdami-ve-ihracati-merkeze-aliyoruz-3796698",
    "kaynak": "Bloomberg HT",
    "ts": 1796463734000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Alaçatı Rüzgar Enerjisi Santrali yerli türbinlerle yenilendi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/alacati-ruzgar-enerjisi-santrali-yerli-turbinlerle-yenilendi/4148739",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796462435000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2261,15 +2270,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Lagarde, Dünya Ekonomik Forumu'nun yeni başkanı seçildi",
-   "link": "https://www.bloomberght.com/lagarde-dunya-ekonomik-forumu-nun-yeni-baskani-secildi-3796684",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796412826000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
