@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T10:07:59+00:00",
+ "guncelleme": "2026-12-06T11:05:50+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 44775.93,
-   "degisim": 0.0
+   "deger": 45176.0,
+   "degisim": 5.02
   }
  ],
  "fiyatlar": {
@@ -59,7 +59,7 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.503,
+   "fiyat": 5.528,
    "para": "USD",
    "degisim": 0.0
   },
@@ -69,9 +69,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 44775.93,
+   "fiyat": 45176.0,
    "para": "USD",
-   "degisim": 0.0
+   "degisim": 5.02
   },
   "CCOLA.IS": {
    "fiyat": 81.25,
@@ -99,7 +99,7 @@
    "degisim": 0.0
   },
   "ETH-USD": {
-   "fiyat": 1413.58,
+   "fiyat": 1417.2,
    "para": "USD",
    "degisim": 0.0
   },
@@ -159,7 +159,7 @@
    "degisim": 0.0
   },
   "MINA-USD": {
-   "fiyat": 0.0373,
+   "fiyat": 0.0375,
    "para": "USD",
    "degisim": -0.0
   },
@@ -189,7 +189,7 @@
    "degisim": -0.0
   },
   "SOL-USD": {
-   "fiyat": 59.54,
+   "fiyat": 60.08,
    "para": "USD",
    "degisim": -0.0
   },
@@ -219,7 +219,7 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.7478,
+   "fiyat": 0.7531,
    "para": "USD",
    "degisim": 0.0
   },
@@ -1191,6 +1191,60 @@
  },
  "haberler": [
   {
+   "baslik": "Viva Industries, Rainmaker Worldwide hisselerinden 120.000 dolar değerinde satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/viva-industries-rainmaker-worldwide-hisselerinden-120000-dolar-degerinde-satn-ald-93CH-4184335",
+   "kaynak": "Investing TR",
+   "ts": 1796553101000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "2. Palandöken Ekonomi Forumu'nda küresel ekonominin değişen kuralları konuşuldu",
+   "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-kuresel-ekonominin-degisen-kurallari-konusuldu/4149432",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796552677000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+   "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+   "kaynak": "CNBC",
+   "ts": 1796552654000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Ukrayna insansız hava araçları Rus fabrikasını vurdu, sınır ötesi saldırılar yoğunlaştı",
+   "link": "https://tr.investing.com/news/economy-news/ukrayna-insansz-hava-araclar-rus-fabrikasn-vurdu-snr-otesi-saldrlar-yogunlast-4184333",
+   "kaynak": "Investing TR",
+   "ts": 1796552444000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "EGM'den dijital dolandırıcılığa karşı uyarı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/egmden-dijital-dolandiriciliga-karsi-uyari/4149427",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796552319000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Stephen Case, Maui Land & Pineapple hisselerinde 56.000 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/stephen-case-maui-land--pineapple-hisselerinde-56000-dolar-degerinde-alm-yapt-93CH-4184332",
+   "kaynak": "Investing TR",
+   "ts": 1796552221000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "Denetlenen yapay zeka şirketlerinin yüzde 60’ından fazlasında veri uyum sorunu tespit edildi",
    "link": "https://tr.investing.com/news/economy-news/denetlenen-yapay-zeka-sirketlerinin-yuzde-60ndan-fazlasnda-veri-uyum-sorunu-tespit-edildi-4184330",
    "kaynak": "Investing TR",
@@ -1380,33 +1434,6 @@
    "puan": 2
   },
   {
-   "baslik": "Extreme Networks CEO’su şirkete ait 546.753 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/extreme-networks-ceosu-sirkete-ait-546753-dolarlk-hisse-satt-93CH-4184318",
-   "kaynak": "Investing TR",
-   "ts": 1796543220000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Bitcoin neden Ethereum’dan daha fazla zorlanabilir kuantum güvenlik yükseltmelerinde?",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-kuantum-guvenlik-yukseltmelerinde-neden-ethereumdan-daha-fazla-zorlanabilir-4184320",
-   "kaynak": "Investing TR",
-   "ts": 1796543155000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Motorola Solutions CFO, şirkete ait 9,42 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/motorola-solutions-cfo-sirkete-ait-942-milyon-dolarlk-hisse-satt-93CH-4184317",
-   "kaynak": "Investing TR",
-   "ts": 1796542326000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "ABD Savunma Bakanı Hegseth, Kongre'yi 1,5 trilyon dolarlık savunma bütçesini onaylamaya çağırdı",
    "link": "https://www.aa.com.tr/tr/ekonomi/abd-savunma-bakani-hegseth-kongreyi-1-5-trilyon-dolarlik-savunma-butcesini-onaylamaya-cagirdi/4149289",
    "kaynak": "AA Ekonomi",
@@ -1434,19 +1461,19 @@
    "puan": 0
   },
   {
-   "baslik": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-   "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+   "baslik": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+   "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
    "kaynak": "CNBC",
-   "ts": 1796536801000,
+   "ts": 1796506426000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-   "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+   "baslik": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+   "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
    "kaynak": "CNBC",
-   "ts": 1796506426000,
+   "ts": 1796505516000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1659,6 +1686,15 @@
    "puan": 0
   },
   {
+   "baslik": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+   "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+   "kaynak": "CNBC",
+   "ts": 1796478750000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
    "link": "https://www.cnbc.com/2026/12/05/state-department-new-passport-agencies.html",
    "kaynak": "CNBC",
@@ -1857,15 +1893,6 @@
    "puan": 0
   },
   {
-   "baslik": "Türk ve Güney Kore firmaları için savunmada yeni işbirliklerine kapı aralandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turk-ve-guney-kore-firmalari-icin-savunmada-yeni-isbirliklerine-kapi-aralandi/4148690",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796459861000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Tek kullanımlık plastikler aşamalı olarak yasaklanıyor",
    "link": "https://www.bloomberght.com/tek-kullanimlik-plastikler-asamali-olarak-yasaklaniyor-3796695",
    "kaynak": "Bloomberg HT",
@@ -1888,15 +1915,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/-kuresel-guveni-yeniden-tanimlamak-temasiyla-duzenlenen-doha-forum-2026-basladi/4148675",
    "kaynak": "AA Ekonomi",
    "ts": 1796459062000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Hint düğünleri ve kongre turizmi Türkiye'ye yüksek gelir sağlayabilir",
-   "link": "https://www.aa.com.tr/tr/ekonomi/hint-dugunleri-ve-kongre-turizmi-turkiyeye-yuksek-gelir-saglayabilir/4148673",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796458854000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2118,15 +2136,6 @@
    "puan": 0
   },
   {
-   "baslik": "Business leaders warn AI boom could be leaving Black Americans behind",
-   "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-   "kaynak": "CNBC",
-   "ts": 1796419444000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "10-year Treasury yield slides after unexpected November decline in jobs",
    "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
    "kaynak": "CNBC",
@@ -2206,15 +2215,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "How cryptography guards what matters most: Visualization",
-   "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-   "kaynak": "CNBC",
-   "ts": 1796405915000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "VFS'den Rekabet Kurumu soruşturmasına ilişkin açıklama",
