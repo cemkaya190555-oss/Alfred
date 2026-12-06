@@ -441,8 +441,8 @@ function vBugun(){
   const fy=v>=1000?n(v,0):v>=100?n(v,1):n(v,2);return `<div class="tg"><b>${ad}</b><span>${b==='$'?'$':''}${fy}${b==='₺'?' ₺':''}</span><em>${Math.abs(d0)<.005?'0,00':(d0>0?'+':'−')+Math.abs(d0).toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})}%</em></div>`}).join('');
  return `<section class="hud">
  <div class="hb"><span class="hbt alf">ALFRED</span><span class="fps"><i class="dot r"></i><span id="hFps">60</span> FPS</span><button class="hset" data-a="git" data-v="ayar" aria-label="Ayarlar">AYAR</button></div>
- <div class="hb2"><div><b>${GUNU[wd(d)-1].toLocaleUpperCase('tr-TR')} ${d.getDate()} ${AY[d.getMonth()].toLocaleUpperCase('tr-TR')}</b><small>${L.length} DURAK · ${sir?'SIRADAKİ '+esc(sir.bas)+' '+esc(sir.baslik).toLocaleUpperCase('tr-TR'):'GÜNÜN PLANI TAMAM'}</small></div>
-  <div class="hv"><small>SPIN <span id="hSp">0.0</span>°</small><small>PİYASA · ${D.piyasa?.guncelleme?once(Date.parse(D.piyasa.guncelleme)).toLocaleUpperCase('tr-TR'):'—'}</small></div></div>
+ <div class="hb2"><div><b>${GUNU[wd(d)-1].toLocaleUpperCase('tr-TR')} ${d.getDate()} ${AY[d.getMonth()].toLocaleUpperCase('tr-TR')}</b></div>
+  <div class="hv"><small>SPIN <span id="hSp">0.0</span>°</small></div></div>
  <div class="stage"><canvas id="kdC" aria-label="Dönen iplik torusu" role="img"></canvas>
   <div class="tags">${tg}</div></div>
  <div class="hl"><h3 class="hh">— BUGÜN<button class="hset" data-a="bEkle">+ EKLE</button></h3>${L.length?L.map(x=>`<div class="hr ${x.tamam?'ok':''}"><time>${esc(x.bas||'--:--')}</time><i class="k-${kat(x.tur)}"></i><button class="bd" data-a="${x.src==='item'?'duzenle':x.src==='spor'?'sporBasla':'logGor'}" data-id="${x.id}" data-t="${k}">${esc(x.baslik)}</button>${x.src==='item'?`<button class="hc" data-a="tamam" data-id="${x.id}" data-t="${k}" aria-label="Tamamlandı">${x.tamam?'✓':''}</button>`:'<span></span>'}</div>`).join(''):'<p class="hm">BUGÜN PLAN YOK</p>'}
