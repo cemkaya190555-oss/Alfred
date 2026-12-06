@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T09:07:41+00:00",
+ "guncelleme": "2026-12-06T10:07:59+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 43798.19,
-   "degisim": -0.0
+   "deger": 44775.93,
+   "degisim": 0.0
   }
  ],
  "fiyatlar": {
@@ -59,7 +59,7 @@
    "degisim": 1.97
   },
   "AVAX-USD": {
-   "fiyat": 5.435,
+   "fiyat": 5.503,
    "para": "USD",
    "degisim": 0.0
   },
@@ -69,9 +69,9 @@
    "degisim": 1.98
   },
   "BTC-USD": {
-   "fiyat": 43798.19,
+   "fiyat": 44775.93,
    "para": "USD",
-   "degisim": -0.0
+   "degisim": 0.0
   },
   "CCOLA.IS": {
    "fiyat": 81.25,
@@ -99,7 +99,7 @@
    "degisim": 0.0
   },
   "ETH-USD": {
-   "fiyat": 1393.72,
+   "fiyat": 1413.58,
    "para": "USD",
    "degisim": 0.0
   },
@@ -159,9 +159,9 @@
    "degisim": 0.0
   },
   "MINA-USD": {
-   "fiyat": 0.0372,
+   "fiyat": 0.0373,
    "para": "USD",
-   "degisim": -1.34
+   "degisim": -0.0
   },
   "MSFT": {
    "fiyat": 450.0,
@@ -189,7 +189,7 @@
    "degisim": -0.0
   },
   "SOL-USD": {
-   "fiyat": 58.93,
+   "fiyat": 59.54,
    "para": "USD",
    "degisim": -0.0
   },
@@ -219,7 +219,7 @@
    "degisim": 5.8
   },
   "XRP-USD": {
-   "fiyat": 0.741,
+   "fiyat": 0.7478,
    "para": "USD",
    "degisim": 0.0
   },
@@ -1191,6 +1191,24 @@
  },
  "haberler": [
   {
+   "baslik": "Denetlenen yapay zeka şirketlerinin yüzde 60’ından fazlasında veri uyum sorunu tespit edildi",
+   "link": "https://tr.investing.com/news/economy-news/denetlenen-yapay-zeka-sirketlerinin-yuzde-60ndan-fazlasnda-veri-uyum-sorunu-tespit-edildi-4184330",
+   "kaynak": "Investing TR",
+   "ts": 1796550132000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Japonya Merkez Bankası, faizi yüzde 1,5’e çıkarma planını hükümete bildirdi",
+   "link": "https://tr.investing.com/news/stock-market-news/japonya-merkez-bankas-faizi-yuzde-15e-ckarma-plann-hukumete-bildirdi-4184328",
+   "kaynak": "Investing TR",
+   "ts": 1796547902000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
    "baslik": "Fonlarda kan kaybı sürüyor",
    "link": "https://www.bloomberght.com/fonlarda-kan-kaybi-suruyor-3796717",
    "kaynak": "Bloomberg HT",
@@ -1387,24 +1405,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Limoneira CFO’su şirkete ait 10.853 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/limoneira-cfosu-sirkete-ait-10853-dolarlk-hisse-satt-93CH-4184316",
-   "kaynak": "Investing TR",
-   "ts": 1796541411000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Meta, Avustralya’nın sosyal medya yasağı kapsamında 1,5 milyondan fazla genç hesabını kaldırdı",
-   "link": "https://tr.investing.com/news/company-news/meta-avustralya-sosyal-medya-yasas-kapsamnda-15-milyondan-fazla-genc-hesabn-kaldrd-4184314",
-   "kaynak": "Investing TR",
-   "ts": 1796541021000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "ABD Savunma Bakanı Hegseth, Kongre'yi 1,5 trilyon dolarlık savunma bütçesini onaylamaya çağırdı",
