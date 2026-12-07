@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-07T21:14:51+00:00",
+ "guncelleme": "2026-12-07T22:23:41+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 50.9996,
-   "degisim": 0.03
+   "deger": 51.019,
+   "degisim": 0.07
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.4565,
-   "degisim": 0.56
+   "deger": 55.4754,
+   "degisim": 0.59
   },
   {
    "ad": "Gram altın",
-   "deger": 6235.19,
-   "degisim": 0.54
+   "deger": 6242.48,
+   "degisim": 0.66
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47538.07,
-   "degisim": 2.43
+   "deger": 47664.41,
+   "degisim": 2.71
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.37
   },
   "AVAX-USD": {
-   "fiyat": 5.633,
+   "fiyat": 5.639,
    "para": "USD",
-   "degisim": -0.76
+   "degisim": -0.65
   },
   "BIMAS.IS": {
    "fiyat": 365.75,
@@ -69,9 +69,9 @@
    "degisim": 0.0
   },
   "BTC-USD": {
-   "fiyat": 47538.07,
+   "fiyat": 47664.41,
    "para": "USD",
-   "degisim": 2.43
+   "degisim": 2.71
   },
   "CCOLA.IS": {
    "fiyat": 81.6,
@@ -99,14 +99,14 @@
    "degisim": -0.33
   },
   "ETH-USD": {
-   "fiyat": 1449.45,
+   "fiyat": 1450.48,
    "para": "USD",
-   "degisim": 1.27
+   "degisim": 1.34
   },
   "EURTRY=X": {
-   "fiyat": 55.4565,
+   "fiyat": 55.4754,
    "para": "TRY",
-   "degisim": 0.56
+   "degisim": 0.59
   },
   "GARAN.IS": {
    "fiyat": 137.1,
@@ -114,14 +114,14 @@
    "degisim": -2.07
   },
   "GBPTRY=X": {
-   "fiyat": 66.2824,
+   "fiyat": 66.3165,
    "para": "TRY",
-   "degisim": 0.24
+   "degisim": 0.29
   },
   "GC=F": {
-   "fiyat": 3802.7,
+   "fiyat": 3805.7,
    "para": "USD",
-   "degisim": 0.51
+   "degisim": 0.59
   },
   "GDXW": {
    "fiyat": 31.59,
@@ -184,14 +184,14 @@
    "degisim": -3.24
   },
   "SECZ": {
-   "fiyat": 5.775,
+   "fiyat": 5.78,
    "para": "USD",
-   "degisim": 1.49
+   "degisim": 1.58
   },
   "SOL-USD": {
-   "fiyat": 59.45,
+   "fiyat": 59.13,
    "para": "USD",
-   "degisim": -2.94
+   "degisim": -3.46
   },
   "THYAO.IS": {
    "fiyat": 310.5,
@@ -209,9 +209,9 @@
    "degisim": 1.84
   },
   "USDTRY=X": {
-   "fiyat": 50.9996,
+   "fiyat": 51.019,
    "para": "TRY",
-   "degisim": 0.03
+   "degisim": 0.07
   },
   "VEYAS.IS": {
    "fiyat": 68.25,
@@ -219,9 +219,9 @@
    "degisim": -4.68
   },
   "XRP-USD": {
-   "fiyat": 0.7908,
+   "fiyat": 0.7875,
    "para": "USD",
-   "degisim": 2.69
+   "degisim": 2.26
   },
   "XU100.IS": {
    "fiyat": 10692.37,
@@ -244,9 +244,9 @@
    "degisim": -1.49
   },
   "GRAM_ALTIN": {
-   "fiyat": 6235.19,
+   "fiyat": 6242.48,
    "para": "TRY",
-   "degisim": 0.54
+   "degisim": 0.66
   }
  },
  "usdtry_gecmis": {
@@ -1184,15 +1184,123 @@
   "2026-12-02": 50.8555,
   "2026-12-03": 50.8845,
   "2026-12-04": 50.9838,
-  "2026-12-07": 51.0009
+  "2026-12-07": 50.9903
  },
  "haberler": [
   {
-   "baslik": "Nvidia lawyer Tim Teter: ‘I don’t know what Jensen was thinking’",
+   "baslik": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
    "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
    "kaynak": "CNBC",
-   "ts": 1796677965000,
+   "ts": 1796682131000,
    "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
+   "link": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
+   "kaynak": "CNBC",
+   "ts": 1796681986000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Idacorp ve Idaho Power, Wells Fargo ile kredi anlaşmalarını uzattı",
+   "link": "https://tr.investing.com/news/sec-filings/idacorp-ve-idaho-power-wells-fargo-ile-kredi-anlasmalarn-uzatt-93CH-4185964",
+   "kaynak": "Investing TR",
+   "ts": 1796680953000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Editas Medicine CFO, vergi yükümlülüğü için 920 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/editas-medicine-cfo-vergi-yukumlulugu-icin-920-dolarlk-hisse-satt-93CH-4185963",
+   "kaynak": "Investing TR",
+   "ts": 1796680900000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Idacorp ve Idaho Power, Wells Fargo ile kredi anlaşmalarını yeniledi",
+   "link": "https://tr.investing.com/news/sec-filings/idacorp-ve-idaho-power-wells-fargo-ile-kredi-anlasmalarn-yeniledi-93CH-4185962",
+   "kaynak": "Investing TR",
+   "ts": 1796680710000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Devon Energy, Mizuho konferansında büyüme, geri alım ve değerleme açığını ele aldı",
+   "link": "https://tr.investing.com/news/transcripts/devon-energy-mizuho-konferansnda-buyume-geri-alm-ve-degerleme-acgn-ele-ald-93CH-4185961",
+   "kaynak": "Investing TR",
+   "ts": 1796680701000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "USANA hissesi, Built Brands satışından elde edilen 180 milyon dolarlık gelirle yüzde 23 yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/usana-hissesi-built-brands-satsndan-elde-edilen-180-milyon-dolarlk-gelirle-yuzde-23-yukseldi-4185958",
+   "kaynak": "Investing TR",
+   "ts": 1796680569000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+   "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+   "kaynak": "CNBC",
+   "ts": 1796680504000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "ProPetro, Olesya Chernega’yı baş muhasebe yetkilisi olarak atadı",
+   "link": "https://tr.investing.com/news/sec-filings/propetro-olesya-chernegay-bas-muhasebe-yetkilisi-olarak-atad-93CH-4185955",
+   "kaynak": "Investing TR",
+   "ts": 1796680465000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Alliance Laundry hissesi, büyük hissedarın hisse satışı açıklamasının ardından geriledi",
+   "link": "https://tr.investing.com/news/stock-market-news/alliance-laundry-hissesi-buyuk-hissedarn-hisse-sats-acklamasnn-ardndan-geriledi-4185950",
+   "kaynak": "Investing TR",
+   "ts": 1796680353000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "CDT Equity, senet anlaşmasını değiştirdi ve J.J. Astor & Co.’ya yeni varant ihraç etti",
+   "link": "https://tr.investing.com/news/sec-filings/cdt-equity-senet-anlasmasn-degistirdi-ve-jj-astor--coya-yeni-varant-ihrac-etti-93CH-4185949",
+   "kaynak": "Investing TR",
+   "ts": 1796680196000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "CPKC, ABD’de 1.500 çalışanı kapsayan 25 toplu iş sözleşmesine ulaştı",
+   "link": "https://tr.investing.com/news/company-news/cpkc-abdde-1500-calsan-kapsayan-25-toplu-is-sozlesmesine-ulast-93CH-4185948",
+   "kaynak": "Investing TR",
+   "ts": 1796680156000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "International Money Express’in CFO’su ve Latin Amerika başkanı görevden ayrılıyor",
+   "link": "https://tr.investing.com/news/sec-filings/international-money-expressin-cfosu-ve-latin-amerika-baskan-gorevden-ayrlyor-93CH-4185946",
+   "kaynak": "Investing TR",
+   "ts": 1796679957000,
+   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1200,97 +1308,52 @@
    "baslik": "SpaceX and Tesla terminate merger talks after valuation clash",
    "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
    "kaynak": "CNBC",
-   "ts": 1796677463000,
+   "ts": 1796679872000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Comfort Systems USA yöneticisi 1,19 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/comfort-systems-usa-yoneticisi-119-milyon-dolarlk-hisse-satt-93CH-4185838",
-   "kaynak": "Investing TR",
-   "ts": 1796677321000,
+   "baslik": "İran: Ne savaş ne barış durumu sürdürülemez",
+   "link": "https://www.bloomberght.com/iran-ne-savas-ne-baris-durumu-surdurulemez-3797007",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796678950000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
+   "link": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
+   "kaynak": "CNBC",
+   "ts": 1796678721000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Bezos'un şirketi Blue Origin 10 milyar dolar yatırım aldı",
+   "link": "https://www.bloomberght.com/bezos-un-sirketi-blue-origin-10-milyar-dolar-yatirim-aldi-3797006",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796678191000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "ABD'de tüketici kredileri beklentilerin altında arttı",
+   "link": "https://www.bloomberght.com/abd-de-tuketici-kredileri-beklentilerin-altinda-artti-3797005",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796677657000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "Resmi Gazete'de bugün (08.12.2026)",
    "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-08122026-3797004",
    "kaynak": "Bloomberg HT",
    "ts": 1796677309000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Dillards hissesi 52 haftanın en düşüğüne geriledi",
-   "link": "https://tr.investing.com/news/company-news/dillards-hissesi-52-haftann-en-dusugune-geriledi-93CH-4185836",
-   "kaynak": "Investing TR",
-   "ts": 1796677087000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Easterly Government Properties hissesi 52 haftanın en düşüğüne geriledi",
-   "link": "https://tr.investing.com/news/company-news/easterly-government-properties-hissesi-52-haftann-en-dusugune-geriledi-93CH-4185833",
-   "kaynak": "Investing TR",
-   "ts": 1796676800000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Cartrack, Raymond James konferansında büyüme, yapay zeka ve odak noktalarını paylaştı",
-   "link": "https://tr.investing.com/news/transcripts/cartrack-raymond-james-konferansnda-buyume-yapay-zeka-ve-odak-noktalarn-paylast-93CH-4185832",
-   "kaynak": "Investing TR",
-   "ts": 1796676605000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Harmonic, Raymond James konferansında geniş bant stratejisini açıkladı",
-   "link": "https://tr.investing.com/news/transcripts/harmonic-raymond-james-konferansnda-genis-bant-stratejisini-acklad-93CH-4185831",
-   "kaynak": "Investing TR",
-   "ts": 1796676560000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Nexstar, UBS konferansında büyüme planlarını ve hukuki engellerini anlattı",
-   "link": "https://tr.investing.com/news/transcripts/nexstar-ubs-konferansnda-buyume-planlarn-ve-hukuki-engellerini-anlatt-93CH-4185830",
-   "kaynak": "Investing TR",
-   "ts": 1796676516000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Wabtec yöneticisi şirkete ait 215.200 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/wabtec-yoneticisi-sirkete-ait-215200-dolarlk-hisse-satt-93CH-4185829",
-   "kaynak": "Investing TR",
-   "ts": 1796676419000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Galaxy Digital, Goldman Sachs konferansında yapay zeka ve kripto kesişimini anlattı",
-   "link": "https://tr.investing.com/news/transcripts/galaxy-digital-goldman-sachs-konferansnda-yapay-zeka-ve-kripto-kesisimini-anlatt-93CH-4185828",
-   "kaynak": "Investing TR",
-   "ts": 1796676404000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "EOS 16% oranında yükseldi",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/eos-16-orannda-yukseldi-4185827",
-   "kaynak": "Investing TR",
-   "ts": 1796676365000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1303,15 +1366,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Cogent Communications, UBS konferansında büyüme hedeflerini ve borç sorununu ele aldı",
-   "link": "https://tr.investing.com/news/transcripts/cogent-communications-ubs-konferansnda-buyume-hedeflerini-ve-borc-sorununu-ele-ald-93CH-4185826",
-   "kaynak": "Investing TR",
-   "ts": 1796676337000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
@@ -1350,15 +1404,6 @@
    "puan": 2
   },
   {
-   "baslik": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
-   "link": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
-   "kaynak": "CNBC",
-   "ts": 1796674058000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Bitcoin volatility surpasses FTX collapse turmoil",
    "link": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
    "kaynak": "CNBC",
@@ -1384,24 +1429,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
-   "link": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
-   "kaynak": "CNBC",
-   "ts": 1796672695000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-   "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-   "kaynak": "CNBC",
-   "ts": 1796672493000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
@@ -2196,24 +2223,6 @@
    "puan": 0
   },
   {
-   "baslik": "Almanya'da fabrika siparişlerinde sürpriz düşüş",
-   "link": "https://www.bloomberght.com/almanya-da-fabrika-siparislerinde-surpriz-dusus-3796784",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796628794000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "\"Dünyada ortaya çıkan tablo öngörülebilirliği azaltıyor\"",
-   "link": "https://www.bloomberght.com/dunyada-ortaya-cikan-tablo-ongorulebilirligi-azaltiyor-3796773",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796628042000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Türkiye'de 2025'te eğitim harcamaları 3 trilyon lirayı geçti",
    "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-2025te-egitim-harcamalari-3-trilyon-lirayi-gecti/4150080",
    "kaynak": "AA Ekonomi",
@@ -2239,15 +2248,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Araç kiralamalarına yönelik kapsamlı düzenlemeler",
-   "link": "https://www.bloomberght.com/arac-kiralamalarina-yonelik-kapsamli-duzenlemeler-3796759",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796627026000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
