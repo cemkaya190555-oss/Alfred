@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-07T22:23:41+00:00",
+ "guncelleme": "2026-12-08T00:10:13+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.019,
-   "degisim": 0.07
+   "deger": 51.0291,
+   "degisim": 0.1
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.4754,
-   "degisim": 0.59
+   "deger": 55.5079,
+   "degisim": 0.53
   },
   {
    "ad": "Gram altın",
-   "deger": 6242.48,
-   "degisim": 0.66
+   "deger": 6242.9,
+   "degisim": 0.68
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47664.41,
-   "degisim": 2.71
+   "deger": 47494.1,
+   "degisim": 2.34
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.37
   },
   "AVAX-USD": {
-   "fiyat": 5.639,
+   "fiyat": 5.591,
    "para": "USD",
-   "degisim": -0.65
+   "degisim": -1.5
   },
   "BIMAS.IS": {
    "fiyat": 365.75,
@@ -69,9 +69,9 @@
    "degisim": 0.0
   },
   "BTC-USD": {
-   "fiyat": 47664.41,
+   "fiyat": 47494.1,
    "para": "USD",
-   "degisim": 2.71
+   "degisim": 2.34
   },
   "CCOLA.IS": {
    "fiyat": 81.6,
@@ -99,14 +99,14 @@
    "degisim": -0.33
   },
   "ETH-USD": {
-   "fiyat": 1450.48,
+   "fiyat": 1444.14,
    "para": "USD",
-   "degisim": 1.34
+   "degisim": 0.9
   },
   "EURTRY=X": {
-   "fiyat": 55.4754,
+   "fiyat": 55.5079,
    "para": "TRY",
-   "degisim": 0.59
+   "degisim": 0.53
   },
   "GARAN.IS": {
    "fiyat": 137.1,
@@ -114,14 +114,14 @@
    "degisim": -2.07
   },
   "GBPTRY=X": {
-   "fiyat": 66.3165,
+   "fiyat": 66.3056,
    "para": "TRY",
-   "degisim": 0.29
+   "degisim": 0.07
   },
   "GC=F": {
-   "fiyat": 3805.7,
+   "fiyat": 3805.2,
    "para": "USD",
-   "degisim": 0.59
+   "degisim": 0.58
   },
   "GDXW": {
    "fiyat": 31.59,
@@ -159,9 +159,9 @@
    "degisim": -1.85
   },
   "MINA-USD": {
-   "fiyat": 0.0389,
+   "fiyat": 0.0387,
    "para": "USD",
-   "degisim": -2.77
+   "degisim": -3.27
   },
   "MSFT": {
    "fiyat": 458.57,
@@ -209,9 +209,9 @@
    "degisim": 1.84
   },
   "USDTRY=X": {
-   "fiyat": 51.019,
+   "fiyat": 51.0291,
    "para": "TRY",
-   "degisim": 0.07
+   "degisim": 0.1
   },
   "VEYAS.IS": {
    "fiyat": 68.25,
@@ -219,9 +219,9 @@
    "degisim": -4.68
   },
   "XRP-USD": {
-   "fiyat": 0.7875,
+   "fiyat": 0.7899,
    "para": "USD",
-   "degisim": 2.26
+   "degisim": 2.57
   },
   "XU100.IS": {
    "fiyat": 10692.37,
@@ -244,9 +244,9 @@
    "degisim": -1.49
   },
   "GRAM_ALTIN": {
-   "fiyat": 6242.48,
+   "fiyat": 6242.9,
    "para": "TRY",
-   "degisim": 0.66
+   "degisim": 0.68
   }
  },
  "usdtry_gecmis": {
@@ -1184,14 +1184,132 @@
   "2026-12-02": 50.8555,
   "2026-12-03": 50.8845,
   "2026-12-04": 50.9838,
-  "2026-12-07": 50.9903
+  "2026-12-07": 50.9794,
+  "2026-12-08": 51.0147
  },
  "haberler": [
+  {
+   "baslik": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+   "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+   "kaynak": "CNBC",
+   "ts": 1796688479000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Saba Capital, Gabelli Healthcare & WellnessRx Trust’tan 12.084 dolar değerinde hisse aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-gabelli-healthcare--wellnessrx-trusttan-12084-dolar-degerinde-hisse-ald-93CH-4186049",
+   "kaynak": "Investing TR",
+   "ts": 1796688086000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Genelux’un bilim direktörü 4.977 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/geneluxun-bilim-direktoru-4977-dolarlk-hisse-satt-93CH-4186047",
+   "kaynak": "Investing TR",
+   "ts": 1796688085000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Genelux’un CEO’su şirket hisselerinden 17.405 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/geneluxun-ceosu-sirket-hisselerinden-17405-dolar-degerinde-sats-yapt-93CH-4186048",
+   "kaynak": "Investing TR",
+   "ts": 1796688085000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Genelux’un teknik direktörü 5.307 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/geneluxun-teknik-direktoru-5307-dolarlk-hisse-satt-93CH-4186046",
+   "kaynak": "Investing TR",
+   "ts": 1796688081000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
    "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
    "kaynak": "CNBC",
-   "ts": 1796682131000,
+   "ts": 1796688031000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Charles River Associates, Wells Fargo zirvesinde güçlü talebi vurguladı",
+   "link": "https://tr.investing.com/news/transcripts/charles-river-associates-wells-fargo-zirvesinde-guclu-talebi-vurgulad-93CH-4186045",
+   "kaynak": "Investing TR",
+   "ts": 1796687296000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Liberty Media yetkilisi 2,56 milyon dolarlık C serisi hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/liberty-media-yetkilisi-256-milyon-dolarlk-c-serisi-hisse-satt-93CH-4186044",
+   "kaynak": "Investing TR",
+   "ts": 1796687241000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Saba Capital, Ellsworth Growth & Income hisselerinden 207.777 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-ellsworth-growth--income-hisselerinden-207777-dolar-degerinde-alm-yapt-93CH-4186042",
+   "kaynak": "Investing TR",
+   "ts": 1796687182000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Hegseth, hükümet kapanırsa Ukrayna yardımını durdurup Avrupa’daki birlikleri çekebilir",
+   "link": "https://tr.investing.com/news/economy-news/hegseth-hukumet-kapanrsa-ukrayna-yardmn-durdurup-avrupadaki-birlikleri-cekebilir-4186043",
+   "kaynak": "Investing TR",
+   "ts": 1796687110000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Uncle Nearest whiskey founders charged in $250 million fraud",
+   "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+   "kaynak": "CNBC",
+   "ts": 1796687012000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Phunware, eski yönetim kurulu başkanı Mewawalla’ya karşı tahkimde galip geldi",
+   "link": "https://tr.investing.com/news/sec-filings/phunware-eski-yonetim-kurulu-baskan-mewawallaya-kars-tahkimde-galip-geldi-93CH-4186040",
+   "kaynak": "Investing TR",
+   "ts": 1796687004000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Flowserve, Barend van der Merwe’yi baş muhasebe yetkilisi olarak atadı",
+   "link": "https://tr.investing.com/news/sec-filings/flowserve-barend-van-der-merweyi-bas-muhasebe-yetkilisi-olarak-atad-93CH-4186039",
+   "kaynak": "Investing TR",
+   "ts": 1796686789000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+   "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+   "kaynak": "CNBC",
+   "ts": 1796685017000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1204,105 +1322,6 @@
    "bolge": "kripto",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Idacorp ve Idaho Power, Wells Fargo ile kredi anlaşmalarını uzattı",
-   "link": "https://tr.investing.com/news/sec-filings/idacorp-ve-idaho-power-wells-fargo-ile-kredi-anlasmalarn-uzatt-93CH-4185964",
-   "kaynak": "Investing TR",
-   "ts": 1796680953000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Editas Medicine CFO, vergi yükümlülüğü için 920 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/editas-medicine-cfo-vergi-yukumlulugu-icin-920-dolarlk-hisse-satt-93CH-4185963",
-   "kaynak": "Investing TR",
-   "ts": 1796680900000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Idacorp ve Idaho Power, Wells Fargo ile kredi anlaşmalarını yeniledi",
-   "link": "https://tr.investing.com/news/sec-filings/idacorp-ve-idaho-power-wells-fargo-ile-kredi-anlasmalarn-yeniledi-93CH-4185962",
-   "kaynak": "Investing TR",
-   "ts": 1796680710000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Devon Energy, Mizuho konferansında büyüme, geri alım ve değerleme açığını ele aldı",
-   "link": "https://tr.investing.com/news/transcripts/devon-energy-mizuho-konferansnda-buyume-geri-alm-ve-degerleme-acgn-ele-ald-93CH-4185961",
-   "kaynak": "Investing TR",
-   "ts": 1796680701000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "USANA hissesi, Built Brands satışından elde edilen 180 milyon dolarlık gelirle yüzde 23 yükseldi",
-   "link": "https://tr.investing.com/news/stock-market-news/usana-hissesi-built-brands-satsndan-elde-edilen-180-milyon-dolarlk-gelirle-yuzde-23-yukseldi-4185958",
-   "kaynak": "Investing TR",
-   "ts": 1796680569000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-   "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-   "kaynak": "CNBC",
-   "ts": 1796680504000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "ProPetro, Olesya Chernega’yı baş muhasebe yetkilisi olarak atadı",
-   "link": "https://tr.investing.com/news/sec-filings/propetro-olesya-chernegay-bas-muhasebe-yetkilisi-olarak-atad-93CH-4185955",
-   "kaynak": "Investing TR",
-   "ts": 1796680465000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Alliance Laundry hissesi, büyük hissedarın hisse satışı açıklamasının ardından geriledi",
-   "link": "https://tr.investing.com/news/stock-market-news/alliance-laundry-hissesi-buyuk-hissedarn-hisse-sats-acklamasnn-ardndan-geriledi-4185950",
-   "kaynak": "Investing TR",
-   "ts": 1796680353000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "CDT Equity, senet anlaşmasını değiştirdi ve J.J. Astor & Co.’ya yeni varant ihraç etti",
-   "link": "https://tr.investing.com/news/sec-filings/cdt-equity-senet-anlasmasn-degistirdi-ve-jj-astor--coya-yeni-varant-ihrac-etti-93CH-4185949",
-   "kaynak": "Investing TR",
-   "ts": 1796680196000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "CPKC, ABD’de 1.500 çalışanı kapsayan 25 toplu iş sözleşmesine ulaştı",
-   "link": "https://tr.investing.com/news/company-news/cpkc-abdde-1500-calsan-kapsayan-25-toplu-is-sozlesmesine-ulast-93CH-4185948",
-   "kaynak": "Investing TR",
-   "ts": 1796680156000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "International Money Express’in CFO’su ve Latin Amerika başkanı görevden ayrılıyor",
-   "link": "https://tr.investing.com/news/sec-filings/international-money-expressin-cfosu-ve-latin-amerika-baskan-gorevden-ayrlyor-93CH-4185946",
-   "kaynak": "Investing TR",
-   "ts": 1796679957000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -1355,15 +1374,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796677309000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Uncle Nearest whiskey founders charged in $250 million fraud",
-   "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-   "kaynak": "CNBC",
-   "ts": 1796676345000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1697,15 +1707,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796653077000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-   "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-   "kaynak": "CNBC",
-   "ts": 1796652584000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
