@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-08T03:17:06+00:00",
+ "guncelleme": "2026-12-08T05:20:43+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.0353,
-   "degisim": 0.11
+   "deger": 51.0224,
+   "degisim": 0.08
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.4915,
-   "degisim": 0.5
+   "deger": 55.4571,
+   "degisim": 0.43
   },
   {
    "ad": "Gram altın",
-   "deger": 6242.34,
-   "degisim": 0.63
+   "deger": 6233.71,
+   "degisim": 0.49
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46640.33,
-   "degisim": 0.5
+   "deger": 47375.91,
+   "degisim": 2.08
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.37
   },
   "AVAX-USD": {
-   "fiyat": 5.576,
+   "fiyat": 5.653,
    "para": "USD",
-   "degisim": -1.76
+   "degisim": -0.4
   },
   "BIMAS.IS": {
    "fiyat": 365.75,
@@ -69,9 +69,9 @@
    "degisim": 0.0
   },
   "BTC-USD": {
-   "fiyat": 46640.33,
+   "fiyat": 47375.91,
    "para": "USD",
-   "degisim": 0.5
+   "degisim": 2.08
   },
   "CCOLA.IS": {
    "fiyat": 81.6,
@@ -99,14 +99,14 @@
    "degisim": -0.33
   },
   "ETH-USD": {
-   "fiyat": 1428.04,
+   "fiyat": 1447.89,
    "para": "USD",
-   "degisim": -0.23
+   "degisim": 1.16
   },
   "EURTRY=X": {
-   "fiyat": 55.4915,
+   "fiyat": 55.4571,
    "para": "TRY",
-   "degisim": 0.5
+   "degisim": 0.43
   },
   "GARAN.IS": {
    "fiyat": 137.1,
@@ -114,14 +114,14 @@
    "degisim": -2.07
   },
   "GBPTRY=X": {
-   "fiyat": 66.2673,
+   "fiyat": 66.2376,
    "para": "TRY",
-   "degisim": 0.02
+   "degisim": -0.03
   },
   "GC=F": {
-   "fiyat": 3804.4,
+   "fiyat": 3800.1,
    "para": "USD",
-   "degisim": 0.52
+   "degisim": 0.4
   },
   "GDXW": {
    "fiyat": 31.59,
@@ -159,9 +159,9 @@
    "degisim": -1.85
   },
   "MINA-USD": {
-   "fiyat": 0.0386,
+   "fiyat": 0.0391,
    "para": "USD",
-   "degisim": -3.52
+   "degisim": -2.27
   },
   "MSFT": {
    "fiyat": 458.57,
@@ -189,9 +189,9 @@
    "degisim": 1.58
   },
   "SOL-USD": {
-   "fiyat": 59.3,
+   "fiyat": 59.69,
    "para": "USD",
-   "degisim": -3.18
+   "degisim": -2.55
   },
   "THYAO.IS": {
    "fiyat": 310.5,
@@ -209,9 +209,9 @@
    "degisim": 1.84
   },
   "USDTRY=X": {
-   "fiyat": 51.0353,
+   "fiyat": 51.0224,
    "para": "TRY",
-   "degisim": 0.11
+   "degisim": 0.08
   },
   "VEYAS.IS": {
    "fiyat": 68.25,
@@ -219,9 +219,9 @@
    "degisim": -4.68
   },
   "XRP-USD": {
-   "fiyat": 0.7862,
+   "fiyat": 0.7915,
    "para": "USD",
-   "degisim": 2.09
+   "degisim": 2.78
   },
   "XU100.IS": {
    "fiyat": 10692.37,
@@ -244,9 +244,9 @@
    "degisim": -1.49
   },
   "GRAM_ALTIN": {
-   "fiyat": 6242.34,
+   "fiyat": 6233.71,
    "para": "TRY",
-   "degisim": 0.63
+   "degisim": 0.49
   }
  },
  "usdtry_gecmis": {
@@ -1185,80 +1185,134 @@
   "2026-12-03": 50.8845,
   "2026-12-04": 50.9838,
   "2026-12-07": 50.9794,
-  "2026-12-08": 51.0346
+  "2026-12-08": 51.0276
  },
  "haberler": [
   {
-   "baslik": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
+   "baslik": "Lansman sonrası %68 artış: Yapay zeka sağlık stratejisi Fed faiz artışı beklentisinde yükselmeye devam ediyor",
+   "link": "https://tr.investing.com/news/stock-market-news/lansman-sonras-68-arts-yapay-zeka-saglk-stratejisi-fed-faiz-arts-beklentisinde-yukselmeye-devam-ediyor-4186149",
+   "kaynak": "Investing TR",
+   "ts": 1796706114000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Saba Capital, PIMCO Dynamic Income hisselerinden 835.615 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-pimco-dynamic-income-hisselerinden-835615-dolar-degerinde-sats-yapt-93CH-4186148",
+   "kaynak": "Investing TR",
+   "ts": 1796706088000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Avustralya doları 1 yılın dibinde; ANZ erken faiz indirimi riskine dikkat çekti",
+   "link": "https://tr.investing.com/news/forex-news/avustralya-dolar-1-yln-dibinde-anz-erken-faiz-indirimi-riskine-dikkat-cekti-4186147",
+   "kaynak": "Investing TR",
+   "ts": 1796705965000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Moore Threads Technology hissesi neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/moore-threads-technology-hissesi-neden-bugun-yukseliyor-93CH-4186145",
+   "kaynak": "Investing TR",
+   "ts": 1796705897000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+   "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+   "kaynak": "CNBC",
+   "ts": 1796705283000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Juniper Investment, Orthofix Medical hisselerinde 2 milyon dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/juniper-investment-orthofix-medical-hisselerinde-2-milyon-dolar-degerinde-alm-yapt-93CH-4186144",
+   "kaynak": "Investing TR",
+   "ts": 1796705259000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Lemonade yöneticisi vergi yükümlülüğü için hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lemonade-yoneticisi-vergi-yukumlulugu-icin-hisse-satt-93CH-4186143",
+   "kaynak": "Investing TR",
+   "ts": 1796705235000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Lemonade yöneticisi Maya Prosor, 46.023 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lemonade-yoneticisi-maya-prosor-46023-dolarlk-hisse-satt-93CH-4186142",
+   "kaynak": "Investing TR",
+   "ts": 1796705217000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Lemonade CFO’su Timothy Bixby, 86.259 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lemonade-cfosu-timothy-bixby-86259-dolarlk-hisse-satt-93CH-4186141",
+   "kaynak": "Investing TR",
+   "ts": 1796705215000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Northern Star Resources hisseleri neden düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/northern-star-resources-hisseleri-neden-dusuyor-93CH-4186140",
+   "kaynak": "Investing TR",
+   "ts": 1796704877000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Woolworths hisseleri neden bugün düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/woolworths-hisseleri-neden-bugun-dusuyor-93CH-4186138",
+   "kaynak": "Investing TR",
+   "ts": 1796704356000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "China’s November import growth hit five-year high, outpacing exports for second month",
    "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
    "kaynak": "CNBC",
-   "ts": 1796699635000,
+   "ts": 1796703773000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Australia charges man over alleged China foreign interference",
+   "baslik": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+   "link": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+   "kaynak": "CNBC",
+   "ts": 1796702915000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Australia charges man who allegedly hired private investigator to spy for China",
    "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
    "kaynak": "CNBC",
-   "ts": 1796699100000,
+   "ts": 1796702540000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Bazı Nvidia yöneticileri geciken 10-Q için daha fazla süre istiyor",
-   "link": "https://tr.investing.com/news/stock-market-news/baz-nvidia-yoneticileri-geciken-10q-icin-daha-fazla-sure-istiyor-4186108",
-   "kaynak": "Investing TR",
-   "ts": 1796698665000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Anthropic CEO \"yavaşlayın\" dedi: Yapay zeka bu chip devini %227 kazançla sattı",
-   "link": "https://tr.investing.com/news/stock-market-news/anthropic-ceo-yavaslayn-dedi-yapay-zeka-bu-chip-devini-227-kazancla-satt-4186106",
-   "kaynak": "Investing TR",
-   "ts": 1796698466000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Atlanta Braves Holdings yöneticisi 332.701 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/atlanta-braves-holdings-yoneticisi-332701-dolarlk-hisse-satt-93CH-4186105",
-   "kaynak": "Investing TR",
-   "ts": 1796698052000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Atlanta Braves Holdings’ın CFO’su C Serisi hisselerden 332.617 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/atlanta-braves-holdingsn-cfosu-c-serisi-hisselerden-332617-dolar-degerinde-sats-yapt-93CH-4186104",
-   "kaynak": "Investing TR",
-   "ts": 1796698040000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Atlanta Braves Holdings yöneticisi 482.093 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/atlanta-braves-holdings-yoneticisi-482093-dolarlk-hisse-satt-93CH-4186103",
-   "kaynak": "Investing TR",
-   "ts": 1796698039000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "GigaCloud Technology başkanı 216.243 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/gigacloud-technology-baskan-216243-dolarlk-hisse-satt-93CH-4186102",
-   "kaynak": "Investing TR",
-   "ts": 1796698014000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "U.S. State Department payment system hacked, shut down: NBC",
@@ -1266,42 +1320,6 @@
    "kaynak": "CNBC",
    "ts": 1796697209000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Tyra Biosciences’ın finans başkan yardımcısı 224.257 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/tyra-biosciencesn-finans-baskan-yardmcs-224257-dolarlk-hisse-satt-93CH-4186101",
-   "kaynak": "Investing TR",
-   "ts": 1796697142000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Justin Mateen, American Bitcoin hisselerinde 2,12 milyon dolarlık alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/justin-mateen-american-bitcoin-hisselerinde-212-milyon-dolarlk-alm-yapt-93CH-4186100",
-   "kaynak": "Investing TR",
-   "ts": 1796697121000,
-   "bolge": "kripto",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "GSI Technology CFO şirket hisselerinden 29.570 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/gsi-technology-cfo-sirket-hisselerinden-29570-dolar-degerinde-alm-yapt-93CH-4186099",
-   "kaynak": "Investing TR",
-   "ts": 1796697103000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Collins Foods hissesi neden bugün sert düşüyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/collins-foods-hissesi-neden-bugun-sert-dusuyor-93CH-4186098",
-   "kaynak": "Investing TR",
-   "ts": 1796696591000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
@@ -1783,15 +1801,6 @@
    "puan": 0
   },
   {
-   "baslik": "Musk says SpaceX shares could reach Trump Accounts within a week",
-   "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-   "kaynak": "CNBC",
-   "ts": 1796650355000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "JPMorgan'dan TCMB için Mart tahmini",
    "link": "https://www.bloomberght.com/jpmorgan-dan-tcmb-icin-mart-tahmini-3796942",
    "kaynak": "Bloomberg HT",
@@ -2255,15 +2264,6 @@
    "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
    "kaynak": "CNBC Finance",
    "ts": 1796604774000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1796489913000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
