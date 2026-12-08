@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-08T22:11:50+00:00",
+ "guncelleme": "2026-12-08T23:16:09+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.0599,
-   "degisim": 0.16
+   "deger": 51.0568,
+   "degisim": 0.15
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.4656,
-   "degisim": 0.45
+   "deger": 55.4849,
+   "degisim": 0.48
   },
   {
    "ad": "Gram altın",
-   "deger": 6211.21,
-   "degisim": 0.13
+   "deger": 6199.5,
+   "degisim": -0.06
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47336.37,
-   "degisim": -0.14
+   "deger": 47502.29,
+   "degisim": 0.21
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -1.19
   },
   "AVAX-USD": {
-   "fiyat": 5.696,
+   "fiyat": 5.702,
    "para": "USD",
-   "degisim": 2.06
+   "degisim": 2.17
   },
   "BIMAS.IS": {
    "fiyat": 372.25,
@@ -69,9 +69,9 @@
    "degisim": -0.2
   },
   "BTC-USD": {
-   "fiyat": 47336.37,
+   "fiyat": 47502.29,
    "para": "USD",
-   "degisim": -0.14
+   "degisim": 0.21
   },
   "CCOLA.IS": {
    "fiyat": 79.65,
@@ -99,14 +99,14 @@
    "degisim": -1.72
   },
   "ETH-USD": {
-   "fiyat": 1432.63,
+   "fiyat": 1433.88,
    "para": "USD",
-   "degisim": -0.66
+   "degisim": -0.57
   },
   "EURTRY=X": {
-   "fiyat": 55.4656,
+   "fiyat": 55.4849,
    "para": "TRY",
-   "degisim": 0.45
+   "degisim": 0.48
   },
   "GARAN.IS": {
    "fiyat": 136.9,
@@ -114,14 +114,14 @@
    "degisim": -1.86
   },
   "GBPTRY=X": {
-   "fiyat": 66.4453,
+   "fiyat": 66.4563,
    "para": "TRY",
-   "degisim": 0.28
+   "degisim": 0.3
   },
   "GC=F": {
-   "fiyat": 3783.6,
+   "fiyat": 3776.7,
    "para": "USD",
-   "degisim": -0.03
+   "degisim": -0.21
   },
   "GDXW": {
    "fiyat": 31.291,
@@ -189,9 +189,9 @@
    "degisim": 7.09
   },
   "SOL-USD": {
-   "fiyat": 59.82,
+   "fiyat": 59.99,
    "para": "USD",
-   "degisim": 0.97
+   "degisim": 1.25
   },
   "THYAO.IS": {
    "fiyat": 309.75,
@@ -209,9 +209,9 @@
    "degisim": -1.42
   },
   "USDTRY=X": {
-   "fiyat": 51.0599,
+   "fiyat": 51.0568,
    "para": "TRY",
-   "degisim": 0.16
+   "degisim": 0.15
   },
   "VEYAS.IS": {
    "fiyat": 67.3,
@@ -219,9 +219,9 @@
    "degisim": -11.16
   },
   "XRP-USD": {
-   "fiyat": 0.791,
+   "fiyat": 0.7923,
    "para": "USD",
-   "degisim": 0.39
+   "degisim": 0.56
   },
   "XU100.IS": {
    "fiyat": 10665.3,
@@ -244,9 +244,9 @@
    "degisim": 0.84
   },
   "GRAM_ALTIN": {
-   "fiyat": 6211.21,
+   "fiyat": 6199.5,
    "para": "TRY",
-   "degisim": 0.13
+   "degisim": -0.06
   }
  },
  "usdtry_gecmis": {
@@ -1185,14 +1185,113 @@
   "2026-12-03": 50.8845,
   "2026-12-04": 50.9838,
   "2026-12-07": 50.9794,
-  "2026-12-08": 51.0599
+  "2026-12-08": 51.0672
  },
  "haberler": [
+  {
+   "baslik": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "kaynak": "CNBC",
+   "ts": 1796770585000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Hertz’ün dönüştürülebilir tahvil sahipleri Piper Sandler ve Akin Gump’ı görevlendirdi",
+   "link": "https://tr.investing.com/news/stock-market-news/hertzun-donusturulebilir-tahvil-sahipleri-piper-sandler-ve-akin-gump-gorevlendirdi-93CH-4187899",
+   "kaynak": "Investing TR",
+   "ts": 1796770322000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "OpenWorld hissedarları adi hisse senedi artışını onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/openworld-hissedarlar-adi-hisse-senedi-artsn-onaylad-93CH-4187898",
+   "kaynak": "Investing TR",
+   "ts": 1796770250000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "S&P Global, Goldman Sachs konferansında CapIQ ayrımını ve yapay zeka büyümesini değerlendiriyor",
+   "link": "https://tr.investing.com/news/transcripts/sp-global-goldman-sachs-konferansnda-capiq-ayrmn-ve-yapay-zeka-buyumesini-degerlendiriyor-93CH-4187897",
+   "kaynak": "Investing TR",
+   "ts": 1796770129000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Bowen Acquisition Corp, yönetim kurulu üyesi Lawrence Leighton’ın istifasını duyurdu",
+   "link": "https://tr.investing.com/news/sec-filings/bowen-acquisition-corp-yonetim-kurulu-uyesi-lawrence-leightonn-istifasn-duyurdu-93CH-4187893",
+   "kaynak": "Investing TR",
+   "ts": 1796770047000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Pegasystems yöneticisi Leon Trefler 204.570 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/pegasystems-yoneticisi-leon-trefler-204570-dolarlk-hisse-satt-93CH-4187892",
+   "kaynak": "Investing TR",
+   "ts": 1796770040000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Equinox Partners, Silvercrest Asset hisselerinden 462.390 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/equinox-partners-silvercrest-asset-hisselerinden-462390-dolar-degerinde-alm-yapt-93CH-4187891",
+   "kaynak": "Investing TR",
+   "ts": 1796770018000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Nu Holdings, 2 milyar dolarlık hisse geri alım programını başlattı",
+   "link": "https://tr.investing.com/news/stock-market-news/nu-holdings-2-milyar-dolarlk-hisse-geri-alm-programn-baslatt-4187894",
+   "kaynak": "Investing TR",
+   "ts": 1796770015000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Lincoln International, Goldman Sachs 2026 Finansal Hizmetler Konferansı’nda büyüme planını açıkladı",
+   "link": "https://tr.investing.com/news/transcripts/lincoln-international-goldman-sachs-2026-finansal-hizmetler-konferansnda-buyume-plann-acklad-93CH-4187889",
+   "kaynak": "Investing TR",
+   "ts": 1796769913000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Nu Holdings 2 milyar dolarlık hisse geri alım programı başlatıyor",
+   "link": "https://tr.investing.com/news/company-news/nu-holdings-2-milyar-dolarlk-hisse-geri-alm-program-baslatyor-93CH-4187888",
+   "kaynak": "Investing TR",
+   "ts": 1796769903000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Celularity, Rhonda Rosen’ı yeni CFO olarak atadı",
+   "link": "https://tr.investing.com/news/sec-filings/celularity-rhonda-rosen-yeni-cfo-olarak-atad-93CH-4187887",
+   "kaynak": "Investing TR",
+   "ts": 1796769873000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Lululemon says it will exit footwear category, reports declining sales",
    "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
    "kaynak": "CNBC",
-   "ts": 1796767308000,
+   "ts": 1796769647000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1201,26 +1300,8 @@
    "baslik": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
    "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
    "kaynak": "CNBC",
-   "ts": 1796766890000,
+   "ts": 1796769525000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Fed bu akşam, TCMB yarın: Yapay zekânın seçtiği hisseler %459’a kadar kazandırdı",
-   "link": "https://tr.investing.com/news/economy-news/fed-bu-aksam-tcmb-yarn-yapay-zekann-sectigi-hisseler-459a-kadar-kazandrd-4187833",
-   "kaynak": "Investing TR",
-   "ts": 1796766844000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 7
-  },
-  {
-   "baslik": "Meta’nın yönetim kurulu, CTO Andrew Bosworth’ün unvanını değiştirdi",
-   "link": "https://tr.investing.com/news/sec-filings/metann-yonetim-kurulu-cto-andrew-bosworthun-unvann-degistirdi-93CH-4187816",
-   "kaynak": "Investing TR",
-   "ts": 1796766709000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1241,87 +1322,6 @@
    "bolge": "dunya",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "Nth Cycle Holdings, şirket kuruluş belgelerini güncelledi",
-   "link": "https://tr.investing.com/news/sec-filings/nth-cycle-holdings-sirket-kurulus-belgelerini-guncelledi-93CH-4187806",
-   "kaynak": "Investing TR",
-   "ts": 1796766505000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Polar Power toplam borcunu 5,2 milyon dolar azalttı, banka anlaşmasını yeniledi",
-   "link": "https://tr.investing.com/news/company-news/polar-power-toplam-borcunu-52-milyon-dolar-azaltt-banka-anlasmasn-yeniledi-93CH-4187797",
-   "kaynak": "Investing TR",
-   "ts": 1796766332000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Applied Digital, Louisiana veri merkezi için 1,49 milyar dolarlık tahvil ihraç etti",
-   "link": "https://tr.investing.com/news/company-news/applied-digital-louisiana-veri-merkezi-icin-149-milyar-dolarlk-tahvil-ihrac-etti-93CH-4187796",
-   "kaynak": "Investing TR",
-   "ts": 1796766330000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ormat Technologies 500 milyon dolarlık hisse senedi arzı başlattı",
-   "link": "https://tr.investing.com/news/company-news/ormat-technologies-500-milyon-dolarlk-hisse-senedi-arz-baslatt-93CH-4187795",
-   "kaynak": "Investing TR",
-   "ts": 1796766315000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "PAR Technology, baş hukuk müşavirinin emekliliğini ve halef planını duyurdu",
-   "link": "https://tr.investing.com/news/sec-filings/par-technology-bas-hukuk-musavirinin-emekliligini-ve-halef-plann-duyurdu-93CH-4187794",
-   "kaynak": "Investing TR",
-   "ts": 1796766250000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Franklin Templeton, Goldman Sachs konferansında büyüme motorunu genişletiyor",
-   "link": "https://tr.investing.com/news/transcripts/franklin-templeton-goldman-sachs-konferansnda-buyume-motorunu-genisletiyor-93CH-4187792",
-   "kaynak": "Investing TR",
-   "ts": 1796766158000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Amplitude, Raymond James konferansında büyüme, yapay zeka ve marjları ele aldı",
-   "link": "https://tr.investing.com/news/transcripts/amplitude-raymond-james-konferansnda-buyume-yapay-zeka-ve-marjlar-ele-ald-93CH-4187791",
-   "kaynak": "Investing TR",
-   "ts": 1796766152000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "B.Riley, MS denemelerinin başarısızlığının ardından Immunic hissesini Nötr’e indirdi",
-   "link": "https://tr.investing.com/news/analyst-ratings/briley-ms-denemelerinin-basarszlgnn-ardndan-immunic-hissesini-notre-indirdi-93CH-4187790",
-   "kaynak": "Investing TR",
-   "ts": 1796766135000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Congress scrambles to avoid government shutdown looming days away",
-   "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-   "kaynak": "CNBC",
-   "ts": 1796765910000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Volkswagen'de 7 bin 500 pozisyonun kaldırılması planlanıyor",
@@ -1691,6 +1691,15 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+   "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+   "kaynak": "CNBC",
+   "ts": 1796742972000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Altın ETF'lerinde para girişi serisi sona erdi",
@@ -2240,15 +2249,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-   "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-   "kaynak": "CNBC",
-   "ts": 1796688031000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
