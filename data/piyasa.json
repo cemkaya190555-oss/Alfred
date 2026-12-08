@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-08T21:07:36+00:00",
+ "guncelleme": "2026-12-08T22:11:50+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.041,
-   "degisim": 0.12
+   "deger": 51.0599,
+   "degisim": 0.16
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.4859,
-   "degisim": 0.49
+   "deger": 55.4656,
+   "degisim": 0.45
   },
   {
    "ad": "Gram altın",
-   "deger": 6215.96,
-   "degisim": 0.2
+   "deger": 6211.21,
+   "degisim": 0.13
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47451.82,
-   "degisim": 0.1
+   "deger": 47336.37,
+   "degisim": -0.14
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -1.19
   },
   "AVAX-USD": {
-   "fiyat": 5.703,
+   "fiyat": 5.696,
    "para": "USD",
-   "degisim": 2.19
+   "degisim": 2.06
   },
   "BIMAS.IS": {
    "fiyat": 372.25,
@@ -69,9 +69,9 @@
    "degisim": -0.2
   },
   "BTC-USD": {
-   "fiyat": 47451.82,
+   "fiyat": 47336.37,
    "para": "USD",
-   "degisim": 0.1
+   "degisim": -0.14
   },
   "CCOLA.IS": {
    "fiyat": 79.65,
@@ -99,14 +99,14 @@
    "degisim": -1.72
   },
   "ETH-USD": {
-   "fiyat": 1432.84,
+   "fiyat": 1432.63,
    "para": "USD",
-   "degisim": -0.64
+   "degisim": -0.66
   },
   "EURTRY=X": {
-   "fiyat": 55.4859,
+   "fiyat": 55.4656,
    "para": "TRY",
-   "degisim": 0.49
+   "degisim": 0.45
   },
   "GARAN.IS": {
    "fiyat": 136.9,
@@ -114,19 +114,19 @@
    "degisim": -1.86
   },
   "GBPTRY=X": {
-   "fiyat": 66.432,
+   "fiyat": 66.4453,
    "para": "TRY",
-   "degisim": 0.26
+   "degisim": 0.28
   },
   "GC=F": {
-   "fiyat": 3787.9,
+   "fiyat": 3783.6,
    "para": "USD",
-   "degisim": 0.08
+   "degisim": -0.03
   },
   "GDXW": {
-   "fiyat": 31.342,
+   "fiyat": 31.291,
    "para": "USD",
-   "degisim": -0.79
+   "degisim": -0.95
   },
   "GOOG": {
    "fiyat": 280.06,
@@ -184,14 +184,14 @@
    "degisim": -5.37
   },
   "SECZ": {
-   "fiyat": 6.2,
+   "fiyat": 6.19,
    "para": "USD",
-   "degisim": 7.27
+   "degisim": 7.09
   },
   "SOL-USD": {
-   "fiyat": 59.92,
+   "fiyat": 59.82,
    "para": "USD",
-   "degisim": 1.13
+   "degisim": 0.97
   },
   "THYAO.IS": {
    "fiyat": 309.75,
@@ -209,9 +209,9 @@
    "degisim": -1.42
   },
   "USDTRY=X": {
-   "fiyat": 51.041,
+   "fiyat": 51.0599,
    "para": "TRY",
-   "degisim": 0.12
+   "degisim": 0.16
   },
   "VEYAS.IS": {
    "fiyat": 67.3,
@@ -219,9 +219,9 @@
    "degisim": -11.16
   },
   "XRP-USD": {
-   "fiyat": 0.7901,
+   "fiyat": 0.791,
    "para": "USD",
-   "degisim": 0.28
+   "degisim": 0.39
   },
   "XU100.IS": {
    "fiyat": 10665.3,
@@ -244,9 +244,9 @@
    "degisim": 0.84
   },
   "GRAM_ALTIN": {
-   "fiyat": 6215.96,
+   "fiyat": 6211.21,
    "para": "TRY",
-   "degisim": 0.2
+   "degisim": 0.13
   }
  },
  "usdtry_gecmis": {
@@ -1185,95 +1185,158 @@
   "2026-12-03": 50.8845,
   "2026-12-04": 50.9838,
   "2026-12-07": 50.9794,
-  "2026-12-08": 51.0424
+  "2026-12-08": 51.0599
  },
  "haberler": [
   {
-   "baslik": "Diamondrock Hospitality hissesi 52 haftanın zirvesine ulaştı",
-   "link": "https://tr.investing.com/news/company-news/diamondrock-hospitality-hissesi-52-haftann-zirvesine-ulast-93CH-4187668",
+   "baslik": "Lululemon says it will exit footwear category, reports declining sales",
+   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+   "kaynak": "CNBC",
+   "ts": 1796767308000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "kaynak": "CNBC",
+   "ts": 1796766890000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Fed bu akşam, TCMB yarın: Yapay zekânın seçtiği hisseler %459’a kadar kazandırdı",
+   "link": "https://tr.investing.com/news/economy-news/fed-bu-aksam-tcmb-yarn-yapay-zekann-sectigi-hisseler-459a-kadar-kazandrd-4187833",
    "kaynak": "Investing TR",
-   "ts": 1796763132000,
+   "ts": 1796766844000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 7
+  },
+  {
+   "baslik": "Meta’nın yönetim kurulu, CTO Andrew Bosworth’ün unvanını değiştirdi",
+   "link": "https://tr.investing.com/news/sec-filings/metann-yonetim-kurulu-cto-andrew-bosworthun-unvann-degistirdi-93CH-4187816",
+   "kaynak": "Investing TR",
+   "ts": 1796766709000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Suudi konsorsiyum Manchester United'ı satın almayı değerlendiriyor",
+   "link": "https://www.bloomberght.com/suudi-konsorsiyum-manchester-united-i-satin-almayi-degerlendiriyor-3797087",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796766652000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+   "link": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+   "kaynak": "CNBC",
+   "ts": 1796766552000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Nth Cycle Holdings, şirket kuruluş belgelerini güncelledi",
+   "link": "https://tr.investing.com/news/sec-filings/nth-cycle-holdings-sirket-kurulus-belgelerini-guncelledi-93CH-4187806",
+   "kaynak": "Investing TR",
+   "ts": 1796766505000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Polar Power toplam borcunu 5,2 milyon dolar azalttı, banka anlaşmasını yeniledi",
+   "link": "https://tr.investing.com/news/company-news/polar-power-toplam-borcunu-52-milyon-dolar-azaltt-banka-anlasmasn-yeniledi-93CH-4187797",
+   "kaynak": "Investing TR",
+   "ts": 1796766332000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "CrowdStrike, Wells Fargo TMT Zirvesi’nde yapay zeka güvenlik stratejisini derinleştiriyor",
-   "link": "https://tr.investing.com/news/transcripts/crowdstrike-wells-fargo-tmt-zirvesinde-yapay-zeka-guvenlik-stratejisini-derinlestiriyor-93CH-4187667",
+   "baslik": "Applied Digital, Louisiana veri merkezi için 1,49 milyar dolarlık tahvil ihraç etti",
+   "link": "https://tr.investing.com/news/company-news/applied-digital-louisiana-veri-merkezi-icin-149-milyar-dolarlk-tahvil-ihrac-etti-93CH-4187796",
    "kaynak": "Investing TR",
-   "ts": 1796763017000,
+   "ts": 1796766330000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ormat Technologies 500 milyon dolarlık hisse senedi arzı başlattı",
+   "link": "https://tr.investing.com/news/company-news/ormat-technologies-500-milyon-dolarlk-hisse-senedi-arz-baslatt-93CH-4187795",
+   "kaynak": "Investing TR",
+   "ts": 1796766315000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "PAR Technology, baş hukuk müşavirinin emekliliğini ve halef planını duyurdu",
+   "link": "https://tr.investing.com/news/sec-filings/par-technology-bas-hukuk-musavirinin-emekliligini-ve-halef-plann-duyurdu-93CH-4187794",
+   "kaynak": "Investing TR",
+   "ts": 1796766250000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "First Watch, Raymond James TMT ve Tüketici Konferansı’nda büyüme stratejisini açıkladı",
-   "link": "https://tr.investing.com/news/transcripts/first-watch-raymond-james-tmt-ve-tuketici-konferansnda-buyume-stratejisini-acklad-93CH-4187666",
+   "baslik": "Franklin Templeton, Goldman Sachs konferansında büyüme motorunu genişletiyor",
+   "link": "https://tr.investing.com/news/transcripts/franklin-templeton-goldman-sachs-konferansnda-buyume-motorunu-genisletiyor-93CH-4187792",
    "kaynak": "Investing TR",
-   "ts": 1796762957000,
+   "ts": 1796766158000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Amplitude, Raymond James konferansında büyüme, yapay zeka ve marjları ele aldı",
+   "link": "https://tr.investing.com/news/transcripts/amplitude-raymond-james-konferansnda-buyume-yapay-zeka-ve-marjlar-ele-ald-93CH-4187791",
+   "kaynak": "Investing TR",
+   "ts": 1796766152000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Williams Companies’in üst düzey yöneticisi 290.240 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/williams-companiesin-ust-duzey-yoneticisi-290240-dolarlk-hisse-satt-93CH-4187665",
+   "baslik": "B.Riley, MS denemelerinin başarısızlığının ardından Immunic hissesini Nötr’e indirdi",
+   "link": "https://tr.investing.com/news/analyst-ratings/briley-ms-denemelerinin-basarszlgnn-ardndan-immunic-hissesini-notre-indirdi-93CH-4187790",
    "kaynak": "Investing TR",
-   "ts": 1796762854000,
+   "ts": 1796766135000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 1
   },
   {
-   "baslik": "Williams COO Larry Larsen, 948.220 dolarlık şirket hissesi sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/williams-coo-larry-larsen-948220-dolarlk-sirket-hissesi-satt-93CH-4187664",
-   "kaynak": "Investing TR",
-   "ts": 1796762845000,
-   "bolge": "tr",
+   "baslik": "Congress scrambles to avoid government shutdown looming days away",
+   "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+   "kaynak": "CNBC",
+   "ts": 1796765910000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 2
+   "puan": 1
   },
   {
-   "baslik": "Williams Companies yöneticisi 2,15 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/williams-companies-yoneticisi-215-milyon-dolarlk-hisse-satt-93CH-4187663",
-   "kaynak": "Investing TR",
-   "ts": 1796762825000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "York Space Systems, Raymond James konferansında ölçek ve tedarik zinciri stratejisini anlattı",
-   "link": "https://tr.investing.com/news/transcripts/york-space-systems-raymond-james-konferansnda-olcek-ve-tedarik-zinciri-stratejisini-anlatt-93CH-4187662",
-   "kaynak": "Investing TR",
-   "ts": 1796762814000,
+   "baslik": "Volkswagen'de 7 bin 500 pozisyonun kaldırılması planlanıyor",
+   "link": "https://www.bloomberght.com/volkswagen-de-7-bin-500-pozisyonun-kaldirilmasi-planlaniyor-3797086",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796765159000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "CF Bankshares CEO’su 483.607 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cf-bankshares-ceosu-483607-dolarlk-hisse-satt-93CH-4187661",
-   "kaynak": "Investing TR",
-   "ts": 1796762790000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Rapid7, Raymond James TMT ve Tüketici Konferansı’nda büyümeye odaklandı",
-   "link": "https://tr.investing.com/news/transcripts/rapid7-raymond-james-tmt-ve-tuketici-konferansnda-buyumeye-odakland-93CH-4187660",
-   "kaynak": "Investing TR",
-   "ts": 1796762784000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "LiqTech, sanal yatırım konferansında ticari ölçekleme planını paylaştı",
-   "link": "https://tr.investing.com/news/transcripts/liqtech-sanal-yatrm-konferansnda-ticari-olcekleme-plann-paylast-93CH-4187659",
-   "kaynak": "Investing TR",
-   "ts": 1796762770000,
+   "baslik": "Resmi Gazete'de bugün (09.12.2026)",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-09122026-3797085",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796764083000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1378,15 +1441,6 @@
    "puan": 0
   },
   {
-   "baslik": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "kaynak": "CNBC",
-   "ts": 1796758948000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Amazon testing four-legged delivery robots in Austin",
    "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
    "kaynak": "CNBC",
@@ -1394,15 +1448,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-   "link": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-   "kaynak": "CNBC",
-   "ts": 1796758285000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "SPK'den borçlanma aracı ve kira sertifikası ihraçlarına onay",
@@ -1630,15 +1675,6 @@
    "puan": 4
   },
   {
-   "baslik": "Piyasa özeti: 8 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
-   "link": "https://www.bloomberght.com/piyasa-ozeti-8-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3797071",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796743814000,
-   "bolge": "kripto",
-   "onemli": true,
-   "puan": 3
-  },
-  {
    "baslik": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
    "link": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
    "kaynak": "CNBC",
@@ -1691,15 +1727,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-   "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-   "kaynak": "CNBC",
-   "ts": 1796739845000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Yumurta sektöründen planlı üretim ve öngörülebilir ihracat çağrısı",
@@ -2134,15 +2161,6 @@
    "puan": 0
   },
   {
-   "baslik": "Güncel altın fiyatları: 8 Aralık 2026 Salı gram ve çeyrek altın ne kadar oldu?",
-   "link": "https://www.bloomberght.com/guncel-altin-fiyatlari-8-aralik-2026-sali-gram-ve-ceyrek-altin-ne-kadar-oldu-pkh1-3797021",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796713202000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Vance: Hürmüz'de geniş çaplı askeri operasyon düşünmüyoruz",
    "link": "https://www.bloomberght.com/vance-hurmuz-de-genis-capli-askeri-operasyon-dusunmuyoruz-3797020",
    "kaynak": "Bloomberg HT",
@@ -2249,24 +2267,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
-   "link": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
-   "kaynak": "CNBC",
-   "ts": 1796678721000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Bezos'un şirketi Blue Origin 10 milyar dolar yatırım aldı",
-   "link": "https://www.bloomberght.com/bezos-un-sirketi-blue-origin-10-milyar-dolar-yatirim-aldi-3797006",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796678191000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   }
  ],
  "analiz": {
