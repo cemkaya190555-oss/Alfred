@@ -57,6 +57,7 @@ MAX_POZ = {"saatlik": 3, "gunluk": 5}
 MAX_MARUZ = 6.0            # toplam pozisyon büyüklüğü ≤ özkaynağın 6 katı
 MAX_KALDIRAC = 10
 MAX_KAYIP = 0.30
+RISK_BUTCE = 0.075         # açık pozisyonların toplam riski ≤ özkaynağın %7,5'i (risk seviyesi 25/100; 100 = %30 kayıp sınırı)
 DURDUR = 0.71              # başlangıcın %71'i → dur (%30 kayıp sınırı)
 G_DONCHIAN, G_ATR_STOP, G_ATR_IZ, G_EKLEME, G_MAX_EK = 55, 2.5, 3.0, 1.0, 3   # günlük trend ayarları
 ATR_STOP = 1.8
@@ -301,15 +302,35 @@ def kapat(d, p, fiyat, neden, ts, bildir):
 
 
 def kaldirac_sec(buyukluk, oz, fiyat, stop):
-    """Kaldıraç sadece marjini azaltır; risk zarar-kes ile belirlenir. Tasfiye fiyatı zarar-kesten en az %25 uzakta kalır."""
+    """Kaldıraç sadece marjini azaltır; risk zarar-kes ile belirlenir. Tasfiye fiyatı zarar-kesten en az %50 uzakta kalır."""
     mesafe = abs(fiyat - stop) / fiyat
-    return max(1, min(MAX_KALDIRAC, math.floor(0.75 / mesafe)))   # en yüksek güvenli kaldıraç → marjin serbest kalır
+    return max(1, min(MAX_KALDIRAC, math.floor(0.6 / mesafe)))   # en yüksek güvenli kaldıraç → marjin serbest kalır
+
+
+def acik_risk(d):
+    """Tüm zarar-kesler aynı anda çalışırsa kaybedilecek tutar (kârı kilitlenmiş pozisyonlar 0)."""
+    t = 0.0
+    for p in d["acik"]:
+        k = (p["giris"] - p["zararKes"]) if p["yon"] == "long" else (p["zararKes"] - p["giris"])
+        t += max(0.0, k * p["miktar"])
+    return t
+
+
+def risk_seviyesi(d):
+    return round(acik_risk(d) / (d["ozkaynak"] * MAX_KAYIP) * 100, 1) if d["ozkaynak"] > 0 else 0
 
 
 def ac(d, sembol, yon, fiyat, stop, hedef, gerekce, kaynak, ts, bildir, risk_oran=None, strateji="saatlik"):
     oz = d["ozkaynak"]
     dd = 1 - oz / d["zirve"]
-    risk_oran = risk_oran or risk_kademe(onerilen_risk(strateji), dd)
+    kalan = (RISK_BUTCE * oz - acik_risk(d)) / oz          # risk bütçesinde kalan pay
+    if kalan < 0.004:
+        return False
+    if not risk_oran:
+        taban = risk_kademe(onerilen_risk(strateji), dd)
+        hedef_r = max(taban, min(RISK_TAVAN, kalan / 2)) if dd < 0.10 else taban   # bütçe boşsa daha büyük gir
+        risk_oran = min(hedef_r, kalan)
+    risk_oran = min(risk_oran, kalan)
     mesafe = abs(fiyat - stop)
     if mesafe <= 0 or mesafe / fiyat < 0.002:
         return False
@@ -406,7 +427,9 @@ def gun_yonet(d, p, md, ts, bildir):
     ilerleme = (son - p["son_ekleme"]) if L else (p["son_ekleme"] - son)
     if ilerleme >= G_EKLEME * a and len(p.get("eklemeler", [])) < G_MAX_EK and not d["durduruldu"]:
         oz = d["ozkaynak"]
-        risk = oz * risk_kademe(onerilen_risk("gunluk"), 1 - oz / d["zirve"])
+        risk = min(oz * risk_kademe(onerilen_risk("gunluk"), 1 - oz / d["zirve"]), RISK_BUTCE * oz - acik_risk(d))
+        if risk <= oz * 0.003:
+            return
         mesafe = abs(son - p["zararKes"])
         if mesafe / son < 0.003:
             return
@@ -758,6 +781,8 @@ def calis(bildir):
         d["bakilan"] = d.get("bakilan", [])[-600:]
 
     d["ozkaynak"] = round(ozkaynak(d), 2)
+    d["risk_seviyesi"] = risk_seviyesi(d)
+    d["kurallar"]["risk_butce"] = RISK_BUTCE
     bugun = datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d")
     if d["gunluk"] and d["gunluk"][-1]["tarih"] == bugun:
         d["gunluk"][-1]["ozkaynak"] = d["ozkaynak"]
