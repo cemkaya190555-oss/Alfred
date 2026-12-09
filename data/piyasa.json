@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-09T04:49:13+00:00",
+ "guncelleme": "2026-12-09T06:56:32+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.0676,
-   "degisim": 0.1
+   "deger": 51.0573,
+   "degisim": 0.08
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.5076,
-   "degisim": 0.05
+   "deger": 55.4481,
+   "degisim": -0.05
   },
   {
    "ad": "Gram altın",
-   "deger": 6252.04,
-   "degisim": 0.38
+   "deger": 6202.19,
+   "degisim": -0.42
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47502.53,
-   "degisim": 0.21
+   "deger": 47643.79,
+   "degisim": 0.51
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -1.19
   },
   "AVAX-USD": {
-   "fiyat": 5.649,
+   "fiyat": 5.636,
    "para": "USD",
-   "degisim": 1.22
+   "degisim": 0.99
   },
   "BIMAS.IS": {
    "fiyat": 372.25,
@@ -69,9 +69,9 @@
    "degisim": -0.2
   },
   "BTC-USD": {
-   "fiyat": 47502.53,
+   "fiyat": 47643.79,
    "para": "USD",
-   "degisim": 0.21
+   "degisim": 0.51
   },
   "CCOLA.IS": {
    "fiyat": 79.65,
@@ -99,14 +99,14 @@
    "degisim": -1.72
   },
   "ETH-USD": {
-   "fiyat": 1421.68,
+   "fiyat": 1418.3,
    "para": "USD",
-   "degisim": -1.42
+   "degisim": -1.65
   },
   "EURTRY=X": {
-   "fiyat": 55.5076,
+   "fiyat": 55.4481,
    "para": "TRY",
-   "degisim": 0.05
+   "degisim": -0.05
   },
   "GARAN.IS": {
    "fiyat": 136.9,
@@ -114,14 +114,14 @@
    "degisim": -1.86
   },
   "GBPTRY=X": {
-   "fiyat": 66.4897,
+   "fiyat": 66.4044,
    "para": "TRY",
-   "degisim": 0.24
+   "degisim": 0.11
   },
   "GC=F": {
-   "fiyat": 3807.9,
+   "fiyat": 3778.3,
    "para": "USD",
-   "degisim": 0.28
+   "degisim": -0.5
   },
   "GDXW": {
    "fiyat": 31.291,
@@ -159,9 +159,9 @@
    "degisim": -2.0
   },
   "MINA-USD": {
-   "fiyat": 0.039,
+   "fiyat": 0.0386,
    "para": "USD",
-   "degisim": 1.06
+   "degisim": 0.02
   },
   "MSFT": {
    "fiyat": 476.88,
@@ -189,9 +189,9 @@
    "degisim": 7.09
   },
   "SOL-USD": {
-   "fiyat": 59.6,
+   "fiyat": 59.58,
    "para": "USD",
-   "degisim": 0.59
+   "degisim": 0.56
   },
   "THYAO.IS": {
    "fiyat": 309.75,
@@ -209,9 +209,9 @@
    "degisim": -1.42
   },
   "USDTRY=X": {
-   "fiyat": 51.0676,
+   "fiyat": 51.0573,
    "para": "TRY",
-   "degisim": 0.1
+   "degisim": 0.08
   },
   "VEYAS.IS": {
    "fiyat": 67.3,
@@ -219,9 +219,9 @@
    "degisim": -11.16
   },
   "XRP-USD": {
-   "fiyat": 0.7888,
+   "fiyat": 0.7856,
    "para": "USD",
-   "degisim": 0.11
+   "degisim": -0.29
   },
   "XU100.IS": {
    "fiyat": 10665.3,
@@ -244,9 +244,9 @@
    "degisim": 0.84
   },
   "GRAM_ALTIN": {
-   "fiyat": 6252.04,
+   "fiyat": 6202.19,
    "para": "TRY",
-   "degisim": 0.38
+   "degisim": -0.42
   }
  },
  "usdtry_gecmis": {
@@ -1186,80 +1186,242 @@
   "2026-12-04": 50.9838,
   "2026-12-07": 50.9794,
   "2026-12-08": 51.0186,
-  "2026-12-09": 51.067
+  "2026-12-09": 51.0609
  },
  "haberler": [
   {
-   "baslik": "Kinder Morgan’da üst düzey yönetici 205.796 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/kinder-morganda-ust-duzey-yonetici-205796-dolarlk-hisse-satt-93CH-4188042",
+   "baslik": "Çin, çiğ sütte yeterliliğini yüzde 70'in üzerine çıkarmayı hedefliyor",
+   "link": "https://www.bloomberght.com/cin-cig-sutte-yeterliligini-yuzde-70in-uzerine-cikarmayi-hedefliyor-3797105",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796798108000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Lightspeed, Netskope hisselerinden 158.556 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-netskope-hisselerinden-158556-dolar-degerinde-sats-yapt-93CH-4188092",
    "kaynak": "Investing TR",
-   "ts": 1796790764000,
+   "ts": 1796797948000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "SentinelOne CEO’su vergi yükümlülükleri için 1,28 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/sentinelone-ceosu-vergi-yukumlulukleri-icin-128-milyon-dolarlk-hisse-satt-93CH-4188041",
+   "baslik": "Lightspeed, dağıtımların ardından Netskope hisselerinden 158.556 dolar elde etti",
+   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-dagtmlarn-ardndan-netskope-hisselerinden-158556-dolar-elde-etti-93CH-4188091",
    "kaynak": "Investing TR",
-   "ts": 1796790758000,
+   "ts": 1796797942000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "SentinelOne’ın hukuk direktörü 275.322 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/sentinelonen-hukuk-direktoru-275322-dolarlk-hisse-satt-93CH-4188040",
+   "baslik": "Extra Space Storage’ın CAO’su 910.633 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/extra-space-storagen-caosu-910633-dolarlk-hisse-satt-93CH-4188090",
    "kaynak": "Investing TR",
-   "ts": 1796790739000,
+   "ts": 1796797902000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Megaport hisseleri neden bugün yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/megaport-hisseleri-neden-bugun-yukseliyor-93CH-4188039",
-   "kaynak": "Investing TR",
-   "ts": 1796790730000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "ATI yönetim kurulu üyesi 1,92 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ati-yonetim-kurulu-uyesi-192-milyon-dolarlk-hisse-satt-93CH-4188038",
-   "kaynak": "Investing TR",
-   "ts": 1796790726000,
+   "baslik": "Dolar ve Euro kuru bugün ne kadar oldu? 9 Aralık 2026 döviz fiyatları…",
+   "link": "https://www.bloomberght.com/dolar-ve-euro-kuru-bugun-ne-kadar-oldu-9-aralik-2026-doviz-fiyatlari-pkh2-3797100",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796797801000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Gates Capital, XBP Global Holdings hisselerinde 1,19 milyon dolarlık alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/gates-capital-xbp-global-holdings-hisselerinde-119-milyon-dolarlk-alm-yapt-93CH-4188037",
+   "baslik": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+   "kaynak": "CNBC",
+   "ts": 1796797455000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Altın Fed kararı öncesi dar aralıkta işlem görüyor",
+   "link": "https://www.bloomberght.com/altin-fed-karari-oncesi-dar-aralikta-islem-goruyor-3797095",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796797318000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "Neurocrine Biosciences CFO’su 4,54 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/neurocrine-biosciences-cfosu-454-milyon-dolarlk-hisse-satt-93CH-4188088",
    "kaynak": "Investing TR",
-   "ts": 1796789826000,
+   "ts": 1796797049000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "AAON CEO’su Matthew Tobolski, 533.625 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/aaon-ceosu-matthew-tobolski-533625-dolarlk-hisse-satt-93CH-4188087",
+   "kaynak": "Investing TR",
+   "ts": 1796796997000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Kyntra Bio CEO’su şirket hissesi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/kyntra-bio-ceosu-sirket-hissesi-satn-ald-93CH-4188036",
+   "baslik": "Morgan Stanley, FedEx Freight hissesine \"Eşit Ağırlık\" notu ve 110 dolar hedef fiyat belirledi",
+   "link": "https://tr.investing.com/news/analyst-ratings/morgan-stanley-fedex-freight-hissesine-esit-agrlk-notu-ve-110-dolar-hedef-fiyat-belirledi-93CH-4188083",
    "kaynak": "Investing TR",
-   "ts": 1796789796000,
+   "ts": 1796796760000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 1
+   "onemli": true,
+   "puan": 5
   },
   {
-   "baslik": "Trump’ın yardımcısı, faiz kararı öncesinde Fed yöneticilerine e-posta gönderdi",
-   "link": "https://tr.investing.com/news/world-news/trumpn-yardmcs-faiz-karar-oncesinde-fed-yoneticilerine-eposta-gonderdi-4188034",
-   "kaynak": "Investing TR",
-   "ts": 1796789714000,
+   "baslik": "AJet küresel risklere rağmen büyümesini hız kesmeden sürdürüyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ajet-kuresel-risklere-ragmen-buyumesini-hiz-kesmeden-surduruyor/4152599",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796796469000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Küresel piyasalarda gözler Fed'in faiz kararına çevrildi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-fedin-faiz-kararina-cevrildi/4152594",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796796207000,
    "bolge": "tr",
    "onemli": true,
    "puan": 8
+  },
+  {
+   "baslik": "Küresel piyasalarda Fed heyecanı",
+   "link": "https://www.bloomberght.com/kuresel-piyasalarda-fed-heyecani-3797094",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796796191000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "kaynak": "CNBC",
+   "ts": 1796796191000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Beta Bionics yöneticisi şirkete ait hisse senetlerinden 68.986 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/beta-bionics-yoneticisi-sirkete-ait-hisse-senetlerinden-68986-dolar-degerinde-sats-yapt-93CH-4188073",
+   "kaynak": "Investing TR",
+   "ts": 1796796158000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Beta Bionics yetkilisi şirkete ait 66.527 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/beta-bionics-yetkilisi-sirkete-ait-66527-dolarlk-hisse-satt-93CH-4188072",
+   "kaynak": "Investing TR",
+   "ts": 1796796136000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Beta Bionics CFO, 105.245 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/beta-bionics-cfo-105245-dolarlk-hisse-satt-93CH-4188071",
+   "kaynak": "Investing TR",
+   "ts": 1796796134000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Beta Bionics CEO, vergi yükümlülükleri için 265.934 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/beta-bionics-ceo-vergi-yukumlulukleri-icin-265934-dolarlk-hisse-satt-93CH-4188070",
+   "kaynak": "Investing TR",
+   "ts": 1796796122000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+   "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+   "kaynak": "CNBC",
+   "ts": 1796796001000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Petrolde yeniden 90 dolar testi",
+   "link": "https://www.bloomberght.com/petrolde-yeniden-90-dolar-testi-3797093",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796795873000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Wall Street, Bitcoin'i yapay zekadan korumak için harekete geçti",
+   "link": "https://www.bloomberght.com/wall-street-bitcoini-yapay-zekadan-korumak-icin-harekete-gecti-3797092",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796795636000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Yapay zeka devlerinde güvenlik ve finansman gündemi",
+   "link": "https://www.bloomberght.com/yapay-zeka-devlerinde-guvenlik-ve-finansman-gundemi-3797091",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796795193000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Fed toplantısı öncesi bilmeniz gerekenler",
+   "link": "https://www.bloomberght.com/fed-toplantisi-oncesi-bilmeniz-gerekenler-3797090",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796795032000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Asgari ücrette süreç başlıyor: Masada işçi yine yok",
+   "link": "https://www.bloomberght.com/milyonlari-ilgilendiren-asgari-ucrette-surec-basliyor-3797089",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796794782000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Husilerden Riyad'da yeni saldırılar",
+   "link": "https://www.bloomberght.com/husilerden-riyad-da-yeni-saldirilar-3797088",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796794442000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+   "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "kaynak": "CNBC",
+   "ts": 1796792378000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
   },
   {
    "baslik": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
@@ -1269,24 +1431,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Ridgepost Capital’ın büyük hissedarı Mel Williams, 3,04 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ridgepost-capitaln-buyuk-hissedar-mel-williams-304-milyon-dolarlk-hisse-satt-93CH-4188033",
-   "kaynak": "Investing TR",
-   "ts": 1796788935000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ball Corp kontrolörü Nate C. Carey, 575.547 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ball-corp-kontroloru-nate-c-carey-575547-dolarlk-hisse-satt-93CH-4188032",
-   "kaynak": "Investing TR",
-   "ts": 1796788914000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
@@ -1305,15 +1449,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
-   "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-   "kaynak": "CNBC",
-   "ts": 1796786099000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
@@ -1676,15 +1811,6 @@
    "puan": 0
   },
   {
-   "baslik": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
-   "link": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-   "kaynak": "CNBC",
-   "ts": 1796747247000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 7
-  },
-  {
    "baslik": "ABD'den İran petrolünün taşınmasına aracılık eden uluslararası ağa yaptırım",
    "link": "https://www.aa.com.tr/tr/ekonomi/abdden-iran-petrolunun-tasinmasina-aracilik-eden-uluslararasi-aga-yaptirim/4152187",
    "kaynak": "AA Ekonomi",
@@ -1802,15 +1928,6 @@
    "puan": 0
   },
   {
-   "baslik": "Congress eyes first farm bill passage since 2018",
-   "link": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
-   "kaynak": "CNBC",
-   "ts": 1796737908000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "AB ülkelerinin AR-GE harcamaları geçen yıl 422 milyar avroya yükseldi",
    "link": "https://www.aa.com.tr/tr/ekonomi/ab-ulkelerinin-ar-ge-harcamalari-gecen-yil-422-milyar-avroya-yukseldi/4151988",
    "kaynak": "AA Ekonomi",
@@ -1827,15 +1944,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-   "link": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
-   "kaynak": "CNBC",
-   "ts": 1796736952000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "60 saniyede ekonomide bugün (08 Aralık 2026)",
@@ -2135,24 +2243,6 @@
    "puan": 0
   },
   {
-   "baslik": "Kasımda en yüksek aylık reel getiri mevduat faizinde oldu",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kasimda-en-yuksek-aylik-reel-getiri-mevduat-faizinde-oldu/4151370",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796715101000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Türkiye'de sağlık harcamaları 2025'te 3 trilyon 422 milyar lirayı geçti",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-saglik-harcamalari-2025te-3-trilyon-422-milyar-lirayi-gecti/4151367",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796714982000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Alman sanayisinde 2,5 yılın en sert düşüşü",
    "link": "https://www.bloomberght.com/alman-sanayisinde-2-5-yilin-en-sert-dususu-3797028",
    "kaynak": "Bloomberg HT",
@@ -2178,96 +2268,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "TÜSEDAD: Sektördeki belirsizlik daha da derinleşiyor",
-   "link": "https://www.bloomberght.com/tusedad-sektordeki-belirsizlik-daha-da-derinlesiyor-3797025",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796713450000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Vance: Hürmüz'de geniş çaplı askeri operasyon düşünmüyoruz",
-   "link": "https://www.bloomberght.com/vance-hurmuz-de-genis-capli-askeri-operasyon-dusunmuyoruz-3797020",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796713178000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "ABD Dışişleri Bakanlığı'nın küresel ödeme sistemine siber saldırı",
-   "link": "https://www.bloomberght.com/abd-disisleri-bakanligi-nin-kuresel-odeme-sistemine-siber-saldiri-3797019",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796712954000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çelebi'den Hindistan'a karşı tahkim adımı",
-   "link": "https://www.bloomberght.com/celebi-den-hindistana-karsi-tahkim-adimi-3797017",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796711731000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Petrol fiyatlarında arz bolluğunun baskısı sürüyor",
-   "link": "https://www.bloomberght.com/petrol-fiyatlarinda-arz-bollugunun-baskisi-suruyor-3797015",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796711535000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Çin'in ithalatında petrol alımları ve çip fiyatlarıyla beş yılın en hızlı artışı",
-   "link": "https://www.bloomberght.com/cinin-ithalatinda-petrol-alimlari-ve-cip-fiyatlariyla-bes-yilin-en-hizli-artisi-3797012",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796710764000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Borsa İstanbul'da kredili işlem hacmi zirveden yarı yarıya geriledi",
-   "link": "https://www.bloomberght.com/borsa-istanbulda-kredili-islem-hacmi-zirveden-yari-yariya-geriledi-3797011",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796709185000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Küresel piyasalarda temkinli atmosfer",
-   "link": "https://www.bloomberght.com/kuresel-piyasalarda-temkinli-atmosfer-3797010",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796707976000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Motorine indirim geldi",
-   "link": "https://www.bloomberght.com/motorine-indirim-geldi-3797009",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796707398000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "BofA: Dolardaki düşüşler alım fırsatı",
-   "link": "https://www.bloomberght.com/bofa-dolardaki-dususler-alim-firsati-3797008",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796706865000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   }
  ],
  "analiz": {
