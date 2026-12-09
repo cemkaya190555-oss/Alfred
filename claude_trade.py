@@ -303,9 +303,7 @@ def kapat(d, p, fiyat, neden, ts, bildir):
 def kaldirac_sec(buyukluk, oz, fiyat, stop):
     """Kaldıraç sadece marjini azaltır; risk zarar-kes ile belirlenir. Tasfiye fiyatı zarar-kesten en az %25 uzakta kalır."""
     mesafe = abs(fiyat - stop) / fiyat
-    lev_max = max(1, min(MAX_KALDIRAC, math.floor(0.75 / mesafe)))
-    gerek = max(1, math.ceil(buyukluk / (oz * 0.4)))
-    return min(lev_max, gerek)
+    return max(1, min(MAX_KALDIRAC, math.floor(0.75 / mesafe)))   # en yüksek güvenli kaldıraç → marjin serbest kalır
 
 
 def ac(d, sembol, yon, fiyat, stop, hedef, gerekce, kaynak, ts, bildir, risk_oran=None, strateji="saatlik"):
@@ -682,6 +680,15 @@ def calis(bildir):
         d["notlar"].insert(0, {"tarih": d["baslangic"], "metin":
             "Hesap 1.000 $ ile açıldı."})
 
+    if d.get("marjin_surum") != 2:   # açık pozisyonların marjinini güvenli en yüksek kaldıraca çek (izole marjin azaltma)
+        d["marjin_surum"] = 2
+        for p in d["acik"]:
+            yeni = kaldirac_sec(0, d["ozkaynak"], p["giris"], p["zararKes"])
+            if yeni > p["kaldirac"]:
+                m2 = p["miktar"] * p["giris"] / yeni
+                d["nakit"] += p["marjin"] - m2
+                p["marjin"], p["kaldirac"] = m2, yeni
+                p["tasfiye"] = round(p["giris"] * (1 - 0.9 / yeni) if p["yon"] == "long" else p["giris"] * (1 + 0.9 / yeni), 6)
     if d.get("strateji_surum") != 2:
         d["strateji_surum"] = 2
         d["notlar"].insert(0, {"tarih": datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d"), "metin":
