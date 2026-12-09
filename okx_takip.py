@@ -20,6 +20,7 @@ CIKTI = os.path.join(KOK, "data", "okx.json")
 HOSTLAR = ["https://www.okx.com", "https://tr.okx.com"]
 YOL_ACIK = "/priapi/v5/ecotrade/public/community/user/position-current"
 YOL_GECMIS = "/priapi/v5/ecotrade/public/community/user/position-history"
+YOL_VARLIK = "/priapi/v5/ecotrade/public/community/user/asset"
 BASLIK = {  # tarayıcı gibi görün: OKX/Cloudflare "bot" imzalı istekleri engelleyebiliyor
     "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
     "Accept": "application/json, text/plain, */*",
@@ -146,6 +147,43 @@ def acik_oku(okx, kod):
     return [sade_acik(p) for p in ps if p.get("instId")]
 
 
+def bakiye_oku(okx, kod):
+    """Trader'ın toplam hesap büyüklüğü (USDT). Okunamazsa None."""
+    try:
+        d = okx(YOL_VARLIK, {"uniqueName": kod, "t": str(int(time.time() * 1000))})
+        t = sum(float(x.get("amount") or 0) for x in d if isinstance(x, dict))
+        return t if t > 0 else None
+    except Exception as e:
+        print("Bakiye okunamadı:", e)
+        return None
+
+
+def sermaye():
+    try:
+        v = float((os.environ.get("CEM_SERMAYE") or "").replace(".", "").replace(",", ".") or 0)
+        return v if v > 0 else None
+    except ValueError:
+        return None
+
+
+def tl(x):
+    return f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def oneri(p, bakiye, ser):
+    """Efe'nin marjin/hesap oranını Cem'in sanal sermayesine uygular."""
+    try:
+        m, lev = float(p.get("margin") or 0), float(p.get("lever") or 0)
+    except ValueError:
+        return ""
+    if not (bakiye and ser and m > 0 and lev > 0):
+        return ""
+    oran = m / bakiye
+    marj = ser * oran
+    return (f"\n\n💡 <b>Cem</b>, {tl(ser)} USDT sanal sermayenle aynı oranda (%{tl(oran * 100)}):\n"
+            f"<b>{tl(marj)} USDT</b> marjin · <b>{lev:g}x</b> kaldıraç → pozisyon büyüklüğü ≈ {tl(marj * lev)} USDT")
+
+
 def gecmis_oku(okx, kod):
     d = okx(YOL_GECMIS, {"uniqueName": kod, "instType": "SWAP", "limit": "30", "t": str(int(time.time() * 1000))})
     return [sade_gecmis(p) for p in d if isinstance(p, dict) and p.get("instId")]
@@ -164,6 +202,13 @@ def calis(ayarlar, okx=okx_get, simdi=None, bildir=telegram):
 
     acik = acik_oku(okx, kod)
     gecmis = gecmis_oku(okx, kod)
+    bakiye = bakiye_oku(okx, kod)
+    ser = sermaye()
+    for p in acik:
+        try:
+            p["oran"] = round(float(p.get("margin") or 0) / bakiye, 6) if bakiye else None
+        except ValueError:
+            p["oran"] = None
 
     try:
         with open(CIKTI, encoding="utf-8") as f:
@@ -209,15 +254,17 @@ def calis(ayarlar, okx=okx_get, simdi=None, bildir=telegram):
 
     for p in yeni:
         bildir(f"🟢 <b>{trader} yeni işlem açtı</b>\n{parite(p['instId'])} · {yon(p['posSide'])} · {p['lever']}x\n"
-               f"Giriş: {p['openAvgPx']}\nMarjin: {p.get('margin') or '-'} USDT", butonlar)
+               f"Giriş: {p['openAvgPx']}\nMarjin: {p.get('margin') or '-'} USDT" + oneri(p, bakiye, ser), butonlar)
     for p, a, b in degisen:
         bildir(f"{'➕' if b > a else '➖'} <b>{trader} pozisyonu {'büyüttü' if b > a else 'küçülttü'}</b>\n"
-               f"{parite(p['instId'])} · {yon(p['posSide'])} · {p['lever']}x\nMiktar: {a:g} → {b:g}\nOrt. giriş: {p['openAvgPx']}", butonlar)
+               f"{parite(p['instId'])} · {yon(p['posSide'])} · {p['lever']}x\nMiktar: {a:g} → {b:g}\nOrt. giriş: {p['openAvgPx']}"
+               + (oneri(p, bakiye, ser).replace("aynı oranda", "güncel oranda toplam") if ser else ""), butonlar)
     for p, h in kapanan:
         oran = h.get("pnlRatio")
         oran_txt = f"{float(oran) * 100:+.2f}%".replace(".", ",") if oran not in (None, "") else "-"
         bildir(f"🔴 <b>{trader} işlemi kapattı</b>\n{parite(p['instId'])} · {yon(p['posSide'])} · {p['lever']}x\n"
-               f"Giriş: {p['openAvgPx']} → Çıkış: {h.get('closeAvgPx') or '-'}\nK/Z: {oran_txt}", butonlar)
+               f"Giriş: {p['openAvgPx']} → Çıkış: {h.get('closeAvgPx') or '-'}\nK/Z: {oran_txt}"
+               + ("\n\n💡 <b>Cem</b>, bu işlemi açtıysan sen de kapatabilirsin." if ser else ""), butonlar)
 
     degisti = ilk or bool(yeni or kapanan or degisen) or bool((onceki or {}).get("hata"))
     son_yazma = 0
@@ -234,7 +281,7 @@ def calis(ayarlar, okx=okx_get, simdi=None, bildir=telegram):
     os.makedirs(os.path.dirname(CIKTI), exist_ok=True)
     with open(CIKTI, "w", encoding="utf-8") as f:
         json.dump({"guncelleme": datetime.fromtimestamp(simdi, timezone.utc).isoformat(timespec="seconds"),
-                   "trader": trader, "uniqueCode": kod, "acik": acik, "gecmis": gecmis,
+                   "trader": trader, "uniqueCode": kod, "bakiye": bakiye, "acik": acik, "gecmis": gecmis,
                    "olaylar": olaylar[:60]}, f, ensure_ascii=False, indent=1)
     print(f"Yazıldı: {len(acik)} açık, {len(yeni)} yeni, {len(kapanan)} kapanan.")
     return True
