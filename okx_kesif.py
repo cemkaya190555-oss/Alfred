@@ -4,9 +4,10 @@ Gizli bilgi kullanmaz; sadece herkese açık sayfayı ziyaret eder."""
 import asyncio, json, re, time
 from playwright.async_api import async_playwright
 
-LINKLER = ["https://okx.com/ul/6MGCVZe", "https://okx.com/ul/LoEShnj"]
+UID = "872853794462498818"
+LINKLER = [f"https://www.okx.com/en/orbit/user/{UID}", f"https://my.okx.com/en/orbit/user/{UID}", f"https://www.okx.com/en-eu/orbit/user/{UID}"]
 ANAHTAR = re.compile(r"instId|posSide|avgPx|openAvgPx|lever|upl|position|subPos", re.I)
-SEKME = ["Trading", "Positions", "Current positions", "Portfolio", "İşlem", "Pozisyonlar", "Trades"]
+SEKME = ["Trading", "Positions", "Current positions", "Position history", "History", "Portfolio"]
 
 async def incele(b, link, sonuc):
     ctx = await b.new_context(locale="en-US", viewport={"width": 1280, "height": 900},
@@ -23,15 +24,18 @@ async def incele(b, link, sonuc):
             t = await r.text()
         except Exception:
             return
-        if ANAHTAR.search(t):
-            kayit["adaylar"].append({"url": u[:600], "durum": r.status, "ornek": t[:2500]})
+        if "priapi" in u or ANAHTAR.search(t):
+            kayit["adaylar"].append({"url": u[:600], "durum": r.status, "ornek": t[:1800]})
     pg.on("response", yanit)
     try:
         await pg.goto(link, wait_until="domcontentloaded", timeout=60000)
         await pg.wait_for_timeout(8000)
+        kayit["dugmeler"] = [x.strip() for x in await pg.locator("[role=tab], button, a[href*='orbit']").all_inner_texts() if x.strip()][:120]
         for s in SEKME:
             try:
-                el = pg.get_by_text(s, exact=True).first
+                el = pg.get_by_role("tab", name=re.compile(s, re.I)).first
+                if not await el.count():
+                    el = pg.get_by_text(re.compile("^" + s + "$", re.I)).first
                 if await el.count():
                     await el.click(timeout=3000)
                     kayit["sekmeler"].append(s)
