@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-09T21:23:26+00:00",
+ "guncelleme": "2026-12-09T23:24:08+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.0515,
-   "degisim": 0.06
+   "deger": 51.0594,
+   "degisim": 0.08
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.6046,
-   "degisim": 0.23
+   "deger": 55.666,
+   "degisim": 0.34
   },
   {
    "ad": "Gram altın",
-   "deger": 6341.0,
-   "degisim": 1.81
+   "deger": 6309.15,
+   "degisim": 1.3
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 50200.33,
-   "degisim": 6.14
+   "deger": 50360.28,
+   "degisim": 6.48
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 4.87
   },
   "AVAX-USD": {
-   "fiyat": 5.766,
+   "fiyat": 5.768,
    "para": "USD",
-   "degisim": 1.48
+   "degisim": 1.52
   },
   "BIMAS.IS": {
    "fiyat": 377.25,
@@ -69,9 +69,9 @@
    "degisim": 3.14
   },
   "BTC-USD": {
-   "fiyat": 50200.33,
+   "fiyat": 50360.28,
    "para": "USD",
-   "degisim": 6.14
+   "degisim": 6.48
   },
   "CCOLA.IS": {
    "fiyat": 76.8,
@@ -99,14 +99,14 @@
    "degisim": 2.73
   },
   "ETH-USD": {
-   "fiyat": 1507.82,
+   "fiyat": 1508.83,
    "para": "USD",
-   "degisim": 5.53
+   "degisim": 5.6
   },
   "EURTRY=X": {
-   "fiyat": 55.6046,
+   "fiyat": 55.666,
    "para": "TRY",
-   "degisim": 0.23
+   "degisim": 0.34
   },
   "GARAN.IS": {
    "fiyat": 136.3,
@@ -114,14 +114,14 @@
    "degisim": -0.58
   },
   "GBPTRY=X": {
-   "fiyat": 66.6205,
+   "fiyat": 66.6125,
    "para": "TRY",
-   "degisim": 0.44
+   "degisim": 0.42
   },
   "GC=F": {
-   "fiyat": 3863.3,
+   "fiyat": 3843.3,
    "para": "USD",
-   "degisim": 1.74
+   "degisim": 1.22
   },
   "GDXW": {
    "fiyat": 32.53,
@@ -159,9 +159,9 @@
    "degisim": 2.19
   },
   "MINA-USD": {
-   "fiyat": 0.0384,
+   "fiyat": 0.0387,
    "para": "USD",
-   "degisim": -2.67
+   "degisim": -1.91
   },
   "MSFT": {
    "fiyat": 457.89,
@@ -189,9 +189,9 @@
    "degisim": -5.01
   },
   "SOL-USD": {
-   "fiyat": 61.92,
+   "fiyat": 62.04,
    "para": "USD",
-   "degisim": 3.8
+   "degisim": 4.01
   },
   "THYAO.IS": {
    "fiyat": 309.5,
@@ -209,9 +209,9 @@
    "degisim": 1.73
   },
   "USDTRY=X": {
-   "fiyat": 51.0515,
+   "fiyat": 51.0594,
    "para": "TRY",
-   "degisim": 0.06
+   "degisim": 0.08
   },
   "VEYAS.IS": {
    "fiyat": 71.3,
@@ -219,9 +219,9 @@
    "degisim": 4.47
   },
   "XRP-USD": {
-   "fiyat": 0.8143,
+   "fiyat": 0.8138,
    "para": "USD",
-   "degisim": 3.22
+   "degisim": 3.15
   },
   "XU100.IS": {
    "fiyat": 10812.17,
@@ -244,9 +244,9 @@
    "degisim": 0.16
   },
   "GRAM_ALTIN": {
-   "fiyat": 6341.0,
+   "fiyat": 6309.15,
    "para": "TRY",
-   "degisim": 1.81
+   "degisim": 1.3
   }
  },
  "usdtry_gecmis": {
@@ -1186,77 +1186,230 @@
   "2026-12-04": 50.9838,
   "2026-12-07": 50.9794,
   "2026-12-08": 51.0186,
-  "2026-12-09": 51.0306
+  "2026-12-09": 51.0594
  },
  "haberler": [
   {
-   "baslik": "Broadcom beats on earnings and revenue, issues strong guidance",
+   "baslik": "Adobe, 2026 4. çeyrek tahminlerini aştı ancak hisse senedi düştü",
+   "link": "https://tr.investing.com/news/transcripts/adobe-2026-4-ceyrek-tahminlerini-ast-ancak-hisse-senedi-dustu-93CH-4189702",
+   "kaynak": "Investing TR",
+   "ts": 1796858070000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "UMH Properties kredi limitini 340 milyon dolara çıkardı, BofA’yı da dahil etti",
+   "link": "https://tr.investing.com/news/company-news/umh-properties-kredi-limitini-340-milyon-dolara-ckard-bofay-da-dahil-etti-93CH-4189701",
+   "kaynak": "Investing TR",
+   "ts": 1796857997000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
    "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
    "kaynak": "CNBC",
-   "ts": 1796851388000,
+   "ts": 1796857932000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "BRT Apartments 0,25 dolar temettü açıkladı, DRIP programını askıya aldı",
-   "link": "https://tr.investing.com/news/company-news/brt-apartments-025-dolar-temettu-acklad-drip-programn-askya-ald-93CH-4189513",
+   "baslik": "Immunocore, brenetafusp Faz 1 verilerini ESMO-IO 2026’da sunacak",
+   "link": "https://tr.investing.com/news/company-news/immunocore-brenetafusp-faz-1-verilerini-esmoio-2026da-sunacak-93CH-4189700",
    "kaynak": "Investing TR",
-   "ts": 1796851280000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Cohu, seramik ısıtıcı tedarikini güvence altına almak için Oasis Materials’ı satın aldı",
-   "link": "https://tr.investing.com/news/company-news/cohu-seramik-stc-tedarikini-guvence-altna-almak-icin-oasis-materials-satn-ald-93CH-4189511",
-   "kaynak": "Investing TR",
-   "ts": 1796851273000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Carriage Services, Florida’da iki cenaze evi satın aldı",
-   "link": "https://tr.investing.com/news/company-news/carriage-services-floridada-iki-cenaze-evi-satn-ald-93CH-4189510",
-   "kaynak": "Investing TR",
-   "ts": 1796851269000,
+   "ts": 1796857754000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Independent Bank Corp. hisse başına 0,64 dolar temettü açıkladı",
-   "link": "https://tr.investing.com/news/company-news/independent-bank-corp-hisse-basna-064-dolar-temettu-acklad-93CH-4189509",
+   "baslik": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "kaynak": "CNBC",
+   "ts": 1796857738000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Pinnacle West, hisse başına 0,925 dolar temettü açıkladı",
+   "link": "https://tr.investing.com/news/company-news/pinnacle-west-hisse-basna-0925-dolar-temettu-acklad-93CH-4189699",
    "kaynak": "Investing TR",
-   "ts": 1796851264000,
+   "ts": 1796857734000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Keurig Dr Pepper hisse başına 0,23 dolar temettü açıkladı",
-   "link": "https://tr.investing.com/news/company-news/keurig-dr-pepper-hisse-basna-023-dolar-temettu-acklad-93CH-4189508",
-   "kaynak": "Investing TR",
-   "ts": 1796851263000,
-   "bolge": "tr",
+   "baslik": "House advances bill to curb congressional stock trading, with few legislative days left",
+   "link": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+   "kaynak": "CNBC",
+   "ts": 1796857663000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "VA sendikası, Trump’ın uzlaşmazlık paneli atamalarına dava açtı",
-   "link": "https://tr.investing.com/news/world-news/va-sendikas-trumpn-uzlasmazlk-paneli-atamalarna-dava-act-93CH-4189506",
+   "baslik": "TFS Financial, Brad Stefanski’yi 2027’den itibaren başkan olarak atadı",
+   "link": "https://tr.investing.com/news/sec-filings/tfs-financial-brad-stefanskiyi-2027den-itibaren-baskan-olarak-atad-93CH-4189698",
    "kaynak": "Investing TR",
-   "ts": 1796851190000,
+   "ts": 1796857578000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Byrna Technologies, Sidoti yatırımcı konferansında geniş kapsamlı güvenlik stratejisini açıkladı",
-   "link": "https://tr.investing.com/news/transcripts/byrna-technologies-sidoti-yatrmc-konferansnda-genis-kapsaml-guvenlik-stratejisini-acklad-93CH-4189505",
+   "baslik": "Rockwell Automation yöneticisi 1,24 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/rockwell-automation-yoneticisi-124-milyon-dolarlk-hisse-satt-93CH-4189695",
    "kaynak": "Investing TR",
-   "ts": 1796851189000,
+   "ts": 1796857348000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "OpenAI, ChatGPT’nin Dots yapay zeka ajanı için telefon arama özelliğini test ediyor",
+   "link": "https://tr.investing.com/news/stock-market-news/openai-chatgptnin-dots-yapay-zeka-ajan-icin-telefon-arama-ozelligini-test-ediyor-4189696",
+   "kaynak": "Investing TR",
+   "ts": 1796857322000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Fastly yöneticisi Richard Devon Daniels, 46.824 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/fastly-yoneticisi-richard-devon-daniels-46824-dolarlk-hisse-satt-93CH-4189692",
+   "kaynak": "Investing TR",
+   "ts": 1796857306000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Evolution Metals & Technologies’ın bağımsız yönetim kurulu üyesi görevden ayrıldı",
+   "link": "https://tr.investing.com/news/sec-filings/evolution-metals--technologiesn-bagmsz-yonetim-kurulu-uyesi-gorevden-ayrld-93CH-4189691",
+   "kaynak": "Investing TR",
+   "ts": 1796857284000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "BMO, 2027’de ham petrol fiyatları zorlaşırken Kanadalı kazananları seçti",
+   "link": "https://tr.investing.com/news/stock-market-news/bmo-2027de-ham-petrol-fiyatlar-zorlasrken-kanadal-kazananlar-secti-4189694",
+   "kaynak": "Investing TR",
+   "ts": 1796857228000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+   "kaynak": "CNBC",
+   "ts": 1796857152000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "kaynak": "CNBC",
+   "ts": 1796855723000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+   "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+   "kaynak": "CNBC",
+   "ts": 1796855490000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "kaynak": "CNBC",
+   "ts": 1796855466000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 6
+  },
+  {
+   "baslik": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "kaynak": "CNBC",
+   "ts": 1796854257000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Principal outage: What to know as some customers can't access funds",
+   "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+   "kaynak": "CNBC",
+   "ts": 1796853990000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "House advances government shutdown patch, as Senate mulls dueling proposal",
+   "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+   "kaynak": "CNBC",
+   "ts": 1796853707000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "How Lowe's plans to gain more market share in a slow housing market",
+   "link": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
+   "kaynak": "CNBC",
+   "ts": 1796853643000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+   "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+   "kaynak": "CNBC",
+   "ts": 1796852403000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+   "kaynak": "CNBC",
+   "ts": 1796852325000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 6
+  },
+  {
+   "baslik": "İran'dan İngiltere'nin casusluk suçlamasına yanıt",
+   "link": "https://www.bloomberght.com/iran-dan-ingiltere-nin-casusluk-suclamasina-yanit-3797219",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796852129000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Resmi Gazete'de bugün (10.12.2026)",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-10122026-3797218",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796851428000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1271,49 +1424,13 @@
    "puan": 0
   },
   {
-   "baslik": "Evolve Royalties, büyüme konferansında portföyünü ve hedeflerini anlattı",
-   "link": "https://tr.investing.com/news/transcripts/evolve-royalties-buyume-konferansnda-portfoyunu-ve-hedeflerini-anlatt-93CH-4189499",
-   "kaynak": "Investing TR",
-   "ts": 1796851045000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Paylocity yöneticisi Ronald Waters, 189.745 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/paylocity-yoneticisi-ronald-waters-189745-dolarlk-hisse-satt-93CH-4189498",
-   "kaynak": "Investing TR",
-   "ts": 1796851037000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "J-Star’ın iştiraki Houston tesisini 5,3 milyon dolara satın almak için anlaşma imzaladı",
-   "link": "https://tr.investing.com/news/company-news/jstarn-istiraki-houston-tesisini-53-milyon-dolara-satn-almak-icin-anlasma-imzalad-93CH-4189492",
-   "kaynak": "Investing TR",
-   "ts": 1796850916000,
-   "bolge": "tr",
+   "baslik": "AI chip export controls added to defense bill with days before possible shutdown",
+   "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+   "kaynak": "CNBC",
+   "ts": 1796850066000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-   "link": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-   "kaynak": "CNBC",
-   "ts": 1796850127000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1796849864000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 6
   },
   {
    "baslik": "Siber Güvenlik Başkanlığı, Microsoft yazılımındaki kritik açığa karşı uyardı",
@@ -1321,15 +1438,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796849553000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "How Lowe's plans to gain more market share in a slow housing market",
-   "link": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
-   "kaynak": "CNBC",
-   "ts": 1796849300000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1370,19 +1478,19 @@
    "puan": 3
   },
   {
+   "baslik": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+   "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "kaynak": "CNBC",
+   "ts": 1796847076000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 9
+  },
+  {
    "baslik": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
    "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
    "kaynak": "CNBC",
    "ts": 1796847000000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-   "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-   "kaynak": "CNBC",
-   "ts": 1796846651000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1393,15 +1501,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796845980000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Nvidia prioritized growth over governance. Now it's paying the price",
-   "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
-   "kaynak": "CNBC",
-   "ts": 1796845899000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1433,15 +1532,6 @@
    "puan": 3
   },
   {
-   "baslik": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "kaynak": "CNBC",
-   "ts": 1796845082000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
    "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
    "kaynak": "CNBC",
@@ -1469,15 +1559,6 @@
    "puan": 0
   },
   {
-   "baslik": "House advances government shutdown patch, as Senate mulls dueling proposal",
-   "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-   "kaynak": "CNBC",
-   "ts": 1796842016000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
    "link": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
    "kaynak": "CNBC",
@@ -1494,15 +1575,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 5
-  },
-  {
-   "baslik": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-   "link": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-   "kaynak": "CNBC",
-   "ts": 1796841252000,
-   "bolge": "kripto",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "Kanada, kritik mineraller alanında 35 yeni ortaklık ve yatırım anlaşması duyurdu",
@@ -1523,15 +1595,6 @@
    "puan": 0
   },
   {
-   "baslik": "Some students still can’t apply for college financial aid after a cybersecurity incident",
-   "link": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
-   "kaynak": "CNBC",
-   "ts": 1796839762000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "ABD'li varlık yöneticilerinin Avrupa'daki payı üçte biri aştı",
    "link": "https://www.bloomberght.com/abd-li-varlik-yoneticilerinin-avrupa-daki-payi-ucte-biri-asti-3797168",
    "kaynak": "Bloomberg HT",
@@ -1539,15 +1602,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-   "link": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
-   "kaynak": "CNBC",
-   "ts": 1796838053000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 6
   },
   {
    "baslik": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
@@ -1676,15 +1730,6 @@
    "puan": 0
   },
   {
-   "baslik": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
-   "link": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
-   "kaynak": "CNBC",
-   "ts": 1796825177000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "İran: Hürmüz'den tek bir ABD gemisi geçemiyor",
    "link": "https://www.bloomberght.com/iran-hurmuz-den-tek-bir-abd-gemisi-gecemiyor-3797153",
    "kaynak": "Bloomberg HT",
@@ -1721,15 +1766,6 @@
    "puan": 0
   },
   {
-   "baslik": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-   "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
-   "kaynak": "CNBC",
-   "ts": 1796822787000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "ABD'den Suriye'ye yönelik ihracat kontrollerini gevşetme adımı",
    "link": "https://www.aa.com.tr/tr/ekonomi/abdden-suriyeye-yonelik-ihracat-kontrollerini-gevsetme-adimi/4153171",
    "kaynak": "AA Ekonomi",
@@ -1748,15 +1784,6 @@
    "puan": 0
   },
   {
-   "baslik": "Why this investment could be a 'safe harbor'",
-   "link": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html",
-   "kaynak": "CNBC",
-   "ts": 1796821866000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Rusya için büyüme beklentisi yükseldi",
    "link": "https://www.bloomberght.com/rusya-icin-buyume-beklentisi-yukseldi-3797151",
    "kaynak": "Bloomberg HT",
@@ -1764,15 +1791,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-   "link": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-   "kaynak": "CNBC",
-   "ts": 1796820766000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "60 saniyede ekonomide bugün (09 Aralık 2026)",
@@ -2144,15 +2162,6 @@
    "puan": 0
   },
   {
-   "baslik": "Dolar ve Euro kuru bugün ne kadar oldu? 9 Aralık 2026 döviz fiyatları…",
-   "link": "https://www.bloomberght.com/dolar-ve-euro-kuru-bugun-ne-kadar-oldu-9-aralik-2026-doviz-fiyatlari-pkh2-3797100",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796797801000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Altın Fed kararı öncesi dar aralıkta işlem görüyor",
    "link": "https://www.bloomberght.com/altin-fed-karari-oncesi-dar-aralikta-islem-goruyor-3797095",
    "kaynak": "Bloomberg HT",
@@ -2247,15 +2256,6 @@
    "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
    "kaynak": "CNBC Finance",
    "ts": 1796782787000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-   "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-   "kaynak": "CNBC",
-   "ts": 1796772543000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
