@@ -1,6 +1,7 @@
-"""OKX lead trader takibi.
+"""OKX trader takibi (Efe / Canlı Cüzdan).
 
-Her çalıştığında trader'ın açık pozisyonlarını OKX'in herkese açık API'sinden okur,
+Her çalıştığında trader'ın açık pozisyonlarını OKX'in herkese açık topluluk (copy-trading
+hesap sayfası) verisinden okur,
 öncekiyle karşılaştırır, yeni açılan / kapanan işlemleri Telegram'a gönderir ve
 uygulamanın okuduğu data/okx.json dosyasını günceller. Sadece Python standart kütüphanesi.
 """
@@ -16,7 +17,9 @@ from datetime import datetime, timezone
 
 KOK = os.path.dirname(os.path.abspath(__file__))
 CIKTI = os.path.join(KOK, "data", "okx.json")
-HOSTLAR = ["https://www.okx.com", "https://my.okx.com", "https://okx.com"]
+HOSTLAR = ["https://www.okx.com", "https://tr.okx.com"]
+YOL_ACIK = "/priapi/v5/ecotrade/public/community/user/position-current"
+YOL_GECMIS = "/priapi/v5/ecotrade/public/community/user/position-history"
 BASLIK = {  # tarayıcı gibi görün: OKX/Cloudflare "bot" imzalı istekleri engelleyebiliyor
     "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
     "Accept": "application/json, text/plain, */*",
@@ -44,7 +47,8 @@ def okx_get(yol, params):
             hatalar.append(f"{host} {type(e).__name__}")
             continue
         if str(veri.get("code")) != "0":
-            raise RuntimeError(f"OKX hata kodu {veri.get('code')}: {veri.get('msg')}")
+            hatalar.append(f"{host} kod {veri.get('code')}: {veri.get('msg')}")
+            continue
         return veri.get("data") or []
     raise RuntimeError("OKX'e ulaşılamadı (" + "; ".join(hatalar) + ")")
 
@@ -109,15 +113,37 @@ def telegram(metin, butonlar):
 
 
 def sade_acik(p):
-    alanlar = ["subPosId", "instId", "posSide", "lever", "openAvgPx", "markPx", "uplRatio",
-               "upl", "margin", "openTime", "subPos", "tpTriggerPx", "slTriggerPx"]
-    return {k: p.get(k) for k in alanlar}
+    """Topluluk verisini uygulamanın beklediği alan adlarına çevirir."""
+    return {"subPosId": p.get("posId"), "instId": p.get("instId"), "posSide": p.get("posSide"),
+            "lever": p.get("lever"), "openAvgPx": p.get("avgPx"), "markPx": p.get("markPx"),
+            "uplRatio": p.get("uplRatio"), "upl": p.get("upl"), "margin": p.get("margin"),
+            "openTime": p.get("cTime"), "subPos": p.get("pos"), "mgnMode": p.get("mgnMode"),
+            "liqPx": p.get("liqPx"), "notionalUsd": p.get("notionalUsd"),
+            "tpTriggerPx": "", "slTriggerPx": ""}
 
 
 def sade_gecmis(p):
-    alanlar = ["subPosId", "instId", "posSide", "lever", "openAvgPx", "closeAvgPx", "pnl",
-               "pnlRatio", "openTime", "closeTime", "subPos"]
-    return {k: p.get(k) for k in alanlar}
+    return {"subPosId": p.get("posId"), "instId": p.get("instId"), "posSide": p.get("posSide"),
+            "lever": p.get("lever"), "openAvgPx": p.get("openAvgPx"), "closeAvgPx": p.get("closeAvgPx"),
+            "pnl": p.get("pnl"), "pnlRatio": p.get("pnlRatio"), "openTime": p.get("cTime"),
+            "closeTime": p.get("uTime"), "subPos": p.get("closeAmount") or p.get("openMaxAmount"),
+            "mgnMode": p.get("mgnMode")}
+
+
+def acik_oku(okx, kod):
+    d = okx(YOL_ACIK, {"uniqueName": kod, "instType": "SWAP", "t": str(int(time.time() * 1000))})
+    ps = []
+    for blok in d:
+        if isinstance(blok, dict) and "posData" in blok:
+            ps.extend(blok.get("posData") or [])
+        elif isinstance(blok, dict):
+            ps.append(blok)
+    return [sade_acik(p) for p in ps if p.get("instId")]
+
+
+def gecmis_oku(okx, kod):
+    d = okx(YOL_GECMIS, {"uniqueName": kod, "instType": "SWAP", "limit": "30", "t": str(int(time.time() * 1000))})
+    return [sade_gecmis(p) for p in d if isinstance(p, dict) and p.get("instId")]
 
 
 def calis(ayarlar, okx=okx_get, simdi=None, bildir=telegram):
@@ -128,13 +154,11 @@ def calis(ayarlar, okx=okx_get, simdi=None, bildir=telegram):
         print("config.json içinde okx.link ya da okx.uniqueCode ayarlanmamış.")
         return False
     trader = o.get("trader", "Trader")
-    sayfa = f"https://www.okx.com/copy-trading/account/{kod}"
+    sayfa = f"https://www.okx.com/copy-trading/account/{kod}?tab=trade"
     app = ayarlar.get("app_url", "")
 
-    acik = [sade_acik(p) for p in okx("/api/v5/copytrading/public-current-subpositions",
-                                       {"instType": "SWAP", "uniqueCode": kod, "limit": "100"})]
-    gecmis = [sade_gecmis(p) for p in okx("/api/v5/copytrading/public-subpositions-history",
-                                          {"instType": "SWAP", "uniqueCode": kod, "limit": "30"})]
+    acik = acik_oku(okx, kod)
+    gecmis = gecmis_oku(okx, kod)
 
     try:
         with open(CIKTI, encoding="utf-8") as f:
@@ -150,8 +174,19 @@ def calis(ayarlar, okx=okx_get, simdi=None, bildir=telegram):
     ms = int(simdi * 1000)
     butonlar = [{"text": "OKX'te aç", "url": sayfa}] + ([{"text": "Asistan", "url": app + "#trade"}] if app.startswith("http") else [])
 
-    yeni, kapanan = [], []
+    yeni, kapanan, degisen = [], [], []
     if not ilk:
+        for p in acik:
+            o2 = onceki_acik.get(p["subPosId"])
+            try:
+                a, b = (float(o2["subPos"]), float(p["subPos"])) if o2 else (0.0, 0.0)
+            except (TypeError, ValueError, KeyError):
+                a = b = 0.0
+            if o2 and a > 0 and abs(b - a) / a > 0.05:
+                degisen.append((p, a, b))
+                olaylar.append({"ts": ms, "tip": "ekledi" if b > a else "azaltti", "instId": p["instId"],
+                                "posSide": p["posSide"], "lever": p["lever"], "fiyat": p.get("markPx"),
+                                "subPosId": p["subPosId"]})
         for p in acik:
             if p["subPosId"] not in onceki_acik:
                 yeni.append(p)
@@ -170,13 +205,16 @@ def calis(ayarlar, okx=okx_get, simdi=None, bildir=telegram):
     for p in yeni:
         bildir(f"🟢 <b>{trader} yeni işlem açtı</b>\n{parite(p['instId'])} · {yon(p['posSide'])} · {p['lever']}x\n"
                f"Giriş: {p['openAvgPx']}\nMarjin: {p.get('margin') or '-'} USDT", butonlar)
+    for p, a, b in degisen:
+        bildir(f"{'➕' if b > a else '➖'} <b>{trader} pozisyonu {'büyüttü' if b > a else 'küçülttü'}</b>\n"
+               f"{parite(p['instId'])} · {yon(p['posSide'])} · {p['lever']}x\nMiktar: {a:g} → {b:g}\nOrt. giriş: {p['openAvgPx']}", butonlar)
     for p, h in kapanan:
         oran = h.get("pnlRatio")
         oran_txt = f"{float(oran) * 100:+.2f}%".replace(".", ",") if oran not in (None, "") else "-"
         bildir(f"🔴 <b>{trader} işlemi kapattı</b>\n{parite(p['instId'])} · {yon(p['posSide'])} · {p['lever']}x\n"
                f"Giriş: {p['openAvgPx']} → Çıkış: {h.get('closeAvgPx') or '-'}\nK/Z: {oran_txt}", butonlar)
 
-    degisti = ilk or bool(yeni or kapanan) or bool((onceki or {}).get("hata"))
+    degisti = ilk or bool(yeni or kapanan or degisen) or bool((onceki or {}).get("hata"))
     son_yazma = 0
     if onceki and onceki.get("guncelleme"):
         try:
@@ -219,10 +257,10 @@ def test(ayarlar, okx=okx_get, bildir=telegram):
     o = ayarlar.get("okx", {})
     try:
         kod = kod_bul(ayarlar)
-        acik = okx("/api/v5/copytrading/public-current-subpositions", {"instType": "SWAP", "uniqueCode": kod, "limit": "100"})
-        satir = "\n".join(f"• {parite(p.get('instId'))} {yon(p.get('posSide'))} {p.get('lever')}x" for p in acik) or "• Şu an açık pozisyon yok"
+        acik = acik_oku(okx, kod)
+        satir = "\n".join(f"• {parite(p.get('instId'))} {yon(p.get('posSide'))} {p.get('lever')}x · giriş {p.get('openAvgPx')}" for p in acik) or "• Şu an açık pozisyon yok"
         bildir(f"✅ <b>Asistan testi başarılı</b>\nOKX bağlantısı çalışıyor, bildirimler bu sohbete gelecek.\nTrader kodu: <code>{kod}</code>\n{o.get('trader', 'Trader')} açık pozisyonlar:\n{satir}",
-              [{"text": "OKX'te aç", "url": f"https://www.okx.com/copy-trading/account/{kod}"}])
+              [{"text": "OKX'te aç", "url": f"https://www.okx.com/copy-trading/account/{kod}?tab=trade"}])
         print("TEST OK:", len(acik), "açık pozisyon")
         return True
     except Exception as e:
