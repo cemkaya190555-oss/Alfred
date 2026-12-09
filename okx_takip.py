@@ -92,8 +92,8 @@ def telegram(metin, butonlar):
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     chat = os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat:
-        print("Telegram ayarı yok, mesaj atlanıyor:", metin.replace("\n", " | "))
-        return
+        print("Telegram ayarı yok (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID secret'ları), mesaj atlanıyor:", metin.replace("\n", " | "))
+        return False
     govde = {
         "chat_id": chat,
         "text": metin,
@@ -108,8 +108,13 @@ def telegram(metin, butonlar):
     )
     try:
         urllib.request.urlopen(req, timeout=20).read()
-    except Exception as e:  # bildirim gitmese bile veri dosyası yazılsın
+        print("Telegram mesajı gönderildi.")
+        return True
+    except urllib.error.HTTPError as e:  # bildirim gitmese bile veri dosyası yazılsın
+        print("Telegram gönderilemedi:", e.code, e.read(300).decode("utf-8", "ignore"))
+    except Exception as e:
         print("Telegram gönderilemedi:", e)
+    return False
 
 
 def sade_acik(p):
@@ -259,12 +264,15 @@ def test(ayarlar, okx=okx_get, bildir=telegram):
         kod = kod_bul(ayarlar)
         acik = acik_oku(okx, kod)
         satir = "\n".join(f"• {parite(p.get('instId'))} {yon(p.get('posSide'))} {p.get('lever')}x · giriş {p.get('openAvgPx')}" for p in acik) or "• Şu an açık pozisyon yok"
-        bildir(f"✅ <b>Asistan testi başarılı</b>\nOKX bağlantısı çalışıyor, bildirimler bu sohbete gelecek.\nTrader kodu: <code>{kod}</code>\n{o.get('trader', 'Trader')} açık pozisyonlar:\n{satir}",
+        gitti = bildir(f"✅ <b>Alfred testi başarılı</b>\nOKX bağlantısı çalışıyor, bildirimler bu sohbete gelecek.\nTrader kodu: <code>{kod}</code>\n{o.get('trader', 'Trader')} açık pozisyonlar:\n{satir}",
               [{"text": "OKX'te aç", "url": f"https://www.okx.com/copy-trading/account/{kod}?tab=trade"}])
-        print("TEST OK:", len(acik), "açık pozisyon")
+        print("OKX OK:", len(acik), "açık pozisyon")
+        if gitti is False:
+            print("TEST HATA: OKX çalışıyor ama Telegram mesajı gitmedi (yukarıdaki satıra bak).")
+            return False
         return True
     except Exception as e:
-        bildir(f"❌ <b>Asistan testi başarısız</b>\nTelegram çalışıyor ama OKX'e ulaşılamadı:\n{e}", None)
+        bildir(f"❌ <b>Alfred testi başarısız</b>\nTelegram çalışıyor ama OKX'e ulaşılamadı:\n{e}", None)
         print("TEST HATA:", e)
         return False
 
