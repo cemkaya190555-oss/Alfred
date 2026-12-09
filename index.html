@@ -364,7 +364,8 @@ let S=yukle()||ornekDurum();
 if(!S.portfoy)S.portfoy={varliklar:[],gecmis:{},para:'TRY'};if(S.portfoy.para==='AED')S.portfoy.para='USD';if(S.ayar&&S.ayar.butcePara==='AED')S.ayar.butcePara='TRY';if(S.ayar&&!S.ayar.ilk)S.ayar.ilk=Date.now();
 if(!S.butce)S.butce={islemler:[],sabit:[],limitler:{}};
 if(!S.portfoy.usdGecis){S.portfoy.para='USD';S.portfoy.usdGecis=1}
-const kaydet=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const SK='alfred.sync',SY={iz:null,zm:null,calisiyor:false,durum:'',hata:''};
+const kaydet=()=>{try{const h=ozIz();if(SY.iz!=null&&h!==SY.iz){S._ts=Date.now();SY.iz=h;senkPlanla()}localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 kaydet();
 
 /* ---------- uzaktaki veriler (GitHub Actions botlarının yazdığı) ---------- */
@@ -826,6 +827,47 @@ function vTrade(){const o=D.okx||{},a=o.acik||[],g=o.gecmis||[],ev=olaylar(),son
 }
 
 /* ---------- ayarlar ---------- */
+
+/* ---------- senkron: GitHub private repo, AES-GCM şifreli ---------- */
+const sAyar=()=>{try{return JSON.parse(localStorage.getItem(SK))||{}}catch(e){return {}}};
+const sYaz=o=>{try{localStorage.setItem(SK,JSON.stringify(o))}catch(e){}};
+function ozIz(){return JSON.stringify(S,function(k,v){return (this===S&&k==='_ts')||(S.portfoy&&this===S.portfoy&&k==='gecmis')||(S.ayar&&this===S.ayar&&['ilk','sonYedek','yedekErtele'].includes(k))?undefined:v})}
+const b64e=u8=>{let s='';for(let i=0;i<u8.length;i+=32768)s+=String.fromCharCode.apply(null,u8.subarray(i,i+32768));return btoa(s)};
+const b64d=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
+const utf8b64=t=>b64e(new TextEncoder().encode(t)),b64utf8=t=>new TextDecoder().decode(b64d(t.replace(/\s/g,'')));
+async function sAnahtar(sifre,tuz){const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(sifre),'PBKDF2',false,['deriveKey']);
+ return crypto.subtle.deriveKey({name:'PBKDF2',salt:tuz,iterations:150000,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+async function sifrele(o,sifre){const tuz=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12)),k=await sAnahtar(sifre,tuz);
+ const ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},k,new TextEncoder().encode(JSON.stringify(o))));
+ return JSON.stringify({v:1,ts:o._ts||0,tuz:b64e(tuz),iv:b64e(iv),ct:b64e(ct)})}
+async function coz(f,sifre){const k=await sAnahtar(sifre,b64d(f.tuz));try{return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64d(f.iv)},k,b64d(f.ct))))}catch(e){throw new Error('sifre')}}
+async function gh(a,yol,opt={}){const r=await fetch('https://api.github.com/repos/'+a.repo+'/contents/'+yol,{...opt,cache:'no-store',headers:{Authorization:'Bearer '+a.token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(opt.headers||{})}});return r}
+async function uzakOku(a){const r=await gh(a,'alfred.json');if(r.status===404)return null;if(r.status===401||r.status===403)throw new Error('yetki');if(!r.ok)throw new Error('http'+r.status);
+ const j=await r.json();let t=j.content?b64utf8(j.content):'';if(!t){const r2=await gh(a,'alfred.json',{headers:{Accept:'application/vnd.github.raw+json'}});t=await r2.text()}return {sha:j.sha,f:JSON.parse(t)}}
+async function uzakYaz(a,sha){const body={message:'senkron '+new Date().toISOString(),content:utf8b64(await sifrele(S,a.sifre))};if(sha)body.sha=sha;
+ const r=await gh(a,'alfred.json',{method:'PUT',body:JSON.stringify(body)});if(r.status===409||r.status===422)return 'cakisma';if(r.status===401||r.status===403)throw new Error('yetki');if(!r.ok)throw new Error('http'+r.status);
+ const j=await r.json();a.sha=j.content.sha;a.senk=S._ts||0;a.son=Date.now();sYaz(a);return 'ok'}
+function uzaktanAl(R){const g=S.portfoy?.gecmis||{};S=R;S.portfoy=S.portfoy||{varliklar:[],gecmis:{},para:'TRY'};S.portfoy.gecmis={...g,...(S.portfoy.gecmis||{})};
+ localStorage.setItem(KEY,JSON.stringify(S));SY.iz=ozIz();render(true)}
+async function senkron(ilk){const a=sAyar();if(!a.token||!a.sifre||SY.calisiyor)return;if(!navigator.onLine){SY.durum='Çevrimdışı · bağlantı gelince senkronlanır';return}
+ SY.calisiyor=true;SY.hata='';try{for(let tur=0;tur<3;tur++){const u=await uzakOku(a);
+  if(!u){if((await uzakYaz(a,null))==='ok')break;continue}
+  const rts=u.f.ts||0,lts=S._ts||0,uDeg=u.sha!==a.sha&&rts!==a.senk,lDeg=lts>(a.senk||0);
+  if(ilk||uDeg){if(ilk?rts>=lts:(!lDeg||rts>=lts)){const R=await coz(u.f,a.sifre);a.sha=u.sha;a.senk=R._ts||rts;a.son=Date.now();sYaz(a);uzaktanAl(R);break}}
+  if(lDeg||ilk){if((await uzakYaz(a,u.sha))==='ok')break;continue}
+  a.sha=u.sha;a.son=Date.now();sYaz(a);break}
+  SY.durum='';}catch(e){SY.hata=e.message==='sifre'?'Şifre yanlış: buluttaki veri bu şifreyle açılamıyor.':e.message==='yetki'?'GitHub anahtarı geçersiz ya da depoya yetkisi yok.':'Bağlantı hatası, birazdan tekrar denenecek.'}
+ SY.calisiyor=false;if(V==='ayar')render(true)}
+function senkPlanla(){clearTimeout(SY.zm);if(!sAyar().token)return;SY.zm=setTimeout(()=>senkron(false),2500)}
+function senkKart(){const a=sAyar(),bag=!!(a.token&&a.sifre);
+ return `<h2>Senkron (telefon + tablet)</h2>${bag?`<div class="card"><div class="row"><b>${SY.hata?'<span class="dn">Sorun var</span>':'<span class="up">● Bağlı</span>'}</b><span class="mut sm">${esc(a.repo)}</span></div><p class="mut sm" style="margin:8px 0 0">${SY.hata?esc(SY.hata):SY.calisiyor?'Senkronlanıyor…':a.son?'Son senkron '+once(a.son):'Henüz senkronlanmadı'}</p>
+ <div class="btns"><button class="btn" data-a="snkSimdi">Şimdi senkronla</button><button class="btn red" data-a="snkKes">Bağlantıyı kes</button></div></div>`
+ :`<p class="mut sm" style="margin-top:-6px">Veriler GitHub’daki gizli deponda, senin şifrenle şifrelenmiş olarak tutulur; iki cihaz da oradan eşitlenir.</p>
+ <label class="f">GitHub deposu<input id="sR" value="${esc(a.repo||'cemkaya190555-oss/alfred-veri')}" autocapitalize="off" autocorrect="off"></label>
+ <label class="f">GitHub anahtarı (token)<input id="sT" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+ <label class="f">Şifreleme şifresi<input id="sP" type="password" autocomplete="new-password" placeholder="iki cihazda aynı olmalı"></label>
+ <p class="mut sm">Şifreyi unutursan buluttaki kopya açılamaz; bir yere not et. İkinci cihazda bağlanınca buluttaki veriler o cihaza gelir.</p>
+ <button class="btn pri full" data-a="snkBagla">Bağla</button>`}`}
 function vAyar(){head('Ayarlar','Bağlantılar, hedefler ve yedek');const a=S.ayar;
  return `<button class="btn" data-a="git" data-v="bugun">${IC.back} Ana Sayfa</button>
  <h2>OKX takibi</h2><label class="f">Trader adı<input id="aT" value="${esc(a.trader)}"></label>
@@ -844,7 +886,7 @@ function vAyar(){head('Ayarlar','Bağlantılar, hedefler ve yedek');const a=S.ay
  <h2>Derslerim</h2><label class="f">Her satıra bir ders<textarea id="aD" rows="6">${esc((a.dersler||[]).join('\n'))}</textarea></label>
  <label class="f">Veri klasörü<input id="aV" value="${esc(a.veri)}"></label>
  <button class="btn pri full" data-a="ayarKaydet">Kaydet</button>
- <h2>Takvim ve yedek</h2><div class="btns"><button class="btn" data-a="ics" data-k="tum">Tüm planı takvime aktar</button><button class="btn" data-a="yedek">Yedeği indir${S.ayar.sonYedek?" · son: "+tarihYaz(ymd(new Date(S.ayar.sonYedek))):""}</button><label class="btn" for="yf">Yedekten geri yükle</label><input type="file" id="yf" accept=".json,application/json" hidden></div>
+ ${senkKart()}<h2>Takvim ve yedek</h2><div class="btns"><button class="btn" data-a="ics" data-k="tum">Tüm planı takvime aktar</button><button class="btn" data-a="yedek">Yedeği indir${S.ayar.sonYedek?" · son: "+tarihYaz(ymd(new Date(S.ayar.sonYedek))):""}</button><label class="btn" for="yf">Yedekten geri yükle</label><input type="file" id="yf" accept=".json,application/json" hidden></div>
  <p class="mut sm">Veriler bu telefonda saklanır. Ayda bir yedek indirmek iyi bir alışkanlık.</p>
  <div class="btns">${S.ornek?'<button class="btn" data-a="ornekSil">Örnekleri temizle</button>':''}<button class="btn red" data-a="sifirla" id="sfr">Her şeyi sıfırla</button></div>`;
 }
@@ -911,7 +953,7 @@ const A={
  eksikKop:async d=>{const L=pHesap(S.portfoy.varliklar.filter(v=>v.sahip===d.s)).eksik.filter(v=>['abd','bist','kripto'].includes(v.tur)).map(v=>{const x=String(v.sembol).toUpperCase();return v.tur==='bist'?x+'.IS':v.tur==='kripto'?x+'-USD':x});const m='Fiyat listesine ekle: '+[...new Set(L)].join(', ');try{await navigator.clipboard.writeText(m);toast('Kopyalandı, Claude’a yapıştır')}catch(e){ac(`<h2>Eksik semboller</h2><textarea class="in" rows="5" readonly>${esc(m)}</textarea><div class="btns"><button class="btn" data-a="kapat">Kapat</button></div>`)}},
  tAy:d=>{P.tAy=ayEkle(P.tAy,+d.n);const t=bugun();P.tGun=P.tAy===t.slice(0,7)?t:P.tAy+'-01';render(true)},
  tGun:d=>{P.tGun=d.t;render(true)},
- tEkle:()=>formItem(null,'plan',P.tGun),yErtele:()=>{S.ayar.yedekErtele=Date.now()+7*864e5;kaydet();render(true)},odemeYap:d=>formTx({tip:'gider',kat:d.s,tutar:'',tarih:bugun(),not:''}),odGun:()=>{const g=S.butce.odemeGun||{};ac(`<h2>Ödeme günleri</h2><p class="mut">Kart ve taksitlerin son ödeme gününü yaz; ödemeye 7 gün kala Ana Sayfa’da YAKLAŞAN’da çıkar. O kategoride gider girince listeden düşer.</p>${katListe('gider').map(k=>`<label class="f odg"><span>${esc(k)}</span><input type="number" min="1" max="31" inputmode="numeric" data-k="${esc(k)}" value="${g[k]||''}" placeholder="gün"></label>`).join('')}<div class="btns"><button class="btn pri" data-a="odKaydet">Kaydet</button><button class="btn" data-a="kapat">Kapat</button></div>`)},odKaydet:()=>{const g={};document.querySelectorAll('.odg input').forEach(i=>{const v=parseInt(i.value);if(v>=1&&v<=31)g[i.dataset.k]=v});S.butce.odemeGun=g;kaydet();kapat();render(true);toast('Ödeme günleri kaydedildi.')},grpAc:d=>{const k=S.portfoy.kapali=S.portfoy.kapali||{};if(k[d.k])delete k[d.k];else k[d.k]=1;kaydet();render(true)},grpHep:d=>{const k=S.portfoy.kapali=S.portfoy.kapali||{},ks=[...document.querySelectorAll('.gh')].map(b=>b.dataset.k);if(Object.keys(k).some(x=>x.startsWith(d.s+'|')))ks.forEach(x=>delete k[x]);else ks.forEach(x=>k[x]=1);kaydet();render(true)},ayLg:d=>{const g=S.portfoy.ayGizli=S.portfoy.ayGizli||{};if(g[d.k])delete g[d.k];else g[d.k]=1;kaydet();render(true)},bEkle:()=>formItem(null,'plan',bugun()),
+ tEkle:()=>formItem(null,'plan',P.tGun),snkBagla:async()=>{const repo=$('#sR').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/$/,''),token=$('#sT').value.trim(),sifre=$('#sP').value;if(!/^[\w.-]+\/[\w.-]+$/.test(repo)||!token||sifre.length<6){toast('Depo, anahtar ve en az 6 karakterli şifre gerekli.');return}sYaz({repo,token,sifre});toast('Bağlanıyor…');await senkron(true);if(SY.hata){toast(SY.hata);sYaz({repo})}else toast('Senkron açık.');render(true)},snkSimdi:async()=>{await senkron(false);toast(SY.hata||'Senkronlandı.')},snkKes:()=>{const a=sAyar();sYaz({repo:a.repo});SY.hata='';render(true);toast('Bu cihazda senkron kapatıldı; veriler cihazda kaldı.')},yErtele:()=>{S.ayar.yedekErtele=Date.now()+7*864e5;kaydet();render(true)},odemeYap:d=>formTx({tip:'gider',kat:d.s,tutar:'',tarih:bugun(),not:''}),odGun:()=>{const g=S.butce.odemeGun||{};ac(`<h2>Ödeme günleri</h2><p class="mut">Kart ve taksitlerin son ödeme gününü yaz; ödemeye 7 gün kala Ana Sayfa’da YAKLAŞAN’da çıkar. O kategoride gider girince listeden düşer.</p>${katListe('gider').map(k=>`<label class="f odg"><span>${esc(k)}</span><input type="number" min="1" max="31" inputmode="numeric" data-k="${esc(k)}" value="${g[k]||''}" placeholder="gün"></label>`).join('')}<div class="btns"><button class="btn pri" data-a="odKaydet">Kaydet</button><button class="btn" data-a="kapat">Kapat</button></div>`)},odKaydet:()=>{const g={};document.querySelectorAll('.odg input').forEach(i=>{const v=parseInt(i.value);if(v>=1&&v<=31)g[i.dataset.k]=v});S.butce.odemeGun=g;kaydet();kapat();render(true);toast('Ödeme günleri kaydedildi.')},grpAc:d=>{const k=S.portfoy.kapali=S.portfoy.kapali||{};if(k[d.k])delete k[d.k];else k[d.k]=1;kaydet();render(true)},grpHep:d=>{const k=S.portfoy.kapali=S.portfoy.kapali||{},ks=[...document.querySelectorAll('.gh')].map(b=>b.dataset.k);if(Object.keys(k).some(x=>x.startsWith(d.s+'|')))ks.forEach(x=>delete k[x]);else ks.forEach(x=>k[x]=1);kaydet();render(true)},ayLg:d=>{const g=S.portfoy.ayGizli=S.portfoy.ayGizli||{};if(g[d.k])delete g[d.k];else g[d.k]=1;kaydet();render(true)},bEkle:()=>formItem(null,'plan',bugun()),
  ozKop:async()=>{const tA=$('#ozT');try{await navigator.clipboard.writeText(tA.value);toast('Kopyalandı')}catch(e){tA.focus();tA.select();toast('Metni seçip kopyala')}},hseg:d=>{P.hseg=d.s;render()},
  ay:d=>{P.ay=ayEkle(P.ay,+d.n);render()},butceAc:()=>{P.pseg='butce';location.hash='#piyasa';render()},
  txYeni:d=>formTx(null,d.s),txDuz:d=>{const x=S.butce.islemler.find(y=>y.id===d.id);if(x)formTx(x)},sbDuz:d=>{const x=S.butce.sabit.find(y=>y.id===d.id);if(x)formTx(x)},
@@ -1002,10 +1044,10 @@ function rota(){let h=location.hash.slice(1);if(h==='trade'){P.pseg='trade';h='p
 window.addEventListener('hashchange',rota);
 setInterval(tik,1000);
 setInterval(()=>{if(document.visibilityState==='visible')veriYenile()},120000);
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')veriYenile()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){veriYenile();senkron(false)}else if(SY.zm){clearTimeout(SY.zm);senkron(false)}});window.addEventListener('online',()=>senkron(false));
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai')&&!location.hostname.includes('claudeusercontent'))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 {const g={},yeni=[];S.portfoy.varliklar.forEach(v=>{const k=anahtar(v);if(g[k]&&!g[k].ornek&&!v.ornek)birlestir(g[k],v);else{g[k]=v;yeni.push(v)}});if(yeni.length!==S.portfoy.varliklar.length){S.portfoy.varliklar=yeni;kaydet()}}
-rota();veriYenile();
+SY.iz=ozIz();rota();veriYenile();senkron(false);
 }
 </script>
 </body>
