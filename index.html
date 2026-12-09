@@ -1055,7 +1055,7 @@ window.addEventListener('hashchange',rota);
 setInterval(tik,1000);
 setInterval(()=>{if(document.visibilityState==='visible')veriYenile()},120000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){veriYenile();senkron(false)}else if(SY.zm){clearTimeout(SY.zm);senkron(false)}});window.addEventListener('online',()=>senkron(false));
-try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai')&&!location.hostname.includes('claudeusercontent'))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai')&&!location.hostname.includes('claudeusercontent'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});if(navigator.serviceWorker.controller){let y=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!y){y=true;location.reload()}})}}catch(e){}
 {const g={},yeni=[];S.portfoy.varliklar.forEach(v=>{const k=anahtar(v);if(g[k]&&!g[k].ornek&&!v.ornek)birlestir(g[k],v);else{g[k]=v;yeni.push(v)}});if(yeni.length!==S.portfoy.varliklar.length){S.portfoy.varliklar=yeni;kaydet()}}
 SY.iz=ozIz();rota();veriYenile();senkron(false);
 }
