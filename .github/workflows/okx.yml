@@ -19,11 +19,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - name: Bildirim kütüphanesi
+        run: pip install -q pywebpush || true
       - name: Pozisyonları kontrol et
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          CEM_SERMAYE: ${{ secrets.CEM_SERMAYE }}
+          WEBPUSH_SUBS: ${{ secrets.WEBPUSH_SUBS }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.test }}" = "true" ]; then
             python3 okx_takip.py --test
