@@ -327,7 +327,12 @@ def test(ayarlar, okx=okx_get, bildir=telegram):
 if __name__ == "__main__":
     a = ayar()
     if "--test" in sys.argv:
-        sys.exit(0 if test(a) else 1)
+        ok = test(a)
+        try:
+            calis(a, bildir=lambda *x: None)  # test sırasında da veriyi yaz; bildirim tekrarlanmasın
+        except Exception as e:
+            print("Veri yazılamadı:", e)
+        sys.exit(0 if ok else 1)
     try:
         calis(a)
     except Exception as e:

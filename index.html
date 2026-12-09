@@ -390,11 +390,11 @@ function ornekPiyasa(){const n=Date.now(),h=36e5;return{guncelleme:new Date(n-50
   {sembol:'NVDA',ad:'NVIDIA',piyasa:'ABD',fiyat:182.4,para:'USD',h1:3.2,a1:7.9,rsi:63,skor:3,gorunum:'Olumlu',vol:38,risk:'Orta',dikkat:['Son bir haftada +3,2%; yükseliş sürüyor ama hız kesebilir'],nedenler:['Fiyat 50 ve 200 günlük ortalamanın üstünde','Son bir ayda +7,9%','RSI 63: güçlü ama aşırı alımda değil']},
   {sembol:'THYAO',ad:'Türk Hava Yolları',piyasa:'BIST',fiyat:312.5,para:'TRY',h1:-1.1,a1:2.4,rsi:51,skor:1,gorunum:'Nötr',vol:27,risk:'Orta',dikkat:[],nedenler:['Fiyat 50 günlük ortalamanın üstünde','Kısa vadede yatay seyir']},
   {sembol:'TSLA',ad:'Tesla',piyasa:'ABD',fiyat:402.1,para:'USD',h1:-4.8,a1:-9.6,rsi:34,skor:-2,gorunum:'Zayıf',vol:52,risk:'Yüksek',dikkat:['Yüksek oynaklık (yıllık ~%52); fiyat sert dalgalanabilir'],nedenler:['Fiyat 50 günlük ortalamanın altında','Son bir ayda −9,6%','RSI 34: satış baskısı sürüyor']}]}}}
-const OKX_URL=()=>{const l=(S.ayar.link||'').trim();if(/^https?:\/\//.test(l))return l;const c=l||D.okx?.uniqueCode||D.cfg?.okx?.uniqueCode;if(c)return 'https://www.okx.com/copy-trading/account/'+encodeURIComponent(c);return D.cfg?.okx?.link||'https://okx.com/ul/LoEShnj'};
-const traderAd=()=>S.ayar.trader||D.cfg?.okx?.trader||D.okx?.trader||'Trader';
+const OKX_URL=()=>'https://www.okx.com/copy-trading/account/'+encodeURIComponent(D.okx?.uniqueCode||D.cfg?.okx?.uniqueCode||'245FCB23F543F467')+'?tab=trade';
+const traderAd=()=>D.okx?.trader||D.cfg?.okx?.trader||'Efe';
 async function cek(ad){const r=await fetch((S.ayar.veri||'data/')+ad+'.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(r.status);return r.json()}
 async function veriYenile(){
- try{D.okx=await cek('okx');D.okxOrnek=false}catch(e){if(!D.okx){D.okx=ornekOkx();D.okxOrnek=true}}
+ try{D.okx=await cek('okx');D.okxOrnek=false}catch(e){}
  try{D.piyasa=await cek('piyasa');D.piyasaOrnek=false}catch(e){if(!D.piyasa){D.piyasa=ornekPiyasa();D.piyasaOrnek=true}}
  await kriptoCek();
  try{D.claude=await cek('claude_trade')}catch(e){}
@@ -816,7 +816,8 @@ function kdBaslat(){cancelAnimationFrame(kdRaf);const c=$('#kdC');if(!c)return;c
 /* ---------- trade ---------- */
 function vTrade(){const o=D.okx||{},a=o.acik||[],g=o.gecmis||[],ev=olaylar(),son=S.gorulen.okx||0;
  if(!D.okxOrnek&&ev.length){S.gorulen.okx=ev[0].ts;kaydet();rozet()}
- const not=D.okxOrnek?'<div class="note"><span><b>Örnek veri.</b> OKX takip botu kurulunca gerçek pozisyonlar ve Telegram bildirimleri gelir.</span></div>':'';
+ if(!D.okx)return `<div class="empty" style="margin-top:14px">${esc(traderAd())}’in verisi bekleniyor. Bot ilk çalıştığında pozisyonlar burada görünür.</div><a class="okx" href="${esc(OKX_URL())}" target="_blank" rel="noopener"><span class="lg">OKX</span><span><b>${esc(traderAd())}’in sayfasını aç</b><small>İşlemlerini OKX’te gör</small></span>${IC.ext}</a>`;
+ const not='';
  const eski=!D.okxOrnek&&o.guncelleme&&Date.now()-Date.parse(o.guncelleme)>2*36e5;
  const uyari=o.hata?`<div class="note" style="background:color-mix(in srgb,var(--is) 18%,var(--bg))"><span><b>Bot OKX’e ulaşamıyor.</b> ${esc(o.hata.mesaj)} · ${once(Date.parse(o.hata.zaman))}</span></div>`:eski?`<div class="note"><span><b>Veri eski.</b> Bot en son ${once(Date.parse(o.guncelleme))} çalıştı. GitHub › Actions sekmesini kontrol et.</span></div>`:'';
  const pc=v=>v==null||v===''?'—':yuzde(v*100);
@@ -824,9 +825,8 @@ function vTrade(){const o=D.okx||{},a=o.acik||[],g=o.gecmis||[],ev=olaylar(),son
  const sKart=`<div class="card"><div class="row"><span class="mut sm">Sanal sermayem</span>${bk?`<span class="mut sm">${esc(traderAd())}’in hesabı ≈ ${usd(bk)}</span>`:''}</div>${P.serDuz||!ser?`<div class="row" style="gap:8px;margin-top:8px"><input id="efS" inputmode="decimal" placeholder="örn. 1000" value="${ser||''}" style="flex:1"><button class="btn pri" data-a="efS">Kaydet</button></div><p class="mut sm" style="margin:6px 0 0">Efe’nin işlemlerini bu tutara oranlayıp sana ne kadarlık işlem açabileceğini gösteririm.</p>`:`<div class="row" style="margin-top:4px"><b style="font-size:24px">${usd(ser)}</b><button class="btn" data-a="efSD">Değiştir</button></div>`}</div>`;
  const oner=p=>{const m=+p.margin,l=+p.lever;if(!(ser&&bk&&m>0&&l>0))return '';const r=m/bk,mj=ser*r;return `<div class="oner"><b>Cem</b>, ${usd(mj)} marjin · <b>${sayi(l,0)}x</b> kaldıraçla aynı oranda açabilirsin <span class="mut">(≈ ${usd(mj*l)} pozisyon · hesabının %${sayi(r*100,1)}’i)</span></div>`};
  return not+uyari+sKart+`<h2>Açık pozisyonlar (${a.length})</h2>`+(a.map(p=>`<div class="pos ${p.posSide==='short'?'short':'long'}"><div class="row"><b>${esc(parite(p.instId))}</b><span class="side">${yon(p.posSide)} ${esc(p.lever)}x</span></div><div class="kv"><div>Giriş<b>${sayi(+p.openAvgPx,4)}</b></div><div>Güncel<b>${sayi(+p.markPx,4)}</b></div><div>K/Z<b class="${+p.uplRatio>=0?'up':'dn'}">${pc(p.uplRatio)}</b></div><div>Açılış<b>${once(+p.openTime)}</b></div>${p.margin?`<div>Marjin<b>${usd(+p.margin)}</b></div>`:''}${p.notionalUsd?`<div>Büyüklük<b>${usd(+p.notionalUsd)}</b></div>`:''}${+p.liqPx?`<div>Likidasyon<b>${sayi(+p.liqPx,4)}</b></div>`:''}</div>${oner(p)}</div>`).join('')||'<div class="empty">Şu an açık pozisyon yok.</div>')+
- `<h2>Hareketler</h2>`+(ev.slice(0,20).map(e=>`<div class="ev ${e.tip==='acti'?(e.posSide==='short'?'k-is':'k-spor'):'k-plan'}${e.ts>son&&!D.okxOrnek?' yeni':''}"><span class="tg">${{acti:'AÇTI',kapatti:'KAPATTI',ekledi:'EKLEDİ',azaltti:'AZALTTI'}[e.tip]||'—'}</span><span><b>${esc(parite(e.instId))} ${yon(e.posSide)} ${esc(e.lever||'')}x</b><div class="mut sm">${sayi(+e.fiyat,4)}${e.pnlRatio!=null?' · <span class="'+(+e.pnlRatio>=0?'up':'dn')+'">'+pc(e.pnlRatio)+'</span>':''}</div></span><span class="mut sm">${once(e.ts)}</span></div>`).join('')||'<div class="empty">Henüz hareket yok.</div>')+
  `<h2>Kapanan işlemler</h2>`+(g.slice(0,15).map(p=>`<div class="ev"><span class="side ${p.posSide==='short'?'dn':'up'}">${yon(p.posSide)}</span><span><b>${esc(parite(p.instId))} ${esc(p.lever)}x</b><div class="mut sm">${sayi(+p.openAvgPx,4)} → ${sayi(+p.closeAvgPx,4)}</div></span><b class="${+p.pnlRatio>=0?'up':'dn'}">${pc(p.pnlRatio)}</b></div>`).join('')||'<div class="empty">Kayıt yok.</div>')+
- `<a class="okx" href="${esc(OKX_URL())}" target="_blank" rel="noopener"><span class="lg">OKX</span><span><b>${esc(traderAd())}’in sayfasını aç</b><small>Pozisyonları OKX’te kontrol et</small></span>${IC.ext}</a>`;
+ `<a class="okx" href="${esc(OKX_URL())}" target="_blank" rel="noopener"><span class="lg">OKX</span><span><b>${esc(traderAd())}’in sayfasını aç</b><small>İşlemlerini OKX’te gör</small></span>${IC.ext}</a>`;
 }
 
 /* ---------- ayarlar ---------- */
@@ -873,10 +873,7 @@ function senkKart(){const a=sAyar(),bag=!!(a.token&&a.sifre);
  <button class="btn pri full" data-a="snkBagla">Bağla</button>`}`}
 function vAyar(){head('Ayarlar','Bağlantılar, hedefler ve yedek');const a=S.ayar;
  return `<button class="btn" data-a="git" data-v="bugun">${IC.back} Ana Sayfa</button>
- <h2>OKX takibi</h2><label class="f">Trader adı<input id="aT" value="${esc(a.trader)}"></label>
- <label class="f">Trader sayfa linki ya da kodu<input id="aL" value="${esc(a.link)}" placeholder="https://www.okx.com/copy-trading/account/…"></label>
- <p class="mut sm">OKX uygulamasında trader’ın sayfasını aç › Paylaş › Linki kopyala ve buraya yapıştır. Telegram bildirimleri için bota da aynı kodu yaz (kurulum rehberinde).</p>
- <div class="btns"><button class="btn" data-a="bildirimIzin">Uygulama içi bildirime izin ver</button></div>
+ <h2>Bildirimler</h2> <div class="btns"><button class="btn" data-a="bildirimIzin">Uygulama içi bildirime izin ver</button></div>
  <h2>Para birimi</h2><label class="f">Bütçe para birimi<select id="aBP">${['TRY','USD'].map(k=>`<option value="${k}" ${BP()===k?'selected':''}>${k==='TRY'?'Türk lirası (₺)':k==='AED'?'BAE dirhemi (AED)':'ABD doları ($)'}</option>`).join('')}</select></label>
  <h2>Yatırım profilim</h2><p class="mut sm" style="margin-top:-6px">Claude’un raporlarında pozisyon büyüklüğü ve risk hesabı için kullanılır.</p>
  <label class="f">Trade için ayırdığım sermaye<input id="pS" value="${esc(S.ayar.profil?.sermaye||'')}" placeholder="Örn. 10.000 USD"></label>
@@ -1022,7 +1019,7 @@ const A={
  pSil:(d,b)=>{if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Emin misin? Sil';return}S.spor.program=S.spor.program.filter(p=>p.id!==d.id);kaydet();kapat();render()},
  sablon:()=>ac(`<h2>Şablon seç</h2><p class="mut">Mevcut program bu şablonla değişir. Geçmiş kayıtların kalır.</p>${Object.entries(SABLON).map(([k,s])=>`<button class="prg" style="display:block;width:100%;text-align:left;border:0;cursor:pointer" data-a="sablon2" data-s="${k}"><b>${s.ad}</b><br><small>${s.gunler.map(g=>g.ad+' ('+GUN[g.gun-1]+')').join(' · ')}</small></button>`).join('')}<button class="btn" data-a="kapat">Kapat</button>`),
  sablon2:d=>{S.spor.program=sablonKur(d.s);S.spor.hedef=SABLON[d.s].gunler.length;kaydet();kapat();render();toast('Program kuruldu')},
- ayarKaydet:()=>{const a=S.ayar;a.butcePara=$('#aBP').value;a.profil={sermaye:$('#pS').value.trim(),risk:$('#pR').value.trim(),kaldirac:$('#pK').value.trim(),vade:$('#pV').value,piyasalar:$('#pP').value.trim(),not:$('#pN').value.trim()};a.trader=$('#aT').value.trim()||'Trader';a.link=$('#aL').value.trim();a.veri=$('#aV').value.trim()||'data/';a.dersler=$('#aD').value.split('\n').map(s=>s.trim()).filter(Boolean);a.dinlenme=+$('#aR').value||90;S.spor.hedef=Math.min(7,Math.max(1,+$('#aH').value||3));kaydet();toast('Ayarlar kaydedildi');veriYenile()},
+ ayarKaydet:()=>{const a=S.ayar;a.butcePara=$('#aBP').value;a.profil={sermaye:$('#pS').value.trim(),risk:$('#pR').value.trim(),kaldirac:$('#pK').value.trim(),vade:$('#pV').value,piyasalar:$('#pP').value.trim(),not:$('#pN').value.trim()};a.veri=$('#aV').value.trim()||'data/';a.dersler=$('#aD').value.split('\n').map(s=>s.trim()).filter(Boolean);a.dinlenme=+$('#aR').value||90;S.spor.hedef=Math.min(7,Math.max(1,+$('#aH').value||3));kaydet();toast('Ayarlar kaydedildi');veriYenile()},
  bildirimIzin:async()=>{try{if(!('Notification' in window)){toast('Önce uygulamayı ana ekrana ekle, oradan aç');return}const r=await Notification.requestPermission();toast(r==='granted'?'Bildirimler açık':'İzin verilmedi')}catch(e){toast('Bu ortamda bildirim yok')}},
  yedek:()=>{S.ayar.sonYedek=Date.now();delete S.ayar.yedekErtele;kaydet();render(true);indir('asistan-yedek-'+bugun()+'.json',JSON.stringify(S,null,1),'application/json')},
  sifirla:(d,b)=>{if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Tüm veriler silinsin mi? Dokun';return}S=ornekDurum();A.ornekSil();location.hash='#bugun';render()}
