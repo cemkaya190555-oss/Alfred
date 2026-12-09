@@ -158,30 +158,86 @@ def bakiye_oku(okx, kod):
         return None
 
 
-def sermaye():
+def oran_txt(p, bakiye):
     try:
-        v = float((os.environ.get("CEM_SERMAYE") or "").replace(".", "").replace(",", ".") or 0)
-        return v if v > 0 else None
+        m = float(p.get("margin") or 0)
     except ValueError:
+        return ""
+    if not (bakiye and m > 0):
+        return ""
+    return f"\nHesabının %{m / bakiye * 100:.1f}'i ile".replace(".", ",")
+
+
+# ---------- Alfred uygulamasına anlık bildirim (Web Push) ----------
+def _vapid_ozel():
+    """VAPID anahtarı ayrı bir secret istemesin diye Telegram token'ından türetilir (deterministik, gizli)."""
+    import hashlib
+    tok = os.environ.get("TELEGRAM_BOT_TOKEN") or ""
+    if not tok:
         return None
+    return hashlib.sha256(("alfred-vapid:" + tok).encode()).digest()
 
 
-def tl(x):
-    return f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+def _b64u(b):
+    import base64
+    return base64.urlsafe_b64encode(b).decode().rstrip("=")
 
 
-def oneri(p, bakiye, ser):
-    """Efe'nin marjin/hesap oranını Cem'in sanal sermayesine uygular."""
+def push_anahtar_yaz():
+    """Uygulamanın abone olurken kullanacağı genel anahtarı data/push.json'a yazar."""
+    raw = _vapid_ozel()
+    if not raw:
+        return
     try:
-        m, lev = float(p.get("margin") or 0), float(p.get("lever") or 0)
-    except ValueError:
-        return ""
-    if not (bakiye and ser and m > 0 and lev > 0):
-        return ""
-    oran = m / bakiye
-    marj = ser * oran
-    return (f"\n\n💡 <b>Cem</b>, {tl(ser)} USDT sanal sermayenle aynı oranda (%{tl(oran * 100)}):\n"
-            f"<b>{tl(marj)} USDT</b> marjin · <b>{lev:g}x</b> kaldıraç → pozisyon büyüklüğü ≈ {tl(marj * lev)} USDT")
+        from cryptography.hazmat.primitives.asymmetric import ec
+        from cryptography.hazmat.primitives import serialization
+        k = ec.derive_private_key(int.from_bytes(raw, "big"), ec.SECP256R1())
+        pub = k.public_key().public_bytes(serialization.Encoding.X962, serialization.PublicFormat.UncompressedPoint)
+    except Exception as e:
+        print("Push anahtarı üretilemedi:", e)
+        return
+    yol = os.path.join(KOK, "data", "push.json")
+    veri = {"publicKey": _b64u(pub)}
+    try:
+        with open(yol, encoding="utf-8") as f:
+            if json.load(f) == veri:
+                return
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
+    os.makedirs(os.path.dirname(yol), exist_ok=True)
+    with open(yol, "w", encoding="utf-8") as f:
+        json.dump(veri, f)
+
+
+def push(baslik, govde):
+    subs = [x.strip() for x in (os.environ.get("WEBPUSH_SUBS") or "").splitlines() if x.strip().startswith("{")]
+    raw = _vapid_ozel()
+    if not subs or not raw:
+        return False
+    try:
+        from pywebpush import webpush, WebPushException
+    except ImportError:
+        print("pywebpush kurulu değil, uygulama bildirimi atlanıyor.")
+        return False
+    ok = False
+    for s_ in subs:
+        try:
+            webpush(subscription_info=json.loads(s_), data=json.dumps({"title": baslik, "body": govde, "url": "./#trade"}),
+                    vapid_private_key=_b64u(raw), vapid_claims={"sub": "mailto:alfred@example.com"}, ttl=3600)
+            ok = True
+        except Exception as e:
+            print("Uygulama bildirimi gönderilemedi:", str(e)[:200])
+    if ok:
+        print("Uygulama bildirimi gönderildi.")
+    return ok
+
+
+def bildir_hepsi(metin, butonlar):
+    """Telegram + Alfred uygulaması."""
+    g = telegram(metin, butonlar)
+    sade = re.sub(r"<[^>]+>", "", metin).strip().split("\n")
+    push(sade[0], " · ".join(x for x in sade[1:] if x)[:180])
+    return g
 
 
 def gecmis_oku(okx, kod):
@@ -189,8 +245,9 @@ def gecmis_oku(okx, kod):
     return [sade_gecmis(p) for p in d if isinstance(p, dict) and p.get("instId")]
 
 
-def calis(ayarlar, okx=okx_get, simdi=None, bildir=telegram):
+def calis(ayarlar, okx=okx_get, simdi=None, bildir=None):
     simdi = simdi or time.time()
+    bildir = bildir or bildir_hepsi
     o = ayarlar.get("okx", {})
     kod = kod_bul(ayarlar)
     if not kod:
@@ -203,7 +260,6 @@ def calis(ayarlar, okx=okx_get, simdi=None, bildir=telegram):
     acik = acik_oku(okx, kod)
     gecmis = gecmis_oku(okx, kod)
     bakiye = bakiye_oku(okx, kod)
-    ser = sermaye()
     for p in acik:
         try:
             p["oran"] = round(float(p.get("margin") or 0) / bakiye, 6) if bakiye else None
@@ -254,17 +310,16 @@ def calis(ayarlar, okx=okx_get, simdi=None, bildir=telegram):
 
     for p in yeni:
         bildir(f"🟢 <b>{trader} yeni işlem açtı</b>\n{parite(p['instId'])} · {yon(p['posSide'])} · {p['lever']}x\n"
-               f"Giriş: {p['openAvgPx']}\nMarjin: {p.get('margin') or '-'} USDT" + oneri(p, bakiye, ser), butonlar)
+               f"Giriş: {p['openAvgPx']}\nMarjin: {p.get('margin') or '-'} USDT" + oran_txt(p, bakiye), butonlar)
     for p, a, b in degisen:
         bildir(f"{'➕' if b > a else '➖'} <b>{trader} pozisyonu {'büyüttü' if b > a else 'küçülttü'}</b>\n"
                f"{parite(p['instId'])} · {yon(p['posSide'])} · {p['lever']}x\nMiktar: {a:g} → {b:g}\nOrt. giriş: {p['openAvgPx']}"
-               + (oneri(p, bakiye, ser).replace("aynı oranda", "güncel oranda toplam") if ser else ""), butonlar)
+               + oran_txt(p, bakiye).replace(" ile", " (toplam)"), butonlar)
     for p, h in kapanan:
         oran = h.get("pnlRatio")
-        oran_txt = f"{float(oran) * 100:+.2f}%".replace(".", ",") if oran not in (None, "") else "-"
+        kz_txt = f"{float(oran) * 100:+.2f}%".replace(".", ",") if oran not in (None, "") else "-"
         bildir(f"🔴 <b>{trader} işlemi kapattı</b>\n{parite(p['instId'])} · {yon(p['posSide'])} · {p['lever']}x\n"
-               f"Giriş: {p['openAvgPx']} → Çıkış: {h.get('closeAvgPx') or '-'}\nK/Z: {oran_txt}"
-               + ("\n\n💡 <b>Cem</b>, bu işlemi açtıysan sen de kapatabilirsin." if ser else ""), butonlar)
+               f"Giriş: {p['openAvgPx']} → Çıkış: {h.get('closeAvgPx') or '-'}\nK/Z: {kz_txt}", butonlar)
 
     degisti = ilk or bool(yeni or kapanan or degisen) or bool((onceki or {}).get("hata"))
     son_yazma = 0
@@ -287,9 +342,10 @@ def calis(ayarlar, okx=okx_get, simdi=None, bildir=telegram):
     return True
 
 
-def hata_kaydet(ayarlar, mesaj, simdi=None, bildir=telegram):
+def hata_kaydet(ayarlar, mesaj, simdi=None, bildir=None):
     """Bot OKX'e ulaşamazsa: uygulamada uyarı göster, Telegram'a bir kez haber ver."""
     simdi = simdi or time.time()
+    bildir = bildir or telegram
     try:
         with open(CIKTI, encoding="utf-8") as f:
             d = json.load(f)
@@ -305,6 +361,8 @@ def hata_kaydet(ayarlar, mesaj, simdi=None, bildir=telegram):
 
 
 def test(ayarlar, okx=okx_get, bildir=telegram):
+    push_anahtar_yaz()
+    push("Alfred testi", "Efe bildirimleri bu cihaza gelecek.")
     """Elle çalıştırılan uçtan uca test: OKX'ten oku + Telegram'a mesaj at."""
     o = ayarlar.get("okx", {})
     try:
@@ -326,6 +384,7 @@ def test(ayarlar, okx=okx_get, bildir=telegram):
 
 if __name__ == "__main__":
     a = ayar()
+    push_anahtar_yaz()
     if "--test" in sys.argv:
         ok = test(a)
         try:
