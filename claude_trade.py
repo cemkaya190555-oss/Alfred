@@ -27,11 +27,22 @@ EMIR = os.path.join(KOK, "data", "claude_emir.json")
 PIYASA = os.path.join(KOK, "data", "piyasa.json")
 
 KRIPTO_SABIT = ["BTCUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT", "XRPUSDT", "DOGEUSDT"]
-KRIPTO_SAYI = 12           # 24s hacme göre en büyük USDT pariteleri
+KRIPTO_SAYI = 25
+KRIPTO_MIN_HACIM = 50_000_000   # 24s işlem hacmi en az 50 milyon $ (bilinmeyen/spekülatif coinler elenir)           # 24s hacme göre en büyük USDT pariteleri
 DIGER = {  # Yahoo sembolü → ad
-    "GC=F": "Altın (ons)", "SI=F": "Gümüş", "CL=F": "Ham petrol", "ES=F": "S&P 500 vadeli", "NQ=F": "Nasdaq 100 vadeli",
-    "NVDA": "Nvidia", "AAPL": "Apple", "MSFT": "Microsoft", "TSLA": "Tesla", "META": "Meta", "AMZN": "Amazon",
-    "GOOGL": "Alphabet", "AMD": "AMD", "COIN": "Coinbase",
+    # emtia
+    "GC=F": "Altın (ons)", "SI=F": "Gümüş", "HG=F": "Bakır", "CL=F": "Ham petrol", "NG=F": "Doğalgaz",
+    # endeks vadelileri
+    "ES=F": "S&P 500 vadeli", "NQ=F": "Nasdaq 100 vadeli", "YM=F": "Dow Jones vadeli", "RTY=F": "Russell 2000 vadeli",
+    # ABD hisseleri (büyük ve likit)
+    "NVDA": "Nvidia", "AAPL": "Apple", "MSFT": "Microsoft", "AMZN": "Amazon", "GOOGL": "Alphabet", "META": "Meta",
+    "TSLA": "Tesla", "AVGO": "Broadcom", "AMD": "AMD", "NFLX": "Netflix", "COST": "Costco", "JPM": "JPMorgan",
+    "V": "Visa", "MA": "Mastercard", "UNH": "UnitedHealth", "LLY": "Eli Lilly", "XOM": "Exxon Mobil", "CVX": "Chevron",
+    "BAC": "Bank of America", "WMT": "Walmart", "ORCL": "Oracle", "CRM": "Salesforce", "ADBE": "Adobe", "INTC": "Intel",
+    "QCOM": "Qualcomm", "MU": "Micron", "PLTR": "Palantir", "COIN": "Coinbase", "MSTR": "Strategy (MicroStrategy)",
+    "UBER": "Uber", "SHOP": "Shopify",
+    # ETF'ler
+    "TLT": "ABD 20+ yıl tahvil ETF", "XLE": "Enerji sektörü ETF", "XLF": "Finans sektörü ETF", "SMH": "Yarı iletken ETF",
 }
 STABIL = ("USDC", "FDUSD", "TUSD", "USDP", "DAI", "BUSD", "EUR", "USDE", "PYUSD", "XUSD", "USD1", "RLUSD")
 SEMBOLLER = list(KRIPTO_SABIT)
@@ -67,7 +78,9 @@ def evren():
             with urllib.request.urlopen(urllib.request.Request(h + "/api/v3/ticker/24hr", headers=UA), timeout=20) as r:
                 t = json.load(r)
             t = [x for x in t if x["symbol"].endswith("USDT") and not x["symbol"][:-4].endswith(("UP", "DOWN", "BULL", "BEAR"))
-                 and x["symbol"][:-4] not in STABIL]
+                 and x["symbol"][:-4] not in STABIL and len(x["symbol"]) - 4 >= 2
+                 and not (len(x["symbol"]) - 4 >= 4 and x["symbol"][-5] == "B")   # NVDAB, SOXLB gibi tokenize hisseler
+                 and float(x.get("count") or 0) > 50000 and float(x.get("quoteVolume") or 0) >= KRIPTO_MIN_HACIM]
             t.sort(key=lambda x: float(x.get("quoteVolume") or 0), reverse=True)
             for x in t[:KRIPTO_SAYI]:
                 if x["symbol"] not in kr:
@@ -92,17 +105,22 @@ def yahoo_mum(sembol, aralik, limit):
         if None in (o, h, l, c):
             continue
         out.append({"t": t * 1000, "o": o, "h": h, "l": l, "c": c, "v": v or 0, "kapanis": t * 1000 + adim - 1})
-    if aralik == "4h":  # 1 saatlikleri 4'erli grupla
-        g = {}
-        for x in out:
-            k = x["t"] // (4 * 3600 * 1000)
-            if k not in g:
-                g[k] = dict(x, kapanis=(k + 1) * 4 * 3600 * 1000 - 1)
-            else:
-                y = g[k]
-                y["h"], y["l"], y["c"], y["v"] = max(y["h"], x["h"]), min(y["l"], x["l"]), x["c"], y["v"] + x["v"]
-        out = [g[k] for k in sorted(g)]
+    if aralik == "4h":
+        out = dort_saat(out)
     return out[-limit:]
+
+
+def dort_saat(m1):
+    """1 saatlik mumları 4 saatliğe çevirir (UTC 4 saatlik dilimler)."""
+    g = {}
+    for x in m1:
+        k = x["t"] // (4 * 3600 * 1000)
+        if k not in g:
+            g[k] = dict(x, kapanis=(k + 1) * 4 * 3600 * 1000 - 1)
+        else:
+            y = g[k]
+            y["h"], y["l"], y["c"], y["v"] = max(y["h"], x["h"]), min(y["l"], x["l"]), x["c"], y["v"] + x["v"]
+    return [g[k] for k in sorted(g)]
 
 
 def mumlar(sembol, aralik, limit):
@@ -201,6 +219,14 @@ def yeni_hesap():
             "gider": {"komisyon": 0.0, "fonlama": 0.0}}
 
 
+def onerilen_risk():
+    try:
+        with open(BT_DOSYA, encoding="utf-8") as f:
+            return min(RISK, float(json.load(f).get("onerilen_risk") or RISK))
+    except Exception:
+        return RISK_DUSUK
+
+
 def yukle():
     try:
         with open(DOSYA, encoding="utf-8") as f:
@@ -248,7 +274,7 @@ def kapat(d, p, fiyat, neden, ts, bildir):
 def ac(d, sembol, yon, fiyat, stop, hedef, gerekce, kaynak, ts, bildir, risk_oran=None):
     oz = d["ozkaynak"]
     dd = 1 - oz / d["zirve"]
-    risk_oran = risk_oran or (RISK_DUSUK if dd > 0.05 else RISK)
+    risk_oran = risk_oran or risk_kademe(onerilen_risk(), dd)
     mesafe = abs(fiyat - stop)
     if mesafe <= 0 or mesafe / fiyat < 0.002:
         return False
@@ -371,8 +397,8 @@ def bt_sembol(m1, m4):
     """1s mumlarla basit simülasyon; her işlemin sonucunu R cinsinden (giderler dahil) döndürür."""
     islemler, i, n = [], 100, len(m1)
     while i < n - 1:
-        kesit1 = m1[:i + 1]
-        kesit4 = [x for x in m4 if x["kapanis"] <= m1[i]["kapanis"]]
+        kesit1 = m1[max(0, i - 299):i + 1]
+        kesit4 = [x for x in m4 if x["kapanis"] <= m1[i]["kapanis"]][-150:]
         sg = sinyal(kesit1, kesit4)
         if not sg:
             i += 1
@@ -400,23 +426,47 @@ def bt_sembol(m1, m4):
             sonuc = ((m1[-1]["c"] - giris) if yon == "long" else (giris - m1[-1]["c"])) / R
         saat = j - i
         gider = (2 * KOMISYON + FONLAMA_8S * saat / 8) * giris / R
-        islemler.append({"t": m1[i]["t"], "yon": yon, "r": round(sonuc - gider, 3)})
+        islemler.append({"t": m1[i + 1]["t"], "bitis": m1[min(j, n - 1)]["kapanis"], "yon": yon, "r": round(sonuc - gider, 3)})
         i = j + 1
     return islemler
+
+
+def risk_kademe(baz, dd):
+    """Düşüş büyüdükçe risk küçülür."""
+    return baz if dd < 0.03 else baz * 0.5 if dd < 0.06 else baz * 0.25
+
+
+def portfoy_sim(isl, baz):
+    """En fazla MAX_POZ eşzamanlı pozisyon, düşüşe göre azalan risk, %9'da durma."""
+    oz, zirve, maxdd, acik, n, durdu = 1.0, 1.0, 0.0, [], 0, False
+    for x in isl:
+        acik = [a for a in acik if a["bitis"] > x["t"]]
+        if durdu or len(acik) >= MAX_POZ or any(a["s"] == x["s"] for a in acik):
+            continue
+        r = risk_kademe(baz, 1 - oz / zirve)
+        oz *= 1 + r * x["r"]
+        n += 1
+        acik.append(x)
+        zirve = max(zirve, oz)
+        maxdd = max(maxdd, 1 - oz / zirve)
+        if oz <= DURDUR:
+            durdu = True
+    return {"getiri": round(oz - 1, 4), "max_dusus": round(maxdd, 4), "islem": n, "durdu": durdu}
 
 
 def geriye_test():
     sonuc, hepsi, gunler = {}, [], []
     for s in evren():
         try:
-            m1, m4 = mumlar(s, "1h", 1000), mumlar(s, "4h", 300)
-            if len(m1) < 150:
+            m1 = mumlar(s, "1h", 1000)
+            m4 = dort_saat(m1)
+            if len(m1) < 300:
                 continue
         except Exception as e:
             print("BT veri hatası", e)
             continue
         isl = bt_sembol(m1, m4)
-        hepsi += isl
+        hepsi += [dict(x, s=s) for x in isl]
         sonuc[s] = {"islem": len(isl), "toplam_r": round(sum(x["r"] for x in isl), 2),
                     "kazanma": round(sum(1 for x in isl if x["r"] > 0) / len(isl), 3) if isl else None}
         gunler.append((m1[-1]["t"] - m1[100]["t"]) / 864e5)
@@ -424,13 +474,14 @@ def geriye_test():
         return
     hepsi.sort(key=lambda x: x["t"])
     gun = max(gunler)
-    oz, zirve, maxdd = 1.0, 1.0, 0.0
-    for x in hepsi:
-        oz *= 1 + RISK * x["r"]
-        zirve = max(zirve, oz)
-        maxdd = max(maxdd, 1 - oz / zirve)
-    aylik = (oz ** (30 / gun) - 1) if gun > 0 else None
-    out = {"surum": 2, "tarih": simdi_iso(), "gun": round(gun, 1), "islem": len(hepsi), "toplam_r": round(sum(x["r"] for x in hepsi), 2),
+    senaryo = {str(r): portfoy_sim(hepsi, r) for r in (0.0025, 0.005, 0.0075, 0.01)}
+    uygun = [r for r in (0.01, 0.0075, 0.005, 0.0025) if senaryo[str(r)]["max_dusus"] < 0.06 and not senaryo[str(r)]["durdu"]]
+    uygun = [r for r in uygun if senaryo[str(r)]["getiri"] > 0]   # geçmişte para kaybettiren seviye seçilmez
+    secilen = uygun[0] if uygun else 0.0025
+    sc = senaryo[str(secilen)]
+    oz, maxdd = 1 + sc["getiri"], sc["max_dusus"]
+    aylik = (oz ** (30 / gun) - 1) if gun > 0 and oz > 0 else None
+    out = {"surum": 3, "onerilen_risk": secilen, "senaryo": senaryo, "acilan": sc["islem"], "tarih": simdi_iso(), "gun": round(gun, 1), "islem": len(hepsi), "toplam_r": round(sum(x["r"] for x in hepsi), 2),
            "kazanma": round(sum(1 for x in hepsi if x["r"] > 0) / len(hepsi), 3), "ort_r": round(sum(x["r"] for x in hepsi) / len(hepsi), 3),
            "getiri": round(oz - 1, 4), "aylik": round(aylik, 4) if aylik is not None else None, "max_dusus": round(maxdd, 4),
            "haftalik_islem": round(len(hepsi) / gun * 7, 1), "sembol": sonuc}
@@ -445,15 +496,29 @@ def calis(bildir):
     fiyatlar, m1s, m4s, m15s = {}, {}, {}, {}
     tarama = datetime.now(timezone.utc).minute < 15 or "--tara" in sys.argv   # saatte bir tam tarama
     liste = evren() if tarama else []
-    for s in dict.fromkeys([p["sembol"] for p in d["acik"]] + liste):
+    from concurrent.futures import ThreadPoolExecutor
+    acik_s = [p["sembol"] for p in d["acik"]]
+
+    def getir(s):
+        out = {}
         try:
-            m15s[s] = mumlar(s, "15m", 40)
-            fiyatlar[s] = m15s[s][-1]["c"]
+            if s in acik_s:
+                out["m15"] = mumlar(s, "15m", 40)
             if s in liste:
-                m1s[s] = mumlar(s, "1h", 200)
-                m4s[s] = mumlar(s, "4h", 120)
+                out["m1"] = mumlar(s, "1h", 500)
         except Exception as e:
             print("Veri hatası:", e)
+        return s, out
+
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for s, o in ex.map(getir, list(dict.fromkeys(acik_s + liste))):
+            if "m15" in o and o["m15"]:
+                m15s[s] = o["m15"]
+                fiyatlar[s] = o["m15"][-1]["c"]
+            if "m1" in o and len(o["m1"]) > 100:
+                m1s[s] = o["m1"]
+                m4s[s] = dort_saat(o["m1"])
+                fiyatlar.setdefault(s, o["m1"][-1]["c"])
     if not fiyatlar and (tarama or d["acik"]):
         raise RuntimeError("Piyasa verisi alınamadı")
 
@@ -524,7 +589,8 @@ if __name__ == "__main__":
     def bildir(m):  # Cem uzaktan takip ediyor: Claude işlemleri için bildirim yok, sadece kayıt
         print(m.replace("\n", " | "))
     try:
-        bt_eski = json.load(open(BT_DOSYA, encoding="utf-8")).get("surum") != 2
+        b_ = json.load(open(BT_DOSYA, encoding="utf-8"))
+        bt_eski = b_.get("surum") != 3 or (time.time() - datetime.fromisoformat(b_["tarih"]).timestamp()) > 7 * 86400
     except Exception:
         bt_eski = True
     if bt_eski or "--bt" in sys.argv:
