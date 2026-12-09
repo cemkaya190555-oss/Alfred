@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-08T23:16:09+00:00",
+ "guncelleme": "2026-12-09T00:20:21+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.0568,
-   "degisim": 0.15
+   "deger": 51.0651,
+   "degisim": 0.09
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.4849,
-   "degisim": 0.48
+   "deger": 55.5055,
+   "degisim": 0.05
   },
   {
    "ad": "Gram altın",
-   "deger": 6199.5,
-   "degisim": -0.06
+   "deger": 6202.15,
+   "degisim": -0.1
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47502.29,
-   "degisim": 0.21
+   "deger": 47380.13,
+   "degisim": -0.05
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -1.19
   },
   "AVAX-USD": {
-   "fiyat": 5.702,
+   "fiyat": 5.682,
    "para": "USD",
-   "degisim": 2.17
+   "degisim": 1.81
   },
   "BIMAS.IS": {
    "fiyat": 372.25,
@@ -69,9 +69,9 @@
    "degisim": -0.2
   },
   "BTC-USD": {
-   "fiyat": 47502.29,
+   "fiyat": 47380.13,
    "para": "USD",
-   "degisim": 0.21
+   "degisim": -0.05
   },
   "CCOLA.IS": {
    "fiyat": 79.65,
@@ -99,14 +99,14 @@
    "degisim": -1.72
   },
   "ETH-USD": {
-   "fiyat": 1433.88,
+   "fiyat": 1431.19,
    "para": "USD",
-   "degisim": -0.57
+   "degisim": -0.76
   },
   "EURTRY=X": {
-   "fiyat": 55.4849,
+   "fiyat": 55.5055,
    "para": "TRY",
-   "degisim": 0.48
+   "degisim": 0.05
   },
   "GARAN.IS": {
    "fiyat": 136.9,
@@ -114,14 +114,14 @@
    "degisim": -1.86
   },
   "GBPTRY=X": {
-   "fiyat": 66.4563,
+   "fiyat": 66.4635,
    "para": "TRY",
-   "degisim": 0.3
+   "degisim": 0.2
   },
   "GC=F": {
-   "fiyat": 3776.7,
+   "fiyat": 3777.7,
    "para": "USD",
-   "degisim": -0.21
+   "degisim": -0.19
   },
   "GDXW": {
    "fiyat": 31.291,
@@ -189,9 +189,9 @@
    "degisim": 7.09
   },
   "SOL-USD": {
-   "fiyat": 59.99,
+   "fiyat": 59.89,
    "para": "USD",
-   "degisim": 1.25
+   "degisim": 1.08
   },
   "THYAO.IS": {
    "fiyat": 309.75,
@@ -209,9 +209,9 @@
    "degisim": -1.42
   },
   "USDTRY=X": {
-   "fiyat": 51.0568,
+   "fiyat": 51.0651,
    "para": "TRY",
-   "degisim": 0.15
+   "degisim": 0.09
   },
   "VEYAS.IS": {
    "fiyat": 67.3,
@@ -219,9 +219,9 @@
    "degisim": -11.16
   },
   "XRP-USD": {
-   "fiyat": 0.7923,
+   "fiyat": 0.7892,
    "para": "USD",
-   "degisim": 0.56
+   "degisim": 0.16
   },
   "XU100.IS": {
    "fiyat": 10665.3,
@@ -244,9 +244,9 @@
    "degisim": 0.84
   },
   "GRAM_ALTIN": {
-   "fiyat": 6199.5,
+   "fiyat": 6202.15,
    "para": "TRY",
-   "degisim": -0.06
+   "degisim": -0.1
   }
  },
  "usdtry_gecmis": {
@@ -1185,105 +1185,124 @@
   "2026-12-03": 50.8845,
   "2026-12-04": 50.9838,
   "2026-12-07": 50.9794,
-  "2026-12-08": 51.0672
+  "2026-12-08": 51.0186,
+  "2026-12-09": 51.0608
  },
  "haberler": [
   {
-   "baslik": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "baslik": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+   "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
    "kaynak": "CNBC",
-   "ts": 1796770585000,
+   "ts": 1796775051000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Hertz’ün dönüştürülebilir tahvil sahipleri Piper Sandler ve Akin Gump’ı görevlendirdi",
-   "link": "https://tr.investing.com/news/stock-market-news/hertzun-donusturulebilir-tahvil-sahipleri-piper-sandler-ve-akin-gump-gorevlendirdi-93CH-4187899",
+   "baslik": "Virtuix Holdings’ın CFO’su şirket hisselerinden 7.470 dolar değerinde satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/virtuix-holdingsn-cfosu-sirket-hisselerinden-7470-dolar-degerinde-satn-ald-93CH-4187941",
    "kaynak": "Investing TR",
-   "ts": 1796770322000,
+   "ts": 1796774781000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Samsara CFO’su Dominic Phillips, 1,21 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/samsara-cfosu-dominic-phillips-121-milyon-dolarlk-hisse-satt-93CH-4187940",
+   "kaynak": "Investing TR",
+   "ts": 1796774562000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Synaptics CEO’su Rahul G. Patel, 4,32 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/synaptics-ceosu-rahul-g-patel-432-milyon-dolarlk-hisse-satt-93CH-4187938",
+   "kaynak": "Investing TR",
+   "ts": 1796774526000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Saba Capital, PIMCO Dynamic Income Strategy Fund’dan 1,38 milyon dolar değerinde hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-pimco-dynamic-income-strategy-funddan-138-milyon-dolar-degerinde-hisse-satt-93CH-4187937",
+   "kaynak": "Investing TR",
+   "ts": 1796774519000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "JetBlue’nun COO’su şirkete ait 222.095 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/jetbluenun-coosu-sirkete-ait-222095-dolarlk-hisse-satt-93CH-4187936",
+   "kaynak": "Investing TR",
+   "ts": 1796774517000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "MaxLinear, Wells Fargo TMT Zirvesi’nde optik büyümesini öne çıkardı",
+   "link": "https://tr.investing.com/news/transcripts/maxlinear-wells-fargo-tmt-zirvesinde-optik-buyumesini-one-ckard-93CH-4187934",
+   "kaynak": "Investing TR",
+   "ts": 1796774452000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Güney Kore’nin 3. çeyrek büyümesi yukarı yönlü revize edildi",
+   "link": "https://tr.investing.com/news/economic-indicators/guney-korenin-3-ceyrek-buyumesi-yukar-yonlu-revize-edildi-4187935",
+   "kaynak": "Investing TR",
+   "ts": 1796774417000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+   "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+   "kaynak": "CNBC",
+   "ts": 1796774333000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "OpenWorld hissedarları adi hisse senedi artışını onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/openworld-hissedarlar-adi-hisse-senedi-artsn-onaylad-93CH-4187898",
+   "baslik": "Five Below yöneticisi 619.440 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/five-below-yoneticisi-619440-dolarlk-hisse-satt-93CH-4187933",
    "kaynak": "Investing TR",
-   "ts": 1796770250000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "S&P Global, Goldman Sachs konferansında CapIQ ayrımını ve yapay zeka büyümesini değerlendiriyor",
-   "link": "https://tr.investing.com/news/transcripts/sp-global-goldman-sachs-konferansnda-capiq-ayrmn-ve-yapay-zeka-buyumesini-degerlendiriyor-93CH-4187897",
-   "kaynak": "Investing TR",
-   "ts": 1796770129000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
-  },
-  {
-   "baslik": "Bowen Acquisition Corp, yönetim kurulu üyesi Lawrence Leighton’ın istifasını duyurdu",
-   "link": "https://tr.investing.com/news/sec-filings/bowen-acquisition-corp-yonetim-kurulu-uyesi-lawrence-leightonn-istifasn-duyurdu-93CH-4187893",
-   "kaynak": "Investing TR",
-   "ts": 1796770047000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Pegasystems yöneticisi Leon Trefler 204.570 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/pegasystems-yoneticisi-leon-trefler-204570-dolarlk-hisse-satt-93CH-4187892",
-   "kaynak": "Investing TR",
-   "ts": 1796770040000,
+   "ts": 1796773646000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Equinox Partners, Silvercrest Asset hisselerinden 462.390 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/equinox-partners-silvercrest-asset-hisselerinden-462390-dolar-degerinde-alm-yapt-93CH-4187891",
+   "baslik": "Five Below yönetim kurulu üyesi 306.221 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/five-below-yonetim-kurulu-uyesi-306221-dolarlk-hisse-satt-93CH-4187932",
    "kaynak": "Investing TR",
-   "ts": 1796770018000,
+   "ts": 1796773629000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Nu Holdings, 2 milyar dolarlık hisse geri alım programını başlattı",
-   "link": "https://tr.investing.com/news/stock-market-news/nu-holdings-2-milyar-dolarlk-hisse-geri-alm-programn-baslatt-4187894",
+   "baslik": "Park Dental Partners CEO Peter Swenson, 80.374 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/park-dental-partners-ceo-peter-swenson-80374-dolarlk-hisse-satt-93CH-4187931",
    "kaynak": "Investing TR",
-   "ts": 1796770015000,
+   "ts": 1796773624000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Lincoln International, Goldman Sachs 2026 Finansal Hizmetler Konferansı’nda büyüme planını açıkladı",
-   "link": "https://tr.investing.com/news/transcripts/lincoln-international-goldman-sachs-2026-finansal-hizmetler-konferansnda-buyume-plann-acklad-93CH-4187889",
-   "kaynak": "Investing TR",
-   "ts": 1796769913000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Nu Holdings 2 milyar dolarlık hisse geri alım programı başlatıyor",
-   "link": "https://tr.investing.com/news/company-news/nu-holdings-2-milyar-dolarlk-hisse-geri-alm-program-baslatyor-93CH-4187888",
-   "kaynak": "Investing TR",
-   "ts": 1796769903000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Celularity, Rhonda Rosen’ı yeni CFO olarak atadı",
-   "link": "https://tr.investing.com/news/sec-filings/celularity-rhonda-rosen-yeni-cfo-olarak-atad-93CH-4187887",
-   "kaynak": "Investing TR",
-   "ts": 1796769873000,
-   "bolge": "tr",
+   "baslik": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1796773267000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1291,7 +1310,25 @@
    "baslik": "Lululemon says it will exit footwear category, reports declining sales",
    "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
    "kaynak": "CNBC",
-   "ts": 1796769647000,
+   "ts": 1796771991000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Congress scrambles to avoid government shutdown looming days away",
+   "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+   "kaynak": "CNBC",
+   "ts": 1796771812000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "kaynak": "CNBC",
+   "ts": 1796770585000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1349,15 +1386,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-   "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-   "kaynak": "CNBC",
-   "ts": 1796761794000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
@@ -1819,15 +1847,6 @@
    "puan": 0
   },
   {
-   "baslik": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-   "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-   "kaynak": "CNBC",
-   "ts": 1796735537000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "DTÖ: AB'nin ticaret politikası ekonomik güvenlik ve rekabet gücü kaygılarıyla yeniden şekilleniyor",
    "link": "https://www.aa.com.tr/tr/ekonomi/dto-abnin-ticaret-politikasi-ekonomik-guvenlik-ve-rekabet-gucu-kaygilariyla-yeniden-sekilleniyor/4151924",
    "kaynak": "AA Ekonomi",
@@ -2249,24 +2268,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
-   "link": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
-   "kaynak": "CNBC",
-   "ts": 1796686575000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "İran: Ne savaş ne barış durumu sürdürülebilir",
-   "link": "https://www.bloomberght.com/iran-ne-savas-ne-baris-durumu-surdurulebilir-3797007",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796678950000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   }
  ],
  "analiz": {
