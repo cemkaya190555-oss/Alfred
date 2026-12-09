@@ -1,93 +1,239 @@
 {
- "zaman": "2026-12-09 19:27:28 UTC",
+ "zaman": "2026-12-09 19:31:11 UTC",
  "sonuc": [
   {
-   "sayfa": "https://www.okx.com/copy-trading/account/245FCB23F543F467?tab=trade",
-   "istekler": [
-    {
-     "url": "https://www.okx.com/priapi/v1/assistant/session/unread-message-count?t=1796844392992",
-     "durum": 200,
-     "ornek": "{\"code\":0,\"msg\":\"\",\"error_code\":\"0\",\"error_message\":\"\",\"detailMsg\":\"\",\"data\":{\"hasUnread\":false,\"unreadCount\":0}}"
-    },
-    {
-     "url": "https://www.okx.com/priapi/v1/dis/dim?t=1796844393764",
-     "durum": 200,
-     "ornek": "{\n\t\"code\":0,\n\t\"data\":{\n\t\t\"efp\":\"eyJraWQiOiIxNjgzMzgiLCJhbGciOiJFUzI1NiJ9.eyJpYXQiOjE3OTY4NDQzOTMsImVmcCI6IjA0SHFPRUZCeElHNmdYc3lUOCtWS2FPd20zdmZaZHVyR2dpdGl4Z2lQMlNHcnVUKzVIb1J6M21RQ0Fod2JjeWMiLCJkaWQiOiJmOTZkNGRhZS00ODYxLTQyZTYtOTNmNS1hNjgxMmYzZTZjMDQiLCJjcGsiOiJNRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUVBNXpuejRHcHR2Q1YrR3gzS3h4WHRwSERkZGY2Znh2K1R1OHdJRzQ1NERUNzVVd09Ud2VsRzhMcE82VTFVMlNQNEh2VzBWekxjRFBCT3JrTTE3L1dxdz09In0.TpRfLhnB1ntv5uBA0Oi07JMCqmpcboLBHHKooALdozb8npngDr_q35ErwdKssSFFQoOsv0t5_OPXJGHESWp9Hw\",\n\t\t\"fingerprintId\":\"f96d4dae-4861-42e6-93f5-a6812f3e6c04\",\n\t\t\"status\":1\n\t},\n\t\"detailMsg\":\"\",\n\t\"error_code\":\"0\",\n\t\"error_message\":\"\",\n\t\"msg\":\"\"\n}"
-    },
-    {
-     "url": "https://www.okx.com/priapi/v1/dis/did?t=1796844396754",
-     "durum": 200,
-     "ornek": "{\n\t\"code\":0,\n\t\"detailMsg\":\"\",\n\t\"error_code\":\"0\",\n\t\"error_message\":\"\",\n\t\"msg\":\"\"\n}"
-    },
-    {
-     "url": "https://www.okx.com/priapi/v1/assistant/service-center/home/featured-announcements?defi=false&t=1796844397870",
-     "durum": 200,
-     "ornek": "{\"code\":0,\"msg\":\"\",\"error_code\":\"0\",\"error_message\":\"\",\"detailMsg\":\"\",\"data\":{\"announcements\":[{\"url\":\"/en-us/help/updates-to-us-vip-trading-volume-thresholds-december-2026\",\"slug\":\"updates-to-us-vip-trading-volume-thresholds-december-2026\",\"title\":\"Updates to US VIP Trading Volume Thresholds - December 2026\",\"sectionSlug\":\"trading-updates-us-aus\",\"categorySlug\":\"announcements\",\"updateTime\":\"1796774387\",\"publishTime\":\"1796774400\",\"categoryName\":\"Announcements\",\"rootSectionId\":\"3Oxl5cjbXaNv71hBJreZWI\"},{\"url\":\"/en-us/help/okx-to-support-velodrome-crypto-migration\",\"slug\":\"okx-to-support-velodrome-crypto-migration\",\"title\":\"OKX to support VELODROME crypto migration\",\"sectionSlug\":\"announcements-new-listings\",\"categorySlug\":\"announcements\",\"updateTime\":\"1792751410\",\"publishTime\":\"1792749600\",\"categoryName\":\"Announcements\",\"rootSectionId\":\"7HRqIg72aoRJyvNb74Z6Zs\"},{\"url\":\"/en-us/help/notice-fee-update-for-usdt-usd-usdg-usdt-rlusd-usdt-effective-sept-1\",\"slug\":\"notice-fee-update-for-usdt-usd-usdg-usdt-rlusd-usdt-effective-sept-1\",\"title\":\"Notice: Fee Update for USDT-USD, USDG-USDT and RLUSD-USDT — Effective September 1, 2026\",\"sectionSlug\":\"trading-updates-us-aus\",\"categorySlug\":\"announcements\",\"updateTime\":\"1787071762\",\"publishTime\":\"1787025600\",\"categoryName\":\"Announcements\",\"rootSectionId\":\"3Oxl5cjbXaNv71hBJreZWI\"},{\"url\":\"/en-us/help/important-notice-upcoming-token-pair-groups-adjustment-aug-5-2026-us\",\"slug\":\"important-notice-upcoming-token-pair-groups-adjustment-aug-5-2026-us\",\"title\":\"Important Notice: Spot Trading Pair Fee Group Adjustment — Effective August 5, 2026 - OKX INC.\",\"sectionSlug\":\"trading-updates-us-aus\",\"categorySlug\":\"announcements\",\"updateTime\":\"1785911529\",\"publishTime\":\"1785470400\",\"categoryName\":\"Announcements\",\"rootSectionId\":\"3Oxl5cjbXaNv71hBJreZWI\"},{\"url\":\"/en-us/help/important-notice-consolidation-of-spot-trading-pair-fee-group-adjustment-aug-14-2026-us\",\"slug\":\"important-notice-consolidation-of-spot-trading-pair-fee-group-adjustment-aug-14-2026-us\",\"title\":\"Important Notice: Consolidation of Spot Trading Pair Fee Group Adjustment — Effective August 14, 2026 - OKX INC.\",\"sectionSlug\":\"trading-updates-us-aus\",\"categorySlug\":\"announcement"
-    },
-    {
-     "url": "https://www.okx.com/apmfe/api/206/batch/envelope/?project_key=77d51bf92a0501485bb541a2ec96517e",
-     "durum": 200,
-     "ornek": ""
-    },
-    {
-     "url": "https://www.okx.com/apmfe/api/160/batch/envelope/?project_key=b32011805ecf66fdb148c22d63d2803d",
-     "durum": 200,
-     "ornek": ""
-    },
-    {
-     "url": "https://www.okx.com/apmfe/api/191/batch/envelope/?project_key=17a00bfa5767e21959fc469595ef5f11",
-     "durum": 200,
-     "ornek": ""
-    }
-   ],
-   "hata": null,
-   "son_adres": "https://www.okx.com/en-us/copy-trading/account/245FCB23F543F467?tab=trade",
-   "baslik": "Buy Bitcoin & Crypto | Crypto Exchange, App & Wallet | OKX United States",
-   "metin": "Skip to main content\nBuy crypto\nVisa, Mastercard, and others\nCheck real-time conversion rates and crypto values\nMarkets\nTrade\n\nTrading instruments\n\nConvert\nQuick conversion, zero trading fees, no slippage\nSpot\nBuy and sell crypto with ease\nTradFi\nTrade stocks, ETF and commodities using crypto\n\nPowerful tools\n\nAgent Trade Kit\nAutomate your trades with AI agents and community-built skills\nRFQ\nCustom multi-leg strategies and block trades\nUSDG rewards\nInstitutional\nThe world’s most powerful suite of crypto trading solutions\nSeamless and ultra-low latency API connectivity\nAccess world-class market depth\nCandlesticks, aggregate trades, order book data and more\nLearn\nBuild strong crypto fundamentals with simple guides and tutorials\nFollow step-by-step instructions to buy crypto\nFind answers to common questions on your crypto journey\nTrack real-time crypto prices and market moves\nStay on top of the latest crypto news and trends\nRead insights and stories from our team\nMore\nLog in\nSign up\nThis product isn't currently available\nThis product isn't currently available in your country or region due to local laws and regulations. But there's more to explore on our homepage.\nGo to homepage\n©2026 OKX.COM. 99 South Almaden Blvd, Suite 600, San Jose, CA 95113\nNMLS #1767779\nEnglish/USD\nMore about OKX\nAbout us\nCareers\nContact us\nTerms of Service\nPrivacy Notice\nDisclosures\nWhistleblower notice\nLaw enforcement\nOKX app\nCookie preferences\nProducts\nBuy crypto\nConvert\nCrypto calculator\nAll cryptocurrencies\nTradingView\nServices\nAPI\nHistorical market data\nCEX fee schedule\nListing application\nSupport\nSupport center\nChannel verification\nAnnouncements\nBuy crypto\nBuy USDT\nBuy USDC\nBuy Bitcoin\nBuy Ethereum\nBuy Litecoin\nCrypto calculator\nBTC to USD\nETH to USD\nUSDT to USD\nTrade\nBitcoin price\nEthereum price\nTrade on the go with OKX\nRegister\nScan to download OKX app\nCommunity\nBy clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.\nAccept All Cookies\nCookies Settings"
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/position-current",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"longLever\":\"0.11\",\"posData\":[{\"alias\":\"default_alias_type\",\"avgPx\":\"55460.0870496916873621\",\"bePx\":\"78947.21754066552\",\"cTime\":\"1794474766652\",\"displayId\":\"BTC-USDT-SWAP\",\"displayName\":\"BTC\",\"fee\":\"-10.987678508\",\"fundingFee\":\"-6.66943645541669\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"last\":\"49525.7\",\"lever\":\"5\",\"liqPx\":\"\",\"margin\":\"2194.3297671912874268\",\"marginCcy\":\"USDT\",\"markPx\":\"49535.6\",\"mgnMode\":\"isolated\",\"mgnRatio\":\"88.28799383986174\",\"notionalUsd\":\"4243.9698117332\",\"pnl\":\"-1991.8070798414224\",\"pos\":\"8.57\",\"posCcy\":\"BTC\",\"posId\":\"4083720545216040964\",\"posSide\":\"long\",\"quoteCcy\":\"USDT\",\"realizedPnl\":\"-2009.464194804839\",\"upl\":\"-507.72854015857797\",\"uplRatio\":\"-0.5341216868613469\"}],\"shortLever\":\"0.0\"}],\"msg\":\"\"}"
   },
   {
-   "sayfa": "https://www.okx.com/en-eu/copy-trading/account/245FCB23F543F467?tab=trade",
-   "istekler": [
-    {
-     "url": "https://www.okx.com/priapi/v1/assistant/session/unread-message-count?t=1796844423236",
-     "durum": 200,
-     "ornek": "{\"code\":0,\"msg\":\"\",\"error_code\":\"0\",\"error_message\":\"\",\"detailMsg\":\"\",\"data\":{\"hasUnread\":false,\"unreadCount\":0}}"
-    },
-    {
-     "url": "https://www.okx.com/priapi/v1/dis/dim?t=1796844423979",
-     "durum": 200,
-     "ornek": "{\n\t\"code\":0,\n\t\"data\":{\n\t\t\"efp\":\"eyJraWQiOiIxNjgzMzgiLCJhbGciOiJFUzI1NiJ9.eyJpYXQiOjE3OTY4NDQ0MjQsImVmcCI6IlpFQUYxWU84KzBWdUg2YTFXanZ3UlBDZlM0aEhOV3hIVU8vaDRiZW9TbCtGaERmYlQrMEVGV1ZMOTBXK09XanYiLCJkaWQiOiI2NTYwZDJhOS0yYjY1LTRmNDUtYTNjYi1hMDE4MzZhYTNkMjEiLCJjcGsiOiJNRmt3RXdZSEtvWkl6ajBDQVFZSUtvWkl6ajBEQVFjRFFnQUV6SDlEVEhaMEJpSGxkSC9MTFU5TWRkSnBMalhMZi9sbEpEYUNHKzhLNG5jODZRMThhOVd6eEZRakIwNTgzSHFYZmU1SXBvVGMvVFA2VW9JOXdKMS9DZz09In0.iqLjIhxMepE56PXmInC7U8RqvOhNlBSYoduq5QrN84MXVdSkyhzqo7Asnet9S2MDUV4LQKitzZlHinaqU3nvsg\",\n\t\t\"fingerprintId\":\"6560d2a9-2b65-4f45-a3cb-a01836aa3d21\",\n\t\t\"status\":0\n\t},\n\t\"detailMsg\":\"\",\n\t\"error_code\":\"0\",\n\t\"error_message\":\"\",\n\t\"msg\":\"\"\n}"
-    },
-    {
-     "url": "https://www.okx.com/priapi/v1/dis/did?t=1796844426999",
-     "durum": 200,
-     "ornek": "{\n\t\"code\":0,\n\t\"detailMsg\":\"\",\n\t\"error_code\":\"0\",\n\t\"error_message\":\"\",\n\t\"msg\":\"\"\n}"
-    },
-    {
-     "url": "https://www.okx.com/priapi/v1/assistant/service-center/home/featured-announcements?defi=false&t=1796844428148",
-     "durum": 200,
-     "ornek": "{\"code\":0,\"msg\":\"\",\"error_code\":\"0\",\"error_message\":\"\",\"detailMsg\":\"\",\"data\":{\"announcements\":[{\"url\":\"/en-eu/help/okx-to-list-strnusd-x-perp\",\"slug\":\"okx-to-list-strnusd-x-perp\",\"title\":\"OKX to list STRNUSD X-Perp\",\"sectionSlug\":\"announcements-new-listings\",\"categorySlug\":\"announcements\",\"updateTime\":\"1796817623\",\"publishTime\":\"1796817600\",\"categoryName\":\"Announcements\",\"rootSectionId\":\"7HRqIg72aoRJyvNb74Z6Zs\"},{\"url\":\"/en-eu/help/okx-will-launch-strn-usdc-and-strn-eur-for-spot-trading\",\"slug\":\"okx-will-launch-strn-usdc-and-strn-eur-for-spot-trading\",\"title\":\"OKX will launch STRN/USDC and STRN/EUR for spot trading\",\"sectionSlug\":\"announcements-new-listings\",\"categorySlug\":\"announcements\",\"updateTime\":\"1796788810\",\"publishTime\":\"1796788800\",\"categoryName\":\"Announcements\",\"rootSectionId\":\"7HRqIg72aoRJyvNb74Z6Zs\"},{\"url\":\"/en-eu/help/okx-to-list-crwdusd-equity-x-perps\",\"slug\":\"okx-to-list-crwdusd-equity-x-perps\",\"title\":\"OKX to list CRWDUSD Equity X-Perps\",\"sectionSlug\":\"announcements-new-listings\",\"categorySlug\":\"announcements\",\"updateTime\":\"1796785813\",\"publishTime\":\"1796785800\",\"categoryName\":\"Announcements\",\"rootSectionId\":\"7HRqIg72aoRJyvNb74Z6Zs\"},{\"url\":\"/en-eu/help/okx-to-list-zkusd-zetausd-memeusd-x-perps\",\"slug\":\"okx-to-list-zkusd-zetausd-memeusd-x-perps\",\"title\":\"OKX to list ZKUSD, ZETAUSD, MEMEUSD X-Perps\",\"sectionSlug\":\"announcements-new-listings\",\"categorySlug\":\"announcements\",\"updateTime\":\"1796714106\",\"publishTime\":\"1796714100\",\"categoryName\":\"Announcements\",\"rootSectionId\":\"7HRqIg72aoRJyvNb74Z6Zs\"},{\"url\":\"/en-eu/help/okx-to-list-soxxusd-equity-x-perps\",\"slug\":\"okx-to-list-soxxusd-equity-x-perps\",\"title\":\"OKX to list SOXXUSD Equity X-Perps\",\"sectionSlug\":\"announcements-new-listings\",\"categorySlug\":\"announcements\",\"updateTime\":\"1796712012\",\"publishTime\":\"1796712000\",\"categoryName\":\"Announcements\",\"rootSectionId\":\"7HRqIg72aoRJyvNb74Z6Zs\"},{\"url\":\"/en-eu/help/snxx-corporate-action-update-post-only-phase\",\"slug\":\"snxx-corporate-action-update-post-only-phase\",\"title\":\"SNXX Corporate Action Update: Post-only Phase\",\"sectionSlug\":\"announcements-trading-updates\",\"categorySlug\":\"announcements\",\"updateTime\":\"1796697475\",\"publishTime\":\"1796691600\",\"categoryNam"
-    },
-    {
-     "url": "https://www.okx.com/apmfe/api/206/batch/envelope/?project_key=77d51bf92a0501485bb541a2ec96517e",
-     "durum": 200,
-     "ornek": ""
-    },
-    {
-     "url": "https://www.okx.com/apmfe/api/160/batch/envelope/?project_key=b32011805ecf66fdb148c22d63d2803d",
-     "durum": 200,
-     "ornek": ""
-    },
-    {
-     "url": "https://www.okx.com/apmfe/api/191/batch/envelope/?project_key=17a00bfa5767e21959fc469595ef5f11",
-     "durum": 200,
-     "ornek": ""
-    }
-   ],
-   "hata": null,
-   "son_adres": "https://www.okx.com/en-eu/copy-trading/account/245FCB23F543F467?tab=trade",
-   "baslik": "Buy Bitcoin & Crypto | Crypto Exchange, App & Wallet | OKX Europe",
-   "metin": "Looks like you're in the United States. Switch to the United States site for products available in your region.\n\nSwitch site\nSkip to main content\nBuy crypto\nSEPA, Visa, Mastercard, and more\nCheck real-time conversion rates and crypto values\nDeposit\nAdd cash to your account balance using a bank transfer to start trading\nTransfer crypto from an on-chain wallet or exchange\nMarkets\nTrade\n\nTrading instruments\n\nConvert\nQuick conversion, zero trading fees, no slippage\nSpot and margin\nBuy and sell crypto with ease\nFutures\nTrade futures with leverage\nTradFi\nTrade stocks, ETF and commodities using crypto\n\nPowerful tools\n\nAgent Trade Kit\nAutomate your trades with AI agents and community-built skills\nTrading bots\nMultiple strategies to help you trade with ease\nRFQ\nCustom multi-leg strategies and block trades\nGrow\nDon’t just HODL. Earn\nInstitutional\nThe world’s most powerful suite of crypto trading solutions\nSeamless and ultra-low latency API connectivity\nManage sub-accounts, trade easily and safely with more profits\nCandlesticks, aggregate trades, order book data and more\nLearn\nBuild strong crypto fundamentals with simple guides and tutorials\nFollow step-by-step instructions to buy crypto\nFind answers to common questions on your crypto journey\nTrack real-time crypto prices and market moves\nStay on top of the latest crypto news and trends\nRead insights and stories from our team\nMore\nLog in\nSign up\nThis product isn't currently available\nThis product isn't currently available in your country or region due to local laws and regulations. But there's more to explore on our homepage.\nGo to homepage\n©2017 - 2026 OKX.COM\nEnglish/EUR\nMore about OKX\nAbout us\nCandidate Privacy Notice\nCareers\nContact us\nTerms of Service\nTerms of Service (Derivatives)\nPrivacy Notice\nOKX EU Disclosures\nOEM Disclosures\nConflicts of interest disclosure\nWhistleblower notice\nLaw enforcement\nOKX app\nCookie preferences\nProducts\nBuy crypto\nP2P trading\nConvert\nTrade\nEarn\nTrading bots\nAll cryptocurrencies\nLearn\nTradingView\nX-RWA\nOutcome markets\nStock price\nServices\nAffiliate\nAPI\nHistorical market data\nCEX fee schedule\nListing application\nP2P Merchant application\nSupport\nSupport center\nChannel verification\nAnnouncements\nConnect with OKX\nBuy crypto\nBuy USDC\nBuy Bitcoin\nBuy Ethereum\nBuy ADA\nBuy Solana\nBuy Litecoin\nBuy XRP\nCrypto calculator\nBTC to USD\nETH to USD\nUSDC to USD\nSOL to USD\nXRP to USD\nPI to USD\nTrade\nBTC USDC\nETH USDC\nLTC USDC\nSOL USDC\nXRP USDC\nBitcoin price\nEthereum price\nPi Network price\nSolana price\nXRP price\nBitcoin price prediction\nEthereum price prediction\nXRP price prediction\nPi Network price prediction\nHow to buy crypto\nHow to buy Bitcoin\nHow to buy Ethereum\nHow to buy Solana\nHow to buy Pi Network\nTrade on the go with OKX\nRegister\nScan to download OKX app\nCommunity\nOKX Europe Limited, a Maltese limited liability company, is licensed by the Malta Financial Services Authority (“MFSA”) as a Crypto-Asset Service Provider under Regulation (EU) 2023/1114 on Markets in Crypto-Assets (“MiCA”), as implemented in Malta by the Markets in Crypto-Assets Act, Chapter 647. It is authorised to provide: custody and administration of crypto-assets; operation of a crypto-asset trading platform; exchange of crypto-assets for funds or other crypto-assets; execution, reception and transmission of orders; placing of crypto-assets; portfolio management; and transfer services for crypto-assets. OKX Europe Limited is also licensed and regulated by the MFSA as a financial institution under the Financial Institutions Act, Chapter 376, to provide services enabling cash to be placed on and withdrawn from payment accounts and to execute payment transactions by direct debit, payment card or similar device, and credit transfer, including standing orders\nBy clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.\nAccept All Cookies\nCookies Settings"
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/position-history",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"alias\":\"default_alias_type\",\"cTime\":\"1794474766652\",\"closeAmount\":\"37.45\",\"closeAvgPx\":\"64344\",\"closeType\":\"partClose\",\"ctVal\":\"0.01\",\"displayId\":\"BTC-USDT-SWAP\",\"displayName\":\"BTC\",\"fee\":\"-10.618078508\",\"fundingFee\":\"-3.6178011577523463\",\"instFamily\":\"BTC-USDT\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"5.0\",\"liquidationStatus\":\"0\",\"marginCcy\":\"USDT\",\"mgnMode\":\"isolated\",\"openAvgPx\":\"69662.576982220086497\",\"openMaxAmount\":\"41.62\",\"pnl\":\"-1991.8070798414223931\",\"pnlRatio\":\"-0.384466828825636\",\"posId\":\"4092713482729889794\",\"posSide\":\"long\",\"quoteCcy\":\"USDT\",\"realizedPnl\":\"-2006.0429595071747394\",\"uTime\":\"1796466794763\",\"uly\":\"BTC-USDT\"},{\"alias\":\"default_alias_type\",\"cTime\":\"1796085889970\",\"closeAmount\":\"1724\",\"closeAvgPx\":\"2.86\",\"closeType\":\"allClose\",\"ctVal\":\"1\",\"displayId\":\"LIT-USDT-SWAP\",\"displayName\":\"LIT\",\"fee\":\"-1.986048\",\"fundingFee\":\"0\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"liquidationStatus\":\"0\",\"marginCcy\":\"USDT\",\"mgnMode\":\"cross\",\"openAvgPx\":\"2.9\",\"openMaxAmount\":\"1724\",\"pnl\":\"68.96\",\"pnlRatio\":\"0.1339586206896552\",\"posId\":\"4146773810547339265\",\"posSide\":\"short\",\"quoteCcy\":\"USDT\",\"realizedPnl\":\"66.973952\",\"uTime\":\"1796088462088\",\"uly\":\"LIT-USDT\"},{\"alias\":\"default_alias_type\",\"cTime\":\"1796080634082\",\"closeAmount\":\"2595\",\"closeAvgPx\":\"2.8735844701348748\",\"closeType\":\"allClose\",\"ctVal\":\"1\",\"displayId\":\"LIT-USDT-SWAP\",\"displayName\":\"LIT\",\"fee\":\"-5.22838585\",\"fundingFee\":\"0\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"liquidationStatus\":\"0\",\"marginCcy\":\"USDT\",\"mgnMode\":\"cross\",\"openAvgPx\":\"2.89\",\"openMaxAmount\":\"2595\",\"pnl\":\"42.598299999999894\",\"pnlRatio\":\"0.0498295419725182\",\"posId\":\"4146597452210843649\",\"posSide\":\"short\",\"quoteCcy\":\"USDT\",\"realizedPnl\":\"37.369914149999894\",\"uTime\":\"1796081873931\",\"uly\":\"LIT-USDT\"},{\"alias\":\"default_alias_type\",\"cTime\":\"1796064500565\",\"closeAmount\":\"1672\",\"closeAvgPx\":\"2.85\",\"closeType\":\"allClose\",\"ctVal\":\"1\",\"d"
+  },
+  {
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/trade-records",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"alias\":\"default_alias_type\",\"avgPx\":\"42000\",\"baseName\":\"BTC\",\"cTime\":\"1796426097278\",\"displayId\":\"BTC-USDT-SWAP\",\"displayName\":\"BTC\",\"fillTime\":\"1796466794763\",\"instFamily\":\"BTC-USDT\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"5.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4158189273529528321\",\"ordType\":\"limit\",\"posSide\":\"long\",\"px\":\"42000\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"4.4\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796466794763\",\"uly\":\"BTC-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"1848\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.86\",\"baseName\":\"LIT\",\"cTime\":\"1796086205146\",\"displayId\":\"LIT-USDT-SWAP\",\"displayName\":\"LIT\",\"fillTime\":\"1796088462088\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146784386098999297\",\"ordType\":\"limit\",\"posSide\":\"short\",\"px\":\"2.86\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"1724\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796088462088\",\"uly\":\"LIT-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"4930.64\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.9\",\"baseName\":\"LIT\",\"cTime\":\"1796082003876\",\"displayId\":\"LIT-USDT-SWAP\",\"displayName\":\"LIT\",\"fillTime\":\"1796085889969\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146643414870470657\",\"ordType\":\"limit\",\"posSide\":\"short\",\"px\":\"2.9\",\"quoteName\":\"USDT\",\"side\":\"sell\",\"sz\":\"1724\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796085889970\",\"uly\":\"LIT-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"4999.6\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.8735844701348753\",\"baseName\":\"LIT\",\"cTime\":\"1796081873930\",\"displayId\":\"LIT-USDT-SWAP\",\"displayName\":\"LIT\",\"fillTime\":\"1796081873930\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146639054606249988\",\"ordType\":\"market\",\"posSide\":\"short\",\"px\":\"\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"2595\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796081873931\",\"uly\":\"LIT-USDT"
+  },
+  {
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/basic-info",
+   "durum": 404,
+   "ornek": "{\"code\":404,\"data\":{\"timestamp\":\"2026-12-10 03:30:47\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/priapi/v5/content/public/community/user/basic-info\"},\"detailMsg\":\"\",\"error_code\":\"404\",\"error_message\":\"Not Found\",\"msg\":\"Not Found\"}"
+  },
+  {
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/asset",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"accAvgPx\":\"\",\"amount\":\"37984.84382193333\",\"currency\":\"USDT\",\"openAvgPx\":\"\",\"percent\":\"1\",\"spotUpl\":\"\",\"spotUplRatio\":\"\",\"totalPnl\":\"\",\"totalPnlRatio\":\"\"}],\"msg\":\"\"}"
+  },
+  {
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/pnl",
+   "durum": 404,
+   "ornek": "{\"code\":404,\"data\":{\"timestamp\":\"2026-12-10 03:30:49\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/priapi/v5/content/public/community/user/pnl\"},\"detailMsg\":\"\",\"error_code\":\"404\",\"error_message\":\"Not Found\",\"msg\":\"Not Found\"}"
+  },
+  {
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/positions-v2",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"longLever\":\"0.18\",\"posData\":[{\"alias\":\"default_alias_type\",\"avgPx\":\"55460.0870496916873621\",\"cTime\":\"1794474766652\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"5\",\"liqPx\":\"29990.36181371938\",\"mgnMode\":\"isolated\",\"pos\":\"1\",\"posCcy\":\"\",\"posSide\":\"long\",\"posSpace\":\"0.1845600629002656\",\"uplRatio\":\"-0.5375385585267339\"}],\"shortLever\":\"\"}],\"msg\":\"\"}"
+  },
+  {
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/position-summary",
+   "durum": 200,
+   "ornek": "{\"code\":\"50008\",\"data\":[],\"msg\":\"User doesn't exist\"}"
+  },
+  {
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/trade-records",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"alias\":\"default_alias_type\",\"avgPx\":\"42000\",\"baseName\":\"BTC\",\"cTime\":\"1796426097278\",\"displayId\":\"BTC-USDT-SWAP\",\"fillTime\":\"1796466794763\",\"instFamily\":\"BTC-USDT\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"5.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4158189273529528321\",\"ordType\":\"limit\",\"posSide\":\"long\",\"px\":\"42000\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"4.4\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796466794763\",\"uly\":\"BTC-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"1848\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.86\",\"baseName\":\"LIT\",\"cTime\":\"1796086205146\",\"displayId\":\"LIT-USDT-SWAP\",\"fillTime\":\"1796088462088\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146784386098999297\",\"ordType\":\"limit\",\"posSide\":\"short\",\"px\":\"2.86\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"1724\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796088462088\",\"uly\":\"LIT-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"4930.64\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.9\",\"baseName\":\"LIT\",\"cTime\":\"1796082003876\",\"displayId\":\"LIT-USDT-SWAP\",\"fillTime\":\"1796085889969\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146643414870470657\",\"ordType\":\"limit\",\"posSide\":\"short\",\"px\":\"2.9\",\"quoteName\":\"USDT\",\"side\":\"sell\",\"sz\":\"1724\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796085889970\",\"uly\":\"LIT-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"4999.6\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.8735844701348753\",\"baseName\":\"LIT\",\"cTime\":\"1796081873930\",\"displayId\":\"LIT-USDT-SWAP\",\"fillTime\":\"1796081873930\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146639054606249988\",\"ordType\":\"market\",\"posSide\":\"short\",\"px\":\"\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"2595\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796081873931\",\"uly\":\"LIT-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"7456.9517000000014035\"},{\"alias\":\"def"
+  },
+  {
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/basic-info",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"apiTrader\":\"0\",\"authorId\":\"\",\"countryId\":\"TR\",\"countryName\":\"Türkiye\",\"enNickName\":\"\",\"enSign\":\"\",\"fansNum\":\"67\",\"followStatus\":\"0\",\"followeeNum\":\"0\",\"isSubAccount\":\"0\",\"nickName\":\"Canlı Cüzdan \",\"originalAvatar\":\"\",\"portrait\":\"https://static.coinall.ltd/cdn/okex/users/headimages/20261013/120bafe2bcbe488dadaae3cffefc1b6e\",\"publicStatus\":\"2\",\"roleType\":\"0\",\"showCountryTag\":\"0\",\"sign\":\"Bu hesap Efe Bulduk tarafından yönetilmektedir.\\n\\nThis account is managed by Efe Bulduk.\",\"signalRoleType\":\"0\",\"spotRoleType\":\"0\",\"strategyRoleType\":\"0\",\"subscribeStatus\":\"0\",\"targetId\":\"8\",\"tier\":null,\"time\":\"1898\",\"translatedBio\":\"\",\"uniqueName\":\"245FCB23F543F467\",\"vip\":false}],\"msg\":\"\"}"
+  },
+  {
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/trade-data",
+   "durum": 400,
+   "ornek": "{\"code\":\"50014\",\"data\":[],\"msg\":\"latestNum is required\"}"
+  },
+  {
+   "host": "https://www.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/yield-pnl",
+   "durum": 400,
+   "ornek": "{\"code\":\"50014\",\"data\":[],\"msg\":\"latestNum is required\"}"
+  },
+  {
+   "host": "https://www.okx.com",
+   "yol": "/api/v5/copytrading/public-current-subpositions",
+   "durum": 200,
+   "ornek": "{\"code\":\"59243\",\"data\":[],\"msg\":\"Feature unavailable as account isn't set up as a lead trader\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/position-current",
+   "durum": 200,
+   "ornek": "{\"code\":\"50008\",\"data\":[],\"msg\":\"User doesn't exist\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/position-history",
+   "durum": 200,
+   "ornek": "{\"code\":\"50008\",\"data\":[],\"msg\":\"User doesn't exist\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/trade-records",
+   "durum": 200,
+   "ornek": "{\"code\":\"50008\",\"data\":[],\"msg\":\"User doesn't exist\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/basic-info",
+   "durum": 404,
+   "ornek": "{\"code\":404,\"data\":{},\"detailMsg\":\"\",\"error_code\":\"404\",\"error_message\":\"Not Found\",\"msg\":\"Not Found\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/asset",
+   "durum": 200,
+   "ornek": "{\"code\":\"50008\",\"data\":[],\"msg\":\"User doesn't exist\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/pnl",
+   "durum": 404,
+   "ornek": "{\"code\":404,\"data\":{},\"detailMsg\":\"\",\"error_code\":\"404\",\"error_message\":\"Not Found\",\"msg\":\"Not Found\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/positions-v2",
+   "durum": 200,
+   "ornek": "{\"code\":\"50008\",\"data\":[],\"msg\":\"User doesn't exist\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/position-summary",
+   "durum": 200,
+   "ornek": "{\"code\":\"50008\",\"data\":[],\"msg\":\"User doesn't exist\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/trade-records",
+   "durum": 200,
+   "ornek": "{\"code\":\"50008\",\"data\":[],\"msg\":\"User doesn't exist\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/basic-info",
+   "durum": 200,
+   "ornek": "{\"code\":\"60038\",\"data\":[],\"msg\":\"Update your app to the latest vesrion to view this page.\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/trade-data",
+   "durum": 400,
+   "ornek": "{\"code\":\"50014\",\"data\":[],\"msg\":\"latestNum is required\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/yield-pnl",
+   "durum": 400,
+   "ornek": "{\"code\":\"50014\",\"data\":[],\"msg\":\"latestNum is required\"}"
+  },
+  {
+   "host": "https://my.okx.com",
+   "yol": "/api/v5/copytrading/public-current-subpositions",
+   "durum": 404,
+   "ornek": "<!DOCTYPE html><html lang=\"en\" dir=\"ltr\" class=\"  \"><head><meta charSet=\"UTF-8\" content=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><title>Buy Bitcoin &amp; Crypto | Crypto Exchange, App &amp; Wallet | OKX Europe</title><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\"/><meta name=\"description\" content=\"OKX Europe - OKX is the new OKEx. We&#x27;re reimagining crypto with our commitment to the advancement of DeFi and Web 3.0 — Join the world&#x27;s leadi"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/position-current",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"longLever\":\"0.11\",\"posData\":[{\"alias\":\"default_alias_type\",\"avgPx\":\"55460.0870496916873621\",\"bePx\":\"78947.21754066552\",\"cTime\":\"1794474766652\",\"displayId\":\"BTC-USDT-SWAP\",\"displayName\":\"BTC\",\"fee\":\"-10.987678508\",\"fundingFee\":\"-6.66943645541669\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"last\":\"49555.9\",\"lever\":\"5\",\"liqPx\":\"\",\"margin\":\"2194.3297671912874268\",\"marginCcy\":\"USDT\",\"markPx\":\"49561.5\",\"mgnMode\":\"isolated\",\"mgnRatio\":\"88.35798559788164\",\"notionalUsd\":\"4246.061375424\",\"pnl\":\"-1991.8070798414224\",\"pos\":\"8.57\",\"posCcy\":\"BTC\",\"posId\":\"4083720545216040964\",\"posSide\":\"long\",\"quoteCcy\":\"USDT\",\"realizedPnl\":\"-2009.464194804839\",\"upl\":\"-505.50891015857786\",\"uplRatio\":\"-0.5317866742984567\"}],\"shortLever\":\"0.0\"}],\"msg\":\"\"}"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/position-history",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"alias\":\"default_alias_type\",\"cTime\":\"1794474766652\",\"closeAmount\":\"37.45\",\"closeAvgPx\":\"64344\",\"closeType\":\"partClose\",\"ctVal\":\"0.01\",\"displayId\":\"BTC-USDT-SWAP\",\"displayName\":\"BTC\",\"fee\":\"-10.618078508\",\"fundingFee\":\"-3.6178011577523463\",\"instFamily\":\"BTC-USDT\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"5.0\",\"liquidationStatus\":\"0\",\"marginCcy\":\"USDT\",\"mgnMode\":\"isolated\",\"openAvgPx\":\"69662.576982220086497\",\"openMaxAmount\":\"41.62\",\"pnl\":\"-1991.8070798414223931\",\"pnlRatio\":\"-0.384466828825636\",\"posId\":\"4092713482729889794\",\"posSide\":\"long\",\"quoteCcy\":\"USDT\",\"realizedPnl\":\"-2006.0429595071747394\",\"uTime\":\"1796466794763\",\"uly\":\"BTC-USDT\"},{\"alias\":\"default_alias_type\",\"cTime\":\"1796085889970\",\"closeAmount\":\"1724\",\"closeAvgPx\":\"2.86\",\"closeType\":\"allClose\",\"ctVal\":\"1\",\"displayId\":\"LIT-USDT-SWAP\",\"displayName\":\"LIT\",\"fee\":\"-1.986048\",\"fundingFee\":\"0\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"liquidationStatus\":\"0\",\"marginCcy\":\"USDT\",\"mgnMode\":\"cross\",\"openAvgPx\":\"2.9\",\"openMaxAmount\":\"1724\",\"pnl\":\"68.96\",\"pnlRatio\":\"0.1339586206896552\",\"posId\":\"4146773810547339265\",\"posSide\":\"short\",\"quoteCcy\":\"USDT\",\"realizedPnl\":\"66.973952\",\"uTime\":\"1796088462088\",\"uly\":\"LIT-USDT\"},{\"alias\":\"default_alias_type\",\"cTime\":\"1796080634082\",\"closeAmount\":\"2595\",\"closeAvgPx\":\"2.8735844701348748\",\"closeType\":\"allClose\",\"ctVal\":\"1\",\"displayId\":\"LIT-USDT-SWAP\",\"displayName\":\"LIT\",\"fee\":\"-5.22838585\",\"fundingFee\":\"0\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"liquidationStatus\":\"0\",\"marginCcy\":\"USDT\",\"mgnMode\":\"cross\",\"openAvgPx\":\"2.89\",\"openMaxAmount\":\"2595\",\"pnl\":\"42.598299999999894\",\"pnlRatio\":\"0.0498295419725182\",\"posId\":\"4146597452210843649\",\"posSide\":\"short\",\"quoteCcy\":\"USDT\",\"realizedPnl\":\"37.369914149999894\",\"uTime\":\"1796081873931\",\"uly\":\"LIT-USDT\"},{\"alias\":\"default_alias_type\",\"cTime\":\"1796064500565\",\"closeAmount\":\"1672\",\"closeAvgPx\":\"2.85\",\"closeType\":\"allClose\",\"ctVal\":\"1\",\"d"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/trade-records",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"alias\":\"default_alias_type\",\"avgPx\":\"42000\",\"baseName\":\"BTC\",\"cTime\":\"1796426097278\",\"displayId\":\"BTC-USDT-SWAP\",\"displayName\":\"BTC\",\"fillTime\":\"1796466794763\",\"instFamily\":\"BTC-USDT\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"5.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4158189273529528321\",\"ordType\":\"limit\",\"posSide\":\"long\",\"px\":\"42000\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"4.4\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796466794763\",\"uly\":\"BTC-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"1848\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.86\",\"baseName\":\"LIT\",\"cTime\":\"1796086205146\",\"displayId\":\"LIT-USDT-SWAP\",\"displayName\":\"LIT\",\"fillTime\":\"1796088462088\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146784386098999297\",\"ordType\":\"limit\",\"posSide\":\"short\",\"px\":\"2.86\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"1724\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796088462088\",\"uly\":\"LIT-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"4930.64\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.9\",\"baseName\":\"LIT\",\"cTime\":\"1796082003876\",\"displayId\":\"LIT-USDT-SWAP\",\"displayName\":\"LIT\",\"fillTime\":\"1796085889969\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146643414870470657\",\"ordType\":\"limit\",\"posSide\":\"short\",\"px\":\"2.9\",\"quoteName\":\"USDT\",\"side\":\"sell\",\"sz\":\"1724\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796085889970\",\"uly\":\"LIT-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"4999.6\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.8735844701348753\",\"baseName\":\"LIT\",\"cTime\":\"1796081873930\",\"displayId\":\"LIT-USDT-SWAP\",\"displayName\":\"LIT\",\"fillTime\":\"1796081873930\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146639054606249988\",\"ordType\":\"market\",\"posSide\":\"short\",\"px\":\"\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"2595\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796081873931\",\"uly\":\"LIT-USDT"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/basic-info",
+   "durum": 404,
+   "ornek": "{\"code\":404,\"data\":{\"timestamp\":\"2026-12-10 03:31:04\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/priapi/v5/content/public/community/user/basic-info\"},\"detailMsg\":\"\",\"error_code\":\"404\",\"error_message\":\"Not Found\",\"msg\":\"Not Found\"}"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/asset",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"accAvgPx\":\"\",\"amount\":\"37991.16848193333\",\"currency\":\"USDT\",\"openAvgPx\":\"\",\"percent\":\"1\",\"spotUpl\":\"\",\"spotUplRatio\":\"\",\"totalPnl\":\"\",\"totalPnlRatio\":\"\"}],\"msg\":\"\"}"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/community/user/pnl",
+   "durum": 404,
+   "ornek": "{\"code\":404,\"data\":{\"timestamp\":\"2026-12-10 03:31:05\",\"status\":404,\"error\":\"Not Found\",\"path\":\"/priapi/v5/content/public/community/user/pnl\"},\"detailMsg\":\"\",\"error_code\":\"404\",\"error_message\":\"Not Found\",\"msg\":\"Not Found\"}"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/positions-v2",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"longLever\":\"0.18\",\"posData\":[{\"alias\":\"default_alias_type\",\"avgPx\":\"55460.0870496916873621\",\"cTime\":\"1794474766652\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"5\",\"liqPx\":\"29990.36181371938\",\"mgnMode\":\"isolated\",\"pos\":\"1\",\"posCcy\":\"\",\"posSide\":\"long\",\"posSpace\":\"0.1847716266406136\",\"uplRatio\":\"-0.5312637757322497\"}],\"shortLever\":\"\"}],\"msg\":\"\"}"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/position-summary",
+   "durum": 200,
+   "ornek": "{\"code\":\"50008\",\"data\":[],\"msg\":\"User doesn't exist\"}"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/trade-records",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"alias\":\"default_alias_type\",\"avgPx\":\"42000\",\"baseName\":\"BTC\",\"cTime\":\"1796426097278\",\"displayId\":\"BTC-USDT-SWAP\",\"fillTime\":\"1796466794763\",\"instFamily\":\"BTC-USDT\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"5.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4158189273529528321\",\"ordType\":\"limit\",\"posSide\":\"long\",\"px\":\"42000\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"4.4\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796466794763\",\"uly\":\"BTC-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"1848\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.86\",\"baseName\":\"LIT\",\"cTime\":\"1796086205146\",\"displayId\":\"LIT-USDT-SWAP\",\"fillTime\":\"1796088462088\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146784386098999297\",\"ordType\":\"limit\",\"posSide\":\"short\",\"px\":\"2.86\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"1724\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796088462088\",\"uly\":\"LIT-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"4930.64\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.9\",\"baseName\":\"LIT\",\"cTime\":\"1796082003876\",\"displayId\":\"LIT-USDT-SWAP\",\"fillTime\":\"1796085889969\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146643414870470657\",\"ordType\":\"limit\",\"posSide\":\"short\",\"px\":\"2.9\",\"quoteName\":\"USDT\",\"side\":\"sell\",\"sz\":\"1724\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796085889970\",\"uly\":\"LIT-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"4999.6\"},{\"alias\":\"default_alias_type\",\"avgPx\":\"2.8735844701348753\",\"baseName\":\"LIT\",\"cTime\":\"1796081873930\",\"displayId\":\"LIT-USDT-SWAP\",\"fillTime\":\"1796081873930\",\"instFamily\":\"LIT-USDT\",\"instId\":\"LIT-USDT-SWAP\",\"instType\":\"SWAP\",\"lever\":\"10.0\",\"nickName\":\"Canlı Cüzdan \",\"ordId\":\"4146639054606249988\",\"ordType\":\"market\",\"posSide\":\"short\",\"px\":\"\",\"quoteName\":\"USDT\",\"side\":\"buy\",\"sz\":\"2595\",\"tradeQuoteCcy\":\"USDT\",\"uTime\":\"1796081873931\",\"uly\":\"LIT-USDT\",\"uniqueName\":\"245FCB23F543F467\",\"value\":\"7456.9517000000014035\"},{\"alias\":\"def"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/basic-info",
+   "durum": 200,
+   "ornek": "{\"code\":\"0\",\"data\":[{\"apiTrader\":\"0\",\"authorId\":\"\",\"countryId\":\"TR\",\"countryName\":\"Türkiye\",\"enNickName\":\"\",\"enSign\":\"\",\"fansNum\":\"67\",\"followStatus\":\"0\",\"followeeNum\":\"0\",\"isSubAccount\":\"0\",\"nickName\":\"Canlı Cüzdan \",\"originalAvatar\":\"\",\"portrait\":\"https://static.coinall.ltd/cdn/okex/users/headimages/20261013/120bafe2bcbe488dadaae3cffefc1b6e\",\"publicStatus\":\"2\",\"roleType\":\"0\",\"showCountryTag\":\"0\",\"sign\":\"Bu hesap Efe Bulduk tarafından yönetilmektedir.\\n\\nThis account is managed by Efe Bulduk.\",\"signalRoleType\":\"0\",\"spotRoleType\":\"0\",\"strategyRoleType\":\"0\",\"subscribeStatus\":\"0\",\"targetId\":\"8\",\"tier\":null,\"time\":\"1898\",\"translatedBio\":\"\",\"uniqueName\":\"245FCB23F543F467\",\"vip\":false}],\"msg\":\"\"}"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/trade-data",
+   "durum": 400,
+   "ornek": "{\"code\":\"50014\",\"data\":[],\"msg\":\"latestNum is required\"}"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/priapi/v5/ecotrade/public/yield-pnl",
+   "durum": 400,
+   "ornek": "{\"code\":\"50014\",\"data\":[],\"msg\":\"latestNum is required\"}"
+  },
+  {
+   "host": "https://tr.okx.com",
+   "yol": "/api/v5/copytrading/public-current-subpositions",
+   "durum": 200,
+   "ornek": "{\"code\":\"59243\",\"data\":[],\"msg\":\"Feature unavailable as account isn't set up as a lead trader\"}"
   }
  ]
 }
