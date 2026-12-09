@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-09T02:29:55+00:00",
+ "guncelleme": "2026-12-09T04:49:13+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.0577,
-   "degisim": 0.08
+   "deger": 51.0676,
+   "degisim": 0.1
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.5068,
+   "deger": 55.5076,
    "degisim": 0.05
   },
   {
    "ad": "Gram altın",
-   "deger": 6187.3,
-   "degisim": -0.66
+   "deger": 6252.04,
+   "degisim": 0.38
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47290.26,
-   "degisim": -0.24
+   "deger": 47502.53,
+   "degisim": 0.21
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -1.19
   },
   "AVAX-USD": {
-   "fiyat": 5.644,
+   "fiyat": 5.649,
    "para": "USD",
-   "degisim": 1.13
+   "degisim": 1.22
   },
   "BIMAS.IS": {
    "fiyat": 372.25,
@@ -69,9 +69,9 @@
    "degisim": -0.2
   },
   "BTC-USD": {
-   "fiyat": 47290.26,
+   "fiyat": 47502.53,
    "para": "USD",
-   "degisim": -0.24
+   "degisim": 0.21
   },
   "CCOLA.IS": {
    "fiyat": 79.65,
@@ -99,12 +99,12 @@
    "degisim": -1.72
   },
   "ETH-USD": {
-   "fiyat": 1424.09,
+   "fiyat": 1421.68,
    "para": "USD",
-   "degisim": -1.25
+   "degisim": -1.42
   },
   "EURTRY=X": {
-   "fiyat": 55.5068,
+   "fiyat": 55.5076,
    "para": "TRY",
    "degisim": 0.05
   },
@@ -114,14 +114,14 @@
    "degisim": -1.86
   },
   "GBPTRY=X": {
-   "fiyat": 66.4748,
+   "fiyat": 66.4897,
    "para": "TRY",
-   "degisim": 0.22
+   "degisim": 0.24
   },
   "GC=F": {
-   "fiyat": 3769.2,
+   "fiyat": 3807.9,
    "para": "USD",
-   "degisim": -0.73
+   "degisim": 0.28
   },
   "GDXW": {
    "fiyat": 31.291,
@@ -189,9 +189,9 @@
    "degisim": 7.09
   },
   "SOL-USD": {
-   "fiyat": 59.53,
+   "fiyat": 59.6,
    "para": "USD",
-   "degisim": 0.48
+   "degisim": 0.59
   },
   "THYAO.IS": {
    "fiyat": 309.75,
@@ -209,9 +209,9 @@
    "degisim": -1.42
   },
   "USDTRY=X": {
-   "fiyat": 51.0577,
+   "fiyat": 51.0676,
    "para": "TRY",
-   "degisim": 0.08
+   "degisim": 0.1
   },
   "VEYAS.IS": {
    "fiyat": 67.3,
@@ -219,9 +219,9 @@
    "degisim": -11.16
   },
   "XRP-USD": {
-   "fiyat": 0.7878,
+   "fiyat": 0.7888,
    "para": "USD",
-   "degisim": -0.01
+   "degisim": 0.11
   },
   "XU100.IS": {
    "fiyat": 10665.3,
@@ -244,9 +244,9 @@
    "degisim": 0.84
   },
   "GRAM_ALTIN": {
-   "fiyat": 6187.3,
+   "fiyat": 6252.04,
    "para": "TRY",
-   "degisim": -0.66
+   "degisim": 0.38
   }
  },
  "usdtry_gecmis": {
@@ -1186,9 +1186,144 @@
   "2026-12-04": 50.9838,
   "2026-12-07": 50.9794,
   "2026-12-08": 51.0186,
-  "2026-12-09": 51.0561
+  "2026-12-09": 51.067
  },
  "haberler": [
+  {
+   "baslik": "Kinder Morgan’da üst düzey yönetici 205.796 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/kinder-morganda-ust-duzey-yonetici-205796-dolarlk-hisse-satt-93CH-4188042",
+   "kaynak": "Investing TR",
+   "ts": 1796790764000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "SentinelOne CEO’su vergi yükümlülükleri için 1,28 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/sentinelone-ceosu-vergi-yukumlulukleri-icin-128-milyon-dolarlk-hisse-satt-93CH-4188041",
+   "kaynak": "Investing TR",
+   "ts": 1796790758000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "SentinelOne’ın hukuk direktörü 275.322 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/sentinelonen-hukuk-direktoru-275322-dolarlk-hisse-satt-93CH-4188040",
+   "kaynak": "Investing TR",
+   "ts": 1796790739000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Megaport hisseleri neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/megaport-hisseleri-neden-bugun-yukseliyor-93CH-4188039",
+   "kaynak": "Investing TR",
+   "ts": 1796790730000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "ATI yönetim kurulu üyesi 1,92 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ati-yonetim-kurulu-uyesi-192-milyon-dolarlk-hisse-satt-93CH-4188038",
+   "kaynak": "Investing TR",
+   "ts": 1796790726000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Gates Capital, XBP Global Holdings hisselerinde 1,19 milyon dolarlık alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/gates-capital-xbp-global-holdings-hisselerinde-119-milyon-dolarlk-alm-yapt-93CH-4188037",
+   "kaynak": "Investing TR",
+   "ts": 1796789826000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Kyntra Bio CEO’su şirket hissesi satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/kyntra-bio-ceosu-sirket-hissesi-satn-ald-93CH-4188036",
+   "kaynak": "Investing TR",
+   "ts": 1796789796000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Trump’ın yardımcısı, faiz kararı öncesinde Fed yöneticilerine e-posta gönderdi",
+   "link": "https://tr.investing.com/news/world-news/trumpn-yardmcs-faiz-karar-oncesinde-fed-yoneticilerine-eposta-gonderdi-4188034",
+   "kaynak": "Investing TR",
+   "ts": 1796789714000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 8
+  },
+  {
+   "baslik": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+   "link": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+   "kaynak": "CNBC",
+   "ts": 1796789565000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Ridgepost Capital’ın büyük hissedarı Mel Williams, 3,04 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ridgepost-capitaln-buyuk-hissedar-mel-williams-304-milyon-dolarlk-hisse-satt-93CH-4188033",
+   "kaynak": "Investing TR",
+   "ts": 1796788935000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ball Corp kontrolörü Nate C. Carey, 575.547 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ball-corp-kontroloru-nate-c-carey-575547-dolarlk-hisse-satt-93CH-4188032",
+   "kaynak": "Investing TR",
+   "ts": 1796788914000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+   "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+   "kaynak": "CNBC",
+   "ts": 1796788715000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "kaynak": "CNBC",
+   "ts": 1796786534000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+   "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "kaynak": "CNBC",
+   "ts": 1796786099000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+   "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "kaynak": "CNBC",
+   "ts": 1796785268000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 6
+  },
   {
    "baslik": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
    "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
@@ -1199,136 +1334,10 @@
    "puan": 0
   },
   {
-   "baslik": "Venu Holding CEO’su Jay W. Roth, şirketten 10.000 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/venu-holding-ceosu-jay-w-roth-sirketten-10000-dolarlk-hisse-satn-ald-93CH-4188004",
-   "kaynak": "Investing TR",
-   "ts": 1796781981000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "SOLV Energy hisse arzını hisse başına 27 dolar fiyatla gerçekleştirdi",
-   "link": "https://tr.investing.com/news/company-news/solv-energy-hisse-arzn-hisse-basna-27-dolar-fiyatla-gerceklestirdi-93CH-4188003",
-   "kaynak": "Investing TR",
-   "ts": 1796781918000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Jefferson Capital’ın sahibi 110,88 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/jefferson-capitaln-sahibi-11088-milyon-dolarlk-hisse-satt-93CH-4188002",
-   "kaynak": "Investing TR",
-   "ts": 1796781786000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Cummins yöneticisi Bonnie Fetch, 16.459 dolarlık hisse senedi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cummins-yoneticisi-bonnie-fetch-16459-dolarlk-hisse-senedi-satn-ald-93CH-4188001",
-   "kaynak": "Investing TR",
-   "ts": 1796781784000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Viant Technology CFO, ticaret planı kapsamında 11.359 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/viant-technology-cfo-ticaret-plan-kapsamnda-11359-dolarlk-hisse-satt-93CH-4188000",
-   "kaynak": "Investing TR",
-   "ts": 1796781731000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Symbotic yönetim kurulu üyesi Charles Kane, 992.402 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/symbotic-yonetim-kurulu-uyesi-charles-kane-992402-dolarlk-hisse-satt-93CH-4187999",
-   "kaynak": "Investing TR",
-   "ts": 1796781728000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Tanker saldırıları ile arz fazlası endişeleri petrolü dengeledi",
-   "link": "https://tr.investing.com/news/commodities-news/tanker-saldrlar-ile-arz-fazlas-endiseleri-petrolu-dengeledi-4187998",
-   "kaynak": "Investing TR",
-   "ts": 1796781533000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "+%453, +%121, +%113: Yapay zekanın küresel en iyi seçimleri. Bir sonraki kazananınız burada olabilir",
-   "link": "https://tr.investing.com/news/stock-market-news/453-121-113-yapay-zekann-kuresel-en-iyi-secimleri-bir-sonraki-kazanannz-burada-olabilir-4187997",
-   "kaynak": "Investing TR",
-   "ts": 1796781369000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Discovery Metals, John Tumazos konferansında büyüme planını açıkladı",
-   "link": "https://tr.investing.com/news/transcripts/discovery-metals-john-tumazos-konferansnda-buyume-plann-acklad-93CH-4187995",
-   "kaynak": "Investing TR",
-   "ts": 1796781292000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Roblox yönetim kurulu üyesi Anthony P. Lee, 5,24 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/roblox-yonetim-kurulu-uyesi-anthony-p-lee-524-milyon-dolarlk-hisse-satt-93CH-4187994",
-   "kaynak": "Investing TR",
-   "ts": 1796781112000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
-   "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-   "kaynak": "CNBC",
-   "ts": 1796781033000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-   "kaynak": "CNBC",
-   "ts": 1796780935000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-   "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-   "kaynak": "CNBC",
-   "ts": 1796777154000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
    "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
    "kaynak": "CNBC",
    "ts": 1796776998000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "kaynak": "CNBC",
-   "ts": 1796775794000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1755,15 +1764,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
-   "link": "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html",
-   "kaynak": "CNBC",
-   "ts": 1796742901000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Fed survey: After a December hike, inflation worries point to another one by spring",
