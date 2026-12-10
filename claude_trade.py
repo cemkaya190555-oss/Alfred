@@ -125,6 +125,8 @@ def dort_saat(m1):
         else:
             y = g[k]
             y["h"], y["l"], y["c"], y["v"] = max(y["h"], x["h"]), min(y["l"], x["l"]), x["c"], y["v"] + x["v"]
+            if "tb" in x:
+                y["tb"] = y.get("tb", 0) + x["tb"]
     return [g[k] for k in sorted(g)]
 
 
@@ -141,7 +143,7 @@ def mumlar(sembol, aralik, limit):
             with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20) as r:
                 d = json.load(r)
             return [{"t": int(x[0]), "o": float(x[1]), "h": float(x[2]), "l": float(x[3]), "c": float(x[4]),
-                     "v": float(x[5]), "kapanis": int(x[6])} for x in d]
+                     "v": float(x[5]), "kapanis": int(x[6]), "tb": float(x[9])} for x in d]   # tb: piyasa alıcısının hacmi
         except Exception as e:
             hatalar.append(f"{h}: {type(e).__name__}")
     raise RuntimeError(f"{sembol} {aralik} mumları alınamadı ({'; '.join(hatalar)})")
@@ -174,62 +176,126 @@ def rsi(v, n=14):
     return out
 
 
-# ---------------- strateji ----------------
-def sinyal(m1, m4):
-    """Kapanmış son 1s mumunda sinyal: (yon, gerekce, atr) ya da None."""
-    m1 = [x for x in m1 if x["kapanis"] < time.time() * 1000]
-    m4 = [x for x in m4 if x["kapanis"] < time.time() * 1000]
+def toplam_kayan(v, n):
+    out, t = [], 0.0
+    for i, x in enumerate(v):
+        t += x
+        if i >= n:
+            t -= v[i - n]
+        out.append(t)
+    return out
+
+
+def gostergeler(m):
+    """Bir mum dizisi için tüm göstergeleri bir kez hesaplar (canlıda ve testte aynı)."""
+    c = [x["c"] for x in m]
+    v = [x["v"] or 0.0 for x in m]
+    e12, e26 = ema(c, 12), ema(c, 26)
+    macd = [a - b for a, b in zip(e12, e26)]
+    sig = ema(macd, 9)
+    # Talep/arz: Binance'te gerçek alım-satım farkı (delta = piyasa alıcısı hacmi - piyasa satıcısı hacmi);
+    # diğer piyasalarda kapanışın mum içindeki yerine göre hacim (para akışı) yaklaşımı.
+    gercek = bool(m) and all("tb" in x for x in m[-50:])
+    if gercek:
+        delta = [2 * x.get("tb", 0) - (x["v"] or 0) for x in m]
+    else:
+        delta = [(((x["c"] - x["l"]) - (x["h"] - x["c"])) / (x["h"] - x["l"]) if x["h"] > x["l"] else 0) * (x["v"] or 0) for x in m]
+    return {"c": c, "v": v, "e20": ema(c, 20), "e50": ema(c, 50), "e200": ema(c, 200), "atr14": atr(m, 14), "atr20": atr(m, 20),
+            "rsi": rsi(c), "hist": [a - b for a, b in zip(macd, sig)], "delta": delta, "gercek": gercek,
+            "d12": toplam_kayan(delta, 12), "v12": toplam_kayan(v, 12), "d20": toplam_kayan(delta, 20), "v20": toplam_kayan(v, 20),
+            "vort": toplam_kayan(v, 24)}
+
+
+def akis(G, i, yon, n=12):
+    """Talep/arz teyidi: (geçti_mi, açıklama). Akış zorunlu; MACD ya da RSI'dan biri de uymalı."""
+    dk, vk = ("d12", "v12") if n == 12 else ("d20", "v20")
+    oran = G[dk][i] / G[vk][i] if G[vk][i] else 0.0
+    h, h0, r = G["hist"][i], G["hist"][i - 1], G["rsi"][i]
+    L = yon == "long"
+    akis_ok = oran > 0.03 if L else oran < -0.03
+    macd_ok = (h > 0 and h > h0) if L else (h < 0 and h < h0)
+    rsi_ok = 50 <= r <= 70 if L else 30 <= r <= 50
+    tur = "alım-satım farkı (delta)" if G["gercek"] else "para akışı"
+    yaz = (f"Talep/arz: son {n} mumda {tur} hacmin %{oran*100:+.1f}'i".replace('.', ',') + (f" ({'alıcılar' if oran > 0 else 'satıcılar'} baskın); "
+           f"MACD histogramı {h:+.3g} ({'güçleniyor' if (h > h0) == L else 'zayıflıyor'}); RSI {r:.0f}."))
+    return akis_ok and (macd_ok or rsi_ok), yaz
+
+
+def sinyal_i(G1, m1, G4, j4, i, teyit=True):
+    """1 saatlik mum i (kapalı) için sinyal. j4: o ana kadar kapanmış son 4s mumunun indeksi."""
+    if i < 80 or j4 < 55:
+        return None
+    e20, e50, a, r = G1["e20"], G1["e50"], G1["atr14"], G1["rsi"]
+    c4, e4 = G4["c"], G4["e50"]
+    son, onc = m1[i], m1[i - 1]
+    egim4 = (e4[j4] - e4[j4 - 3]) / e4[j4 - 3]
+    vol_ort = G1["vort"][i - 1] / 24 if G1["vort"][i - 1] else 0
+    yuksek24 = max(x["h"] for x in m1[i - 24:i])
+    dusuk24 = min(x["l"] for x in m1[i - 24:i])
+    yukari = c4[j4] > e4[j4] and egim4 > 0.002 and e20[i] > e50[i]
+    asagi = c4[j4] < e4[j4] and egim4 < -0.002 and e20[i] < e50[i]
+    f = lambda x: f"{x:,.4g}"
+    aday = None
+    if yukari:
+        if onc["l"] <= e20[i - 1] * 1.002 and son["c"] > e20[i] and son["c"] > son["o"] and 45 <= r[i] <= 68:
+            aday = ("long", f"4 saatlik trend yukarı (fiyat 4s EMA50 {f(e4[j4])} üstünde, eğim %{egim4*100:.1f}); "
+                            f"1 saatlikte EMA20'ye geri çekilme sonrası yeşil kapanış.")
+        elif vol_ort and son["c"] > yuksek24 and son["v"] > 1.5 * vol_ort and r[i] < 78:
+            aday = ("long", f"Yükselen trendde 24 saatin zirvesi ({f(yuksek24)}) hacimle kırıldı "
+                            f"(hacim ortalamanın {son['v']/vol_ort:.1f} katı).")
+    elif asagi:
+        if onc["h"] >= e20[i - 1] * 0.998 and son["c"] < e20[i] and son["c"] < son["o"] and 32 <= r[i] <= 55:
+            aday = ("short", f"4 saatlik trend aşağı (fiyat 4s EMA50 {f(e4[j4])} altında, eğim %{egim4*100:.1f}); "
+                             f"1 saatlikte EMA20'ye tepki sonrası kırmızı kapanış.")
+        elif vol_ort and son["c"] < dusuk24 and son["v"] > 1.5 * vol_ort and r[i] > 22:
+            aday = ("short", f"Düşen trendde 24 saatin dibi ({f(dusuk24)}) hacimle kırıldı "
+                             f"(hacim ortalamanın {son['v']/vol_ort:.1f} katı).")
+    if not aday:
+        return None
+    ok, yaz = akis(G1, i, aday[0], 12)
+    if teyit and not ok:
+        return None
+    return (aday[0], aday[1] + "\n" + yaz, a[i])
+
+
+def sinyal(m1, m4, teyit=True):
+    """Canlı: kapanmış son 1s mumunda sinyal: (yon, gerekce, atr) ya da None."""
+    simdi = time.time() * 1000
+    m1 = [x for x in m1 if x["kapanis"] < simdi]
+    m4 = [x for x in m4 if x["kapanis"] < simdi]
     if len(m1) < 80 or len(m4) < 60:
         return None
-    c1 = [x["c"] for x in m1]
-    c4 = [x["c"] for x in m4]
-    e20, e50, e4 = ema(c1, 20), ema(c1, 50), ema(c4, 50)
-    a, r = atr(m1), rsi(c1)
-    son, onc = m1[-1], m1[-2]
-    egim4 = (e4[-1] - e4[-4]) / e4[-4]
-    vol_ort = sum(x["v"] for x in m1[-25:-1]) / 24
-    yuksek24 = max(x["h"] for x in m1[-25:-1])
-    dusuk24 = min(x["l"] for x in m1[-25:-1])
-    yukari = c4[-1] > e4[-1] and egim4 > 0.002 and e20[-1] > e50[-1]
-    asagi = c4[-1] < e4[-1] and egim4 < -0.002 and e20[-1] < e50[-1]
+    return sinyal_i(gostergeler(m1), m1, gostergeler(m4), len(m4) - 1, len(m1) - 1, teyit)
+
+
+def sinyal_gun_i(G, md, i, teyit=True):
+    if i < 210:
+        return None
+    c, e50, e200, a = G["c"], G["e50"], G["e200"], G["atr20"]
+    yuk = max(x["h"] for x in md[i - G_DONCHIAN:i])
+    dus = min(x["l"] for x in md[i - G_DONCHIAN:i])
     f = lambda x: f"{x:,.4g}"
-    if yukari:
-        if onc["l"] <= e20[-2] * 1.002 and son["c"] > e20[-1] and son["c"] > son["o"] and 45 <= r[-1] <= 68:
-            return ("long", f"4 saatlik trend yukarı (fiyat 4s EMA50 {f(e4[-1])} üstünde, eğim %{egim4*100:.1f}); 1 saatlikte EMA20'ye "
-                    f"geri çekilme sonrası yeşil kapanış, RSI {r[-1]:.0f}. Trend yönünde geri çekilmeden giriş.", a[-1])
-        if son["c"] > yuksek24 and son["v"] > 1.5 * vol_ort and r[-1] < 78:
-            return ("long", f"Yükselen trendde son 24 saatin zirvesi ({f(yuksek24)}) hacimle kırıldı (hacim ortalamanın "
-                    f"{son['v']/vol_ort:.1f} katı), RSI {r[-1]:.0f}.", a[-1])
-    if asagi:
-        if onc["h"] >= e20[-2] * 0.998 and son["c"] < e20[-1] and son["c"] < son["o"] and 32 <= r[-1] <= 55:
-            return ("short", f"4 saatlik trend aşağı (fiyat 4s EMA50 {f(e4[-1])} altında, eğim %{egim4*100:.1f}); 1 saatlikte EMA20'ye "
-                    f"tepki yükselişi sonrası kırmızı kapanış, RSI {r[-1]:.0f}. Trend yönünde tepki satışı.", a[-1])
-        if son["c"] < dusuk24 and son["v"] > 1.5 * vol_ort and r[-1] > 22:
-            return ("short", f"Düşen trendde son 24 saatin dibi ({f(dusuk24)}) hacimle kırıldı (hacim ortalamanın "
-                    f"{son['v']/vol_ort:.1f} katı), RSI {r[-1]:.0f}.", a[-1])
-    return None
+    aday = None
+    if c[i] > yuk and c[i] > e200[i] and e50[i] > e200[i]:
+        aday = ("long", f"Günlük grafikte 55 günün zirvesi ({f(yuk)}) kırıldı; fiyat 200 günlük ortalamanın ({f(e200[i])}) "
+                        f"üstünde, 50 günlük ortalama 200'ün üstünde → yükseliş trendi.")
+    elif c[i] < dus and c[i] < e200[i] and e50[i] < e200[i]:
+        aday = ("short", f"Günlük grafikte 55 günün dibi ({f(dus)}) kırıldı; fiyat 200 günlük ortalamanın ({f(e200[i])}) "
+                         f"altında, 50 günlük ortalama 200'ün altında → düşüş trendi.")
+    if not aday:
+        return None
+    ok, yaz = akis(G, i, aday[0], 20)
+    if teyit and not ok:
+        return None
+    return (aday[0], aday[1] + "\n" + yaz.replace("mumda", "günde") +
+            "\nPozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.", a[i])
 
 
-def sinyal_gun(md):
-    """Günlük trend: 55 günlük kırılım, 200 günlük trend filtresi. (yon, gerekce, atr) ya da None."""
+def sinyal_gun(md, teyit=True):
     md = [x for x in md if x["kapanis"] < time.time() * 1000]
     if len(md) < 210:
         return None
-    c = [x["c"] for x in md]
-    e50, e200, a = ema(c, 50), ema(c, 200), atr(md, 20)
-    son = md[-1]
-    yuk = max(x["h"] for x in md[-G_DONCHIAN - 1:-1])
-    dus = min(x["l"] for x in md[-G_DONCHIAN - 1:-1])
-    f = lambda x: f"{x:,.4g}"
-    if son["c"] > yuk and son["c"] > e200[-1] and e50[-1] > e200[-1]:
-        return ("long", f"Günlük grafikte 55 günün zirvesi ({f(yuk)}) kırıldı; fiyat 200 günlük ortalamanın ({f(e200[-1])}) "
-                f"üstünde, 50 günlük ortalama 200'ün üstünde → güçlü yükseliş trendi. Pozisyon trend sürdükçe tutulur, "
-                f"fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.", a[-1])
-    if son["c"] < dus and son["c"] < e200[-1] and e50[-1] < e200[-1]:
-        return ("short", f"Günlük grafikte 55 günün dibi ({f(dus)}) kırıldı; fiyat 200 günlük ortalamanın ({f(e200[-1])}) "
-                f"altında, 50 günlük ortalama 200'ün altında → güçlü düşüş trendi. Pozisyon trend sürdükçe tutulur, "
-                f"fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.", a[-1])
-    return None
+    return sinyal_gun_i(gostergeler(md), md, len(md) - 1, teyit)
 
 
 # ---------------- hesap ----------------
@@ -243,6 +309,15 @@ def yeni_hesap():
             "kurallar": {"max_kayip": MAX_KAYIP, "max_kaldirac": MAX_KALDIRAC, "max_pozisyon": MAX_POZ, "komisyon": KOMISYON},
             "benchmark": {}, "acik": [], "kapali": [], "gunluk": [], "notlar": [], "islenen_emirler": [],
             "gider": {"komisyon": 0.0, "fonlama": 0.0}}
+
+
+def teyit_ac(strateji):
+    """Talep/arz teyidi, geçmiş testte daha iyi sonuç verdiyse açık (yoksa varsayılan açık)."""
+    try:
+        with open(BT_DOSYA, encoding="utf-8") as f:
+            return bool(json.load(f).get("teyit", {}).get(strateji, True))
+    except Exception:
+        return True
 
 
 def onerilen_risk(strateji):
@@ -496,13 +571,15 @@ def emirleri_uygula(d, fiyatlar, ts, bildir):
 BT_DOSYA = os.path.join(KOK, "data", "claude_backtest.json")
 
 
-def bt_sembol(m1, m4):
-    """1s mumlarla basit simülasyon; her işlemin sonucunu R cinsinden (giderler dahil) döndürür."""
-    islemler, i, n = [], 100, len(m1)
+def bt_sembol(m1, m4, teyit=True, G1=None, G4=None):
+    """1s mumlarla simülasyon; her işlemin sonucunu R cinsinden (giderler dahil) döndürür."""
+    G1 = G1 or gostergeler(m1)
+    G4 = G4 or gostergeler(m4)
+    islemler, i, n, j4 = [], 100, len(m1), -1
     while i < n - 1:
-        kesit1 = m1[max(0, i - 299):i + 1]
-        kesit4 = [x for x in m4 if x["kapanis"] <= m1[i]["kapanis"]][-150:]
-        sg = sinyal(kesit1, kesit4)
+        while j4 + 1 < len(m4) and m4[j4 + 1]["kapanis"] <= m1[i]["kapanis"]:
+            j4 += 1
+        sg = sinyal_i(G1, m1, G4, j4, i, teyit)
         if not sg:
             i += 1
             continue
@@ -534,11 +611,12 @@ def bt_sembol(m1, m4):
     return islemler
 
 
-def bt_gun(md, kripto):
+def bt_gun(md, kripto, teyit=True, G=None):
     """Günlük trend stratejisinin simülasyonu (ekleme ve iz süren stop dahil); sonuç R cinsinden."""
+    G = G or gostergeler(md)
     out, i, n = [], 210, len(md)
     while i < n - 1:
-        sg = sinyal_gun(md[max(0, i - 260):i + 1])
+        sg = sinyal_gun_i(G, md, i, teyit)
         if not sg:
             i += 1
             continue
@@ -609,48 +687,55 @@ def ozet(isl):
 
 
 def geriye_test():
-    saat, gun_isl, sym_s, sym_g, gun_s, gun_g = [], [], {}, {}, [], []
+    veri = {}
     for s in evren():
         try:
             m1 = mumlar(s, "1h", 1000)
-            if len(m1) >= 300:
-                isl = bt_sembol(m1, dort_saat(m1))
-                saat += [dict(x, s=s) for x in isl]
-                sym_s[s] = ozet(isl)
-                gun_s.append((m1[-1]["t"] - m1[100]["t"]) / 864e5)
-        except Exception as e:
-            print("BT 1s veri hatası", e)
-        try:
+            m4 = dort_saat(m1)
             md = mumlar(s, "1d", 1000)
-            if len(md) >= 300:
-                isl = bt_gun(md, kripto_mu(s))
-                gun_isl += [dict(x, s=s) for x in isl]
-                sym_g[s] = ozet(isl)
-                gun_g.append((md[-1]["t"] - md[210]["t"]) / 864e5)
+            veri[s] = (m1, m4, md, gostergeler(m1), gostergeler(m4), gostergeler(md) if len(md) >= 300 else None)
         except Exception as e:
-            print("BT 1g veri hatası", e)
-    saat.sort(key=lambda x: x["t"])
-    gun_isl.sort(key=lambda x: x["t"])
-    out = {"surum": 4, "tarih": simdi_iso(), "onerilen_risk": {}, "strateji": {}}
-    for ad_, isl, g, mp, sym in (("saatlik", saat, max(gun_s or [1]), MAX_POZ["saatlik"], sym_s),
-                                 ("gunluk", gun_isl, max(gun_g or [1]), MAX_POZ["gunluk"], sym_g)):
-        if not isl:
-            continue
-        r, sen = risk_sec(isl, g, mp)
-        out["onerilen_risk"][ad_] = r
-        sc = sen[str(r)]
-        out["strateji"][ad_] = {"gun": round(g, 1), "sinyal": len(isl), "acilan": sc["islem"], "kazanma": ozet(isl)["kazanma"],
-                                "ort_r": round(sum(x["r"] for x in isl) / len(isl), 3), "risk": r, "getiri": sc["getiri"],
-                                "aylik": sc["aylik"], "max_dusus": sc["max_dusus"], "senaryo": sen, "sembol": sym,
-                                "en_iyi": sorted(isl, key=lambda x: -x["r"])[:5]}
-    # uygulamadaki kart için: daha uzun ve güvenilir olan günlük testi öne çıkar
+            print("BT veri hatası", s, e)
+    out = {"surum": 5, "tarih": simdi_iso(), "onerilen_risk": {}, "teyit": {}, "strateji": {}, "karsilastirma": {}}
+    for ad_ in ("saatlik", "gunluk"):
+        en_iyi = None
+        for teyit in (True, False):
+            isl, sym, gunler = [], {}, []
+            for s, (m1, m4, md, G1, G4, Gd) in veri.items():
+                if ad_ == "saatlik" and len(m1) >= 300:
+                    x = bt_sembol(m1, m4, teyit, G1, G4)
+                    gunler.append((m1[-1]["t"] - m1[100]["t"]) / 864e5)
+                elif ad_ == "gunluk" and Gd:
+                    x = bt_gun(md, kripto_mu(s), teyit, Gd)
+                    gunler.append((md[-1]["t"] - md[210]["t"]) / 864e5)
+                else:
+                    continue
+                isl += [dict(y, s=s) for y in x]
+                sym[s] = ozet(x)
+            if not isl:
+                continue
+            isl.sort(key=lambda x: x["t"])
+            g = max(gunler)
+            r, sen = risk_sec(isl, g, MAX_POZ[ad_])
+            sc = sen[str(r)]
+            sonuc = {"gun": round(g, 1), "sinyal": len(isl), "acilan": sc["islem"], "kazanma": ozet(isl)["kazanma"],
+                     "ort_r": round(sum(x["r"] for x in isl) / len(isl), 3), "risk": r, "getiri": sc["getiri"],
+                     "aylik": sc["aylik"], "max_dusus": sc["max_dusus"], "senaryo": sen, "sembol": sym, "teyit": teyit}
+            out["karsilastirma"][f"{ad_}_{'teyitli' if teyit else 'teyitsiz'}"] = {k: sonuc[k] for k in
+                ("sinyal", "acilan", "kazanma", "ort_r", "getiri", "aylik", "max_dusus")}
+            puan = sonuc["getiri"] / max(sonuc["max_dusus"], 0.02)       # getiri / düşüş
+            if en_iyi is None or puan > en_iyi[0]:
+                en_iyi = (puan, sonuc)
+        if en_iyi:
+            out["strateji"][ad_] = en_iyi[1]
+            out["onerilen_risk"][ad_] = en_iyi[1]["risk"]
+            out["teyit"][ad_] = en_iyi[1]["teyit"]
     ana = out["strateji"].get("gunluk") or out["strateji"].get("saatlik") or {}
     out.update({k: ana.get(k) for k in ("gun", "acilan", "kazanma", "ort_r", "getiri", "aylik", "max_dusus")})
     out["islem"] = ana.get("sinyal")
     with open(BT_DOSYA, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
-    print("Geriye dönük test:", json.dumps({k: {kk: vv for kk, vv in v.items() if kk not in ("senaryo", "sembol", "en_iyi")}
-                                             for k, v in out["strateji"].items()}, ensure_ascii=False))
+    print("Geriye dönük test:", json.dumps(out["karsilastirma"], ensure_ascii=False))
 
 def calis(bildir):
     d = yukle()
@@ -751,7 +836,7 @@ def calis(bildir):
             if anahtar in d.get("bakilan", []):
                 continue
             d.setdefault("bakilan", []).append(anahtar)
-            sg = sinyal_gun(kapali)
+            sg = sinyal_gun(kapali, teyit_ac("gunluk"))
             if not sg:
                 continue
             yon, gerekce, a = sg
@@ -770,7 +855,7 @@ def calis(bildir):
             if anahtar in d.get("bakilan", []):
                 continue
             d.setdefault("bakilan", []).append(anahtar)
-            sg = sinyal(m1s[s], m4s[s])
+            sg = sinyal(m1s[s], m4s[s], teyit_ac("saatlik"))
             if not sg:
                 continue
             yon, gerekce, a = sg
@@ -799,7 +884,7 @@ if __name__ == "__main__":
         print(m.replace("\n", " | "))
     try:
         b_ = json.load(open(BT_DOSYA, encoding="utf-8"))
-        bt_eski = b_.get("surum") != 4 or (time.time() - datetime.fromisoformat(b_["tarih"]).timestamp()) > 7 * 86400
+        bt_eski = b_.get("surum") != 5 or (time.time() - datetime.fromisoformat(b_["tarih"]).timestamp()) > 7 * 86400
     except Exception:
         bt_eski = True
     if bt_eski or "--bt" in sys.argv:
