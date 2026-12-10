@@ -92,29 +92,48 @@ Kurallar:
 MODELLER = [m for m in (os.environ.get("RAPOR_MODEL") or "openai/gpt-4.1,openai/gpt-4o,openai/gpt-4.1-mini").split(",") if m]
 
 
+def _istek(m, mesaj, json_modu):
+    g = {"model": m, "max_tokens": 3500, "temperature": 0.4,
+         "messages": [{"role": "system", "content": SISTEM}, {"role": "user", "content": mesaj}]}
+    if json_modu:
+        g["response_format"] = {"type": "json_object"}
+    req = urllib.request.Request("https://models.github.ai/inference/chat/completions", method="POST",
+                                 data=json.dumps(g).encode(),
+                                 headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
+                                          "Content-Type": "application/json", "Accept": "application/json",
+                                          "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "alfred-rapor"})
+    with urllib.request.urlopen(req, timeout=180) as r:
+        ham = r.read().decode("utf-8", "replace")
+    try:
+        j = json.loads(ham)
+    except Exception:
+        raise RuntimeError("yanıt JSON değil: " + ham[:300])
+    try:
+        ch = j["choices"][0]
+        icerik = ch["message"].get("content")
+        if isinstance(icerik, list):
+            icerik = "".join(x.get("text", "") for x in icerik if isinstance(x, dict))
+        icerik = (icerik or "").strip()
+    except Exception:
+        raise RuntimeError("beklenmeyen yanıt: " + ham[:300])
+    if "{" not in icerik:
+        raise RuntimeError(f"boş/JSON'suz içerik (finish_reason={ch.get('finish_reason')}): " + ham[:300])
+    return json.loads(icerik[icerik.find("{"):icerik.rfind("}") + 1])
+
+
 def yz(mesaj):
     """GitHub Models (ücretsiz): Actions'ın kendi GITHUB_TOKEN'ı ile, ek anahtar/ücret yok."""
     mesaj = mesaj[:15000]  # ücretsiz katmanın istek başı ~8000 token sınırı
     son = None
     for m in MODELLER:
-        req = urllib.request.Request("https://models.github.ai/inference/chat/completions", method="POST",
-                                     data=json.dumps({"model": m, "max_tokens": 3500, "temperature": 0.4,
-                                                      "response_format": {"type": "json_object"},
-                                                      "messages": [{"role": "system", "content": SISTEM},
-                                                                   {"role": "user", "content": mesaj}]}).encode(),
-                                     headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
-                                              "Content-Type": "application/json", "Accept": "application/json"})
-        try:
-            with urllib.request.urlopen(req, timeout=180) as r:
-                j = json.load(r)
-            metin = (j["choices"][0]["message"]["content"] or "").strip()
-            o = json.loads(metin[metin.find("{"):metin.rfind("}") + 1])
-            return o, m
-        except urllib.error.HTTPError as e:
-            son = f"{m}: HTTP {e.code} {e.read(300)}"
-        except Exception as e:
-            son = f"{m}: {e}"
-        print("Model denenemedi ->", son)
+        for json_modu in (True, False):
+            try:
+                return _istek(m, mesaj, json_modu), m
+            except urllib.error.HTTPError as e:
+                son = f"{m}: HTTP {e.code} {e.read(300)}"
+            except Exception as e:
+                son = f"{m}: {e}"
+            print("Denenemedi ->", son)
     raise RuntimeError("Yapay zekâ modeline ulaşılamadı: " + str(son))
 
 
