@@ -46,6 +46,37 @@ nav.nav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-temp
 .nav a.on{color:var(--ink)}
 .nav a.on svg{stroke-width:2.6}
 .badge{position:absolute;top:2px;left:calc(50% + 6px);min-width:18px;height:18px;border-radius:9px;background:var(--is);color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center;padding:0 5px}
+
+/* ===== HUD görsel dili: tüm uygulama ===== */
+:root{color-scheme:dark;--bg:#070a12;--card:#0c111c;--line:#1a2233;--ink:#dfe7f5;--mut:#6b7a96;--okul:#7fa2ff;--is:#ff6b6b;--spor:#5fd6a0;--plan:#f2c76b;--up:#5fd6a0;--dn:#ff6b6b;--hud:'JetBrains Mono',ui-monospace,Menlo,monospace}
+html,body,main{background:#070a12}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(120% 60% at 50% -10%,rgba(127,162,255,.07),transparent 60%),repeating-linear-gradient(0deg,rgba(255,255,255,.012) 0 1px,transparent 1px 3px)}
+main,.top,nav.nav{position:relative;z-index:1}
+nav.nav{background:rgba(7,10,18,.92)!important;border-color:#1a2233!important;backdrop-filter:blur(14px)}
+.nav a{color:#5d6b86;font-family:var(--hud);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500}.nav a.on{color:#eef3ff;text-shadow:0 0 10px rgba(170,195,255,.35)}
+.top h1{font-family:Michroma,var(--hud);font-weight:400;font-size:clamp(20px,6vw,26px);letter-spacing:.28em;text-transform:uppercase;color:#eef3ff;text-shadow:0 0 14px rgba(170,195,255,.25)}
+.top .sub{font-family:var(--hud);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#5d6b86}
+h2{font-family:var(--hud);font-weight:600;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9fb1d4;margin:26px 0 10px}
+h2::before{content:"— ";color:#3a4763}
+h3{font-family:var(--hud);font-weight:600;letter-spacing:.06em}
+.card,.pos,.grp,.note{background:linear-gradient(180deg,rgba(18,25,40,.9),rgba(10,14,24,.9));border:1px solid #1a2233;border-radius:10px;box-shadow:inset 0 1px 0 rgba(255,255,255,.03)}
+.pos{border-left-width:3px}
+.kv{font-family:var(--hud);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#5d6b86}
+.kv b{font-family:Figtree,system-ui,sans-serif;letter-spacing:0;text-transform:none;font-size:16px;color:#eef3ff}
+.big,.kv b,.r b{font-variant-numeric:tabular-nums}
+.seg{background:#0a0f1a;border:1px solid #1a2233;border-radius:8px}
+.seg button{font-family:var(--hud);font-size:11px;letter-spacing:.1em;text-transform:uppercase;border-radius:6px}
+.seg button.on{background:#141c2e;color:#eef3ff;box-shadow:inset 0 0 0 1px #2a3a5c,0 0 12px rgba(127,162,255,.12)}
+.btn{border-radius:8px;border:1px solid #1f2a40;background:#0c111c;font-family:var(--hud);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.btn.pri{background:#dfe7f5;color:#070a12;border-color:#dfe7f5}
+.mut,.sm.mut{color:#6b7a96}
+.empty{font-family:var(--hud);font-size:12px;letter-spacing:.08em;color:#5d6b86;border:1px dashed #1a2233;border-radius:10px}
+input,select,textarea{background:#0a0f1a!important;border:1px solid #1f2a40!important;border-radius:8px!important;color:#eef3ff}
+.bar{background:#121a2b!important}
+.kat>summary,.dty>summary{font-family:var(--hud);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.sh{background:#0b101b!important;border:1px solid #1a2233;border-bottom:0}
+.fab{background:#eef3ff;color:#070a12}
+.okx{background:linear-gradient(180deg,rgba(18,25,40,.95),rgba(10,14,24,.95))!important;color:#eef3ff!important;border:1px solid #2a3a5c!important;border-radius:10px!important}.okx .lg{background:#eef3ff!important;color:#070a12!important}.okx small{color:#6b7a96!important}
 </style>
 <header class="top"><div><h1 id="ttl">Bugün</h1><p class="sub" id="stl"></p></div><button class="ib" data-a="git" data-v="ayar" aria-label="Ayarlar"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></button></header>
 
@@ -568,13 +599,35 @@ function vRow(r){const v=r.v;if(v.tur==='vadeli'){const h=r.h;
 function dagBar(H){const g={};H.satir.forEach(r=>{if(r.deger)g[r.v.tur]=(g[r.v.tur]||0)+r.deger});const e=Object.entries(g).sort((a,b)=>b[1]-a[1]);if(!e.length||!H.top)return '';return `<div class="stk" style="margin-top:14px">${e.map(([t,x])=>`<i style="width:${x/H.top*100}%;background:${VT[t][1]}"></i>`).join('')}</div>`}
 function dagilim(H){const g={};H.satir.forEach(r=>{if(r.deger)g[r.v.tur]=(g[r.v.tur]||0)+r.deger});const e=Object.entries(g).sort((a,b)=>b[1]-a[1]);if(!e.length||!H.top)return '';
  return `<div class="stk">${e.map(([t,x])=>`<i style="width:${x/H.top*100}%;background:${VT[t][1]}"></i>`).join('')}</div>`+e.map(([t,x])=>`<div class="brow"><span><i class="dt" style="background:${VT[t][1]}"></i>${VT[t][0]}</span><span class="mut">%${sayi(x/H.top*100,1)}</span><span>${para(x)}</span></div>`).join('')}
+
+/* ---------- Claude haftalık portföy raporu (Alfred-veri/rapor.json, şifreli) ---------- */
+async function veriDosyaOku(ad){const a=sAyar();if(!a.token||!a.sifre)return null;const r=await gh(a,ad);if(r.status===404)return null;if(!r.ok)throw new Error('http'+r.status);
+ const j=await r.json();let t=j.content?b64utf8(j.content):'';if(!t){const r2=await gh(a,ad,{headers:{Accept:'application/vnd.github.raw+json'}});t=await r2.text()}return {sha:j.sha,f:JSON.parse(t)}}
+async function ozetYaz(zorla){const a=sAyar();if(!a.token||!a.sifre||D.piyasaOrnek||!navigator.onLine)return;
+ let son=0;try{son=+localStorage.getItem('alfred.ozetZ')||0}catch(e){}if(!zorla&&Date.now()-son<6*3600e3)return;
+ try{const u=await veriDosyaOku('ozet.json');const body={message:'ozet',content:utf8b64(await sifrele({_ts:Date.now(),zaman:Date.now(),metin:ozetMetni()},a.sifre))};if(u)body.sha=u.sha;
+  const r=await gh(a,'ozet.json',{method:'PUT',body:JSON.stringify(body)});if(r.ok)localStorage.setItem('alfred.ozetZ',String(Date.now()))}catch(e){}}
+async function raporOku(){try{const u=await veriDosyaOku('rapor.json');if(!u)return;const a=sAyar();D.prapor=await coz(u.f,a.sifre);if(V==='piyasa')render(true)}catch(e){}}
+function raporKartP(){const L=D.prapor;const bag=!!(sAyar().token);
+ const h3=t=>`<h3 style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9fb1d4;margin:14px 0 6px">${t}</h3>`;
+ if(!L||!L.length)return `<details class="kat" style="margin-top:6px"><summary>Haftalık portföy raporu</summary><div class="card sm">${bag?'İlk rapor pazar akşamı 22:00 civarı gelecek. Rapor hazır olunca telefonuna bildirim düşer ve burada okunur.':'Haftalık rapor için Ayarlar › Senkron açık olmalı.'}</div></details>`;
+ const r=L[0],pr={'yüksek':'var(--dn)','orta':'var(--plan)','düşük':'var(--spor)'};
+ const ic=x=>`<div class="card" style="margin-top:8px"><div class="row"><b>${esc(x.baslik||'Haftalık rapor')}</b><span class="mut sm">${esc(tarihYaz((x.tarih||'').slice(0,10)))}</span></div>
+  ${x.risk_puani!=null?`<div class="brow" style="margin-top:8px"><span>Risk</span><div class="bar" style="--c:${x.risk_puani>60?'var(--dn)':x.risk_puani>35?'var(--plan)':'var(--spor)'}"><i style="width:${Math.min(100,x.risk_puani)}%"></i></div><span>${x.risk_puani}/100</span></div>`:''}
+  <p style="margin:10px 0 0;white-space:pre-line">${esc(x.ozet||'')}</p>
+  ${(x.oneriler||[]).length?h3('Öneriler')+x.oneriler.map(o=>`<div class="tr2" style="display:block"><b style="color:${pr[o.oncelik]||'var(--ink)'}">● ${esc(o.eylem)}</b><div class="mut sm" style="margin-top:2px">${esc(o.gerekce||'')}</div></div>`).join(''):''}
+  <details class="dty"><summary>Raporun tamamı</summary><div class="trb">${(x.bolumler||[]).map(b=>h3(esc(b.baslik))+`<p class="sm" style="margin:0;white-space:pre-line">${esc(b.metin)}</p>`).join('')}
+  ${(x.riskler||[]).length?h3('Riskler')+`<ul class="sm" style="margin:0;padding-left:18px">${x.riskler.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
+  ${(x.izlenecekler||[]).length?h3('Bu hafta izlenecekler')+`<ul class="sm" style="margin:0;padding-left:18px">${x.izlenecekler.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
+  ${x.not?`<p class="mut sm" style="margin:10px 0 0">${esc(x.not)}</p>`:''}</div></details></div>`;
+ return `<h2>Haftalık portföy raporu</h2>`+ic(r)+(L.length>1?`<details class="kat"><summary>Önceki raporlar (${L.length-1})</summary>${L.slice(1).map(ic).join('')}</details>`:'')}
 function vPort(sahip){const L=S.portfoy.varliklar.filter(v=>v.sahip===sahip),H=pHesap(L);
  if(!D.piyasaOrnek&&H.top>0&&!H.eksik.length){const g=S.portfoy.gecmis[bugun()]||{};if(g.ornek)delete g.ornek;g[sahip]=Math.round(H.top);const tt={};H.satir.forEach(r=>{if(r.deger)tt[r.v.tur]=Math.round((tt[r.v.tur]||0)+r.deger)});g[sahip+'T']=tt;S.portfoy.gecmis[bugun()]=g;kaydet()}
  let liste='';
  if(sahip==='aile'){const kisiler=[...new Set(L.map(v=>v.kisi||'Aile'))];liste=kisiler.map(k=>grup(sahip+'|k|'+k,esc(k),'var(--mut)',H.satir.filter(r=>(r.v.kisi||'Aile')===k),H.top)).join('')}
  else liste=Object.keys(VT).map(t=>{const R2=H.satir.filter(r=>r.v.tur===t);return R2.length?grup(sahip+'|t|'+t,VT[t][0],VT[t][1],R2,H.top):''}).join('');
  liste=`<h2 class="row">Varlıklar<button class="lnk sm" data-a="grpHep" data-s="${sahip}">${Object.keys(S.portfoy.kapali||{}).some(k=>k.startsWith(sahip+'|'))?'Tümünü aç':'Tümünü kapat'}</button></h2>`+liste;
- return `<div class="card k-spor" style="margin-top:8px"><div class="row"><span class="mut sm">${sahip==='ben'?'Toplam portföyüm':'Aile varlıkları'}</span><button class="btn" style="min-height:36px;padding:6px 12px" data-a="pPara">${{TRY:'₺',USD:'$',AED:'AED'}[S.portfoy.para]||'₺'} değiştir</button></div>
+ return (sahip==='ben'?raporKartP():'')+`<div class="card k-spor" style="margin-top:8px"><div class="row"><span class="mut sm">${sahip==='ben'?'Toplam portföyüm':'Aile varlıkları'}</span><button class="btn" style="min-height:36px;padding:6px 12px" data-a="pPara">${{TRY:'₺',USD:'$',AED:'AED'}[S.portfoy.para]||'₺'} değiştir</button></div>
  <div class="big" style="font-size:clamp(34px,10vw,48px);margin-top:4px">${para(H.top)}</div>
  <div class="kv" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div>Bugün<b class="${H.gun>=0?'up':'dn'}">${isaret(H.gun)}</b></div><div>Toplam K/Z ($ bazında)<b class="${H.kz>=0?'up':'dn'}">${H.km?isaret(H.kz):'—'}</b>${H.km?`<span class="${H.kz>=0?'up':'dn'}">${yuzde(H.kz/H.km*100)}</span>`:''}</div></div>${dagBar(H)}</div>
  ${H.eksik.length?`<div class="note"><span><b>Fiyatı bulunamayan:</b> ${H.eksik.map(v=>esc(vAd(v))).join(', ')}. Listeyi kopyalayıp Claude’a gönder; fiyat listesine ekleyeyim. Ya da kaydı açıp fiyatı elle gir.</span><button class="btn" data-a="eksikKop" data-s="${sahip}">Listeyi kopyala</button></div>`:''}
@@ -783,7 +836,7 @@ function cGrafik(){const fg=$('#cfig');if(!fg||!D.claude)return;const sv=fg.quer
   sv.innerHTML=`<line x1="0" x2="${W}" y1="${y(bas)}" y2="${y(bas)}" stroke="var(--line)" stroke-dasharray="4 4"/><path d="${d}" fill="none" stroke="var(--spor)" stroke-width="2.5"/><text x="0" y="${H-4}">${esc(pts[0].t)}</text><text x="${W}" y="${H-4}" text-anchor="end">${esc(pts.at(-1).t)}</text>`};
  draw();if(window._ro3)window._ro3.disconnect();window._ro3=new ResizeObserver(draw);window._ro3.observe(sv)}
 function raporKart(){const r=D.rapor;if(!r)return '';
- return `<h2>Claude’un haftalık raporu</h2><div class="card"><div class="mut sm">${esc(r.tarih||'')}</div>${r.piyasa_gorunumu?`<p style="white-space:pre-line;margin:6px 0 0">${esc(r.piyasa_gorunumu)}</p>`:''}</div>`+
+ return `<h2>Haftalık piyasa raporu</h2><div class="card"><div class="mut sm">${esc(r.tarih||'')}</div>${r.piyasa_gorunumu?`<p style="white-space:pre-line;margin:6px 0 0">${esc(r.piyasa_gorunumu)}</p>`:''}</div>`+
  (r.firsatlar||[]).map(f=>`<div class="oc" style="border-left-color:${f.yon==='short'?'var(--dn)':'var(--up)'}"><div class="row"><div><b>${esc(f.sembol)}</b> <span class="mut sm">${esc(f.ad||'')}</span></div><span class="side ${f.yon==='short'?'dn':'up'}">${f.yon==='short'?'Short':'Long'}</span></div>
   <div class="kv" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div>Giriş<b style="white-space:normal">${esc(f.giris??'—')}</b></div><div>Zarar-kes<b>${esc(f.zararKes??'—')}</b></div><div>Hedef<b>${esc(f.hedef??'—')}</b></div><div>Risk/getiri<b>${esc(f.rr??'—')}</b></div></div>
   ${f.risk?`<span class="rk ${f.risk==='Düşük'?'rk0':f.risk==='Yüksek'?'rk2':''}">Risk: ${esc(f.risk)}</span>`:''}${f.pozisyon?`<p class="sm" style="margin:8px 0 0"><b>Pozisyon:</b> ${esc(f.pozisyon)}</p>`:''}
@@ -1071,14 +1124,14 @@ function render(sessiz){if(sessiz&&$('#ov').hidden===false)return;const y=window
  document.body.classList.toggle('hudon',V==='bugun');$('#v').innerHTML=(VIEWS[V]||vBugun)();$$('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===V));
  $('#fab').hidden=V!=='plan';rozet();if(V==='spor'&&!S.aktif)grafik();if(V==='piyasa'){cGrafik();aGrafik()}if(V==='bugun')kdBaslat();tik();if(sessiz)window.scrollTo(0,y)}
 function tik(){const t=$('#tmr');if(!t||!S.aktif)return;const k=S.aktif.dinlenme-Date.now();if(k<=0){if(!t.hidden){t.hidden=true;try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}}return}t.hidden=false;$('#tmrS').textContent=Math.floor(k/6e4)+':'+pad(Math.floor(k/1e3)%60)}
-function rota(){let h=location.hash.slice(1);if(h==='trade'){P.pseg='trade';h='piyasa';try{history.replaceState(null,'','#piyasa')}catch(e){}}V=VIEWS[h]?h:'bugun';kapat();render();window.scrollTo(0,0)}
+function rota(){let h=location.hash.slice(1);if(h==='trade'||h==='rapor'){P.pseg=h==='rapor'?'portfoy':'trade';if(h==='rapor')raporOku();h='piyasa';try{history.replaceState(null,'','#piyasa')}catch(e){}}V=VIEWS[h]?h:'bugun';kapat();render();window.scrollTo(0,0)}
 window.addEventListener('hashchange',rota);
 setInterval(tik,1000);
 setInterval(()=>{if(document.visibilityState==='visible')veriYenile()},120000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){veriYenile();senkron(false)}else if(SY.zm){clearTimeout(SY.zm);senkron(false)}});window.addEventListener('online',()=>senkron(false));
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai')&&!location.hostname.includes('claudeusercontent'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});if(navigator.serviceWorker.controller){let y=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!y){y=true;location.reload()}})}}catch(e){}
 {const g={},yeni=[];S.portfoy.varliklar.forEach(v=>{const k=anahtar(v);if(g[k]&&!g[k].ornek&&!v.ornek)birlestir(g[k],v);else{g[k]=v;yeni.push(v)}});if(yeni.length!==S.portfoy.varliklar.length){S.portfoy.varliklar=yeni;kaydet()}}
-SY.iz=ozIz();rota();veriYenile();senkron(false);
+SY.iz=ozIz();rota();veriYenile().then(()=>ozetYaz());senkron(false).then(()=>raporOku());
 }
 </script>
 </body>
