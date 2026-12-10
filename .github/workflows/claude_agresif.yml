@@ -1,0 +1,27 @@
+name: Claude Agresif
+on:
+  schedule:
+    - cron: "12,27,42,57 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: veri-yaz
+  cancel-in-progress: false
+jobs:
+  trade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Agresif hesap
+        run: python3 claude_trade.py --agresif ${{ github.event_name == 'workflow_dispatch' && '--tara' || '' }}
+      - name: Değişiklikleri kaydet
+        if: always()
+        run: |
+          git config user.name "claude-agresif"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/
+          git diff --cached --quiet && exit 0
+          git commit -m "veri: claude agresif"
+          git pull --rebase && git push
