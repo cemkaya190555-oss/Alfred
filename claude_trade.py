@@ -44,6 +44,10 @@ DIGER = {  # Yahoo sembolü → ad
     # ETF'ler
     "TLT": "ABD 20+ yıl tahvil ETF", "XLE": "Enerji sektörü ETF", "XLF": "Finans sektörü ETF", "SMH": "Yarı iletken ETF",
 }
+# Bilinen, köklü kriptolar (yeni/spekülatif coinler hacmi yüksek olsa da alınmaz)
+KOKLU = {"BTC", "ETH", "BNB", "SOL", "XRP", "DOGE", "ADA", "TRX", "AVAX", "LINK", "DOT", "TON", "SUI", "LTC", "BCH", "NEAR",
+         "APT", "ARB", "OP", "ATOM", "UNI", "AAVE", "ETC", "FIL", "HBAR", "XLM", "ICP", "INJ", "PEPE", "SHIB", "WLD", "SEI",
+         "TIA", "RENDER", "FET", "ONDO", "ENA", "TAO", "POL", "ALGO", "VET", "MKR", "CRV", "LDO", "STX", "IMX", "GRT", "JUP"}
 STABIL = ("USDC", "FDUSD", "TUSD", "USDP", "DAI", "BUSD", "EUR", "USDE", "PYUSD", "XUSD", "USD1", "RLUSD")
 SEMBOLLER = list(KRIPTO_SABIT)
 SERMAYE = 1000.0
@@ -101,7 +105,8 @@ def evren():
             t = [x for x in t if x["symbol"].endswith("USDT") and not x["symbol"][:-4].endswith(("UP", "DOWN", "BULL", "BEAR"))
                  and x["symbol"][:-4] not in STABIL and len(x["symbol"]) - 4 >= 2
                  and not (len(x["symbol"]) - 4 >= 4 and x["symbol"][-5] == "B")   # NVDAB, SOXLB gibi tokenize hisseler
-                 and float(x.get("count") or 0) > 50000 and float(x.get("quoteVolume") or 0) >= KRIPTO_MIN_HACIM]
+                 and float(x.get("count") or 0) > 50000 and float(x.get("quoteVolume") or 0) >= KRIPTO_MIN_HACIM
+                 and x["symbol"][:-4] in KOKLU]
             t.sort(key=lambda x: float(x.get("quoteVolume") or 0), reverse=True)
             for x in t[:KRIPTO_SAYI]:
                 if x["symbol"] not in kr:
@@ -423,7 +428,7 @@ def ac(d, sembol, yon, fiyat, stop, hedef, gerekce, kaynak, ts, bildir, risk_ora
         if onerilen_risk(strateji) <= 0:
             return False          # testte kâr etmeyen strateji yeni işlem açmaz
         taban = risk_kademe(onerilen_risk(strateji), dd)
-        hedef_r = max(taban, min(RISK_TAVAN, kalan / 2)) if dd < 0.10 else taban   # bütçe boşsa daha büyük gir
+        hedef_r = max(taban, min(RISK_TAVAN, 2 * taban, kalan / 2)) if dd < KADEME[0] else taban   # bütçe boşsa en fazla 2 katı
         risk_oran = min(hedef_r, kalan)
     risk_oran = min(risk_oran, kalan)
     mesafe = abs(fiyat - stop)
@@ -718,7 +723,7 @@ def geriye_test():
             veri[s] = (m1, m4, md, gostergeler(m1), gostergeler(m4), gostergeler(md) if len(md) >= 300 else None)
         except Exception as e:
             print("BT veri hatası", s, e)
-    out = {"surum": 6, "tarih": simdi_iso(), "onerilen_risk": {}, "teyit": {}, "strateji": {}, "karsilastirma": {}}
+    out = {"surum": 7, "tarih": simdi_iso(), "onerilen_risk": {}, "teyit": {}, "strateji": {}, "karsilastirma": {}}
     for ad_ in [x for x in ("saatlik", "gunluk") if MAX_POZ[x] > 0]:
         en_iyi = None
         for teyit in (True, False):
@@ -834,6 +839,9 @@ def calis(bildir):
             "İşlem başı risk her motor için geçmiş testte en büyük düşüşü %20'nin altında tutan en yüksek seviye (en fazla %3). "
             "Kaldıraç 10x'e kadar; sadece marjini azaltmak için kullanılır, tasfiye her zaman zarar-kesin çok ötesinde. "
             "Hesap %10 düşerse risk yarıya, %20 düşerse çeyreğe iner; %29'da her şey kapanır.")})
+    for p in list(d["acik"]):   # köklü olmayan coin pozisyonu kalmışsa kapat
+        if kripto_mu(p["sembol"]) and p["sembol"][:-4] not in KOKLU and p["sembol"] in fiyatlar:
+            kapat(d, p, fiyatlar[p["sembol"]], "liste dışı coin (spekülatif)", ts, bildir)
     for p in list(d["acik"]):
         if p["sembol"] in m15s:
             yonet(d, p, m15s[p["sembol"]], bildir)
@@ -911,7 +919,7 @@ if __name__ == "__main__":
         print(m.replace("\n", " | "))
     try:
         b_ = json.load(open(BT_DOSYA, encoding="utf-8"))
-        bt_eski = b_.get("surum") != 6 or (time.time() - datetime.fromisoformat(b_["tarih"]).timestamp()) > 7 * 86400
+        bt_eski = b_.get("surum") != 7 or (time.time() - datetime.fromisoformat(b_["tarih"]).timestamp()) > 7 * 86400
     except Exception:
         bt_eski = True
     if bt_eski or "--bt" in sys.argv:
