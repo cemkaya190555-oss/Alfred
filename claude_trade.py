@@ -60,6 +60,22 @@ MAX_KAYIP = 0.30
 RISK_BUTCE = 0.075         # açık pozisyonların toplam riski ≤ özkaynağın %7,5'i (risk seviyesi 25/100; 100 = %30 kayıp sınırı)
 DURDUR = 0.71              # başlangıcın %71'i → dur (%30 kayıp sınırı)
 G_DONCHIAN, G_ATR_STOP, G_ATR_IZ, G_EKLEME, G_MAX_EK = 55, 2.5, 3.0, 1.0, 3   # günlük trend ayarları
+KADEME = (0.10, 0.20)      # düşüş bu seviyeleri geçince risk yarıya / çeyreğe
+
+# ---- Claude Agresif: ayrı 1.000 $ hesap, hedef aylık %30; yüksek risk bilinçli olarak kabul edildi ----
+AGRESIF = "--agresif" in sys.argv
+if AGRESIF:
+    DOSYA = os.path.join(KOK, "data", "claude_agresif.json")
+    EMIR = os.path.join(KOK, "data", "claude_agresif_emir.json")
+    RISK, RISK_TAVAN = 0.05, 0.08
+    RISK_ADAY = (0.02, 0.03, 0.05, 0.08)
+    HEDEF_DUSUS = 0.60
+    MAX_POZ = {"saatlik": 0, "gunluk": 6}
+    MAX_MARUZ, MAX_KALDIRAC = 15.0, 20
+    MAX_KAYIP, DURDUR = 0.70, 0.30
+    RISK_BUTCE = 0.35
+    G_EKLEME, G_MAX_EK = 0.75, 4
+    KADEME = (0.25, 0.45)
 ATR_STOP = 1.8
 ATR_HEDEF = 3.6
 HOSTLAR = ["https://data-api.binance.vision", "https://api.binance.com", "https://api1.binance.com"]
@@ -321,10 +337,12 @@ def teyit_ac(strateji):
 
 
 def onerilen_risk(strateji):
+    """Geçmiş testin seçtiği risk; 0 ise o strateji kapalıdır."""
     try:
         with open(BT_DOSYA, encoding="utf-8") as f:
             r = json.load(f).get("onerilen_risk")
-        return min(RISK_TAVAN, float(r.get(strateji) if isinstance(r, dict) else r) or RISK)
+        v = r.get(strateji) if isinstance(r, dict) else r
+        return RISK if v is None else min(RISK_TAVAN, float(v))
     except Exception:
         return RISK
 
@@ -402,6 +420,8 @@ def ac(d, sembol, yon, fiyat, stop, hedef, gerekce, kaynak, ts, bildir, risk_ora
     if kalan < 0.004:
         return False
     if not risk_oran:
+        if onerilen_risk(strateji) <= 0:
+            return False          # testte kâr etmeyen strateji yeni işlem açmaz
         taban = risk_kademe(onerilen_risk(strateji), dd)
         hedef_r = max(taban, min(RISK_TAVAN, kalan / 2)) if dd < 0.10 else taban   # bütçe boşsa daha büyük gir
         risk_oran = min(hedef_r, kalan)
@@ -568,7 +588,7 @@ def emirleri_uygula(d, fiyatlar, ts, bildir):
     d["islenen_emirler"] = d["islenen_emirler"][-200:]
 
 # ---------------- geriye dönük test (bir kez) ----------------
-BT_DOSYA = os.path.join(KOK, "data", "claude_backtest.json")
+BT_DOSYA = os.path.join(KOK, "data", "claude_agresif_bt.json" if AGRESIF else "claude_backtest.json")
 
 
 def bt_sembol(m1, m4, teyit=True, G1=None, G4=None):
@@ -651,7 +671,7 @@ def bt_gun(md, kripto, teyit=True, G=None):
 
 def risk_kademe(baz, dd):
     """Düşüş büyüdükçe risk küçülür: %10'a kadar tam, %20'ye kadar yarım, sonrası çeyrek."""
-    return baz if dd < 0.10 else baz * 0.5 if dd < 0.20 else baz * 0.25
+    return baz if dd < KADEME[0] else baz * 0.5 if dd < KADEME[1] else baz * 0.25
 
 
 def portfoy_sim(isl, baz, maxpoz=3):
@@ -678,7 +698,9 @@ def risk_sec(isl, gun, maxpoz):
         v["aylik"] = round((1 + v["getiri"]) ** (30 / gun) - 1, 4) if gun > 0 and v["getiri"] > -1 else None
     uygun = [r for r in sorted(RISK_ADAY, reverse=True)
              if sen[str(r)]["max_dusus"] < HEDEF_DUSUS and not sen[str(r)]["durdu"] and sen[str(r)]["getiri"] > 0]
-    return (uygun[0] if uygun else RISK_ADAY[0]), sen
+    if AGRESIF and uygun:      # agresif hesap: sınır içinde en çok kazandıran seviye
+        uygun.sort(key=lambda r: -sen[str(r)]["getiri"])
+    return (uygun[0] if uygun else 0.0), sen      # hiçbir seviye kârlı değilse strateji kapanır (risk 0)
 
 
 def ozet(isl):
@@ -696,8 +718,8 @@ def geriye_test():
             veri[s] = (m1, m4, md, gostergeler(m1), gostergeler(m4), gostergeler(md) if len(md) >= 300 else None)
         except Exception as e:
             print("BT veri hatası", s, e)
-    out = {"surum": 5, "tarih": simdi_iso(), "onerilen_risk": {}, "teyit": {}, "strateji": {}, "karsilastirma": {}}
-    for ad_ in ("saatlik", "gunluk"):
+    out = {"surum": 6, "tarih": simdi_iso(), "onerilen_risk": {}, "teyit": {}, "strateji": {}, "karsilastirma": {}}
+    for ad_ in [x for x in ("saatlik", "gunluk") if MAX_POZ[x] > 0]:
         en_iyi = None
         for teyit in (True, False):
             isl, sym, gunler = [], {}, []
@@ -717,12 +739,13 @@ def geriye_test():
             isl.sort(key=lambda x: x["t"])
             g = max(gunler)
             r, sen = risk_sec(isl, g, MAX_POZ[ad_])
-            sc = sen[str(r)]
+            sc = sen[str(r if r else RISK_ADAY[0])]
             sonuc = {"gun": round(g, 1), "sinyal": len(isl), "acilan": sc["islem"], "kazanma": ozet(isl)["kazanma"],
                      "ort_r": round(sum(x["r"] for x in isl) / len(isl), 3), "risk": r, "getiri": sc["getiri"],
                      "aylik": sc["aylik"], "max_dusus": sc["max_dusus"], "senaryo": sen, "sembol": sym, "teyit": teyit}
             out["karsilastirma"][f"{ad_}_{'teyitli' if teyit else 'teyitsiz'}"] = {k: sonuc[k] for k in
                 ("sinyal", "acilan", "kazanma", "ort_r", "getiri", "aylik", "max_dusus")}
+            sonuc["getiri"] = sonuc["getiri"] if r else sen[str(RISK_ADAY[0])]["getiri"]
             puan = sonuc["getiri"] / max(sonuc["max_dusus"], 0.02)       # getiri / düşüş
             if en_iyi is None or puan > en_iyi[0]:
                 en_iyi = (puan, sonuc)
@@ -800,13 +823,17 @@ def calis(bildir):
     if d.get("strateji_surum") != 2:
         d["strateji_surum"] = 2
         d["notlar"].insert(0, {"tarih": datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d"), "metin":
-            "Strateji güncellendi (kayıp sınırı %30). İki motor birlikte çalışıyor:\n"
+            ("Claude Agresif hesabı: hedef aylık %30. Günlük trend stratejisi (55 günlük kırılım, 200 günlük trend filtresi) "
+             "yüksek riskle: işlem başı risk geçmiş testte en çok kazandıran seviye (en fazla %8), aynı anda 6 pozisyon, "
+             "toplam açık risk hesabın %35'ine kadar, kaldıraç 20x'e kadar, kazanan pozisyona her 0,75 ATR'de 4 kata kadar ekleme. "
+             "Düşüş %25'i geçerse risk yarıya, %45'i geçerse çeyreğe iner; %70 kayıpta hesap durur. Büyük düşüşler bu hesabın doğasında var."
+             if AGRESIF else "Strateji güncellendi (kayıp sınırı %30). İki motor birlikte çalışıyor:\n"
             "1) Günlük trend: 55 günlük kırılımda, 200 günlük trend yönünde girer; pozisyonu haftalarca tutar, fiyat her 1 ATR "
             "ilerlediğinde 3 kata kadar büyütür, 3 ATR iz süren stop ile çıkar. Büyük kazançların kaynağı bu.\n"
             "2) Saatlik: 4 saatlik trend yönünde geri çekilme ve hacimli kırılım; hedefli kısa işlemler.\n"
             "İşlem başı risk her motor için geçmiş testte en büyük düşüşü %20'nin altında tutan en yüksek seviye (en fazla %3). "
             "Kaldıraç 10x'e kadar; sadece marjini azaltmak için kullanılır, tasfiye her zaman zarar-kesin çok ötesinde. "
-            "Hesap %10 düşerse risk yarıya, %20 düşerse çeyreğe iner; %29'da her şey kapanır."})
+            "Hesap %10 düşerse risk yarıya, %20 düşerse çeyreğe iner; %29'da her şey kapanır.")})
     for p in list(d["acik"]):
         if p["sembol"] in m15s:
             yonet(d, p, m15s[p["sembol"]], bildir)
@@ -821,7 +848,7 @@ def calis(bildir):
         for p in list(d["acik"]):
             kapat(d, p, fiyatlar.get(p["sembol"], p["guncel"]), "kayıp sınırı", ts, bildir)
         d["durduruldu"] = True
-        bildir("⛔ Claude Trade durduruldu: özkaynak %29 kayıp sınırına geldi; tüm pozisyonlar kapatıldı.")
+        bildir(f"⛔ Claude Trade durduruldu: özkaynak %{(1-DURDUR)*100:.0f} kayıp sınırına geldi; tüm pozisyonlar kapatıldı.")
 
     if not d["durduruldu"]:
         emirleri_uygula(d, fiyatlar, ts, bildir)
@@ -884,7 +911,7 @@ if __name__ == "__main__":
         print(m.replace("\n", " | "))
     try:
         b_ = json.load(open(BT_DOSYA, encoding="utf-8"))
-        bt_eski = b_.get("surum") != 5 or (time.time() - datetime.fromisoformat(b_["tarih"]).timestamp()) > 7 * 86400
+        bt_eski = b_.get("surum") != 6 or (time.time() - datetime.fromisoformat(b_["tarih"]).timestamp()) > 7 * 86400
     except Exception:
         bt_eski = True
     if bt_eski or "--bt" in sys.argv:
