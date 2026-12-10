@@ -1,0 +1,23 @@
+name: Haftalik rapor
+on:
+  schedule:
+    - cron: "40 18 * * 0"
+  workflow_dispatch:
+permissions:
+  contents: read
+  models: read
+jobs:
+  rapor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q cryptography pywebpush
+      - name: Raporu hazirla
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERI_TOKEN: ${{ secrets.VERI_TOKEN }}
+          VERI_SIFRE: ${{ secrets.VERI_SIFRE }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          WEBPUSH_SUBS: ${{ secrets.WEBPUSH_SUBS }}
+        run: python3 haftalik_rapor.py
