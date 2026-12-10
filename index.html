@@ -603,12 +603,17 @@ function dagilim(H){const g={};H.satir.forEach(r=>{if(r.deger)g[r.v.tur]=(g[r.v.
 /* ---------- Claude haftalık portföy raporu (Alfred-veri/rapor.json, şifreli) ---------- */
 async function veriDosyaOku(ad){const a=sAyar();if(!a.token||!a.sifre)return null;const r=await gh(a,ad);if(r.status===404)return null;if(!r.ok)throw new Error('http'+r.status);
  const j=await r.json();let t=j.content?b64utf8(j.content):'';if(!t){const r2=await gh(a,ad,{headers:{Accept:'application/vnd.github.raw+json'}});t=await r2.text()}return {sha:j.sha,f:JSON.parse(t)}}
+function ozetVeri(){const t=bugun(),u=usd()||0,ay=[];
+ for(let i=5;i>=0;i--){const a=ayEkle(t.slice(0,7),-i),O=ayOzet(a),c={};O.L.forEach(x=>{if(x.tip!=='gelir')c[x.kat]=(c[x.kat]||0)+x.tutar});ay.push({ay:a,ad:ayAd(a),g:O.g,c:O.c,kat:c,bos:!O.L.length})}
+ const port=s=>{const V=S.portfoy.varliklar.filter(v=>v.sahip===s);if(!V.length)return null;const H=pHesap(V);
+  return {top:H.top,kz:H.kz,km:H.km,gun:H.gun,eksik:H.eksik.length,v:H.satir.map(r=>({ad:vAd(r.v),sembol:r.v.sembol,tur:r.v.tur,turAd:(VT[r.v.tur]||[r.v.tur])[0],deger:r.deger,m:r.m,kisi:r.v.kisi||''}))}};
+ return {para:BP(),usd:u,bugun:t,ay,ben:port('ben'),aile:port('aile'),limit:S.butce.limitler||{}}}
 async function ozetYaz(zorla){const a=sAyar();if(!a.token||!a.sifre){SY.ozet='Senkron kapalı';return}if(!navigator.onLine){SY.ozet='Çevrimdışı';return}
- let son=0;try{son=+localStorage.getItem('alfred.ozetZ')||0}catch(e){}if(!zorla&&Date.now()-son<6*3600e3)return;
- SY.ozet='Gönderiliyor…';try{let m;try{m=ozetMetni()}catch(e){throw new Error('özet hazırlanamadı ('+e.message+')')}
-  const u=await veriDosyaOku('ozet.json');const body={message:'ozet',content:utf8b64(await sifrele({_ts:Date.now(),zaman:Date.now(),metin:m},a.sifre))};if(u)body.sha=u.sha;
+ let son=0;try{son=+localStorage.getItem('alfred.ozetZ2')||0}catch(e){}if(!zorla&&Date.now()-son<6*3600e3)return;
+ SY.ozet='Gönderiliyor…';try{let m,vr;try{m=ozetMetni();vr=ozetVeri()}catch(e){throw new Error('özet hazırlanamadı ('+e.message+')')}
+  const u=await veriDosyaOku('ozet.json');const body={message:'ozet',content:utf8b64(await sifrele({_ts:Date.now(),zaman:Date.now(),metin:m,veri:vr},a.sifre))};if(u)body.sha=u.sha;
   const r=await gh(a,'ozet.json',{method:'PUT',body:JSON.stringify(body)});if(!r.ok)throw new Error('GitHub HTTP '+r.status);
-  localStorage.setItem('alfred.ozetZ',String(Date.now()));SY.ozet='Özet gönderildi · '+new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'})}
+  localStorage.setItem('alfred.ozetZ2',String(Date.now()));SY.ozet='Özet gönderildi · '+new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'})}
  catch(e){SY.ozet='Hata: '+e.message}finally{if(V==='piyasa')render(true)}}
 async function raporOku(){try{const u=await veriDosyaOku('rapor.json');if(!u)return;const a=sAyar();D.prapor=await coz(u.f,a.sifre);if(V==='piyasa')render(true)}catch(e){}}
 function raporKartP(){const L=D.prapor;const bag=!!(sAyar().token);
