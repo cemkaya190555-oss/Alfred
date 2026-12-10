@@ -92,22 +92,33 @@ Kurallar:
 MODELLER = [m for m in (os.environ.get("RAPOR_MODEL") or "openai/gpt-4.1,openai/gpt-4o,openai/gpt-4.1-mini").split(",") if m]
 
 
-def _istek(m, mesaj, json_modu):
+UCLAR = [("https://models.github.ai/inference/chat/completions", lambda m: m),
+         ("https://models.inference.ai.azure.com/chat/completions", lambda m: m.split("/")[-1])]
+
+
+class _Yonlendirme(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise RuntimeError(f"HTTP {code} yönlendirme -> {newurl}")
+
+
+_ac = urllib.request.build_opener(_Yonlendirme).open
+
+
+def _istek(uc, m, mesaj, json_modu):
     g = {"model": m, "max_tokens": 3500, "temperature": 0.4,
          "messages": [{"role": "system", "content": SISTEM}, {"role": "user", "content": mesaj}]}
     if json_modu:
         g["response_format"] = {"type": "json_object"}
-    req = urllib.request.Request("https://models.github.ai/inference/chat/completions", method="POST",
-                                 data=json.dumps(g).encode(),
+    req = urllib.request.Request(uc, method="POST", data=json.dumps(g).encode(),
                                  headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
                                           "Content-Type": "application/json", "Accept": "application/json",
-                                          "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "alfred-rapor"})
-    with urllib.request.urlopen(req, timeout=180) as r:
-        ham = r.read().decode("utf-8", "replace")
+                                          "User-Agent": "alfred-rapor"})
+    with _ac(req, timeout=180) as r:
+        durum, son_url, ham = r.status, r.geturl(), r.read().decode("utf-8", "replace")
     try:
         j = json.loads(ham)
     except Exception:
-        raise RuntimeError("yanıt JSON değil: " + ham[:300])
+        raise RuntimeError(f"yanıt JSON değil (HTTP {durum}, {son_url}): " + ham[:200])
     try:
         ch = j["choices"][0]
         icerik = ch["message"].get("content")
@@ -125,15 +136,16 @@ def yz(mesaj):
     """GitHub Models (ücretsiz): Actions'ın kendi GITHUB_TOKEN'ı ile, ek anahtar/ücret yok."""
     mesaj = mesaj[:15000]  # ücretsiz katmanın istek başı ~8000 token sınırı
     son = None
-    for m in MODELLER:
-        for json_modu in (True, False):
-            try:
-                return _istek(m, mesaj, json_modu), m
-            except urllib.error.HTTPError as e:
-                son = f"{m}: HTTP {e.code} {e.read(300)}"
-            except Exception as e:
-                son = f"{m}: {e}"
-            print("Denenemedi ->", son)
+    for uc, ad in UCLAR:
+        for m in MODELLER:
+            for json_modu in (True, False):
+                try:
+                    return _istek(uc, ad(m), mesaj, json_modu), m
+                except urllib.error.HTTPError as e:
+                    son = f"{uc} {m}: HTTP {e.code} {e.read(300)}"
+                except Exception as e:
+                    son = f"{uc} {m}: {e}"
+                print("Denenemedi ->", son)
     raise RuntimeError("Yapay zekâ modeline ulaşılamadı: " + str(son))
 
 
