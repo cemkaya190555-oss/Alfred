@@ -603,14 +603,17 @@ function dagilim(H){const g={};H.satir.forEach(r=>{if(r.deger)g[r.v.tur]=(g[r.v.
 /* ---------- Claude haftalık portföy raporu (Alfred-veri/rapor.json, şifreli) ---------- */
 async function veriDosyaOku(ad){const a=sAyar();if(!a.token||!a.sifre)return null;const r=await gh(a,ad);if(r.status===404)return null;if(!r.ok)throw new Error('http'+r.status);
  const j=await r.json();let t=j.content?b64utf8(j.content):'';if(!t){const r2=await gh(a,ad,{headers:{Accept:'application/vnd.github.raw+json'}});t=await r2.text()}return {sha:j.sha,f:JSON.parse(t)}}
-async function ozetYaz(zorla){const a=sAyar();if(!a.token||!a.sifre||D.piyasaOrnek||!navigator.onLine)return;
+async function ozetYaz(zorla){const a=sAyar();if(!a.token||!a.sifre){SY.ozet='Senkron kapalı';return}if(!navigator.onLine){SY.ozet='Çevrimdışı';return}
  let son=0;try{son=+localStorage.getItem('alfred.ozetZ')||0}catch(e){}if(!zorla&&Date.now()-son<6*3600e3)return;
- try{const u=await veriDosyaOku('ozet.json');const body={message:'ozet',content:utf8b64(await sifrele({_ts:Date.now(),zaman:Date.now(),metin:ozetMetni()},a.sifre))};if(u)body.sha=u.sha;
-  const r=await gh(a,'ozet.json',{method:'PUT',body:JSON.stringify(body)});if(r.ok)localStorage.setItem('alfred.ozetZ',String(Date.now()))}catch(e){}}
+ SY.ozet='Gönderiliyor…';try{let m;try{m=ozetMetni()}catch(e){throw new Error('özet hazırlanamadı ('+e.message+')')}
+  const u=await veriDosyaOku('ozet.json');const body={message:'ozet',content:utf8b64(await sifrele({_ts:Date.now(),zaman:Date.now(),metin:m},a.sifre))};if(u)body.sha=u.sha;
+  const r=await gh(a,'ozet.json',{method:'PUT',body:JSON.stringify(body)});if(!r.ok)throw new Error('GitHub HTTP '+r.status);
+  localStorage.setItem('alfred.ozetZ',String(Date.now()));SY.ozet='Özet gönderildi · '+new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'})}
+ catch(e){SY.ozet='Hata: '+e.message}finally{if(V==='piyasa')render(true)}}
 async function raporOku(){try{const u=await veriDosyaOku('rapor.json');if(!u)return;const a=sAyar();D.prapor=await coz(u.f,a.sifre);if(V==='piyasa')render(true)}catch(e){}}
 function raporKartP(){const L=D.prapor;const bag=!!(sAyar().token);
  const h3=t=>`<h3 style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9fb1d4;margin:14px 0 6px">${t}</h3>`;
- if(!L||!L.length)return `<details class="kat" style="margin-top:6px"><summary>Haftalık portföy raporu</summary><div class="card sm">${bag?'İlk rapor pazar akşamı 22:00 civarı gelecek. Rapor hazır olunca telefonuna bildirim düşer ve burada okunur.':'Haftalık rapor için Ayarlar › Senkron açık olmalı.'}</div></details>`;
+ if(!L||!L.length)return `<details class="kat" style="margin-top:6px" ${SY.ozet?'open':''}><summary>Haftalık portföy raporu</summary><div class="card sm">${bag?'İlk rapor pazar akşamı 22:00 civarı gelecek. Rapor hazır olunca telefonuna bildirim düşer ve burada okunur.':'Haftalık rapor için Ayarlar › Senkron açık olmalı.'}${bag?`<div class="row" style="margin-top:10px"><button data-a="ozetGonder">Özeti şimdi gönder</button><span class="mut sm">${esc(SY.ozet||'')}</span></div>`:''}</div></details>`;
  const r=L[0],pr={'yüksek':'var(--dn)','orta':'var(--plan)','düşük':'var(--spor)'};
  const ic=x=>`<div class="card" style="margin-top:8px"><div class="row"><b>${esc(x.baslik||'Haftalık rapor')}</b><span class="mut sm">${esc(tarihYaz((x.tarih||'').slice(0,10)))}</span></div>
   ${x.risk_puani!=null?`<div class="brow" style="margin-top:8px"><span>Risk</span><div class="bar" style="--c:${x.risk_puani>60?'var(--dn)':x.risk_puani>35?'var(--plan)':'var(--spor)'}"><i style="width:${Math.min(100,x.risk_puani)}%"></i></div><span>${x.risk_puani}/100</span></div>`:''}
@@ -1020,7 +1023,7 @@ const A={
  ics1:d=>{const x=bul(d.id);if(x)indir('plan.ics',ics([x]),'text/calendar')},
  ics:d=>{const L=S.items.filter(x=>d.k==='tum'||kat(x.tur)===d.k);if(!L.length){toast('Aktarılacak kayıt yok');return}indir('asistan-'+d.k+'.ics',ics(L),'text/calendar')},
  pseg:d=>{P.seg=d.s;render()},pgun:d=>{P.gun=d.t;render()},hafta:d=>{P.hafta+=+d.n;P.gun=ekle(pzt(bugun()),7*P.hafta+(P.hafta?0:wd(new Date())-1));render()},
- piseg:d=>{P.pseg=d.s;render()},cHes:d=>{P.cHesap=d.s;render(true)},
+ piseg:d=>{P.pseg=d.s;render()},cHes:d=>{P.cHesap=d.s;render(true)},ozetGonder:()=>{ozetYaz(true)},
  ozet:async()=>{const m=ozetMetni();let ok=false;try{await navigator.clipboard.writeText(m);ok=true}catch(e){}
   ac(`<h2>${ok?'Kopyalandı':'Özet hazır'}</h2><p class="mut">${ok?'Şimdi Claude sohbetine dön ve mesaj kutusuna yapıştır.':'Aşağıdaki metni basılı tutup tümünü seç ve kopyala, sonra Claude’a yapıştır.'}</p><textarea class="in" id="ozT" rows="12" readonly style="font-size:13px">${esc(m)}</textarea><div class="btns"><button class="btn pri" data-a="ozKop">Tekrar kopyala</button><button class="btn" data-a="kapat">Kapat</button></div>`)},
  eksikKop:async d=>{const L=pHesap(S.portfoy.varliklar.filter(v=>v.sahip===d.s)).eksik.filter(v=>['abd','bist','kripto'].includes(v.tur)).map(v=>{const x=String(v.sembol).toUpperCase();return v.tur==='bist'?x+'.IS':v.tur==='kripto'?x+'-USD':x});const m='Fiyat listesine ekle: '+[...new Set(L)].join(', ');try{await navigator.clipboard.writeText(m);toast('Kopyalandı, Claude’a yapıştır')}catch(e){ac(`<h2>Eksik semboller</h2><textarea class="in" rows="5" readonly>${esc(m)}</textarea><div class="btns"><button class="btn" data-a="kapat">Kapat</button></div>`)}},
@@ -1131,7 +1134,7 @@ setInterval(()=>{if(document.visibilityState==='visible')veriYenile()},120000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){veriYenile();senkron(false)}else if(SY.zm){clearTimeout(SY.zm);senkron(false)}});window.addEventListener('online',()=>senkron(false));
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai')&&!location.hostname.includes('claudeusercontent'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});if(navigator.serviceWorker.controller){let y=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!y){y=true;location.reload()}})}}catch(e){}
 {const g={},yeni=[];S.portfoy.varliklar.forEach(v=>{const k=anahtar(v);if(g[k]&&!g[k].ornek&&!v.ornek)birlestir(g[k],v);else{g[k]=v;yeni.push(v)}});if(yeni.length!==S.portfoy.varliklar.length){S.portfoy.varliklar=yeni;kaydet()}}
-SY.iz=ozIz();rota();veriYenile().then(()=>ozetYaz());senkron(false).then(()=>raporOku());
+SY.iz=ozIz();rota();veriYenile().finally(()=>ozetYaz());setTimeout(()=>ozetYaz(),8000);senkron(false).then(()=>raporOku());
 }
 </script>
 </body>
