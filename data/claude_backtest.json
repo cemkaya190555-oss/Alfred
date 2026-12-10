@@ -1,8 +1,8 @@
 {
- "surum": 6,
- "tarih": "2026-12-10T06:07:13+00:00",
+ "surum": 7,
+ "tarih": "2026-12-10T08:38:31+00:00",
  "onerilen_risk": {
-  "saatlik": 0.015,
+  "saatlik": 0.0,
   "gunluk": 0.015
  },
  "teyit": {
@@ -12,55 +12,55 @@
  "strateji": {
   "saatlik": {
    "gun": 64.2,
-   "sinyal": 620,
-   "acilan": 88,
-   "kazanma": 0.461,
-   "ort_r": 0.046,
-   "risk": 0.015,
-   "getiri": 0.1617,
-   "aylik": 0.0725,
-   "max_dusus": 0.1776,
+   "sinyal": 576,
+   "acilan": 90,
+   "kazanma": 0.453,
+   "ort_r": 0.037,
+   "risk": 0.0,
+   "getiri": -0.0247,
+   "aylik": -0.0116,
+   "max_dusus": 0.0862,
    "senaryo": {
     "0.005": {
-     "getiri": 0.0419,
-     "max_dusus": 0.0845,
-     "islem": 88,
+     "getiri": -0.0247,
+     "max_dusus": 0.0862,
+     "islem": 90,
      "durdu": false,
-     "aylik": 0.0194
+     "aylik": -0.0116
     },
     "0.01": {
-     "getiri": 0.0969,
-     "max_dusus": 0.1318,
-     "islem": 88,
+     "getiri": -0.0164,
+     "max_dusus": 0.1334,
+     "islem": 90,
      "durdu": false,
-     "aylik": 0.0441
+     "aylik": -0.0077
     },
     "0.015": {
-     "getiri": 0.1617,
-     "max_dusus": 0.1776,
-     "islem": 88,
+     "getiri": -0.089,
+     "max_dusus": 0.1805,
+     "islem": 90,
      "durdu": false,
-     "aylik": 0.0725
+     "aylik": -0.0426
     },
     "0.02": {
-     "getiri": 0.2378,
-     "max_dusus": 0.206,
-     "islem": 88,
+     "getiri": -0.0017,
+     "max_dusus": 0.2065,
+     "islem": 90,
      "durdu": false,
-     "aylik": 0.1048
+     "aylik": -0.0008
     },
     "0.03": {
-     "getiri": 0.3082,
-     "max_dusus": 0.2425,
-     "islem": 88,
+     "getiri": -0.1431,
+     "max_dusus": 0.2449,
+     "islem": 90,
      "durdu": false,
-     "aylik": 0.1337
+     "aylik": -0.0696
     }
    },
    "sembol": {
     "BTCUSDT": {
      "islem": 20,
-     "toplam_r": 10.52,
+     "toplam_r": 10.51,
      "kazanma": 0.6
     },
     "ETHUSDT": {
@@ -70,7 +70,7 @@
     },
     "SOLUSDT": {
      "islem": 16,
-     "toplam_r": 6.41,
+     "toplam_r": 6.43,
      "kazanma": 0.562
     },
     "BNBUSDT": {
@@ -85,53 +85,43 @@
     },
     "DOGEUSDT": {
      "islem": 24,
-     "toplam_r": 4.27,
+     "toplam_r": 2.43,
      "kazanma": 0.542
-    },
-    "ZECUSDT": {
-     "islem": 21,
-     "toplam_r": 1.44,
-     "kazanma": 0.571
     },
     "NEARUSDT": {
      "islem": 26,
-     "toplam_r": -10.4,
+     "toplam_r": -10.65,
      "kazanma": 0.346
     },
     "ENAUSDT": {
      "islem": 30,
-     "toplam_r": 1.46,
+     "toplam_r": 1.29,
      "kazanma": 0.433
     },
-    "EDENUSDT": {
-     "islem": 24,
-     "toplam_r": 3.21,
-     "kazanma": 0.5
-    },
     "GC=F": {
-     "islem": 20,
-     "toplam_r": -0.6,
-     "kazanma": 0.35
+     "islem": 21,
+     "toplam_r": -1.24,
+     "kazanma": 0.333
     },
     "SI=F": {
-     "islem": 26,
-     "toplam_r": 6.05,
-     "kazanma": 0.577
+     "islem": 27,
+     "toplam_r": 6.13,
+     "kazanma": 0.593
     },
     "HG=F": {
      "islem": 18,
-     "toplam_r": -0.46,
+     "toplam_r": -0.48,
      "kazanma": 0.444
     },
     "CL=F": {
-     "islem": 30,
-     "toplam_r": -7.47,
-     "kazanma": 0.4
+     "islem": 29,
+     "toplam_r": -7.53,
+     "kazanma": 0.379
     },
     "NG=F": {
      "islem": 19,
-     "toplam_r": -4.55,
-     "kazanma": 0.421
+     "toplam_r": -5.67,
+     "kazanma": 0.368
     },
     "ES=F": {
      "islem": 7,
@@ -140,7 +130,7 @@
     },
     "NQ=F": {
      "islem": 18,
-     "toplam_r": -4.69,
+     "toplam_r": -4.7,
      "kazanma": 0.389
     },
     "YM=F": {
@@ -150,17 +140,17 @@
     },
     "RTY=F": {
      "islem": 9,
-     "toplam_r": -4.12,
+     "toplam_r": -2.96,
      "kazanma": 0.222
     },
     "NVDA": {
      "islem": 9,
-     "toplam_r": 10.91,
+     "toplam_r": 11.02,
      "kazanma": 0.556
     },
     "AAPL": {
      "islem": 4,
-     "toplam_r": 1.38,
+     "toplam_r": 1.64,
      "kazanma": 0.5
     },
     "MSFT": {
@@ -175,12 +165,12 @@
     },
     "GOOGL": {
      "islem": 8,
-     "toplam_r": -7.93,
+     "toplam_r": -7.98,
      "kazanma": 0.25
     },
     "META": {
      "islem": 8,
-     "toplam_r": -1.29,
+     "toplam_r": -1.25,
      "kazanma": 0.375
     },
     "TSLA": {
@@ -205,7 +195,7 @@
     },
     "COST": {
      "islem": 9,
-     "toplam_r": -1.66,
+     "toplam_r": -1.65,
      "kazanma": 0.333
     },
     "JPM": {
@@ -245,7 +235,7 @@
     },
     "BAC": {
      "islem": 8,
-     "toplam_r": -3.8,
+     "toplam_r": -3.43,
      "kazanma": 0.375
     },
     "WMT": {
@@ -280,12 +270,12 @@
     },
     "MU": {
      "islem": 8,
-     "toplam_r": -0.33,
+     "toplam_r": -0.75,
      "kazanma": 0.5
     },
     "PLTR": {
      "islem": 8,
-     "toplam_r": -1.58,
+     "toplam_r": -1.61,
      "kazanma": 0.375
     },
     "COIN": {
@@ -295,7 +285,7 @@
     },
     "MSTR": {
      "islem": 9,
-     "toplam_r": 7.58,
+     "toplam_r": 7.59,
      "kazanma": 0.667
     },
     "UBER": {
@@ -325,7 +315,7 @@
     },
     "SMH": {
      "islem": 8,
-     "toplam_r": 2.38,
+     "toplam_r": 2.29,
      "kazanma": 0.625
     }
    },
@@ -333,49 +323,49 @@
   },
   "gunluk": {
    "gun": 1149.0,
-   "sinyal": 646,
-   "acilan": 177,
+   "sinyal": 630,
+   "acilan": 173,
    "kazanma": 0.246,
-   "ort_r": 0.315,
+   "ort_r": 0.309,
    "risk": 0.015,
-   "getiri": 1.1841,
-   "aylik": 0.0206,
-   "max_dusus": 0.1706,
+   "getiri": 1.1999,
+   "aylik": 0.0208,
+   "max_dusus": 0.1903,
    "senaryo": {
     "0.005": {
-     "getiri": 0.5698,
-     "max_dusus": 0.0701,
-     "islem": 177,
+     "getiri": 0.4658,
+     "max_dusus": 0.0722,
+     "islem": 173,
      "durdu": false,
-     "aylik": 0.0118
+     "aylik": 0.01
     },
     "0.01": {
-     "getiri": 0.9228,
-     "max_dusus": 0.1244,
-     "islem": 177,
+     "getiri": 0.6581,
+     "max_dusus": 0.1746,
+     "islem": 173,
      "durdu": false,
-     "aylik": 0.0172
+     "aylik": 0.0133
     },
     "0.015": {
-     "getiri": 1.1841,
-     "max_dusus": 0.1706,
-     "islem": 177,
-     "durdu": false,
-     "aylik": 0.0206
-    },
-    "0.02": {
-     "getiri": 1.1996,
-     "max_dusus": 0.211,
-     "islem": 177,
+     "getiri": 1.1999,
+     "max_dusus": 0.1903,
+     "islem": 173,
      "durdu": false,
      "aylik": 0.0208
     },
-    "0.03": {
-     "getiri": 1.4534,
-     "max_dusus": 0.2603,
-     "islem": 177,
+    "0.02": {
+     "getiri": 0.9655,
+     "max_dusus": 0.263,
+     "islem": 173,
      "durdu": false,
-     "aylik": 0.0237
+     "aylik": 0.0178
+    },
+    "0.03": {
+     "getiri": 1.418,
+     "max_dusus": 0.2957,
+     "islem": 173,
+     "durdu": false,
+     "aylik": 0.0233
     }
    },
    "sembol": {
@@ -386,17 +376,17 @@
     },
     "ETHUSDT": {
      "islem": 9,
-     "toplam_r": 0.73,
+     "toplam_r": 0.84,
      "kazanma": 0.333
     },
     "SOLUSDT": {
      "islem": 8,
-     "toplam_r": 2.14,
+     "toplam_r": 2.33,
      "kazanma": 0.375
     },
     "BNBUSDT": {
      "islem": 13,
-     "toplam_r": -8.39,
+     "toplam_r": -8.35,
      "kazanma": 0.154
     },
     "XRPUSDT": {
@@ -406,13 +396,8 @@
     },
     "DOGEUSDT": {
      "islem": 9,
-     "toplam_r": 11.61,
+     "toplam_r": 11.68,
      "kazanma": 0.222
-    },
-    "ZECUSDT": {
-     "islem": 14,
-     "toplam_r": 11.52,
-     "kazanma": 0.286
     },
     "NEARUSDT": {
      "islem": 9,
@@ -421,13 +406,8 @@
     },
     "ENAUSDT": {
      "islem": 7,
-     "toplam_r": -3.49,
+     "toplam_r": -3.46,
      "kazanma": 0.286
-    },
-    "EDENUSDT": {
-     "islem": 2,
-     "toplam_r": -2.13,
-     "kazanma": 0.0
     },
     "GC=F": {
      "islem": 13,
@@ -655,48 +635,48 @@
  },
  "karsilastirma": {
   "saatlik_teyitli": {
-   "sinyal": 446,
-   "acilan": 94,
-   "kazanma": 0.471,
-   "ort_r": 0.054,
-   "getiri": -0.0878,
-   "aylik": -0.042,
-   "max_dusus": 0.1158
+   "sinyal": 414,
+   "acilan": 91,
+   "kazanma": 0.461,
+   "ort_r": 0.047,
+   "getiri": -0.1002,
+   "aylik": -0.0481,
+   "max_dusus": 0.1143
   },
   "saatlik_teyitsiz": {
-   "sinyal": 620,
-   "acilan": 88,
-   "kazanma": 0.461,
-   "ort_r": 0.046,
-   "getiri": 0.1617,
-   "aylik": 0.0725,
-   "max_dusus": 0.1776
+   "sinyal": 576,
+   "acilan": 90,
+   "kazanma": 0.453,
+   "ort_r": 0.037,
+   "getiri": -0.0247,
+   "aylik": -0.0116,
+   "max_dusus": 0.0862
   },
   "gunluk_teyitli": {
-   "sinyal": 522,
-   "acilan": 188,
-   "kazanma": 0.245,
-   "ort_r": 0.244,
-   "getiri": 0.1496,
-   "aylik": 0.0036,
-   "max_dusus": 0.1881
+   "sinyal": 516,
+   "acilan": 185,
+   "kazanma": 0.246,
+   "ort_r": 0.243,
+   "getiri": 0.0933,
+   "aylik": 0.0023,
+   "max_dusus": 0.1401
   },
   "gunluk_teyitsiz": {
-   "sinyal": 646,
-   "acilan": 177,
+   "sinyal": 630,
+   "acilan": 173,
    "kazanma": 0.246,
-   "ort_r": 0.315,
-   "getiri": 1.1841,
-   "aylik": 0.0206,
-   "max_dusus": 0.1706
+   "ort_r": 0.309,
+   "getiri": 1.1999,
+   "aylik": 0.0208,
+   "max_dusus": 0.1903
   }
  },
  "gun": 1149.0,
- "acilan": 177,
+ "acilan": 173,
  "kazanma": 0.246,
- "ort_r": 0.315,
- "getiri": 1.1841,
- "aylik": 0.0206,
- "max_dusus": 0.1706,
- "islem": 646
+ "ort_r": 0.309,
+ "getiri": 1.1999,
+ "aylik": 0.0208,
+ "max_dusus": 0.1903,
+ "islem": 630
 }

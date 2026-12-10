@@ -1,8 +1,8 @@
 {
  "baslangic": "2026-12-09",
  "sermaye": 1000.0,
- "nakit": 825.9881294814402,
- "ozkaynak": 983.64,
+ "nakit": 882.162449144991,
+ "ozkaynak": 987.02,
  "zirve": 1000.0,
  "durduruldu": false,
  "kurallar": {
@@ -85,39 +85,6 @@
    "atr": 2.179298383302046
   },
   {
-   "id": "EDENUSDT-1796881702087",
-   "sembol": "EDENUSDT",
-   "ad": "EDEN/USDT",
-   "yon": "long",
-   "acilis_ms": 1796881702087,
-   "en_iyi": 0.13608,
-   "en_kotu": 0.13608,
-   "ozkaynak_once": 980.38,
-   "risk_oran": 0.02476055203084518,
-   "kaldirac": 3,
-   "giris": 0.13608,
-   "guncel": 0.13884,
-   "miktar": 1033.6150147955632,
-   "marjin": 46.88477707112674,
-   "zararKes": 0.1125947084238117,
-   "ilkStop": 0.1125947084238117,
-   "hedef": null,
-   "risk_usd": 24.27,
-   "tasfiye": 0.095256,
-   "acilis": "2026-12-10T05:48:22+00:00",
-   "son_kontrol": 1796881702087,
-   "son_fonlama": 1796881702087,
-   "gider": 0.07032716560669011,
-   "kz_usd": 2.78,
-   "gerekce": "Günlük grafikte 55 günün zirvesi (0.09408) kırıldı; fiyat 200 günlük ortalamanın (0.04908) üstünde, 50 günlük ortalama 200'ün üstünde → güçlü yükseliş trendi. Pozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
-   "kaynak": "strateji",
-   "strateji": "gunluk",
-   "son_ekleme": 0.13608,
-   "eklemeler": [],
-   "birim_risk": 24.27,
-   "atr": 0.009394116630475326
-  },
-  {
    "id": "ADBE-1796881702087",
    "sembol": "ADBE",
    "ad": "Adobe",
@@ -156,13 +123,13 @@
    "ad": "NEAR/USDT",
    "yon": "short",
    "acilis_ms": 1796881702087,
-   "en_iyi": 2.784,
-   "en_kotu": 2.784,
+   "en_iyi": 2.774,
+   "en_kotu": 2.838,
    "ozkaynak_once": 980.38,
    "risk_oran": 0.00976055203084518,
    "kaldirac": 10,
    "giris": 2.784,
-   "guncel": 2.777,
+   "guncel": 2.808,
    "miktar": 98.55459010499797,
    "marjin": 27.437597885231433,
    "zararKes": 2.8810939049089983,
@@ -171,10 +138,10 @@
    "risk_usd": 9.57,
    "tasfiye": 3.03456,
    "acilis": "2026-12-10T05:48:22+00:00",
-   "son_kontrol": 1796881702087,
+   "son_kontrol": 1796891400000,
    "son_fonlama": 1796881702087,
    "gider": 0.13718798942615718,
-   "kz_usd": 0.55,
+   "kz_usd": -2.5,
    "gerekce": "4 saatlik trend aşağı (fiyat 4s EMA50 2.94 altında, eğim %-0.6); 1 saatlikte EMA20'ye tepki yükselişi sonrası kırmızı kapanış, RSI 44. Trend yönünde tepki satışı.",
    "kaynak": "strateji",
    "strateji": "saatlik",
@@ -184,6 +151,37 @@
   }
  ],
  "kapali": [
+  {
+   "id": "EDENUSDT-1796881702087",
+   "sembol": "EDENUSDT",
+   "ad": "EDEN/USDT",
+   "yon": "long",
+   "kaldirac": 3,
+   "giris": 0.13608,
+   "miktar": 1033.6150147955632,
+   "marjin": 46.88477707112674,
+   "ilkStop": 0.1125947084238117,
+   "zararKes": 0.1125947084238117,
+   "hedef": null,
+   "risk_usd": 24.27,
+   "acilis": "2026-12-10T05:48:22+00:00",
+   "gerekce": "Günlük grafikte 55 günün zirvesi (0.09408) kırıldı; fiyat 200 günlük ortalamanın (0.04908) üstünde, 50 günlük ortalama 200'ün üstünde → güçlü yükseliş trendi. Pozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
+   "kaynak": "strateji",
+   "strateji": "gunluk",
+   "eklemeler": [],
+   "en_iyi": 0.13608,
+   "en_kotu": 0.13608,
+   "cikis": 0.14514,
+   "neden": "liste dışı coin (spekülatif)",
+   "kapanis": "2026-12-10T08:38:32+00:00",
+   "sonuc_usd": 9.22,
+   "brut_usd": 9.36,
+   "gider_usd": 0.15,
+   "sonuc_r": 0.38,
+   "sonuc_yuzde": 19.66,
+   "sure_saat": 2.8,
+   "ozkaynak_sonra": 990.08
+  },
   {
    "id": "SI=F-1796850271708",
    "sembol": "SI=F",
@@ -254,7 +252,7 @@
   },
   {
    "tarih": "2026-12-10",
-   "ozkaynak": 983.64
+   "ozkaynak": 987.02
   }
  ],
  "notlar": [
@@ -269,7 +267,7 @@
  ],
  "islenen_emirler": [],
  "gider": {
-  "komisyon": 1.7094009863851682,
+  "komisyon": 1.7844104280088822,
   "fonlama": 0.0
  },
  "bakilan": [
@@ -440,7 +438,7 @@
   "YM=F:1796878800000",
   "RTY=F:1796878800000"
  ],
- "guncelleme": "2026-12-10T06:12:26+00:00",
+ "guncelleme": "2026-12-10T08:38:33+00:00",
  "fiyatlar": {
   "BTCUSDT": 48695.39,
   "ETHUSDT": 1480.76,
@@ -449,10 +447,10 @@
   "XRPUSDT": 0.8118,
   "DOGEUSDT": 0.04858,
   "ZECUSDT": 790.04,
-  "NEARUSDT": 2.777,
+  "NEARUSDT": 2.808,
   "ENAUSDT": 0.1002,
   "NVDABUSDT": 131.26,
-  "EDENUSDT": 0.13884,
+  "EDENUSDT": 0.14514,
   "UUSDT": 1.0003,
   "HYPEUSDT": 62.86,
   "GC=F": 3804.5,
@@ -502,5 +500,5 @@
  },
  "strateji_surum": 2,
  "marjin_surum": 2,
- "risk_seviyesi": 24.9
+ "risk_seviyesi": 16.6
 }
