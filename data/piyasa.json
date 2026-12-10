@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-10T03:56:11+00:00",
+ "guncelleme": "2026-12-10T05:58:51+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.0867,
+   "deger": 51.0871,
    "degisim": 0.04
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.6946,
-   "degisim": 0.31
+   "deger": 55.6884,
+   "degisim": 0.29
   },
   {
    "ad": "Gram altın",
-   "deger": 6256.84,
-   "degisim": 0.24
+   "deger": 6246.71,
+   "degisim": 0.08
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48851.47,
-   "degisim": 3.29
+   "deger": 48635.63,
+   "degisim": 2.83
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 4.87
   },
   "AVAX-USD": {
-   "fiyat": 5.725,
+   "fiyat": 5.733,
    "para": "USD",
-   "degisim": 0.76
+   "degisim": 0.9
   },
   "BIMAS.IS": {
    "fiyat": 377.25,
@@ -69,9 +69,9 @@
    "degisim": 3.14
   },
   "BTC-USD": {
-   "fiyat": 48851.47,
+   "fiyat": 48635.63,
    "para": "USD",
-   "degisim": 3.29
+   "degisim": 2.83
   },
   "CCOLA.IS": {
    "fiyat": 76.8,
@@ -99,14 +99,14 @@
    "degisim": 2.73
   },
   "ETH-USD": {
-   "fiyat": 1479.63,
+   "fiyat": 1477.08,
    "para": "USD",
-   "degisim": 3.56
+   "degisim": 3.38
   },
   "EURTRY=X": {
-   "fiyat": 55.6946,
+   "fiyat": 55.6884,
    "para": "TRY",
-   "degisim": 0.31
+   "degisim": 0.29
   },
   "GARAN.IS": {
    "fiyat": 136.3,
@@ -114,14 +114,14 @@
    "degisim": -0.58
   },
   "GBPTRY=X": {
-   "fiyat": 66.6061,
+   "fiyat": 66.5992,
    "para": "TRY",
-   "degisim": 0.14
+   "degisim": 0.13
   },
   "GC=F": {
-   "fiyat": 3809.4,
+   "fiyat": 3803.2,
    "para": "USD",
-   "degisim": 0.2
+   "degisim": 0.04
   },
   "GDXW": {
    "fiyat": 32.53,
@@ -189,9 +189,9 @@
    "degisim": -5.01
   },
   "SOL-USD": {
-   "fiyat": 60.77,
+   "fiyat": 60.72,
    "para": "USD",
-   "degisim": 1.88
+   "degisim": 1.79
   },
   "THYAO.IS": {
    "fiyat": 309.5,
@@ -209,7 +209,7 @@
    "degisim": 1.73
   },
   "USDTRY=X": {
-   "fiyat": 51.0867,
+   "fiyat": 51.0871,
    "para": "TRY",
    "degisim": 0.04
   },
@@ -219,9 +219,9 @@
    "degisim": 4.47
   },
   "XRP-USD": {
-   "fiyat": 0.8091,
+   "fiyat": 0.8122,
    "para": "USD",
-   "degisim": 2.56
+   "degisim": 2.95
   },
   "XU100.IS": {
    "fiyat": 10812.17,
@@ -244,9 +244,9 @@
    "degisim": 0.16
   },
   "GRAM_ALTIN": {
-   "fiyat": 6256.84,
+   "fiyat": 6246.71,
    "para": "TRY",
-   "degisim": 0.24
+   "degisim": 0.08
   }
  },
  "usdtry_gecmis": {
@@ -1187,26 +1187,224 @@
   "2026-12-07": 50.9794,
   "2026-12-08": 51.0186,
   "2026-12-09": 51.0648,
-  "2026-12-10": 51.0911
+  "2026-12-10": 51.0877
  },
  "haberler": [
   {
-   "baslik": "Asya borsaları yükseldi: Teknoloji hisseleri toparlandı, Fed’in şahin tutumu gündemde",
-   "link": "https://tr.investing.com/news/stock-market-news/asya-borsalar-yukseldi-teknoloji-hisseleri-toparland-fedin-sahin-tutumu-gundemde-4189800",
-   "kaynak": "Investing TR",
-   "ts": 1796874687000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
+   "baslik": "TSMC’s November sales jump as AI chip demand stays strong",
+   "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+   "kaynak": "CNBC",
+   "ts": 1796882186000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
-   "baslik": "IES Holdings yöneticisi 468.474 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ies-holdings-yoneticisi-468474-dolarlk-hisse-satn-ald-93CH-4189798",
+   "baslik": "Barclays Fed tahminlerini güncelledi",
+   "link": "https://www.bloomberght.com/barclays-fed-tahminlerini-guncelledi-3797227",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796881774000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Legacy Education CEO, şirkete ait 43.365 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/legacy-education-ceo-sirkete-ait-43365-dolarlk-hisse-satt-93CH-4189833",
    "kaynak": "Investing TR",
-   "ts": 1796874403000,
+   "ts": 1796881635000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "Avantor yöneticisi Sanjeev K. Mehra 2,82 milyon dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/avantor-yoneticisi-sanjeev-k-mehra-282-milyon-dolarlk-hisse-satn-ald-93CH-4189832",
+   "kaynak": "Investing TR",
+   "ts": 1796881634000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+   "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+   "kaynak": "CNBC",
+   "ts": 1796881629000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Intuitive Machines yöneticisi şirkete ait 141.190 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/intuitive-machines-yoneticisi-sirkete-ait-141190-dolarlk-hisse-satt-93CH-4189831",
+   "kaynak": "Investing TR",
+   "ts": 1796881620000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "EPDK 35 lisans verdi, 17 lisansı sona erdirdi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/epdk-35-lisans-verdi-17-lisansi-sona-erdirdi/4153823",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796881505000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+   "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+   "kaynak": "CNBC",
+   "ts": 1796881312000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Nvidia, Tayvan'a giden çipler nedeniyle ceza riskiyle karşı karşıya",
+   "link": "https://www.bloomberght.com/nvidia-tayvana-giden-cipler-nedeniyle-ceza-riskiyle-karsi-karsiya-3797226",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796881119000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Nscale’in 45 milyar dolarlık Anthropic projesini ertelemesi neocloud hisselerini düşürdü",
+   "link": "https://tr.investing.com/news/stock-market-news/nscalein-45-milyar-dolarlk-anthropic-projesini-ertelemesi-neocloud-hisselerini-dusurdu-4189830",
+   "kaynak": "Investing TR",
+   "ts": 1796880931000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Yenilenebilir enerji ve doğal gaz piyasasına ilişkin düzenlemeleri içeren kanun Resmi Gazete'de yayımlandı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yenilenebilir-enerji-ve-dogal-gaz-piyasasina-iliskin-duzenlemeleri-iceren-kanun-resmi-gazetede-yayimlandi/4153816",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796880840000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Samuray tahvil ihracatı 2026’da 7 yılın zirvesine ulaştı",
+   "link": "https://tr.investing.com/news/stock-market-news/samuray-tahvil-ihracat-2026da-7-yln-zirvesine-ulast-93CH-4189828",
+   "kaynak": "Investing TR",
+   "ts": 1796880804000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Çin’in petrol talebi rekor düşüşe gidiyor; İran savaşı enerji dönüşümünü hızlandırıyor",
+   "link": "https://tr.investing.com/news/stock-market-news/cinin-petrol-talebi-rekor-dususe-gidiyor-iran-savas-enerji-donusumunu-hzlandryor-93CH-4189827",
+   "kaynak": "Investing TR",
+   "ts": 1796880786000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "Biostem Technologies’ın COO’su 46.914 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/biostem-technologiesn-coosu-46914-dolarlk-hisse-satt-93CH-4189826",
+   "kaynak": "Investing TR",
+   "ts": 1796880738000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Matador Resources başkanı şirket hissesi satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/matador-resources-baskan-sirket-hissesi-satn-ald-93CH-4189825",
+   "kaynak": "Investing TR",
+   "ts": 1796880720000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Çin'de tahvil endişesi",
+   "link": "https://www.bloomberght.com/cin-de-tahvil-endisesi-3797225",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796880595000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+   "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+   "kaynak": "CNBC",
+   "ts": 1796880467000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Wall Street'ten Bitcoin'i koruma adımı",
+   "link": "https://www.bloomberght.com/wall-streetten-bitcoini-koruma-adimi-3797224",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796879972000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Thermo Fisher CEO Marc Casper, 6,88 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/thermo-fisher-ceo-marc-casper-688-milyon-dolarlk-hisse-satt-93CH-4189822",
+   "kaynak": "Investing TR",
+   "ts": 1796879884000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Büyük hissedar CV Sciences hissesi için 14.747 dolar harcadı",
+   "link": "https://tr.investing.com/news/insider-trading-news/buyuk-hissedar-cv-sciences-hissesi-icin-14747-dolar-harcad-93CH-4189821",
+   "kaynak": "Investing TR",
+   "ts": 1796879863000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Küresel piyasalarda Fed sonrası dalgalı seyir",
+   "link": "https://www.bloomberght.com/kuresel-piyasalarda-fed-sonrasi-dalgali-seyir-3797223",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796879321000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+   "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+   "kaynak": "CNBC",
+   "ts": 1796878900000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Petrol arz fazlası beklentisiyle dengelendi",
+   "link": "https://www.bloomberght.com/petrol-arz-fazlasi-beklentisiyle-dengelendi-3797222",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796878681000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+   "link": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+   "kaynak": "CNBC",
+   "ts": 1796877534000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "GSS borçları siliniyor, istihdam teşviki uzatıldı",
@@ -1216,51 +1414,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Hong Kong Para Otoritesi, Fed’in ardından faizi yüzde 4,50’ye yükseltti",
-   "link": "https://tr.investing.com/news/economy-news/hong-kong-para-otoritesi-fedin-ardndan-faizi-yuzde-450ye-yukseltti-4189796",
-   "kaynak": "Investing TR",
-   "ts": 1796873768000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
-  },
-  {
-   "baslik": "Consensus Cloud Solutions yöneticisi 191.980 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/consensus-cloud-solutions-yoneticisi-191980-dolarlk-hisse-satt-93CH-4189795",
-   "kaynak": "Investing TR",
-   "ts": 1796873532000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "VeriSign’ın üst düzey yöneticisi şirket hisselerini sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/verisignn-ust-duzey-yoneticisi-sirket-hisselerini-satt-93CH-4189794",
-   "kaynak": "Investing TR",
-   "ts": 1796873505000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Kinder Morgan yöneticisi 897.440 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/kinder-morgan-yoneticisi-897440-dolarlk-hisse-satt-93CH-4189793",
-   "kaynak": "Investing TR",
-   "ts": 1796873499000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Suzhou Ribo Life Science hisseleri neden bugün yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/suzhou-ribo-life-science-hisseleri-neden-bugun-yukseliyor-93CH-4189792",
-   "kaynak": "Investing TR",
-   "ts": 1796873262000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
@@ -1281,33 +1434,6 @@
    "puan": 3
   },
   {
-   "baslik": "Bitcoin, Fed sonrası toparlanma duraksayınca 50 bin doların altına geriledi",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-fed-sonras-toparlanma-duraksaynca-50-bin-dolarn-altna-geriledi-4189789",
-   "kaynak": "Investing TR",
-   "ts": 1796872970000,
-   "bolge": "kripto",
-   "onemli": true,
-   "puan": 6
-  },
-  {
-   "baslik": "Golub Capital BDC yöneticisi 243.760 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/golub-capital-bdc-yoneticisi-243760-dolarlk-hisse-satn-ald-93CH-4189787",
-   "kaynak": "Investing TR",
-   "ts": 1796872622000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Black Stone Minerals yöneticisi 335.560 dolarlık pay sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/black-stone-minerals-yoneticisi-335560-dolarlk-pay-satt-93CH-4189786",
-   "kaynak": "Investing TR",
-   "ts": 1796872594000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
    "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
    "kaynak": "CNBC",
@@ -1317,13 +1443,13 @@
    "puan": 0
   },
   {
-   "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-   "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+   "baslik": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+   "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
    "kaynak": "CNBC",
-   "ts": 1796862335000,
+   "ts": 1796861975000,
    "bolge": "dunya",
    "onemli": false,
-   "puan": 2
+   "puan": 1
   },
   {
    "baslik": "Senate stumbles on funding proposal, as shutdown looms",
@@ -1398,15 +1524,6 @@
    "puan": 0
   },
   {
-   "baslik": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "kaynak": "CNBC",
-   "ts": 1796855723000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
    "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
    "kaynak": "CNBC",
@@ -1418,7 +1535,7 @@
   {
    "baslik": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
    "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "kaynak": "CNBC",
+   "kaynak": "CNBC Finance",
    "ts": 1796854257000,
    "bolge": "dunya",
    "onemli": true,
@@ -1497,15 +1614,6 @@
    "puan": 0
   },
   {
-   "baslik": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
-   "link": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
-   "kaynak": "CNBC",
-   "ts": 1796848188000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 4
-  },
-  {
    "baslik": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
    "link": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
    "kaynak": "CNBC",
@@ -1513,15 +1621,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-   "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-   "kaynak": "CNBC",
-   "ts": 1796847316000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
@@ -1547,6 +1646,15 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796845980000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+   "kaynak": "CNBC",
+   "ts": 1796845899000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1587,15 +1695,6 @@
    "puan": 5
   },
   {
-   "baslik": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-   "link": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
-   "kaynak": "CNBC",
-   "ts": 1796842004000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Fed yılı faiz artışıyla kapattı",
    "link": "https://www.bloomberght.com/fed-yili-faiz-artisiyla-kapatti-3797170",
    "kaynak": "Bloomberg HT",
@@ -1628,15 +1727,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796838209000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-   "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
-   "kaynak": "CNBC",
-   "ts": 1796836965000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1675,15 +1765,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "November home sales plunge nearly 15%, even as prices finally fall",
-   "link": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
-   "kaynak": "CNBC",
-   "ts": 1796831924000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "AB'nin dışa bağımlılığı azaltma planı: DiversifyEU",
@@ -2181,15 +2262,6 @@
    "puan": 2
   },
   {
-   "baslik": "Küresel piyasalarda gözler Fed'in faiz kararına çevrildi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-gozler-fedin-faiz-kararina-cevrildi/4152594",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796796207000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 8
-  },
-  {
    "baslik": "Küresel piyasalarda Fed heyecanı",
    "link": "https://www.bloomberght.com/kuresel-piyasalarda-fed-heyecani-3797094",
    "kaynak": "Bloomberg HT",
@@ -2197,78 +2269,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "Petrolde yeniden 90 dolar testi",
-   "link": "https://www.bloomberght.com/petrolde-yeniden-90-dolar-testi-3797093",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796795873000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Wall Street, Bitcoin'i yapay zekadan korumak için harekete geçti",
-   "link": "https://www.bloomberght.com/wall-street-bitcoini-yapay-zekadan-korumak-icin-harekete-gecti-3797092",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796795636000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Yapay zeka devlerinde güvenlik ve finansman gündemi",
-   "link": "https://www.bloomberght.com/yapay-zeka-devlerinde-guvenlik-ve-finansman-gundemi-3797091",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796795193000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Fed toplantısı öncesi bilmeniz gerekenler",
-   "link": "https://www.bloomberght.com/fed-toplantisi-oncesi-bilmeniz-gerekenler-3797090",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796795032000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Asgari ücrette süreç başlıyor: Türk-İş talebini açıkladı",
-   "link": "https://www.bloomberght.com/milyonlari-ilgilendiren-asgari-ucrette-surec-basliyor-3797089",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796794782000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Husilerden Riyad'da yeni saldırılar",
-   "link": "https://www.bloomberght.com/husilerden-riyad-da-yeni-saldirilar-3797088",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796794442000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1796782787000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Suudi konsorsiyum Manchester United'ı satın almayı değerlendiriyor",
-   "link": "https://www.bloomberght.com/suudi-konsorsiyum-manchester-united-i-satin-almayi-degerlendiriyor-3797087",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796766652000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
