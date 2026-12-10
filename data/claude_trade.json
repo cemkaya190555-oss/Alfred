@@ -1,8 +1,8 @@
 {
  "baslangic": "2026-12-09",
  "sermaye": 1000.0,
- "nakit": 821.8055941455016,
- "ozkaynak": 990.19,
+ "nakit": 928.1993150082468,
+ "ozkaynak": 980.38,
  "zirve": 1000.0,
  "durduruldu": false,
  "kurallar": {
@@ -22,35 +22,6 @@
   "^GSPC": 7189.16
  },
  "acik": [
-  {
-   "id": "GC=F-1796849698556",
-   "sembol": "GC=F",
-   "ad": "Altın (ons)",
-   "yon": "long",
-   "acilis_ms": 1796849698556,
-   "en_iyi": 3881.199951171875,
-   "en_kotu": 3837.800048828125,
-   "ozkaynak_once": 1000.0,
-   "risk_oran": 0.01,
-   "kaldirac": 10,
-   "giris": 3855.39990234375,
-   "guncel": 3837.5,
-   "miktar": 0.2582139658684095,
-   "marjin": 99.55180987928584,
-   "zararKes": 3816.6723301678276,
-   "ilkStop": 3816.6723301678276,
-   "hedef": 3932.8550466955944,
-   "risk_usd": 10.0,
-   "tasfiye": 3508.413911,
-   "acilis": "2026-12-09T20:54:58+00:00",
-   "son_kontrol": 1796861700000,
-   "son_fonlama": 1796849698556,
-   "gider": 0.4977590493964292,
-   "kz_usd": -5.12,
-   "gerekce": "4 saatlik trend yukarı (fiyat 4s EMA50 3,749 üstünde, eğim %0.2); 1 saatlikte EMA20'ye geri çekilme sonrası yeşil kapanış, RSI 57. Trend yönünde geri çekilmeden giriş.",
-   "kaynak": "strateji",
-   "strateji": "saatlik"
-  },
   {
    "id": "AMD-1796849698556",
    "sembol": "AMD",
@@ -77,35 +48,6 @@
    "gider": 0.13579860514868514,
    "kz_usd": -3.33,
    "gerekce": "4 saatlik trend aşağı (fiyat 4s EMA50 456.8 altında, eğim %-0.9); 1 saatlikte EMA20'ye tepki yükselişi sonrası kırmızı kapanış, RSI 40. Trend yönünde tepki satışı.",
-   "kaynak": "strateji",
-   "strateji": "saatlik"
-  },
-  {
-   "id": "SI=F-1796850271708",
-   "sembol": "SI=F",
-   "ad": "Gümüş",
-   "yon": "long",
-   "acilis_ms": 1796850271708,
-   "en_iyi": 47.3849983215332,
-   "en_kotu": 46.6150016784668,
-   "ozkaynak_once": 999.09,
-   "risk_oran": 0.005,
-   "kaldirac": 10,
-   "giris": 47.1150016784668,
-   "guncel": 46.869998931884766,
-   "miktar": 4.762776316568878,
-   "marjin": 22.43982141493046,
-   "zararKes": 46.066149146253245,
-   "ilkStop": 46.066149146253245,
-   "hedef": 49.21270674289389,
-   "risk_usd": 5.0,
-   "tasfiye": 42.874652,
-   "acilis": "2026-12-09T21:04:31+00:00",
-   "son_kontrol": 1796861700000,
-   "son_fonlama": 1796850271708,
-   "gider": 0.1121991070746523,
-   "kz_usd": -1.28,
-   "gerekce": "Yükselen trendde son 24 saatin zirvesi (46.65) hacimle kırıldı (hacim ortalamanın 3.9 katı), RSI 73.",
    "kaynak": "strateji",
    "strateji": "saatlik"
   },
@@ -143,7 +85,70 @@
    "atr": 2.179298383302046
   }
  ],
- "kapali": [],
+ "kapali": [
+  {
+   "id": "SI=F-1796850271708",
+   "sembol": "SI=F",
+   "ad": "Gümüş",
+   "yon": "long",
+   "kaldirac": 10,
+   "giris": 47.1150016784668,
+   "miktar": 4.762776316568878,
+   "marjin": 22.43982141493046,
+   "ilkStop": 46.066149146253245,
+   "zararKes": 46.066149146253245,
+   "hedef": 49.21270674289389,
+   "risk_usd": 5.0,
+   "acilis": "2026-12-09T21:04:31+00:00",
+   "gerekce": "Yükselen trendde son 24 saatin zirvesi (46.65) hacimle kırıldı (hacim ortalamanın 3.9 katı), RSI 73.",
+   "kaynak": "strateji",
+   "strateji": "saatlik",
+   "eklemeler": null,
+   "en_iyi": 47.3849983215332,
+   "en_kotu": 45.83000183105469,
+   "cikis": 46.066149146253245,
+   "neden": "zarar-kes",
+   "kapanis": "2026-12-10T01:00:00+00:00",
+   "sonuc_usd": -5.22,
+   "brut_usd": -5.0,
+   "gider_usd": 0.22,
+   "sonuc_r": -1.04,
+   "sonuc_yuzde": -23.25,
+   "sure_saat": 3.9,
+   "ozkaynak_sonra": 980.38
+  },
+  {
+   "id": "GC=F-1796849698556",
+   "sembol": "GC=F",
+   "ad": "Altın (ons)",
+   "yon": "long",
+   "kaldirac": 10,
+   "giris": 3855.39990234375,
+   "miktar": 0.2582139658684095,
+   "marjin": 99.55180987928584,
+   "ilkStop": 3816.6723301678276,
+   "zararKes": 3816.6723301678276,
+   "hedef": 3932.8550466955944,
+   "risk_usd": 10.0,
+   "acilis": "2026-12-09T20:54:58+00:00",
+   "gerekce": "4 saatlik trend yukarı (fiyat 4s EMA50 3,749 üstünde, eğim %0.2); 1 saatlikte EMA20'ye geri çekilme sonrası yeşil kapanış, RSI 57. Trend yönünde geri çekilmeden giriş.",
+   "kaynak": "strateji",
+   "strateji": "saatlik",
+   "eklemeler": null,
+   "en_iyi": 3881.199951171875,
+   "en_kotu": 3812.89990234375,
+   "cikis": 3816.6723301678276,
+   "neden": "zarar-kes",
+   "kapanis": "2026-12-10T01:00:00+00:00",
+   "sonuc_usd": -10.99,
+   "brut_usd": -10.0,
+   "gider_usd": 0.99,
+   "sonuc_r": -1.1,
+   "sonuc_yuzde": -11.04,
+   "sure_saat": 4.1,
+   "ozkaynak_sonra": 984.32
+  }
+ ],
  "gunluk": [
   {
    "tarih": "2026-12-09",
@@ -151,7 +156,7 @@
   },
   {
    "tarih": "2026-12-10",
-   "ozkaynak": 990.19
+   "ozkaynak": 980.38
   }
  ],
  "notlar": [
@@ -166,7 +171,7 @@
  ],
  "islenen_emirler": [],
  "gider": {
-  "komisyon": 0.8303947379974097,
+  "komisyon": 1.4328551694684912,
   "fonlama": 0.0
  },
  "bakilan": [
@@ -260,7 +265,7 @@
   "G:XLF:1796740200000",
   "G:SMH:1796740200000"
  ],
- "guncelleme": "2026-12-10T00:29:23+00:00",
+ "guncelleme": "2026-12-10T02:29:54+00:00",
  "fiyatlar": {
   "BTCUSDT": 50314.33,
   "ETHUSDT": 1513.53,
@@ -275,8 +280,8 @@
   "EDENUSDT": 0.10755,
   "UUSDT": 1.0003,
   "HYPEUSDT": 62.86,
-  "GC=F": 3837.5,
-  "SI=F": 46.869999,
+  "GC=F": 3783.800049,
+  "SI=F": 45.310001,
   "CL=F": 82.18,
   "ES=F": 7265.25,
   "NQ=F": 26872.75,
@@ -322,5 +327,5 @@
  },
  "strateji_surum": 2,
  "marjin_surum": 2,
- "risk_seviyesi": 13.5
+ "risk_seviyesi": 8.5
 }
