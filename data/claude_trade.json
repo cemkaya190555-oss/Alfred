@@ -1,8 +1,8 @@
 {
  "baslangic": "2026-12-09",
  "sermaye": 1000.0,
- "nakit": 882.162449144991,
- "ozkaynak": 991.36,
+ "nakit": 882.1355338864333,
+ "ozkaynak": 994.59,
  "zirve": 1000.0,
  "durduruldu": false,
  "kurallar": {
@@ -123,13 +123,13 @@
    "ad": "NEAR/USDT",
    "yon": "short",
    "acilis_ms": 1796881702087,
-   "en_iyi": 2.722,
+   "en_iyi": 2.72,
    "en_kotu": 2.838,
    "ozkaynak_once": 980.38,
    "risk_oran": 0.00976055203084518,
    "kaldirac": 10,
    "giris": 2.784,
-   "guncel": 2.764,
+   "guncel": 2.731,
    "miktar": 98.55459010499797,
    "marjin": 27.437597885231433,
    "zararKes": 2.8810939049089983,
@@ -138,10 +138,10 @@
    "risk_usd": 9.57,
    "tasfiye": 3.03456,
    "acilis": "2026-12-10T05:48:22+00:00",
-   "son_kontrol": 1796904900000,
-   "son_fonlama": 1796881702087,
-   "gider": 0.13718798942615718,
-   "kz_usd": 1.83,
+   "son_kontrol": 1796912100000,
+   "son_fonlama": 1796910502087,
+   "gider": 0.16410324798383213,
+   "kz_usd": 5.06,
    "gerekce": "4 saatlik trend aşağı (fiyat 4s EMA50 2.94 altında, eğim %-0.6); 1 saatlikte EMA20'ye tepki yükselişi sonrası kırmızı kapanış, RSI 44. Trend yönünde tepki satışı.",
    "kaynak": "strateji",
    "strateji": "saatlik",
@@ -252,7 +252,7 @@
   },
   {
    "tarih": "2026-12-10",
-   "ozkaynak": 991.36
+   "ozkaynak": 994.59
   }
  ],
  "notlar": [
@@ -268,7 +268,7 @@
  "islenen_emirler": [],
  "gider": {
   "komisyon": 1.7844104280088822,
-  "fonlama": 0.0
+  "fonlama": 0.02691525855767495
  },
  "bakilan": [
   "BTCUSDT:1796842800000",
@@ -438,7 +438,7 @@
   "YM=F:1796878800000",
   "RTY=F:1796878800000"
  ],
- "guncelleme": "2026-12-10T12:16:15+00:00",
+ "guncelleme": "2026-12-10T14:19:32+00:00",
  "fiyatlar": {
   "BTCUSDT": 48695.39,
   "ETHUSDT": 1480.76,
@@ -447,7 +447,7 @@
   "XRPUSDT": 0.8118,
   "DOGEUSDT": 0.04858,
   "ZECUSDT": 790.04,
-  "NEARUSDT": 2.764,
+  "NEARUSDT": 2.731,
   "ENAUSDT": 0.1002,
   "NVDABUSDT": 131.26,
   "EDENUSDT": 0.14514,
@@ -500,5 +500,5 @@
  },
  "strateji_surum": 2,
  "marjin_surum": 2,
- "risk_seviyesi": 16.6
+ "risk_seviyesi": 16.5
 }
