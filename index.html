@@ -51,7 +51,7 @@ nav.nav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-temp
 :root{color-scheme:dark;--bg:#070a12;--card:#0c111c;--line:#1a2233;--ink:#dfe7f5;--mut:#6b7a96;--okul:#7fa2ff;--is:#ff6b6b;--spor:#5fd6a0;--plan:#f2c76b;--up:#5fd6a0;--dn:#ff6b6b;--hud:'JetBrains Mono',ui-monospace,Menlo,monospace}
 html,body,main{background:#070a12}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(120% 60% at 50% -10%,rgba(127,162,255,.07),transparent 60%),repeating-linear-gradient(0deg,rgba(255,255,255,.012) 0 1px,transparent 1px 3px)}
-main,.top,nav.nav{position:relative;z-index:1}
+main,.top{position:relative;z-index:1}nav.nav{position:fixed!important;z-index:30}
 nav.nav{background:rgba(7,10,18,.92)!important;border-color:#1a2233!important;backdrop-filter:blur(14px)}
 .nav a{color:#5d6b86;font-family:var(--hud);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500}.nav a.on{color:#eef3ff;text-shadow:0 0 10px rgba(170,195,255,.35)}
 .top h1{font-family:Michroma,var(--hud);font-weight:400;font-size:clamp(20px,6vw,26px);letter-spacing:.28em;text-transform:uppercase;color:#eef3ff;text-shadow:0 0 14px rgba(170,195,255,.25)}
@@ -628,7 +628,7 @@ function raporKartP(){const L=D.prapor;const bag=!!(sAyar().token);
   ${(x.riskler||[]).length?h3('Riskler')+`<ul class="sm" style="margin:0;padding-left:18px">${x.riskler.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
   ${(x.izlenecekler||[]).length?h3('Bu hafta izlenecekler')+`<ul class="sm" style="margin:0;padding-left:18px">${x.izlenecekler.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
   ${x.not?`<p class="mut sm" style="margin:10px 0 0">${esc(x.not)}</p>`:''}</div></details></div>`;
- return `<h2>Haftalık portföy raporu</h2>`+ic(r)+(L.length>1?`<details class="kat"><summary>Önceki raporlar (${L.length-1})</summary>${L.slice(1).map(ic).join('')}</details>`:'')}
+ return `<details class="kat" style="margin-top:6px"${localStorage.getItem('alfred.raporAcik')==='1'?' open':''} ontoggle="localStorage.setItem('alfred.raporAcik',this.open?'1':'0')"><summary>Haftalık rapor · ${esc(tarihYaz((r.tarih||'').slice(0,10)))}${r.risk_puani!=null?' · risk '+r.risk_puani:''}</summary>`+ic(r)+(L.length>1?`<details class="kat"><summary>Önceki raporlar (${L.length-1})</summary>${L.slice(1).map(ic).join('')}</details>`:'')+'</details>'}
 function vPort(sahip){const L=S.portfoy.varliklar.filter(v=>v.sahip===sahip),H=pHesap(L);
  if(!D.piyasaOrnek&&H.top>0&&!H.eksik.length){const g=S.portfoy.gecmis[bugun()]||{};if(g.ornek)delete g.ornek;g[sahip]=Math.round(H.top);const tt={};H.satir.forEach(r=>{if(r.deger)tt[r.v.tur]=Math.round((tt[r.v.tur]||0)+r.deger)});g[sahip+'T']=tt;S.portfoy.gecmis[bugun()]=g;kaydet()}
  let liste='';
