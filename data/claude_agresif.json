@@ -2,8 +2,8 @@
  "baslangic": "2026-12-10",
  "sermaye": 1000.0,
  "nakit": 703.031029779608,
- "ozkaynak": 1034.83,
- "zirve": 1041.93,
+ "ozkaynak": 1042.93,
+ "zirve": 1042.93,
  "durduruldu": false,
  "kurallar": {
   "max_kayip": 0.7,
@@ -32,7 +32,7 @@
    "risk_oran": 0.08,
    "kaldirac": 5,
    "giris": 208.10000610351562,
-   "guncel": 204.01499938964844,
+   "guncel": 200.63499450683594,
    "miktar": 3.6091441251693324,
    "marjin": 150.21258289524113,
    "zararKes": 230.26592611820791,
@@ -44,7 +44,7 @@
    "son_kontrol": 1796937300000,
    "son_fonlama": 1796882790371,
    "gider": 0.37553145723810283,
-   "kz_usd": 14.37,
+   "kz_usd": 26.57,
    "gerekce": "Günlük grafikte 55 günün dibi (213.4) kırıldı; fiyat 200 günlük ortalamanın (253.8) altında, 50 günlük ortalama 200'ün altında → düşüş trendi.\nTalep/arz: son 20 günde para akışı hacmin %-25,9'i (satıcılar baskın); MACD histogramı -1.18 (güçleniyor); RSI 33.\nPozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -65,7 +65,7 @@
    "risk_oran": 0.08,
    "kaldirac": 6,
    "giris": 61.56999969482422,
-   "guncel": 60.54999923706055,
+   "guncel": 60.82709884643555,
    "miktar": 14.788569139057172,
    "marjin": 151.75536622977282,
    "zararKes": 66.97958322165218,
@@ -77,7 +77,7 @@
    "son_kontrol": 1796937300000,
    "son_fonlama": 1796882790371,
    "gider": 0.4552660986893185,
-   "kz_usd": 14.63,
+   "kz_usd": 10.53,
    "gerekce": "Günlük grafikte 55 günün dibi (61.69) kırıldı; fiyat 200 günlük ortalamanın (73.03) altında, 50 günlük ortalama 200'ün altında → düşüş trendi.\nTalep/arz: son 20 günde para akışı hacmin %-23,5'i (satıcılar baskın); MACD histogramı -0.394 (güçleniyor); RSI 31.\nPozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -127,7 +127,7 @@
   },
   {
    "tarih": "2026-12-11",
-   "ozkaynak": 1034.83
+   "ozkaynak": 1042.93
   }
  ],
  "notlar": [
@@ -203,8 +203,8 @@
   "G:XLF:1796826600000",
   "G:SMH:1796826600000"
  ],
- "risk_seviyesi": 22.1,
- "guncelleme": "2026-12-11T12:49:51+00:00",
+ "risk_seviyesi": 21.9,
+ "guncelleme": "2026-12-11T14:35:29+00:00",
  "fiyatlar": {
   "BTCUSDT": 46837.36,
   "ETHUSDT": 1461.44,
@@ -247,14 +247,14 @@
   "WMT": 124.620003,
   "ORCL": 96.760002,
   "CRM": 169.419998,
-  "ADBE": 204.014999,
+  "ADBE": 200.634995,
   "INTC": 53.279999,
   "QCOM": 151.960007,
   "MU": 709.77002,
   "PLTR": 180.869995,
   "COIN": 100.589996,
   "MSTR": 64.330002,
-  "UBER": 60.549999,
+  "UBER": 60.827099,
   "SHOP": 146.199997,
   "TLT": 81.550003,
   "XLE": 61.790001,
