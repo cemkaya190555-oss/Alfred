@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-11T02:59:18+00:00",
+ "guncelleme": "2026-12-11T04:54:55+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.16,
+   "deger": 51.1622,
    "degisim": 0.31
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1286,
-   "degisim": -1.01
+   "deger": 55.1237,
+   "degisim": -1.02
   },
   {
    "ad": "Gram altın",
-   "deger": 6034.39,
-   "degisim": -3.2
+   "deger": 6042.05,
+   "degisim": -1.63
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46767.38,
-   "degisim": -7.24
+   "deger": 46684.11,
+   "degisim": -7.41
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 5.5
   },
   "AVAX-USD": {
-   "fiyat": 5.602,
+   "fiyat": 5.626,
    "para": "USD",
-   "degisim": -3.12
+   "degisim": -2.71
   },
   "BIMAS.IS": {
    "fiyat": 376.0,
@@ -69,9 +69,9 @@
    "degisim": 1.01
   },
   "BTC-USD": {
-   "fiyat": 46767.38,
+   "fiyat": 46684.11,
    "para": "USD",
-   "degisim": -7.24
+   "degisim": -7.41
   },
   "CCOLA.IS": {
    "fiyat": 78.6,
@@ -99,14 +99,14 @@
    "degisim": 3.9
   },
   "ETH-USD": {
-   "fiyat": 1448.49,
+   "fiyat": 1451.05,
    "para": "USD",
-   "degisim": -4.05
+   "degisim": -3.88
   },
   "EURTRY=X": {
-   "fiyat": 55.1286,
+   "fiyat": 55.1237,
    "para": "TRY",
-   "degisim": -1.01
+   "degisim": -1.02
   },
   "GARAN.IS": {
    "fiyat": 137.3,
@@ -114,14 +114,14 @@
    "degisim": 0.29
   },
   "GBPTRY=X": {
-   "fiyat": 66.0197,
+   "fiyat": 66.0037,
    "para": "TRY",
-   "degisim": -1.06
+   "degisim": -1.09
   },
   "GC=F": {
-   "fiyat": 3668.7,
+   "fiyat": 3673.2,
    "para": "USD",
-   "degisim": -3.5
+   "degisim": -1.94
   },
   "GDXW": {
    "fiyat": 29.95,
@@ -159,9 +159,9 @@
    "degisim": 1.12
   },
   "MINA-USD": {
-   "fiyat": 0.0375,
+   "fiyat": 0.0374,
    "para": "USD",
-   "degisim": -3.52
+   "degisim": -3.78
   },
   "MSFT": {
    "fiyat": 441.6,
@@ -189,9 +189,9 @@
    "degisim": -9.01
   },
   "SOL-USD": {
-   "fiyat": 57.97,
+   "fiyat": 57.87,
    "para": "USD",
-   "degisim": -7.08
+   "degisim": -7.24
   },
   "THYAO.IS": {
    "fiyat": 314.0,
@@ -209,7 +209,7 @@
    "degisim": 0.68
   },
   "USDTRY=X": {
-   "fiyat": 51.16,
+   "fiyat": 51.1622,
    "para": "TRY",
    "degisim": 0.31
   },
@@ -219,9 +219,9 @@
    "degisim": 5.65
   },
   "XRP-USD": {
-   "fiyat": 0.7773,
+   "fiyat": 0.7829,
    "para": "USD",
-   "degisim": -4.71
+   "degisim": -4.02
   },
   "XU100.IS": {
    "fiyat": 10839.46,
@@ -244,9 +244,9 @@
    "degisim": -3.03
   },
   "GRAM_ALTIN": {
-   "fiyat": 6034.39,
+   "fiyat": 6042.05,
    "para": "TRY",
-   "degisim": -3.2
+   "degisim": -1.63
   }
  },
  "usdtry_gecmis": {
@@ -1187,95 +1187,113 @@
   "2026-12-08": 51.0186,
   "2026-12-09": 51.0648,
   "2026-12-10": 51.0024,
-  "2026-12-11": 51.1601
+  "2026-12-11": 51.1791
  },
  "haberler": [
   {
-   "baslik": "Snowflake yöneticisi 815.000 dolardan fazla hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/snowflake-yoneticisi-815000-dolardan-fazla-hisse-satt-93CH-4191675",
+   "baslik": "Global Lithium Resources hissesi neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/global-lithium-resources-hissesi-neden-bugun-yukseliyor-93CH-4191704",
    "kaynak": "Investing TR",
-   "ts": 1796957247000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Fastly CTO Artur Bergman, 1,14 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/fastly-cto-artur-bergman-114-milyon-dolarlk-hisse-satt-93CH-4191674",
-   "kaynak": "Investing TR",
-   "ts": 1796957221000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Fastly CFO, 125.820 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/fastly-cfo-125820-dolarlk-hisse-satt-93CH-4191673",
-   "kaynak": "Investing TR",
-   "ts": 1796957203000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Cloudflare’ın kurucu ortağı Zatlyn, 5,7 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cloudflaren-kurucu-ortag-zatlyn-57-milyon-dolarlk-hisse-satt-93CH-4191672",
-   "kaynak": "Investing TR",
-   "ts": 1796956366000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Zayıf ekonomik görünüm ve siber güvenlik endişeleri Avustralya borsasını sarstı",
-   "link": "https://tr.investing.com/news/stock-market-news/zayf-ekonomik-gorunum-ve-siber-guvenlik-endiseleri-avustralya-borsasn-sarst-4191670",
-   "kaynak": "Investing TR",
-   "ts": 1796956114000,
+   "ts": 1796963446000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Dianthus Therapeutics, 350 milyon dolarlık hisse arzını fiyatlandırdı",
-   "link": "https://tr.investing.com/news/company-news/dianthus-therapeutics-350-milyon-dolarlk-hisse-arzn-fiyatlandrd-93CH-4191668",
+   "baslik": "+%50, +%48, +%46: Yapay zekanın sağlık hisseleri, TÜFE sonrası düşüşe direndi",
+   "link": "https://tr.investing.com/news/stock-market-news/50-48-46-yapay-zekann-saglk-hisseleri-tufe-sonras-dususe-direndi-4191706",
    "kaynak": "Investing TR",
-   "ts": 1796955914000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "BofA, 2027 için Avrupa kağıt ve ambalaj sektöründen iki hisse seçti",
-   "link": "https://tr.investing.com/news/stock-market-news/bofa-2027-icin-avrupa-kagt-ve-ambalaj-sektorunden-iki-hisse-secti-4191666",
-   "kaynak": "Investing TR",
-   "ts": 1796955741000,
+   "ts": 1796963339000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Cloudflare başkanı Michelle Zatlyn 29,9 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cloudflare-baskan-michelle-zatlyn-299-milyon-dolarlk-hisse-satt-93CH-4191665",
+   "baslik": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+   "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+   "kaynak": "CNBC",
+   "ts": 1796963239000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "kaynak": "CNBC",
+   "ts": 1796963230000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "Haier Smart Home hisseleri neden yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/haier-smart-home-hisseleri-neden-yukseliyor-93CH-4191703",
    "kaynak": "Investing TR",
-   "ts": 1796955468000,
+   "ts": 1796963157000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Geely Automobile hisseleri neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/geely-automobile-hisseleri-neden-bugun-yukseliyor-93CH-4191702",
+   "kaynak": "Investing TR",
+   "ts": 1796962843000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Stellantis, Kanada’daki Brampton fabrikasının satışından vazgeçti",
+   "link": "https://tr.investing.com/news/stock-market-news/stellantis-kanadadaki-brampton-fabrikasnn-satsndan-vazgecti-93CH-4191701",
+   "kaynak": "Investing TR",
+   "ts": 1796962834000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Carvana yöneticisi Thomas Taira, 428.623 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/carvana-yoneticisi-thomas-taira-428623-dolarlk-hisse-satt-93CH-4191700",
+   "kaynak": "Investing TR",
+   "ts": 1796962632000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Onewater Marine yöneticisi John Troiano 387.220 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/onewater-marine-yoneticisi-john-troiano-387220-dolarlk-hisse-satt-93CH-4191664",
+   "baslik": "Clear Secure CEO’su Caryn Seidman Becker 25,24 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/clear-secure-ceosu-caryn-seidman-becker-2524-milyon-dolarlk-hisse-satt-93CH-4191699",
    "kaynak": "Investing TR",
-   "ts": 1796955451000,
+   "ts": 1796962627000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Snowflake yöneticisi Teresa Briggs, 880.680 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/snowflake-yoneticisi-teresa-briggs-880680-dolarlk-hisse-satt-93CH-4191663",
+   "baslik": "%50, %23, %15: Yapay zekanın enerji hisseleri direncini korurken teknoloji piyasayı aşağı çekiyor",
+   "link": "https://tr.investing.com/news/stock-market-news/50-23-15-yapay-zekann-enerji-hisseleri-direncini-korurken-teknoloji-piyasay-asag-cekiyor-4191698",
    "kaynak": "Investing TR",
-   "ts": 1796955441000,
+   "ts": 1796962320000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Abbott Laboratories yöneticisi 4,1 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/abbott-laboratories-yoneticisi-41-milyon-dolarlk-hisse-satt-93CH-4191697",
+   "kaynak": "Investing TR",
+   "ts": 1796961722000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Perella Weinberg Partners başkanı 1,52 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/perella-weinberg-partners-baskan-152-milyon-dolarlk-hisse-satt-93CH-4191696",
+   "kaynak": "Investing TR",
+   "ts": 1796961699000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -1650,15 +1668,6 @@
    "puan": 0
   },
   {
-   "baslik": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-   "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-   "kaynak": "CNBC",
-   "ts": 1796926959000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 6
-  },
-  {
    "baslik": "Burgan Bank/Bozkurt: Dijital bankacılıkta müşteri sayımız %54 arttı",
    "link": "https://www.bloomberght.com/burgan-bankbozkurt-dijital-bankacilikta-musteri-sayimiz-54-artti-3797366",
    "kaynak": "Bloomberg HT",
@@ -1673,15 +1682,6 @@
    "kaynak": "AA Ekonomi",
    "ts": 1796925464000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
-   "link": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
-   "kaynak": "CNBC",
-   "ts": 1796924613000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 1
   },
