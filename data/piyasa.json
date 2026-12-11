@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-11T04:54:55+00:00",
+ "guncelleme": "2026-12-11T06:52:54+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.1622,
-   "degisim": 0.31
+   "deger": 51.1556,
+   "degisim": 0.3
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1237,
-   "degisim": -1.02
+   "deger": 55.2022,
+   "degisim": -0.87
   },
   {
    "ad": "Gram altın",
-   "deger": 6042.05,
-   "degisim": -1.63
+   "deger": 6056.08,
+   "degisim": -1.4
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46684.11,
-   "degisim": -7.41
+   "deger": 46876.01,
+   "degisim": -7.03
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 5.5
   },
   "AVAX-USD": {
-   "fiyat": 5.626,
+   "fiyat": 5.592,
    "para": "USD",
-   "degisim": -2.71
+   "degisim": -3.3
   },
   "BIMAS.IS": {
    "fiyat": 376.0,
@@ -69,9 +69,9 @@
    "degisim": 1.01
   },
   "BTC-USD": {
-   "fiyat": 46684.11,
+   "fiyat": 46876.01,
    "para": "USD",
-   "degisim": -7.41
+   "degisim": -7.03
   },
   "CCOLA.IS": {
    "fiyat": 78.6,
@@ -99,14 +99,14 @@
    "degisim": 3.9
   },
   "ETH-USD": {
-   "fiyat": 1451.05,
+   "fiyat": 1450.2,
    "para": "USD",
-   "degisim": -3.88
+   "degisim": -3.94
   },
   "EURTRY=X": {
-   "fiyat": 55.1237,
+   "fiyat": 55.2022,
    "para": "TRY",
-   "degisim": -1.02
+   "degisim": -0.87
   },
   "GARAN.IS": {
    "fiyat": 137.3,
@@ -114,14 +114,14 @@
    "degisim": 0.29
   },
   "GBPTRY=X": {
-   "fiyat": 66.0037,
+   "fiyat": 66.094,
    "para": "TRY",
-   "degisim": -1.09
+   "degisim": -0.95
   },
   "GC=F": {
-   "fiyat": 3673.2,
+   "fiyat": 3682.2,
    "para": "USD",
-   "degisim": -1.94
+   "degisim": -1.7
   },
   "GDXW": {
    "fiyat": 29.95,
@@ -189,9 +189,9 @@
    "degisim": -9.01
   },
   "SOL-USD": {
-   "fiyat": 57.87,
+   "fiyat": 57.73,
    "para": "USD",
-   "degisim": -7.24
+   "degisim": -7.46
   },
   "THYAO.IS": {
    "fiyat": 314.0,
@@ -209,9 +209,9 @@
    "degisim": 0.68
   },
   "USDTRY=X": {
-   "fiyat": 51.1622,
+   "fiyat": 51.1556,
    "para": "TRY",
-   "degisim": 0.31
+   "degisim": 0.3
   },
   "VEYAS.IS": {
    "fiyat": 71.1,
@@ -219,9 +219,9 @@
    "degisim": 5.65
   },
   "XRP-USD": {
-   "fiyat": 0.7829,
+   "fiyat": 0.7836,
    "para": "USD",
-   "degisim": -4.02
+   "degisim": -3.94
   },
   "XU100.IS": {
    "fiyat": 10839.46,
@@ -244,9 +244,9 @@
    "degisim": -3.03
   },
   "GRAM_ALTIN": {
-   "fiyat": 6042.05,
+   "fiyat": 6056.08,
    "para": "TRY",
-   "degisim": -1.63
+   "degisim": -1.4
   }
  },
  "usdtry_gecmis": {
@@ -1187,26 +1187,242 @@
   "2026-12-08": 51.0186,
   "2026-12-09": 51.0648,
   "2026-12-10": 51.0024,
-  "2026-12-11": 51.1791
+  "2026-12-11": 51.1504
  },
  "haberler": [
   {
-   "baslik": "Global Lithium Resources hissesi neden bugün yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/global-lithium-resources-hissesi-neden-bugun-yukseliyor-93CH-4191704",
+   "baslik": "Morgan Stanley, Alignment Healthcare hissesini 8 dolar hedefle \"Eşit Ağırlık\" olarak başlattı",
+   "link": "https://tr.investing.com/news/analyst-ratings/morgan-stanley-alignment-healthcare-hissesini-8-dolar-hedefle-esit-agrlk-olarak-baslatt-93CH-4191748",
    "kaynak": "Investing TR",
-   "ts": 1796963446000,
+   "ts": 1796970752000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Morgan Stanley, Ardent Health hissesini değerlemeye ilişkin endişelerle \"Underweight\"e indirdi",
+   "link": "https://tr.investing.com/news/analyst-ratings/morgan-stanley-ardent-health-hissesini-degerlemeye-iliskin-endiselerle-underweighte-indirdi-93CH-4191747",
+   "kaynak": "Investing TR",
+   "ts": 1796970750000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "+%50, +%48, +%46: Yapay zekanın sağlık hisseleri, TÜFE sonrası düşüşe direndi",
-   "link": "https://tr.investing.com/news/stock-market-news/50-48-46-yapay-zekann-saglk-hisseleri-tufe-sonras-dususe-direndi-4191706",
+   "baslik": "Blue Bird CFO, şirkete ait 169.160 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/blue-bird-cfo-sirkete-ait-169160-dolarlk-hisse-satt-93CH-4191745",
    "kaynak": "Investing TR",
-   "ts": 1796963339000,
+   "ts": 1796970720000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Magnolia Oil & Gas yöneticisi 205.380 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/magnolia-oil--gas-yoneticisi-205380-dolarlk-hisse-satn-ald-93CH-4191741",
+   "kaynak": "Investing TR",
+   "ts": 1796970707000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "ABD'de federal hükümetin kapanma riski azaldı",
+   "link": "https://www.bloomberght.com/abdde-federal-hukumetin-kapanma-riski-azaldi-3797402",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796970688000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Dolar ne kadar oldu? 11 Aralık 2026, Dolar kurunda son durum ne?",
+   "link": "https://www.bloomberght.com/dolar-ne-kadar-oldu-11-aralik-2026-dolar-kurunda-son-durum-ne-pkh2-3797400",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796970602000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "Anthropic CEO’su artan yapay zeka risklerini işaret etti, teknoloji liderlerini eleştirdi",
+   "link": "https://tr.investing.com/news/stock-market-news/anthropic-ceosu-artan-yapay-zeka-risklerini-isaret-etti-teknoloji-liderlerini-elestirdi-4191740",
+   "kaynak": "Investing TR",
+   "ts": 1796970386000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Huang'ın özrü ve yeni önlemleri Kongre'yi ikna etmedi",
+   "link": "https://www.bloomberght.com/huangin-ozru-ve-yeni-onlemleri-kongreyi-ikna-etmedi-3797398",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796970023000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İsrail'de Netanyahu dönemi sona erdi",
+   "link": "https://www.bloomberght.com/israilde-netanyahu-donemi-sona-erdi-3797397",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796969979000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Riskified CEO’su 2,67 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/riskified-ceosu-267-milyon-dolarlk-hisse-satt-93CH-4191737",
+   "kaynak": "Investing TR",
+   "ts": 1796969847000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ooma CEO’su Eric Stang, 1,48 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ooma-ceosu-eric-stang-148-milyon-dolarlk-hisse-satt-93CH-4191736",
+   "kaynak": "Investing TR",
+   "ts": 1796969807000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Yapay zeka finansman krizi küresel tahvil piyasalarını yukarı taşıdı",
+   "link": "https://tr.investing.com/news/forex-news/yapay-zeka-finansman-krizi-kuresel-tahvil-piyasalarn-yukar-tasd-4191735",
+   "kaynak": "Investing TR",
+   "ts": 1796969347000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Küresel piyasalar Fed'in faiz artırımlarını sürdüreceği beklentisi ve yapay zeka endişeleriyle negatif seyrediyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-fedin-faiz-artirimlarini-surdurecegi-beklentisi-ve-yapay-zeka-endiseleriyle-negatif-seyrediyor/4155291",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796969258000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Citi, sektör görünümü iyileşirken ABD’nin en iyi medtech hisselerini açıkladı",
+   "link": "https://tr.investing.com/news/stock-market-news/citi-sektor-gorunumu-iyilesirken-abdnin-en-iyi-medtech-hisselerini-acklad-4191732",
+   "kaynak": "Investing TR",
+   "ts": 1796969207000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Hazine ve Maliye Bakanlığı 10 stajyer muhasebat kontrolörü alacak",
+   "link": "https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakanligi-10-stajyer-muhasebat-kontroloru-alacak/4155284",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796968986000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Riskified yöneticisi Eyal Kishon, 3,52 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/riskified-yoneticisi-eyal-kishon-352-milyon-dolarlk-hisse-satt-93CH-4191731",
+   "kaynak": "Investing TR",
+   "ts": 1796968958000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Quantumania: How quantum computers work and why they could threaten digital security",
+   "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+   "kaynak": "CNBC",
+   "ts": 1796968934000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Altında düşüş sürüyor",
+   "link": "https://www.bloomberght.com/altinda-dusus-suruyor-3797396",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796968859000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Petrol haftayı düşüşle kapatmaya hazırlanıyor",
+   "link": "https://www.bloomberght.com/petrol-haftayi-dususle-kapatmaya-hazirlaniyor-3797393",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796968107000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Küresel piyasalarda satış derinleşti",
+   "link": "https://www.bloomberght.com/kuresel-piyasalarda-satis-derinlesti-3797392",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796967753000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Lisanslı depoculuk faaliyetlerinde uygulanacak idari para cezaları güncellendi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/lisansli-depoculuk-faaliyetlerinde-uygulanacak-idari-para-cezalari-guncellendi/4155267",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796967021000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Rekabet cezalarının alt sınırı 2027 yılı için 386 bin 666 lira olarak belirlendi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rekabet-cezalarinin-alt-siniri-2027-yili-icin-386-bin-666-lira-olarak-belirlendi/4155266",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796966834000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Benzine zam yapıldı",
+   "link": "https://www.bloomberght.com/benzine-zam-yapildi-3797391",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796966801000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Temsilciler Meclisi'nden Trump'a İran freni",
+   "link": "https://www.bloomberght.com/temsilciler-meclisi-nden-trump-a-iran-freni-3797390",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796966570000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Yapay zekâ hisselerindeki satış doları güçlendirdi",
+   "link": "https://www.bloomberght.com/yapay-zek-hisselerindeki-satis-dolari-guclendirdi-3797389",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796966108000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ekonomi ve siyaset gündemi- 11 Aralık 2026",
+   "link": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-11-aralik-2026-3797388",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796965344000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "U.S. House advances resolution to halt Iran war as government shutdown looms",
@@ -1225,78 +1441,6 @@
    "bolge": "dunya",
    "onemli": true,
    "puan": 4
-  },
-  {
-   "baslik": "Haier Smart Home hisseleri neden yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/haier-smart-home-hisseleri-neden-yukseliyor-93CH-4191703",
-   "kaynak": "Investing TR",
-   "ts": 1796963157000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Geely Automobile hisseleri neden bugün yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/geely-automobile-hisseleri-neden-bugun-yukseliyor-93CH-4191702",
-   "kaynak": "Investing TR",
-   "ts": 1796962843000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Stellantis, Kanada’daki Brampton fabrikasının satışından vazgeçti",
-   "link": "https://tr.investing.com/news/stock-market-news/stellantis-kanadadaki-brampton-fabrikasnn-satsndan-vazgecti-93CH-4191701",
-   "kaynak": "Investing TR",
-   "ts": 1796962834000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Carvana yöneticisi Thomas Taira, 428.623 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/carvana-yoneticisi-thomas-taira-428623-dolarlk-hisse-satt-93CH-4191700",
-   "kaynak": "Investing TR",
-   "ts": 1796962632000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Clear Secure CEO’su Caryn Seidman Becker 25,24 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/clear-secure-ceosu-caryn-seidman-becker-2524-milyon-dolarlk-hisse-satt-93CH-4191699",
-   "kaynak": "Investing TR",
-   "ts": 1796962627000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "%50, %23, %15: Yapay zekanın enerji hisseleri direncini korurken teknoloji piyasayı aşağı çekiyor",
-   "link": "https://tr.investing.com/news/stock-market-news/50-23-15-yapay-zekann-enerji-hisseleri-direncini-korurken-teknoloji-piyasay-asag-cekiyor-4191698",
-   "kaynak": "Investing TR",
-   "ts": 1796962320000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Abbott Laboratories yöneticisi 4,1 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/abbott-laboratories-yoneticisi-41-milyon-dolarlk-hisse-satt-93CH-4191697",
-   "kaynak": "Investing TR",
-   "ts": 1796961722000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Perella Weinberg Partners başkanı 1,52 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/perella-weinberg-partners-baskan-152-milyon-dolarlk-hisse-satt-93CH-4191696",
-   "kaynak": "Investing TR",
-   "ts": 1796961699000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
@@ -1470,6 +1614,15 @@
    "puan": 0
   },
   {
+   "baslik": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+   "kaynak": "CNBC",
+   "ts": 1796936634000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Michigan auto industry under pressure from China, Southern states",
    "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
    "kaynak": "CNBC",
@@ -1578,15 +1731,6 @@
    "puan": 0
   },
   {
-   "baslik": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
-   "link": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
-   "kaynak": "CNBC",
-   "ts": 1796931359000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Trump: Fed'in faiz politikası akıl dışı",
    "link": "https://www.bloomberght.com/trump-fed-in-faiz-politikasi-akil-disi-3797375",
    "kaynak": "Bloomberg HT",
@@ -1668,6 +1812,15 @@
    "puan": 0
   },
   {
+   "baslik": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+   "kaynak": "CNBC",
+   "ts": 1796927101000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Burgan Bank/Bozkurt: Dijital bankacılıkta müşteri sayımız %54 arttı",
    "link": "https://www.bloomberght.com/burgan-bankbozkurt-dijital-bankacilikta-musteri-sayimiz-54-artti-3797366",
    "kaynak": "Bloomberg HT",
@@ -1729,15 +1882,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-   "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-   "kaynak": "CNBC",
-   "ts": 1796919072000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "\"Ya tek başımıza 10 kilometre gideceğiz ya hep beraber 100 kilometre\"",
@@ -1891,15 +2035,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-   "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-   "kaynak": "CNBC",
-   "ts": 1796908122000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "60 saniyede ekonomide bugün (10 Aralık 2026)",
@@ -2100,28 +2235,10 @@
    "puan": 1
   },
   {
-   "baslik": "TCMB faizleri sabit tuttu",
-   "link": "https://www.bloomberght.com/tcmb-faiz-3797289",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796898152000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
-  },
-  {
    "baslik": "AJet'in üniversite öğrencilerine yönelik Wing Up Programı'nda ikinci dönem başvuruları başladı",
    "link": "https://www.aa.com.tr/tr/ekonomi/ajetin-universite-ogrencilerine-yonelik-wing-up-programinda-ikinci-donem-basvurulari-basladi-/4154261",
    "kaynak": "AA Ekonomi",
    "ts": 1796897243000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Sanayi üretim endeksi ekimde yıllık yüzde 2,6 arttı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/sanayi-uretim-endeksi-ekimde-yillik-yuzde-2-6-artti-aylik-yuzde-0-5-azaldi/4154254",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796897132000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2136,51 +2253,6 @@
    "puan": 0
   },
   {
-   "baslik": "Ticaret Bakanı Bolat: Türkiye'nin Arap ülkeleriyle toplam mal ve hizmet ticareti yaklaşık 95 milyar dolara ulaştı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-turkiyenin-arap-ulkeleriyle-toplam-mal-ve-hizmet-ticareti-yaklasik-95-milyar-dolara-ulasti/4154198",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796895233000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "DOSYA: İklim değişikliğinin kahve üretimine etkisi ve kahve atıklarının neden olduğu kirliliğe yönelik çözümler",
-   "link": "https://www.aa.com.tr/tr/ekonomi/dosya-iklim-degisikliginin-kahve-uretimine-etkisi-ve-kahve-atiklarinin-neden-oldugu-kirlilige-yonelik-cozumler/4154194",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796895176000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Deutsche Bank: Bitcoin'de peri masalı bitti mi?",
-   "link": "https://www.bloomberght.com/deutsche-bank-bitcoinde-peri-masali-bitti-mi-3797283",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796891908000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "ROKETSAN, Vietnamlı VIETTEL Group ile stratejik işbirliği anlaşması imzaladı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/roketsan-vietnamli-viettel-group-ile-stratejik-isbirligi-anlasmasi-imzaladi/4154087",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796891876000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Otel doluluklarında sert gerileme",
-   "link": "https://www.bloomberght.com/otel-doluluklarinda-sert-gerileme-3797282",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796890103000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
    "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
    "kaynak": "CNBC",
@@ -2188,78 +2260,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Ford Otosan'dan \"Made in EU\" hazırlığı",
-   "link": "https://www.bloomberght.com/ford-otosan-dan-made-in-eu-hazirligi-3797268",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796887425000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "TÜSİAD: İhracatçıya geçici destek düşünülmeli",
-   "link": "https://www.bloomberght.com/tusiad-ihracatciya-gecici-destek-dusunulmeli-3797266",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796887313000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Sanayi üretiminde aylık bazda gerileme",
-   "link": "https://www.bloomberght.com/sanayi-uretiminde-aylik-bazda-gerileme-3797253",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796886428000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Nvidia CEO'suna maaş cezası: 1 dolara indi",
-   "link": "https://www.bloomberght.com/nvidia-ceo-suna-maas-cezasi-1-dolara-indi-3797246",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796886086000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Dış ticaret haddi iki yılın en düşük seviyesinde",
-   "link": "https://www.bloomberght.com/dis-ticaret-haddi-iki-yilin-en-dusuk-seviyesinde-3797242",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796885820000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Kasım'da dünyada elektrikli araç satışları zirve yaptı",
-   "link": "https://www.bloomberght.com/kasim-da-dunyada-elektrikli-arac-satislari-zirve-yapti-3797240",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796885622000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Yenilenebilir enerjide düzenleme",
-   "link": "https://www.bloomberght.com/yenilenebilir-enerjide-duzenleme-3797239",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796885348000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Trump'tan 'İran savaşını kazanmak üzereyiz' mesajı",
-   "link": "https://www.bloomberght.com/trump-tan-iran-savasini-kazanmak-uzereyiz-mesaji-3797238",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796884869000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
