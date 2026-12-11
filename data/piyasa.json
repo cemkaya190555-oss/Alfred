@@ -1,25 +1,25 @@
 {
- "guncelleme": "2026-12-11T00:22:10+00:00",
+ "guncelleme": "2026-12-11T02:59:18+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.1482,
-   "degisim": 0.29
+   "deger": 51.16,
+   "degisim": 0.31
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1604,
-   "degisim": -0.95
+   "deger": 55.1286,
+   "degisim": -1.01
   },
   {
    "ad": "Gram altın",
-   "deger": 6060.46,
-   "degisim": -2.78
+   "deger": 6034.39,
+   "degisim": -3.2
   },
   {
    "ad": "BIST 100",
    "deger": 10839.46,
-   "degisim": 1.63
+   "degisim": 0.25
   },
   {
    "ad": "S&P 500",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46807.51,
-   "degisim": -7.17
+   "deger": 46767.38,
+   "degisim": -7.24
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 5.5
   },
   "AVAX-USD": {
-   "fiyat": 5.598,
+   "fiyat": 5.602,
    "para": "USD",
-   "degisim": -3.19
+   "degisim": -3.12
   },
   "BIMAS.IS": {
    "fiyat": 376.0,
@@ -69,9 +69,9 @@
    "degisim": 1.01
   },
   "BTC-USD": {
-   "fiyat": 46807.51,
+   "fiyat": 46767.38,
    "para": "USD",
-   "degisim": -7.17
+   "degisim": -7.24
   },
   "CCOLA.IS": {
    "fiyat": 78.6,
@@ -99,14 +99,14 @@
    "degisim": 3.9
   },
   "ETH-USD": {
-   "fiyat": 1447.31,
+   "fiyat": 1448.49,
    "para": "USD",
-   "degisim": -4.13
+   "degisim": -4.05
   },
   "EURTRY=X": {
-   "fiyat": 55.1604,
+   "fiyat": 55.1286,
    "para": "TRY",
-   "degisim": -0.95
+   "degisim": -1.01
   },
   "GARAN.IS": {
    "fiyat": 137.3,
@@ -114,14 +114,14 @@
    "degisim": 0.29
   },
   "GBPTRY=X": {
-   "fiyat": 66.1233,
+   "fiyat": 66.0197,
    "para": "TRY",
-   "degisim": -0.91
+   "degisim": -1.06
   },
   "GC=F": {
-   "fiyat": 3685.4,
+   "fiyat": 3668.7,
    "para": "USD",
-   "degisim": -3.06
+   "degisim": -3.5
   },
   "GDXW": {
    "fiyat": 29.95,
@@ -159,9 +159,9 @@
    "degisim": 1.12
   },
   "MINA-USD": {
-   "fiyat": 0.0378,
+   "fiyat": 0.0375,
    "para": "USD",
-   "degisim": -2.75
+   "degisim": -3.52
   },
   "MSFT": {
    "fiyat": 441.6,
@@ -189,9 +189,9 @@
    "degisim": -9.01
   },
   "SOL-USD": {
-   "fiyat": 57.85,
+   "fiyat": 57.97,
    "para": "USD",
-   "degisim": -7.27
+   "degisim": -7.08
   },
   "THYAO.IS": {
    "fiyat": 314.0,
@@ -209,9 +209,9 @@
    "degisim": 0.68
   },
   "USDTRY=X": {
-   "fiyat": 51.1482,
+   "fiyat": 51.16,
    "para": "TRY",
-   "degisim": 0.29
+   "degisim": 0.31
   },
   "VEYAS.IS": {
    "fiyat": 71.1,
@@ -219,14 +219,14 @@
    "degisim": 5.65
   },
   "XRP-USD": {
-   "fiyat": 0.7786,
+   "fiyat": 0.7773,
    "para": "USD",
-   "degisim": -4.55
+   "degisim": -4.71
   },
   "XU100.IS": {
    "fiyat": 10839.46,
    "para": "TRY",
-   "degisim": 1.63
+   "degisim": 0.25
   },
   "YGGYO.IS": {
    "fiyat": 178.8,
@@ -244,9 +244,9 @@
    "degisim": -3.03
   },
   "GRAM_ALTIN": {
-   "fiyat": 6060.46,
+   "fiyat": 6034.39,
    "para": "TRY",
-   "degisim": -2.78
+   "degisim": -3.2
   }
  },
  "usdtry_gecmis": {
@@ -1187,69 +1187,132 @@
   "2026-12-08": 51.0186,
   "2026-12-09": 51.0648,
   "2026-12-10": 51.0024,
-  "2026-12-11": 51.1476
+  "2026-12-11": 51.1601
  },
  "haberler": [
   {
-   "baslik": "Innovent ve Rani, sedef hastalığı ilacı için oral biyolojik lisans anlaşması imzaladı",
-   "link": "https://tr.investing.com/news/company-news/innovent-ve-rani-sedef-hastalg-ilac-icin-oral-biyolojik-lisans-anlasmas-imzalad-93CH-4191616",
+   "baslik": "Snowflake yöneticisi 815.000 dolardan fazla hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/snowflake-yoneticisi-815000-dolardan-fazla-hisse-satt-93CH-4191675",
    "kaynak": "Investing TR",
-   "ts": 1796947532000,
+   "ts": 1796957247000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Fastly CTO Artur Bergman, 1,14 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/fastly-cto-artur-bergman-114-milyon-dolarlk-hisse-satt-93CH-4191674",
+   "kaynak": "Investing TR",
+   "ts": 1796957221000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Fastly CFO, 125.820 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/fastly-cfo-125820-dolarlk-hisse-satt-93CH-4191673",
+   "kaynak": "Investing TR",
+   "ts": 1796957203000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Cloudflare’ın kurucu ortağı Zatlyn, 5,7 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/cloudflaren-kurucu-ortag-zatlyn-57-milyon-dolarlk-hisse-satt-93CH-4191672",
+   "kaynak": "Investing TR",
+   "ts": 1796956366000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Zayıf ekonomik görünüm ve siber güvenlik endişeleri Avustralya borsasını sarstı",
+   "link": "https://tr.investing.com/news/stock-market-news/zayf-ekonomik-gorunum-ve-siber-guvenlik-endiseleri-avustralya-borsasn-sarst-4191670",
+   "kaynak": "Investing TR",
+   "ts": 1796956114000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Dianthus Therapeutics, 350 milyon dolarlık hisse arzını fiyatlandırdı",
+   "link": "https://tr.investing.com/news/company-news/dianthus-therapeutics-350-milyon-dolarlk-hisse-arzn-fiyatlandrd-93CH-4191668",
+   "kaynak": "Investing TR",
+   "ts": 1796955914000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "BofA, 2027 için Avrupa kağıt ve ambalaj sektöründen iki hisse seçti",
+   "link": "https://tr.investing.com/news/stock-market-news/bofa-2027-icin-avrupa-kagt-ve-ambalaj-sektorunden-iki-hisse-secti-4191666",
+   "kaynak": "Investing TR",
+   "ts": 1796955741000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Cloudflare başkanı Michelle Zatlyn 29,9 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/cloudflare-baskan-michelle-zatlyn-299-milyon-dolarlk-hisse-satt-93CH-4191665",
+   "kaynak": "Investing TR",
+   "ts": 1796955468000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Onewater Marine yöneticisi John Troiano 387.220 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/onewater-marine-yoneticisi-john-troiano-387220-dolarlk-hisse-satt-93CH-4191664",
+   "kaynak": "Investing TR",
+   "ts": 1796955451000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Snowflake yöneticisi Teresa Briggs, 880.680 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/snowflake-yoneticisi-teresa-briggs-880680-dolarlk-hisse-satt-93CH-4191663",
+   "kaynak": "Investing TR",
+   "ts": 1796955441000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "kaynak": "CNBC",
+   "ts": 1796952949000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "SharkNinja CEO Mark Barrocas, 190 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/sharkninja-ceo-mark-barrocas-190-milyon-dolarlk-hisse-satt-93CH-4191615",
-   "kaynak": "Investing TR",
-   "ts": 1796947488000,
-   "bolge": "tr",
+   "baslik": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+   "link": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+   "kaynak": "CNBC",
+   "ts": 1796951772000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "Rubrik yöneticisi Ravi Mhatre 424.556 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rubrik-yoneticisi-ravi-mhatre-424556-dolarlk-hisse-satt-93CH-4191613",
-   "kaynak": "Investing TR",
-   "ts": 1796947369000,
-   "bolge": "tr",
+   "baslik": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+   "link": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+   "kaynak": "CNBC",
+   "ts": 1796950576000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "ISQ Global Fund, Kinetik Holdings hisselerinden 15,44 milyon dolar sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/isq-global-fund-kinetik-holdings-hisselerinden-1544-milyon-dolar-satt-93CH-4191612",
-   "kaynak": "Investing TR",
-   "ts": 1796947368000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Saba Capital, BlackRock TCP Capital hisselerinden 1,36 milyon dolar aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-blackrock-tcp-capital-hisselerinden-136-milyon-dolar-ald-93CH-4191611",
-   "kaynak": "Investing TR",
-   "ts": 1796947324000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Arq, su arıtma forumunda PAC büyümesini ve PFAS fırsatını anlattı",
-   "link": "https://tr.investing.com/news/transcripts/arq-su-artma-forumunda-pac-buyumesini-ve-pfas-frsatn-anlatt-93CH-4191610",
-   "kaynak": "Investing TR",
-   "ts": 1796947299000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Palantir, AIPCon 12’de kurumsal yapay zeka egemenliğini savundu",
-   "link": "https://tr.investing.com/news/transcripts/palantir-aipcon-12de-kurumsal-yapay-zeka-egemenligini-savundu-93CH-4191609",
-   "kaynak": "Investing TR",
-   "ts": 1796947223000,
-   "bolge": "tr",
+   "baslik": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+   "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+   "kaynak": "CNBC",
+   "ts": 1796948544000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1263,46 +1326,10 @@
    "puan": 0
   },
   {
-   "baslik": "Apple’ın baş hukuk müşaviri 840.187 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/applen-bas-hukuk-musaviri-840187-dolarlk-hisse-satt-93CH-4191608",
-   "kaynak": "Investing TR",
-   "ts": 1796946415000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Saba Capital, BNY Mellon Strategic Municipals’ta 1,4 milyon dolarlık alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-bny-mellon-strategic-municipalsta-14-milyon-dolarlk-alm-yapt-93CH-4191607",
-   "kaynak": "Investing TR",
-   "ts": 1796946407000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
    "link": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
    "kaynak": "CNBC",
    "ts": 1796946217000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Alico, 2027 yılının ilk çeyreği için hisse başına 0,05 dolar temettü açıkladı",
-   "link": "https://tr.investing.com/news/sec-filings/alico-2027-ylnn-ilk-ceyregi-icin-hisse-basna-005-dolar-temettu-acklad-93CH-4191606",
-   "kaynak": "Investing TR",
-   "ts": 1796945835000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-   "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-   "kaynak": "CNBC",
-   "ts": 1796944455000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1470,15 +1497,6 @@
    "puan": 0
   },
   {
-   "baslik": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-   "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-   "kaynak": "CNBC",
-   "ts": 1796935022000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "ABD bütçesi Kasım'da 182,6 milyar dolar açık verdi",
    "link": "https://www.bloomberght.com/abd-butcesi-kasim-da-182-6-milyar-dolar-acik-verdi-3797379",
    "kaynak": "Bloomberg HT",
@@ -1486,15 +1504,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-   "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
-   "kaynak": "CNBC",
-   "ts": 1796933870000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "SPK'dan Egeyapı Avrupa GYO işlemleriyle ilgili 3 kişiye işlem yasağı",
@@ -1537,15 +1546,6 @@
    "link": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
    "kaynak": "CNBC",
    "ts": 1796932039000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
-   "link": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-   "kaynak": "CNBC",
-   "ts": 1796931939000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1603,6 +1603,15 @@
    "bolge": "dunya",
    "onemli": true,
    "puan": 4
+  },
+  {
+   "baslik": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+   "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+   "kaynak": "CNBC",
+   "ts": 1796929449000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "Türkiye ile AB arasında tarım ve gıda alanında işbirliği Brüksel'de ele alındı",
@@ -1713,15 +1722,6 @@
    "puan": 1
   },
   {
-   "baslik": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
-   "link": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html",
-   "kaynak": "CNBC",
-   "ts": 1796921982000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Maserati, Çinli ortaklarla iki yeni model geliştirecek",
    "link": "https://www.bloomberght.com/maserati-cinli-ortaklarla-iki-yeni-model-gelistirecek-3797355",
    "kaynak": "Bloomberg HT",
@@ -1745,15 +1745,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796918394000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Affordability stress doesn’t stay at home. Employers need to do more about it, CFP's CEO says",
-   "link": "https://www.cnbc.com/2026/12/10/financial-planning-employee-benefits.html",
-   "kaynak": "CNBC",
-   "ts": 1796917595000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1884,15 +1875,6 @@
    "puan": 0
   },
   {
-   "baslik": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
-   "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
-   "kaynak": "CNBC",
-   "ts": 1796909168000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Uzmanlar, Merkez Bankasının faiz kararını değerlendirdi",
    "link": "https://www.aa.com.tr/tr/ekonomi/uzmanlar-merkez-bankasinin-faiz-kararini-degerlendirdi/4154589",
    "kaynak": "AA Ekonomi",
@@ -1925,15 +1907,6 @@
    "kaynak": "AA Ekonomi",
    "ts": 1796907986000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-   "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-   "kaynak": "CNBC",
-   "ts": 1796907170000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -2208,10 +2181,10 @@
    "puan": 0
   },
   {
-   "baslik": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1796887491000,
+   "baslik": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+   "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+   "kaynak": "CNBC",
+   "ts": 1796889347000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -2269,6 +2242,33 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Yenilenebilir enerjide düzenleme",
+   "link": "https://www.bloomberght.com/yenilenebilir-enerjide-duzenleme-3797239",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796885348000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Trump'tan 'İran savaşını kazanmak üzereyiz' mesajı",
+   "link": "https://www.bloomberght.com/trump-tan-iran-savasini-kazanmak-uzereyiz-mesaji-3797238",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796884869000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+   "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+   "kaynak": "CNBC",
+   "ts": 1796881312000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
   }
  ],
  "analiz": {
