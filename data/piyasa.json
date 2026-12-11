@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-10T22:32:01+00:00",
+ "guncelleme": "2026-12-11T00:22:10+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.1383,
-   "degisim": 0.14
+   "deger": 51.1482,
+   "degisim": 0.29
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0826,
-   "degisim": -0.8
+   "deger": 55.1604,
+   "degisim": -0.95
   },
   {
    "ad": "Gram altın",
-   "deger": 6092.17,
-   "degisim": -2.4
+   "deger": 6060.46,
+   "degisim": -2.78
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47385.19,
-   "degisim": -6.02
+   "deger": 46807.51,
+   "degisim": -7.17
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 5.5
   },
   "AVAX-USD": {
-   "fiyat": 5.639,
+   "fiyat": 5.598,
    "para": "USD",
-   "degisim": -2.48
+   "degisim": -3.19
   },
   "BIMAS.IS": {
    "fiyat": 376.0,
@@ -69,9 +69,9 @@
    "degisim": 1.01
   },
   "BTC-USD": {
-   "fiyat": 47385.19,
+   "fiyat": 46807.51,
    "para": "USD",
-   "degisim": -6.02
+   "degisim": -7.17
   },
   "CCOLA.IS": {
    "fiyat": 78.6,
@@ -99,14 +99,14 @@
    "degisim": 3.9
   },
   "ETH-USD": {
-   "fiyat": 1461.76,
+   "fiyat": 1447.31,
    "para": "USD",
-   "degisim": -3.17
+   "degisim": -4.13
   },
   "EURTRY=X": {
-   "fiyat": 55.0826,
+   "fiyat": 55.1604,
    "para": "TRY",
-   "degisim": -0.8
+   "degisim": -0.95
   },
   "GARAN.IS": {
    "fiyat": 137.3,
@@ -114,14 +114,14 @@
    "degisim": 0.29
   },
   "GBPTRY=X": {
-   "fiyat": 66.0388,
+   "fiyat": 66.1233,
    "para": "TRY",
-   "degisim": -0.72
+   "degisim": -0.91
   },
   "GC=F": {
-   "fiyat": 3705.4,
+   "fiyat": 3685.4,
    "para": "USD",
-   "degisim": -2.54
+   "degisim": -3.06
   },
   "GDXW": {
    "fiyat": 29.95,
@@ -189,9 +189,9 @@
    "degisim": -9.01
   },
   "SOL-USD": {
-   "fiyat": 58.9,
+   "fiyat": 57.85,
    "para": "USD",
-   "degisim": -5.58
+   "degisim": -7.27
   },
   "THYAO.IS": {
    "fiyat": 314.0,
@@ -209,9 +209,9 @@
    "degisim": 0.68
   },
   "USDTRY=X": {
-   "fiyat": 51.1383,
+   "fiyat": 51.1482,
    "para": "TRY",
-   "degisim": 0.14
+   "degisim": 0.29
   },
   "VEYAS.IS": {
    "fiyat": 71.1,
@@ -219,9 +219,9 @@
    "degisim": 5.65
   },
   "XRP-USD": {
-   "fiyat": 0.7886,
+   "fiyat": 0.7786,
    "para": "USD",
-   "degisim": -3.33
+   "degisim": -4.55
   },
   "XU100.IS": {
    "fiyat": 10839.46,
@@ -244,9 +244,9 @@
    "degisim": -3.03
   },
   "GRAM_ALTIN": {
-   "fiyat": 6092.17,
+   "fiyat": 6060.46,
    "para": "TRY",
-   "degisim": -2.4
+   "degisim": -2.78
   }
  },
  "usdtry_gecmis": {
@@ -669,7 +669,6 @@
   "2024-11-25": 34.6568,
   "2024-12-02": 34.738,
   "2024-12-09": 34.943,
-  "2024-12-10": 34.8196,
   "2024-12-11": 34.8451,
   "2024-12-12": 34.8647,
   "2024-12-13": 34.9466,
@@ -1187,104 +1186,177 @@
   "2026-12-07": 50.9794,
   "2026-12-08": 51.0186,
   "2026-12-09": 51.0648,
-  "2026-12-10": 51.1383
+  "2026-12-10": 51.0024,
+  "2026-12-11": 51.1476
  },
  "haberler": [
   {
-   "baslik": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-   "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "baslik": "Innovent ve Rani, sedef hastalığı ilacı için oral biyolojik lisans anlaşması imzaladı",
+   "link": "https://tr.investing.com/news/company-news/innovent-ve-rani-sedef-hastalg-ilac-icin-oral-biyolojik-lisans-anlasmas-imzalad-93CH-4191616",
+   "kaynak": "Investing TR",
+   "ts": 1796947532000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "SharkNinja CEO Mark Barrocas, 190 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/sharkninja-ceo-mark-barrocas-190-milyon-dolarlk-hisse-satt-93CH-4191615",
+   "kaynak": "Investing TR",
+   "ts": 1796947488000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Rubrik yöneticisi Ravi Mhatre 424.556 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/rubrik-yoneticisi-ravi-mhatre-424556-dolarlk-hisse-satt-93CH-4191613",
+   "kaynak": "Investing TR",
+   "ts": 1796947369000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "ISQ Global Fund, Kinetik Holdings hisselerinden 15,44 milyon dolar sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/isq-global-fund-kinetik-holdings-hisselerinden-1544-milyon-dolar-satt-93CH-4191612",
+   "kaynak": "Investing TR",
+   "ts": 1796947368000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Saba Capital, BlackRock TCP Capital hisselerinden 1,36 milyon dolar aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-blackrock-tcp-capital-hisselerinden-136-milyon-dolar-ald-93CH-4191611",
+   "kaynak": "Investing TR",
+   "ts": 1796947324000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Arq, su arıtma forumunda PAC büyümesini ve PFAS fırsatını anlattı",
+   "link": "https://tr.investing.com/news/transcripts/arq-su-artma-forumunda-pac-buyumesini-ve-pfas-frsatn-anlatt-93CH-4191610",
+   "kaynak": "Investing TR",
+   "ts": 1796947299000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Palantir, AIPCon 12’de kurumsal yapay zeka egemenliğini savundu",
+   "link": "https://tr.investing.com/news/transcripts/palantir-aipcon-12de-kurumsal-yapay-zeka-egemenligini-savundu-93CH-4191609",
+   "kaynak": "Investing TR",
+   "ts": 1796947223000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Cramer's lightning round: Buy Nextpower",
+   "link": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
    "kaynak": "CNBC",
-   "ts": 1796941270000,
+   "ts": 1796946658000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Kingstone Companies’ın baş muhasebe sorumlusu emekliye ayrılıyor",
-   "link": "https://tr.investing.com/news/sec-filings/kingstone-companiesn-bas-muhasebe-sorumlusu-emekliye-ayrlyor-93CH-4191550",
+   "baslik": "Apple’ın baş hukuk müşaviri 840.187 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/applen-bas-hukuk-musaviri-840187-dolarlk-hisse-satt-93CH-4191608",
    "kaynak": "Investing TR",
-   "ts": 1796940642000,
+   "ts": 1796946415000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 0
+   "puan": 2
   },
   {
-   "baslik": "Nvidia %70, Türk Telekom %49: Düşüşte Adil Değer’ine göre iskontolu kalan devler",
-   "link": "https://tr.investing.com/news/stock-market-news/nvidia-70-turk-telekom-49-dususte-adil-degerine-gore-iskontolu-kalan-devler-4191548",
+   "baslik": "Saba Capital, BNY Mellon Strategic Municipals’ta 1,4 milyon dolarlık alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-bny-mellon-strategic-municipalsta-14-milyon-dolarlk-alm-yapt-93CH-4191607",
    "kaynak": "Investing TR",
-   "ts": 1796940595000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Starling Oncology hisseleri Nexus platformu verileriyle yükseldi",
-   "link": "https://tr.investing.com/news/stock-market-news/starling-oncology-hisseleri-nexus-platformu-verileriyle-yukseldi-4191547",
-   "kaynak": "Investing TR",
-   "ts": 1796940480000,
+   "ts": 1796946407000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "McCormick, 401(k) planı katılımcıları için geçici kısıtlama dönemi başlattı",
-   "link": "https://tr.investing.com/news/sec-filings/mccormick-401k-plan-katlmclar-icin-gecici-kstlama-donemi-baslatt-93CH-4191546",
+   "baslik": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+   "link": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+   "kaynak": "CNBC",
+   "ts": 1796946217000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Alico, 2027 yılının ilk çeyreği için hisse başına 0,05 dolar temettü açıkladı",
+   "link": "https://tr.investing.com/news/sec-filings/alico-2027-ylnn-ilk-ceyregi-icin-hisse-basna-005-dolar-temettu-acklad-93CH-4191606",
    "kaynak": "Investing TR",
-   "ts": 1796940434000,
+   "ts": 1796945835000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+   "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+   "kaynak": "CNBC",
+   "ts": 1796944455000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+   "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+   "kaynak": "CNBC",
+   "ts": 1796944199000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "kaynak": "CNBC",
+   "ts": 1796943456000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "kaynak": "CNBC",
+   "ts": 1796943214000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Resmi Gazete'de bugün (11.12.2026)",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-11122026-3797387",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796942730000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "ISS ve Glass Lewis, Organigram-Aurora anlaşmasını oylamadan önce onayladı",
-   "link": "https://tr.investing.com/news/company-news/iss-ve-glass-lewis-organigramaurora-anlasmasn-oylamadan-once-onaylad-93CH-4191545",
-   "kaynak": "Investing TR",
-   "ts": 1796940340000,
+   "baslik": "Trafik sigortası ve kaskoda yeni düzenleme",
+   "link": "https://www.bloomberght.com/trafik-sigortasi-ve-kaskoda-yeni-duzenleme-3797386",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796942439000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "SIMPPLE Ltd. yeni yönetim kurulu başkanı ve CFO atadı",
-   "link": "https://tr.investing.com/news/company-news/simpple-ltd-yeni-yonetim-kurulu-baskan-ve-cfo-atad-93CH-4191544",
-   "kaynak": "Investing TR",
-   "ts": 1796940334000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Phaos CEO’su, Singapur merkezli SIMPPLE’da yönetim kurulu başkanlığına getirildi",
-   "link": "https://tr.investing.com/news/company-news/phaos-ceosu-singapur-merkezli-simppleda-yonetim-kurulu-baskanlgna-getirildi-93CH-4191542",
-   "kaynak": "Investing TR",
-   "ts": 1796940316000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Clear Blue Technologies, 750.000 dolarlık özel yerleştirme planı açıkladı",
-   "link": "https://tr.investing.com/news/company-news/clear-blue-technologies-750000-dolarlk-ozel-yerlestirme-plan-acklad-93CH-4191543",
-   "kaynak": "Investing TR",
-   "ts": 1796940316000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Jacobs, BHP’nin Avustralya operasyonları için mühendislik çerçevesini kazandı",
-   "link": "https://tr.investing.com/news/company-news/jacobs-bhpnin-avustralya-operasyonlar-icin-muhendislik-cercevesini-kazand-93CH-4191541",
-   "kaynak": "Investing TR",
-   "ts": 1796940315000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Peabody, Bryan Quinn’i EVP ve COO olarak atadı",
-   "link": "https://tr.investing.com/news/company-news/peabody-bryan-quinni-evp-ve-coo-olarak-atad-93CH-4191540",
-   "kaynak": "Investing TR",
-   "ts": 1796940313000,
+   "baslik": "Araç plakalarına karekod ve seri numarası geliyor",
+   "link": "https://www.bloomberght.com/arac-plakalarina-karekod-ve-seri-numarasi-geliyor-3797385",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796941446000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1344,15 +1416,6 @@
    "puan": 4
   },
   {
-   "baslik": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-   "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-   "kaynak": "CNBC",
-   "ts": 1796937293000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
    "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
    "kaynak": "CNBC",
@@ -1375,6 +1438,15 @@
    "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
    "kaynak": "CNBC",
    "ts": 1796936356000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
+   "link": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
+   "kaynak": "CNBC",
+   "ts": 1796936319000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
@@ -1515,15 +1587,6 @@
    "puan": 1
   },
   {
-   "baslik": "We're making two buys into Thursday's ugly tape — an AI name and a self-help story",
-   "link": "https://www.cnbc.com/investingclub/2026/12/10/were-making-two-buys-into-thursdays-ugly-tape-an-ai-name-and-a-self-help-story.html",
-   "kaynak": "CNBC",
-   "ts": 1796930283000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Fed, bankaların sermaye kurallarını gevşetti",
    "link": "https://www.bloomberght.com/fed-bankalarin-sermaye-kurallarini-gevsetti-3797371",
    "kaynak": "Bloomberg HT",
@@ -1596,15 +1659,6 @@
    "puan": 0
   },
   {
-   "baslik": "Why Gen Z is choosing screen-free gifts this holiday season",
-   "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
-   "kaynak": "CNBC",
-   "ts": 1796925925000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "IBM, kuantum bilişimden 10 yıl içinde yıllık 30 milyar dolarlık gelir potansiyeli öngörüyor",
    "link": "https://www.aa.com.tr/tr/ekonomi/ibm-kuantum-bilisimden-10-yil-icinde-yillik-30-milyar-dolarlik-gelir-potansiyeli-ongoruyor/4154966",
    "kaynak": "AA Ekonomi",
@@ -1663,15 +1717,6 @@
    "link": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html",
    "kaynak": "CNBC",
    "ts": 1796921982000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "kaynak": "CNBC",
-   "ts": 1796920489000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1756,15 +1801,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-   "link": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
-   "kaynak": "CNBC",
-   "ts": 1796914046000,
-   "bolge": "kripto",
-   "onemli": true,
-   "puan": 4
   },
   {
    "baslik": "Trump: Çin ile ticaret ateşkesini uzatacağız",
@@ -1852,15 +1888,6 @@
    "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
    "kaynak": "CNBC",
    "ts": 1796909168000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
-   "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-   "kaynak": "CNBC",
-   "ts": 1796909118000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -2239,33 +2266,6 @@
    "link": "https://www.bloomberght.com/kasim-da-dunyada-elektrikli-arac-satislari-zirve-yapti-3797240",
    "kaynak": "Bloomberg HT",
    "ts": 1796885622000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Yenilenebilir enerjide düzenleme",
-   "link": "https://www.bloomberght.com/yenilenebilir-enerjide-duzenleme-3797239",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796885348000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Trump'tan 'İran savaşını kazanmak üzereyiz' mesajı",
-   "link": "https://www.bloomberght.com/trump-tan-iran-savasini-kazanmak-uzereyiz-mesaji-3797238",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796884869000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "EPDK 35 lisans verdi, 17 lisansı sona erdirdi",
-   "link": "https://www.bloomberght.com/epdk-35-lisans-verdi-17-lisansi-sona-erdirdi-3797236",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796884208000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
