@@ -1,25 +1,25 @@
 {
- "guncelleme": "2026-12-11T09:09:24+00:00",
+ "guncelleme": "2026-12-11T10:55:14+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2048,
+   "deger": 51.2046,
    "degisim": 0.4
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.5054,
-   "degisim": -0.33
+   "deger": 55.515,
+   "degisim": -0.31
   },
   {
    "ad": "Gram altın",
-   "deger": 6145.53,
-   "degisim": 0.05
+   "deger": 6177.94,
+   "degisim": 0.58
   },
   {
    "ad": "BIST 100",
-   "deger": 10720.46,
-   "degisim": -1.1
+   "deger": 10755.66,
+   "degisim": -0.77
   },
   {
    "ad": "S&P 500",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46405.67,
-   "degisim": -1.0
+   "deger": 46876.83,
+   "degisim": 0.0
   }
  ],
  "fiyatlar": {
@@ -44,9 +44,9 @@
    "degisim": -3.08
   },
   "AFYON.IS": {
-   "fiyat": 9.94,
+   "fiyat": 10.05,
    "para": "TRY",
-   "degisim": -0.8
+   "degisim": 0.3
   },
   "AMZN": {
    "fiyat": 249.89,
@@ -54,39 +54,39 @@
    "degisim": -2.97
   },
   "ASELS.IS": {
-   "fiyat": 346.25,
+   "fiyat": 350.75,
    "para": "TRY",
-   "degisim": -1.07
+   "degisim": 0.21
   },
   "AVAX-USD": {
-   "fiyat": 5.556,
+   "fiyat": 5.626,
    "para": "USD",
-   "degisim": -0.45
+   "degisim": 0.81
   },
   "BIMAS.IS": {
-   "fiyat": 376.25,
+   "fiyat": 375.75,
    "para": "TRY",
-   "degisim": 0.07
+   "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 46405.67,
+   "fiyat": 46876.83,
    "para": "USD",
-   "degisim": -1.0
+   "degisim": 0.0
   },
   "CCOLA.IS": {
-   "fiyat": 77.4,
+   "fiyat": 77.25,
    "para": "TRY",
-   "degisim": -1.53
+   "degisim": -1.72
   },
   "CVKMD.IS": {
-   "fiyat": 11.66,
+   "fiyat": 11.78,
    "para": "TRY",
-   "degisim": 0.09
+   "degisim": 1.12
   },
   "ENJSA.IS": {
-   "fiyat": 100.5,
+   "fiyat": 101.4,
    "para": "TRY",
-   "degisim": -1.66
+   "degisim": -0.78
   },
   "ENPRA.IS": {
    "fiyat": 39.14,
@@ -94,34 +94,34 @@
    "degisim": 0.0
   },
   "EREGL.IS": {
-   "fiyat": 30.88,
+   "fiyat": 30.62,
    "para": "TRY",
-   "degisim": 0.0
+   "degisim": -0.84
   },
   "ETH-USD": {
-   "fiyat": 1436.9,
+   "fiyat": 1462.07,
    "para": "USD",
-   "degisim": -0.77
+   "degisim": 0.97
   },
   "EURTRY=X": {
-   "fiyat": 55.5054,
+   "fiyat": 55.515,
    "para": "TRY",
-   "degisim": -0.33
+   "degisim": -0.31
   },
   "GARAN.IS": {
-   "fiyat": 136.0,
+   "fiyat": 136.2,
    "para": "TRY",
-   "degisim": -0.95
+   "degisim": -0.8
   },
   "GBPTRY=X": {
-   "fiyat": 66.3831,
+   "fiyat": 66.3399,
    "para": "TRY",
-   "degisim": -0.52
+   "degisim": -0.58
   },
   "GC=F": {
-   "fiyat": 3733.0,
+   "fiyat": 3752.7,
    "para": "USD",
-   "degisim": -0.34
+   "degisim": 0.18
   },
   "GDXW": {
    "fiyat": 29.95,
@@ -139,14 +139,14 @@
    "degisim": -3.74
   },
   "KCHOL.IS": {
-   "fiyat": 180.2,
+   "fiyat": 180.4,
    "para": "TRY",
-   "degisim": -1.64
+   "degisim": -1.53
   },
   "MASFN.IS": {
-   "fiyat": 29.5,
+   "fiyat": 29.4,
    "para": "TRY",
-   "degisim": -2.12
+   "degisim": -2.46
   },
   "META": {
    "fiyat": 649.34,
@@ -154,14 +154,14 @@
    "degisim": -0.28
   },
   "METEN.IS": {
-   "fiyat": 19.68,
+   "fiyat": 19.73,
    "para": "TRY",
-   "degisim": -0.71
+   "degisim": -0.45
   },
   "MINA-USD": {
-   "fiyat": 0.0372,
+   "fiyat": 0.0375,
    "para": "USD",
-   "degisim": -1.11
+   "degisim": -0.31
   },
   "MSFT": {
    "fiyat": 441.6,
@@ -179,9 +179,9 @@
    "degisim": -5.89
   },
   "SDTTR.IS": {
-   "fiyat": 8.78,
+   "fiyat": 8.84,
    "para": "TRY",
-   "degisim": -2.23
+   "degisim": -1.56
   },
   "SECZ": {
    "fiyat": 5.35,
@@ -189,14 +189,14 @@
    "degisim": -9.01
   },
   "SOL-USD": {
-   "fiyat": 56.71,
+   "fiyat": 57.38,
    "para": "USD",
-   "degisim": -2.02
+   "degisim": -0.86
   },
   "THYAO.IS": {
-   "fiyat": 323.25,
+   "fiyat": 325.75,
    "para": "TRY",
-   "degisim": 2.95
+   "degisim": 3.74
   },
   "TSLA": {
    "fiyat": 347.87,
@@ -204,34 +204,34 @@
    "degisim": -0.33
   },
   "TUPRS.IS": {
-   "fiyat": 318.5,
+   "fiyat": 320.0,
    "para": "TRY",
-   "degisim": -4.14
+   "degisim": -3.69
   },
   "USDTRY=X": {
-   "fiyat": 51.2048,
+   "fiyat": 51.2046,
    "para": "TRY",
    "degisim": 0.4
   },
   "VEYAS.IS": {
-   "fiyat": 71.5,
+   "fiyat": 71.85,
    "para": "TRY",
-   "degisim": 0.56
+   "degisim": 1.05
   },
   "XRP-USD": {
-   "fiyat": 0.7754,
+   "fiyat": 0.7805,
    "para": "USD",
-   "degisim": -0.65
+   "degisim": 0.0
   },
   "XU100.IS": {
-   "fiyat": 10720.46,
+   "fiyat": 10755.66,
    "para": "TRY",
-   "degisim": -1.1
+   "degisim": -0.77
   },
   "YGGYO.IS": {
-   "fiyat": 176.7,
+   "fiyat": 176.4,
    "para": "TRY",
-   "degisim": -1.17
+   "degisim": -1.34
   },
   "^GSPC": {
    "fiyat": 7046.57,
@@ -244,9 +244,9 @@
    "degisim": -3.03
   },
   "GRAM_ALTIN": {
-   "fiyat": 6145.53,
+   "fiyat": 6177.94,
    "para": "TRY",
-   "degisim": 0.05
+   "degisim": 0.58
   }
  },
  "usdtry_gecmis": {
@@ -1187,42 +1187,159 @@
   "2026-12-08": 51.0186,
   "2026-12-09": 51.0648,
   "2026-12-10": 51.0024,
-  "2026-12-11": 51.2026
+  "2026-12-11": 51.2065
  },
  "haberler": [
   {
-   "baslik": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "baslik": "Raymond James, WhiteHawk Minerals’ın fiyat hedefini satın alımlar nedeniyle 35 dolara yükseltti",
+   "link": "https://tr.investing.com/news/analyst-ratings/raymond-james-whitehawk-mineralsn-fiyat-hedefini-satn-almlar-nedeniyle-35-dolara-yukseltti-93CH-4192096",
+   "kaynak": "Investing TR",
+   "ts": 1796986401000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "JPMorgan, AXON model lansmanı gerekçesiyle AppLovin hissesini yükseltti",
+   "link": "https://tr.investing.com/news/analyst-ratings/jpmorgan-axon-model-lansman-gerekcesiyle-applovin-hissesini-yukseltti-93CH-4192091",
+   "kaynak": "Investing TR",
+   "ts": 1796986117000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "JPMorgan, 2027 büyüme beklentisiyle Roblox hissesini yükseltti",
+   "link": "https://tr.investing.com/news/analyst-ratings/jpmorgan-2027-buyume-beklentisiyle-roblox-hissesini-yukseltti-93CH-4192090",
+   "kaynak": "Investing TR",
+   "ts": 1796986116000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "JPMorgan, DAU büyümesiyle Duolingo hissesini yükseltti; hedef fiyat 200 dolara çıkarıldı",
+   "link": "https://tr.investing.com/news/analyst-ratings/jpmorgan-dau-buyumesiyle-duolingo-hissesini-yukseltti-hedef-fiyat-200-dolara-ckarld-93CH-4192089",
+   "kaynak": "Investing TR",
+   "ts": 1796986098000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "BofA, yavaşlayan büyüme görünümüyle Dover’ın hisse hedef fiyatını 230 dolara indirdi",
+   "link": "https://tr.investing.com/news/analyst-ratings/bofa-yavaslayan-buyume-gorunumuyle-dovern-hisse-hedef-fiyatn-230-dolara-indirdi-93CH-4192088",
+   "kaynak": "Investing TR",
+   "ts": 1796986097000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "Mizuho, rakip şirketin duraklamasının ardından Neurocrine Bio değerlendirmesini korudu",
+   "link": "https://tr.investing.com/news/analyst-ratings/mizuho-rakip-sirketin-duraklamasnn-ardndan-neurocrine-bio-degerlendirmesini-korudu-93CH-4192087",
+   "kaynak": "Investing TR",
+   "ts": 1796986095000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Stifel, güçlü üyelik büyümesiyle Costco hissesindeki \"Al\" tavsiyesini korudu",
+   "link": "https://tr.investing.com/news/analyst-ratings/stifel-guclu-uyelik-buyumesiyle-costco-hissesindeki-al-tavsiyesini-korudu-93CH-4192085",
+   "kaynak": "Investing TR",
+   "ts": 1796986087000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "BMO Capital, CEO değişimi sürecinde Lululemon hissesi için \"Underperform\" notunu korudu",
+   "link": "https://tr.investing.com/news/analyst-ratings/bmo-capital-ceo-degisimi-surecinde-lululemon-hissesi-icin-underperform-notunu-korudu-93CH-4192084",
+   "kaynak": "Investing TR",
+   "ts": 1796986085000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Raymond James, AFLAC hisse senedi fiyat hedefini 130 dolara yükseltti",
+   "link": "https://tr.investing.com/news/analyst-ratings/raymond-james-aflac-hisse-senedi-fiyat-hedefini-130-dolara-yukseltti-93CH-4192081",
+   "kaynak": "Investing TR",
+   "ts": 1796986077000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Son fırsat: Cyber Monday indiriminde InvestingPro’ya %55 indirimle abone ol",
+   "link": "https://tr.investing.com/news/stock-market-news/son-frsat-cyber-monday-indiriminde-investingproya-55-indirimle-abone-ol-4192092",
+   "kaynak": "Investing TR",
+   "ts": 1796985870000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
    "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
    "kaynak": "CNBC",
-   "ts": 1796979144000,
+   "ts": 1796985839000,
    "bolge": "dunya",
    "onemli": true,
    "puan": 4
   },
   {
-   "baslik": "First Citizens BancShares hissesi için RBC Capital’den 2.300 dolar hedef fiyat",
-   "link": "https://tr.investing.com/news/analyst-ratings/first-citizens-bancshares-hissesi-icin-rbc-capitalden-2300-dolar-hedef-fiyat-93CH-4191918",
-   "kaynak": "Investing TR",
-   "ts": 1796978874000,
+   "baslik": "Bloomberg Businessweek Türkiye'nin 160. sayısı çıktı",
+   "link": "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-160-sayisi-cikti-3797472",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796985323000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+   "link": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+   "kaynak": "CNBC",
+   "ts": 1796985148000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Brent petrolün varili ağustostan bu yana en düşük seviyesine geriledi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/brent-petrolun-varili-agustostan-bu-yana-en-dusuk-seviyesine-geriledi/4155607",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796985146000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "RBC Capital, WSFS Financial hisselerini 82 dolar hedef fiyatla takibe aldı",
-   "link": "https://tr.investing.com/news/analyst-ratings/rbc-capital-wsfs-financial-hisselerini-82-dolar-hedef-fiyatla-takibe-ald-93CH-4191917",
-   "kaynak": "Investing TR",
-   "ts": 1796978873000,
+   "baslik": "UEA küresel petrol arzı beklentilerini düşürdü",
+   "link": "https://www.bloomberght.com/uea-kuresel-petrol-arzi-beklentilerini-dusurdu-3797469",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796980866000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "İngiltere, ilaç yatırımlarını çekmek için NHS indirimlerini gözden geçiriyor",
-   "link": "https://tr.investing.com/news/stock-market-news/ingiltere-ilac-yatrmlarn-cekmek-icin-nhs-indirimlerini-gozden-geciriyor-93CH-4191915",
-   "kaynak": "Investing TR",
-   "ts": 1796978826000,
+   "baslik": "İTO Başkanı Avdagiç'ten üretimde zorlanan şirketler için önlem talebi",
+   "link": "https://www.bloomberght.com/ito-baskani-avdagic-ten-sirketler-icin-onlem-talebi-3797464",
+   "kaynak": "Bloomberg HT",
+   "ts": 1796979945000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+   "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+   "kaynak": "CNBC",
+   "ts": 1796979601000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1236,46 +1353,10 @@
    "puan": 0
   },
   {
-   "baslik": "İngiltere 30 yıllık tahvil faizleri 6 Temmuz’dan bu yana en düşük seviyeye geriledi",
-   "link": "https://tr.investing.com/news/stock-market-news/ingiltere-30-yllk-tahvil-faizleri-6-temmuzdan-bu-yana-en-dusuk-seviyeye-geriledi-93CH-4191896",
-   "kaynak": "Investing TR",
-   "ts": 1796978422000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
    "baslik": "MÜSİAD Genel Başkanı Özdemir'den 2027 için üretimde dönüşüm çağrısı",
    "link": "https://www.aa.com.tr/tr/ekonomi/musiad-genel-baskani-ozdemirden-2027-icin-uretimde-donusum-cagrisi/4155465",
    "kaynak": "AA Ekonomi",
    "ts": 1796978169000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Avrupa’nın çip hisseleri Fed faiz artışı ve yapay zeka finansmanı endişesiyle geriledi",
-   "link": "https://tr.investing.com/news/stock-market-news/avrupann-cip-hisseleri-fed-faiz-arts-ve-yapay-zeka-finansman-endisesiyle-geriledi-4191897",
-   "kaynak": "Investing TR",
-   "ts": 1796978081000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 6
-  },
-  {
-   "baslik": "Sealsq hissesi bugün neden düşüyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/sealsq-hissesi-bugun-neden-dusuyor-93CH-4191894",
-   "kaynak": "Investing TR",
-   "ts": 1796977969000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Novo Nordisk Vakfı yeni yönetim kurulu başkanını açıkladı",
-   "link": "https://tr.investing.com/news/stock-market-news/novo-nordisk-vakf-yeni-yonetim-kurulu-baskann-acklad-93CH-4191893",
-   "kaynak": "Investing TR",
-   "ts": 1796977964000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1290,28 +1371,10 @@
    "puan": 0
   },
   {
-   "baslik": "Londra’nın FTSE 100 endeksi, İngiltere ekonomisinin durma noktasına gelmesiyle iki haftanın en düşük seviyesine geriledi",
-   "link": "https://tr.investing.com/news/stock-market-news/ftse-100-endeksi-ingiltere-ekonomisinin-durma-noktasna-gelmesiyle-iki-haftann-en-dusuk-seviyesine-geriledi-4191892",
-   "kaynak": "Investing TR",
-   "ts": 1796977798000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "MiniMax hissesi neden bugün yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/minimax-hissesi-neden-bugun-yukseliyor-93CH-4191890",
-   "kaynak": "Investing TR",
-   "ts": 1796977610000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "NBC, grup birleşmesiyle Absa Bank Tanzania’yı satın alacak",
-   "link": "https://tr.investing.com/news/stock-market-news/nbc-grup-birlesmesiyle-absa-bank-tanzaniay-satn-alacak-93CH-4191889",
-   "kaynak": "Investing TR",
-   "ts": 1796977540000,
+   "baslik": "Türkiye'nin elma ihracatının yüzde 16'sı Batı Akdeniz'den",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-elma-ihracatinin-yuzde-16si-bati-akdenizden/4155451",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796977442000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1335,6 +1398,15 @@
    "puan": 0
   },
   {
+   "baslik": "Türkiye 100 tonluk altın üretimi hedefine sorumlu madencilik ilkeleriyle ilerliyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-100-tonluk-altin-uretimi-hedefine-sorumlu-madencilik-ilkeleriyle-ilerliyor/4155427",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796976631000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
    "baslik": "Frankfurt Havalimanı'nın yolcu sayısı kasımda yüzde 5,4 azaldı",
    "link": "https://www.aa.com.tr/tr/ekonomi/frankfurt-havalimaninin-yolcu-sayisi-kasimda-yuzde-5-4-azaldi/4155423",
    "kaynak": "AA Ekonomi",
@@ -1342,6 +1414,15 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Trakya 2026'yı 2,7 milyar dolarlık ihracatla kapatmaya hazırlanıyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/trakya-2026yi-2-7-milyar-dolarlik-ihracatla-kapatmaya-hazirlaniyor/4155422",
+   "kaynak": "AA Ekonomi",
+   "ts": 1796976586000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "Çin'in 1 trilyon doları aşan ticaret fazlası ve üretim tekeli küresel dengeleri zorluyor",
@@ -1704,15 +1785,6 @@
    "puan": 0
   },
   {
-   "baslik": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-   "link": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-   "kaynak": "CNBC",
-   "ts": 1796950576000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
    "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
    "kaynak": "CNBC",
@@ -1731,19 +1803,19 @@
    "puan": 0
   },
   {
-   "baslik": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
-   "link": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+   "baslik": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+   "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
    "kaynak": "CNBC",
-   "ts": 1796946217000,
+   "ts": 1796944199000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-   "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+   "baslik": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
    "kaynak": "CNBC",
-   "ts": 1796944199000,
+   "ts": 1796943456000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1875,15 +1947,6 @@
    "puan": 1
   },
   {
-   "baslik": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
-   "link": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
-   "kaynak": "CNBC",
-   "ts": 1796936319000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "FDIC, sabitcoin düzenlemesini onayladı",
    "link": "https://www.bloomberght.com/fdic-sabitcoin-duzenlemesini-onayladi-3797380",
    "kaynak": "Bloomberg HT",
@@ -1916,6 +1979,15 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796933424000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Art Basel Miami Beach sales signal a top-heavy art market",
+   "link": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
+   "kaynak": "CNBC",
+   "ts": 1796932801000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1956,6 +2028,15 @@
    "puan": 0
   },
   {
+   "baslik": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+   "link": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+   "kaynak": "CNBC",
+   "ts": 1796931359000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "Trump: Fed'in faiz politikası akıl dışı",
    "link": "https://www.bloomberght.com/trump-fed-in-faiz-politikasi-akil-disi-3797375",
    "kaynak": "Bloomberg HT",
@@ -1990,15 +2071,6 @@
    "bolge": "dunya",
    "onemli": true,
    "puan": 4
-  },
-  {
-   "baslik": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-   "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-   "kaynak": "CNBC",
-   "ts": 1796929449000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Türkiye ile AB arasında tarım ve gıda alanında işbirliği Brüksel'de ele alındı",
@@ -2044,6 +2116,15 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "link": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+   "kaynak": "CNBC",
+   "ts": 1796926959000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 6
   },
   {
    "baslik": "Burgan Bank/Bozkurt: Dijital bankacılıkta müşteri sayımız %54 arttı",
@@ -2109,6 +2190,15 @@
    "puan": 0
   },
   {
+   "baslik": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+   "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+   "kaynak": "CNBC",
+   "ts": 1796919072000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
    "baslik": "\"Ya tek başımıza 10 kilometre gideceğiz ya hep beraber 100 kilometre\"",
    "link": "https://www.bloomberght.com/ya-tek-basimiza-10-kilometre-gidecegiz-ya-hep-beraber-100-kilometre-3797353",
    "kaynak": "Bloomberg HT",
@@ -2172,15 +2262,6 @@
    "puan": 0
   },
   {
-   "baslik": "6. Finansın Geleceği Zirvesi'nde bankacılığın geleceği ele alındı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/6-finansin-gelecegi-zirvesinde-bankaciligin-gelecegi-ele-alindi/4154688",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796912580000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Şarj istasyonlarının kurulum alanları genişletildi",
    "link": "https://www.bloomberght.com/elektrikli-arac-sarj-istasyonlarinin-kurulum-alanlari-genisletildi-3797339",
    "kaynak": "Bloomberg HT",
@@ -2188,87 +2269,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Türkiye ve Avrupa'dan iş dünyası temsilcileri 10. İstanbul Ekonomi Zirvesi'nde buluştu",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ve-avrupadan-is-dunyasi-temsilcileri-10-istanbul-ekonomi-zirvesinde-bulustu/4154658",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796911493000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Putin, Trump'ın Coca-Cola talebini geri çevirmedi",
-   "link": "https://www.bloomberght.com/putin-trumpin-coca-cola-talebini-geri-cevirmedi-3797337",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796910968000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "ABD'de işsizlik maaşı başvuruları arttı",
-   "link": "https://www.bloomberght.com/abd-de-issizlik-maasi-basvurulari-artti-3797336",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796910347000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Kasım indirimleri kredi kartlarında ivmelenme yarattı",
-   "link": "https://www.bloomberght.com/kasim-indirimleri-kredi-kartlarinda-ivmelenme-yaratti-3797329",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796909315000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "ABD'de enflasyon beklentilere paralel gerçekleşti",
-   "link": "https://www.bloomberght.com/abd-de-enflasyon-beklentilere-paralel-gerceklesti-3797327",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796908332000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "60 saniyede ekonomide bugün (10 Aralık 2026)",
-   "link": "https://www.aa.com.tr/tr/ekonomi/-60-saniyede-ekonomide-bugun-10-aralik-2026/4154571",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796907986000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Saytek Enerji, TMSF'nin Pet Gaz LPG Depolama Tesisleri ihalesini 3,3 milyar liralık teklifle kazandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/saytek-enerji-tmsfnin-pet-gaz-lpg-depolama-tesisleri-ihalesini-3-3-milyar-liralik-teklifle-kazandi/4154247",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796896937000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
-   "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
-   "kaynak": "CNBC",
-   "ts": 1796889347000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-   "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-   "kaynak": "CNBC",
-   "ts": 1796881312000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
   }
  ],
  "analiz": {
@@ -2324,22 +2324,22 @@
     "sembol": "THYAO",
     "ad": "Türk Hava Yolları",
     "piyasa": "BIST",
-    "fiyat": 323.25,
+    "fiyat": 325.75,
     "para": "TRY",
-    "h1": 1.89,
-    "a1": 1.33,
-    "rsi": 62.3,
-    "sma50": 296.23,
-    "sma200": 304.03,
-    "zirveUzak": -7.18,
+    "h1": 2.68,
+    "a1": 2.12,
+    "rsi": 63.9,
+    "sma50": 296.28,
+    "sma200": 304.04,
+    "zirveUzak": -6.46,
     "skor": 0.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 62: nötr bölge"
+     "RSI 64: nötr bölge"
     ],
-    "vol": 40.6,
+    "vol": 40.9,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2347,22 +2347,22 @@
     "sembol": "ASELS",
     "ad": "Aselsan",
     "piyasa": "BIST",
-    "fiyat": 346.25,
+    "fiyat": 350.75,
     "para": "TRY",
-    "h1": 3.13,
-    "a1": 0.44,
-    "rsi": 55.1,
-    "sma50": 341.12,
-    "sma200": 365.48,
-    "zirveUzak": -20.22,
+    "h1": 4.47,
+    "a1": 1.74,
+    "rsi": 58.1,
+    "sma50": 341.21,
+    "sma200": 365.5,
+    "zirveUzak": -19.18,
     "skor": 0.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 55: nötr bölge"
+     "RSI 58: nötr bölge"
     ],
-    "vol": 39.5,
+    "vol": 39.3,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2446,23 +2446,23 @@
     "sembol": "TUPRS",
     "ad": "Tüpraş",
     "piyasa": "BIST",
-    "fiyat": 318.5,
+    "fiyat": 320.0,
     "para": "TRY",
-    "h1": -4.85,
-    "a1": -10.78,
-    "rsi": 40.2,
-    "sma50": 350.44,
-    "sma200": 305.89,
-    "zirveUzak": -23.67,
+    "h1": -4.41,
+    "a1": -10.36,
+    "rsi": 40.7,
+    "sma50": 350.47,
+    "sma200": 305.9,
+    "zirveUzak": -23.31,
     "skor": -1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 40: nötr bölge",
-     "Son bir ayda -10,8% (zayıf momentum)"
+     "RSI 41: nötr bölge",
+     "Son bir ayda -10,4% (zayıf momentum)"
     ],
-    "vol": 42.4,
+    "vol": 42.0,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2470,21 +2470,21 @@
     "sembol": "GARAN",
     "ad": "Garanti BBVA",
     "piyasa": "BIST",
-    "fiyat": 136.0,
+    "fiyat": 136.2,
     "para": "TRY",
-    "h1": -2.51,
-    "a1": -10.88,
-    "rsi": 42.7,
+    "h1": -2.37,
+    "a1": -10.75,
+    "rsi": 43.0,
     "sma50": 137.41,
     "sma200": 134.25,
-    "zirveUzak": -17.58,
+    "zirveUzak": -17.45,
     "skor": -1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 43: nötr bölge",
-     "Son bir ayda -10,9% (zayıf momentum)"
+     "Son bir ayda -10,7% (zayıf momentum)"
     ],
     "vol": 36.7,
     "risk": "Orta",
@@ -2494,20 +2494,20 @@
     "sembol": "BIMAS",
     "ad": "BİM",
     "piyasa": "BIST",
-    "fiyat": 376.25,
+    "fiyat": 375.75,
     "para": "TRY",
-    "h1": 0.87,
-    "a1": -3.03,
-    "rsi": 50.8,
-    "sma50": 380.05,
+    "h1": 0.74,
+    "a1": -3.16,
+    "rsi": 50.4,
+    "sma50": 380.04,
     "sma200": 380.55,
-    "zirveUzak": -13.46,
+    "zirveUzak": -13.57,
     "skor": -2.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 51: nötr bölge"
+     "RSI 50: nötr bölge"
     ],
     "vol": 26.0,
     "risk": "Orta",
@@ -2517,23 +2517,23 @@
     "sembol": "EREGL",
     "ad": "Ereğli Demir Çelik",
     "piyasa": "BIST",
-    "fiyat": 30.88,
+    "fiyat": 30.62,
     "para": "TRY",
-    "h1": 2.12,
-    "a1": -3.68,
-    "rsi": 48.1,
-    "sma50": 32.71,
+    "h1": 1.26,
+    "a1": -4.49,
+    "rsi": 46.8,
+    "sma50": 32.7,
     "sma200": 35.63,
-    "zirveUzak": -30.14,
+    "zirveUzak": -30.72,
     "skor": -2.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 48: nötr bölge",
-     "52 haftalık zirvenin -30,1% altında"
+     "RSI 47: nötr bölge",
+     "52 haftalık zirvenin -30,7% altında"
     ],
-    "vol": 45.3,
+    "vol": 45.4,
     "risk": "Yüksek",
     "dikkat": [
      "Yüksek oynaklık (yıllık ~%45); fiyat sert dalgalanabilir"
@@ -2598,20 +2598,20 @@
     "sembol": "KCHOL",
     "ad": "Koç Holding",
     "piyasa": "BIST",
-    "fiyat": 180.2,
+    "fiyat": 180.4,
     "para": "TRY",
-    "h1": -4.4,
-    "a1": -13.45,
-    "rsi": 35.4,
+    "h1": -4.3,
+    "a1": -13.35,
+    "rsi": 35.6,
     "sma50": 198.68,
     "sma200": 200.58,
-    "zirveUzak": -20.09,
+    "zirveUzak": -20.0,
     "skor": -3.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 35: nötr bölge",
+     "RSI 36: nötr bölge",
      "Son bir ayda -13,4% (zayıf momentum)"
     ],
     "vol": 30.7,
