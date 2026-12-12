@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T19:30:25+00:00",
+ "guncelleme": "2026-12-12T21:25:03+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47731.71,
-   "degisim": 1.71
+   "deger": 47859.68,
+   "degisim": 1.98
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.728,
+   "fiyat": 5.734,
    "para": "USD",
-   "degisim": 0.81
+   "degisim": 0.92
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 47731.71,
+   "fiyat": 47859.68,
    "para": "USD",
-   "degisim": 1.71
+   "degisim": 1.98
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1462.43,
+   "fiyat": 1462.83,
    "para": "USD",
-   "degisim": 0.95
+   "degisim": 0.98
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -159,9 +159,9 @@
    "degisim": -0.96
   },
   "MINA-USD": {
-   "fiyat": 0.0375,
+   "fiyat": 0.0372,
    "para": "USD",
-   "degisim": -2.01
+   "degisim": -2.79
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.5,
+   "fiyat": 57.47,
    "para": "USD",
-   "degisim": 0.4
+   "degisim": 0.34
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7795,
+   "fiyat": 0.7804,
    "para": "USD",
-   "degisim": 0.61
+   "degisim": 0.73
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -1191,22 +1191,121 @@
  },
  "haberler": [
   {
-   "baslik": "Artesian Resources yöneticisi Dian C. Taylor, 63.520 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/artesian-resources-yoneticisi-dian-c-taylor-63520-dolarlk-hisse-satt-93CH-4193212",
+   "baslik": "PepsiCo’da CEO değişikliği ve stratejik yeniden yapılanma gündemde",
+   "link": "https://tr.investing.com/news/stock-market-news/pepsicoda-ceo-degisikligi-ve-stratejik-yeniden-yaplanma-gundemde-4193236",
    "kaynak": "Investing TR",
-   "ts": 1797102991000,
+   "ts": 1797110023000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "First Financial Bancorp yöneticisi 198 bin dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/first-financial-bancorp-yoneticisi-198-bin-dolarlk-hisse-satt-93CH-4193234",
+   "kaynak": "Investing TR",
+   "ts": 1797109346000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "ABD bankaları ayı piyasasında: Goldman Sachs zirveden %31 düştü",
-   "link": "https://tr.investing.com/news/economy-news/abd-bankalar-ay-piyasasnda-goldman-sachs-zirveden-31-dustu-4193211",
+   "baslik": "T. Rowe Price’ın Başkan Yardımcısı Arif Husain, 471.040 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/t-rowe-pricen-baskan-yardmcs-arif-husain-471040-dolarlk-hisse-satt-93CH-4193232",
    "kaynak": "Investing TR",
-   "ts": 1797102979000,
+   "ts": 1797109335000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 1
+   "puan": 2
+  },
+  {
+   "baslik": "USCB Financial Holdings yöneticisi 54.570 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/uscb-financial-holdings-yoneticisi-54570-dolarlk-hisse-satn-ald-93CH-4193231",
+   "kaynak": "Investing TR",
+   "ts": 1797107526000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Fidelity D&D Bancorp yönetim kurulu başkanı 14.963 dolarlık hisse aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/fidelity-dd-bancorp-yonetim-kurulu-baskan-14963-dolarlk-hisse-ald-93CH-4193230",
+   "kaynak": "Investing TR",
+   "ts": 1797107511000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+   "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+   "kaynak": "CNBC",
+   "ts": 1797107294000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Vance, Miami G20 öncesi CEO’lara \"küreselleşme dönemi bitti\" diyecek",
+   "link": "https://tr.investing.com/news/economy-news/vance-miami-g20-oncesi-ceolara-kuresellesme-donemi-bitti-diyecek-4193228",
+   "kaynak": "Investing TR",
+   "ts": 1797107085000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Disc Medicine, Faz 2 anemi ilaç verilerini ASH toplantısında sundu",
+   "link": "https://tr.investing.com/news/company-news/disc-medicine-faz-2-anemi-ilac-verilerini-ash-toplantsnda-sundu-93CH-4193223",
+   "kaynak": "Investing TR",
+   "ts": 1797106900000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Moderna’nın mRNA kanser tedavisi miyelom denemesinde %45 yanıt oranı gösterdi",
+   "link": "https://tr.investing.com/news/company-news/modernann-mrna-kanser-tedavisi-miyelom-denemesinde-45-yant-oran-gosterdi-93CH-4193222",
+   "kaynak": "Investing TR",
+   "ts": 1797106896000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Mevduattan yatırıma: Avrupa’da kalıcı bir dönüşüm mü yaşanıyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/mevduattan-yatrma-avrupada-kalc-bir-donusum-mu-yasanyor-4193226",
+   "kaynak": "Investing TR",
+   "ts": 1797106891000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "City Therapeutics, FXI ilaç adayı için Faz 1 verilerini açıkladı",
+   "link": "https://tr.investing.com/news/company-news/city-therapeutics-fxi-ilac-aday-icin-faz-1-verilerini-acklad-93CH-4193215",
+   "kaynak": "Investing TR",
+   "ts": 1797105960000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Trump, geçici bütçe tasarısını onayladı",
+   "link": "https://www.bloomberght.com/trump-gecici-butce-tasarisini-onayladi-3797547",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797105338000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Şimşek: Vergi ve harçlarda enflasyonu esas almayı değerlendireceğiz",
+   "link": "https://www.bloomberght.com/simsek-vergi-ve-harclarda-enflasyonu-dikkate-almayi-degerlendirecegiz-3797546",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797103403000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
   },
   {
    "baslik": "Irak, Türkiye ile elektrik hattının devreye alındığını duyurdu",
@@ -1218,46 +1317,10 @@
    "puan": 0
   },
   {
-   "baslik": "Trump, ABD hükümetinin kapanmasını önlemek için geçici harcama yasasını imzaladı",
-   "link": "https://tr.investing.com/news/most-popular-news/trump-abd-hukumetinin-kapanmasn-onlemek-icin-gecici-harcama-yasasn-imzalad-4193210",
-   "kaynak": "Investing TR",
-   "ts": 1797100978000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Gümüşün altını geride bırakması için gelecek yaza kadar beklemesi gerekiyor",
-   "link": "https://tr.investing.com/news/commodities-news/gumusun-altn-geride-brakmas-icin-gelecek-yaza-kadar-beklemesi-gerekiyor-4193208",
-   "kaynak": "Investing TR",
-   "ts": 1797100455000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Bakan Şimşek: Tasfiye kapsamında 123 fonda 444 bin 995 kişiye 200 milyar lira ödenmiştir",
    "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-tasfiye-kapsaminda-123-fonda-444-bin-995-kisiye-200-milyar-lira-odenmistir/4157048",
    "kaynak": "AA Ekonomi",
    "ts": 1797100385000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Yapay zeka çağında Bitcoin: Saldırı riski ne kadar gerçek?",
-   "link": "https://tr.investing.com/news/forex-news/yapay-zeka-cagnda-bitcoin-saldr-riski-ne-kadar-gercek-4193205",
-   "kaynak": "Investing TR",
-   "ts": 1797099713000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "InvestingPro’da %55 indirim: Siber Pazartesi indirimi uzatıldı",
-   "link": "https://tr.investing.com/news/stock-market-news/investingproda-55-indirim-siber-pazartesi-indirimi-uzatld-4193206",
-   "kaynak": "Investing TR",
-   "ts": 1797099667000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1299,38 +1362,11 @@
    "puan": 0
   },
   {
-   "baslik": "Uranium Energy’nin CFO’su şirketten 52.000 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/uranium-energynin-cfosu-sirketten-52000-dolarlk-hisse-satn-ald-93CH-4193202",
-   "kaynak": "Investing TR",
-   "ts": 1797095804000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
    "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
    "kaynak": "CNBC",
    "ts": 1797092925000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Trump, Miami G20 zirvesinin kapanışında Xi’yi akşam yemeğine davet edecek",
-   "link": "https://tr.investing.com/news/economy-news/trump-g20-zirvesinin-kapansnda-xi-ile-aksam-yemegi-yiyecek-4193201",
-   "kaynak": "Investing TR",
-   "ts": 1797091666000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Amtech Systems CEO’su şirket hisselerinden 49.455 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/amtech-systems-ceosu-sirket-hisselerinden-49455-dolar-degerinde-alm-yapt-93CH-4193198",
-   "kaynak": "Investing TR",
-   "ts": 1797091333000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
@@ -1362,15 +1398,6 @@
    "puan": 4
   },
   {
-   "baslik": "QCR Holdings yöneticisi şirketten 181.000 dolar değerinde hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/qcr-holdings-yoneticisi-sirketten-181000-dolar-degerinde-hisse-satn-ald-93CH-4193197",
-   "kaynak": "Investing TR",
-   "ts": 1797089525000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Belçika'da hükümet düştü: Başbakan De Wever istifa etti",
    "link": "https://www.bloomberght.com/belcika-da-hukumet-dustu-basbakan-de-wever-istifa-etti-3797541",
    "kaynak": "Bloomberg HT",
@@ -1396,15 +1423,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-   "link": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-   "kaynak": "CNBC",
-   "ts": 1797080461000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
@@ -1875,15 +1893,6 @@
    "puan": 1
   },
   {
-   "baslik": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-   "link": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-   "kaynak": "CNBC",
-   "ts": 1797017130000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "İngiltere, petrol geriliminde Arjantin'e misilleme hazırlığında",
    "link": "https://www.bloomberght.com/ingiltere-petrol-geriliminde-arjantin-e-misilleme-hazirliginda-3797515",
    "kaynak": "Bloomberg HT",
@@ -2217,28 +2226,10 @@
    "puan": 2
   },
   {
-   "baslik": "İTO Başkanı Avdagiç'ten üretimde zorlanan şirketler için önlem talebi",
-   "link": "https://www.bloomberght.com/ito-baskani-avdagic-ten-sirketler-icin-onlem-talebi-3797464",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796979945000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Türkiye'nin elma ihracatının yüzde 16'sı Batı Akdeniz'den",
    "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-elma-ihracatinin-yuzde-16si-bati-akdenizden/4155451",
    "kaynak": "AA Ekonomi",
    "ts": 1796977442000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Bakan Şimşek'ten cari denge değerlendirmesi",
-   "link": "https://www.bloomberght.com/bakan-simsek-ten-cari-denge-degerlendirmesi-3797449",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796976949000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2266,6 +2257,15 @@
    "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
    "kaynak": "CNBC",
    "ts": 1796968801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1796952949000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
