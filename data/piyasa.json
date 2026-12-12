@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T17:23:45+00:00",
+ "guncelleme": "2026-12-12T19:30:25+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47880.26,
-   "degisim": 2.02
+   "deger": 47731.71,
+   "degisim": 1.71
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.762,
+   "fiyat": 5.728,
    "para": "USD",
-   "degisim": 1.41
+   "degisim": 0.81
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 47880.26,
+   "fiyat": 47731.71,
    "para": "USD",
-   "degisim": 2.02
+   "degisim": 1.71
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1464.01,
+   "fiyat": 1462.43,
    "para": "USD",
-   "degisim": 1.06
+   "degisim": 0.95
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -159,9 +159,9 @@
    "degisim": -0.96
   },
   "MINA-USD": {
-   "fiyat": 0.0377,
+   "fiyat": 0.0375,
    "para": "USD",
-   "degisim": -1.49
+   "degisim": -2.01
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.78,
+   "fiyat": 57.5,
    "para": "USD",
-   "degisim": 0.88
+   "degisim": 0.4
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7827,
+   "fiyat": 0.7795,
    "para": "USD",
-   "degisim": 1.03
+   "degisim": 0.61
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -1191,6 +1191,114 @@
  },
  "haberler": [
   {
+   "baslik": "Artesian Resources yöneticisi Dian C. Taylor, 63.520 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/artesian-resources-yoneticisi-dian-c-taylor-63520-dolarlk-hisse-satt-93CH-4193212",
+   "kaynak": "Investing TR",
+   "ts": 1797102991000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "ABD bankaları ayı piyasasında: Goldman Sachs zirveden %31 düştü",
+   "link": "https://tr.investing.com/news/economy-news/abd-bankalar-ay-piyasasnda-goldman-sachs-zirveden-31-dustu-4193211",
+   "kaynak": "Investing TR",
+   "ts": 1797102979000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Irak, Türkiye ile elektrik hattının devreye alındığını duyurdu",
+   "link": "https://www.bloomberght.com/irak-turkiye-ile-elektrik-hattinin-devreye-alindigini-duyurdu-3797545",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797102341000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Trump, ABD hükümetinin kapanmasını önlemek için geçici harcama yasasını imzaladı",
+   "link": "https://tr.investing.com/news/most-popular-news/trump-abd-hukumetinin-kapanmasn-onlemek-icin-gecici-harcama-yasasn-imzalad-4193210",
+   "kaynak": "Investing TR",
+   "ts": 1797100978000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Gümüşün altını geride bırakması için gelecek yaza kadar beklemesi gerekiyor",
+   "link": "https://tr.investing.com/news/commodities-news/gumusun-altn-geride-brakmas-icin-gelecek-yaza-kadar-beklemesi-gerekiyor-4193208",
+   "kaynak": "Investing TR",
+   "ts": 1797100455000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Bakan Şimşek: Tasfiye kapsamında 123 fonda 444 bin 995 kişiye 200 milyar lira ödenmiştir",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-tasfiye-kapsaminda-123-fonda-444-bin-995-kisiye-200-milyar-lira-odenmistir/4157048",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797100385000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Yapay zeka çağında Bitcoin: Saldırı riski ne kadar gerçek?",
+   "link": "https://tr.investing.com/news/forex-news/yapay-zeka-cagnda-bitcoin-saldr-riski-ne-kadar-gercek-4193205",
+   "kaynak": "Investing TR",
+   "ts": 1797099713000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "InvestingPro’da %55 indirim: Siber Pazartesi indirimi uzatıldı",
+   "link": "https://tr.investing.com/news/stock-market-news/investingproda-55-indirim-siber-pazartesi-indirimi-uzatld-4193206",
+   "kaynak": "Investing TR",
+   "ts": 1797099667000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+   "link": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+   "kaynak": "CNBC",
+   "ts": 1797099623000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ForInvest'ten finans sektörüne yapay zeka platformu: ForMind",
+   "link": "https://www.bloomberght.com/forinvest-ten-finans-sektorune-yapay-zeka-platformu-formind-3797544",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797099306000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "kaynak": "CNBC",
+   "ts": 1797098401000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Beyaz Saray: Trump, G20'de Erdoğan ile ikili görüşme yapacak",
+   "link": "https://www.bloomberght.com/beyaz-saray-trump-g20-de-erdogan-ile-ikili-gorusme-yapacak-3797543",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797096899000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Uranium Energy’nin CFO’su şirketten 52.000 dolarlık hisse satın aldı",
    "link": "https://tr.investing.com/news/insider-trading-news/uranium-energynin-cfosu-sirketten-52000-dolarlk-hisse-satn-ald-93CH-4193202",
    "kaynak": "Investing TR",
@@ -1238,7 +1346,7 @@
   {
    "baslik": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "kaynak": "CNBC Finance",
+   "kaynak": "CNBC",
    "ts": 1797091201000,
    "bolge": "dunya",
    "onemli": false,
@@ -1263,24 +1371,6 @@
    "puan": 2
   },
   {
-   "baslik": "Milstein Properties, Manhattan’daki iki lüks konut kulesini UBS’e devretti",
-   "link": "https://tr.investing.com/news/stock-market-news/milstein-properties-manhattandaki-iki-luks-konut-kulesini-ubse-devretti-4193195",
-   "kaynak": "Investing TR",
-   "ts": 1797088106000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Beam Therapeutics’in orak hücre tedavisinde ağır kriz görülmedi",
-   "link": "https://tr.investing.com/news/company-news/beam-therapeuticsin-orak-hucre-tedavisinde-agr-kriz-gorulmedi-93CH-4193193",
-   "kaynak": "Investing TR",
-   "ts": 1797087941000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Belçika'da hükümet düştü: Başbakan De Wever istifa etti",
    "link": "https://www.bloomberght.com/belcika-da-hukumet-dustu-basbakan-de-wever-istifa-etti-3797541",
    "kaynak": "Bloomberg HT",
@@ -1290,56 +1380,11 @@
    "puan": 0
   },
   {
-   "baslik": "Belçika Başbakanı De Wever, koalisyon bütçe görüşmeleri çöküşünün ardından istifa etti",
-   "link": "https://tr.investing.com/news/economy-news/belcika-basbakan-de-wever-koalisyon-butce-gorusmeleri-cokusunun-ardndan-istifa-etti-4193191",
-   "kaynak": "Investing TR",
-   "ts": 1797086935000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Urban One yöneticisi D sınıfı hisselerden 2.073 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/urban-one-yoneticisi-d-snf-hisselerden-2073-dolar-degerinde-sats-yapt-93CH-4193189",
-   "kaynak": "Investing TR",
-   "ts": 1797086794000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
-   "link": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
-   "kaynak": "CNBC",
-   "ts": 1797085801000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
    "link": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
    "kaynak": "CNBC",
    "ts": 1797085801000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Lattice Semiconductor SVP Erhaan Shaikh, 214.127 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lattice-semiconductor-svp-erhaan-shaikh-214127-dolarlk-hisse-satt-93CH-4193188",
-   "kaynak": "Investing TR",
-   "ts": 1797085014000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Avrupa havayolları veri ihlali dalgasıyla sarsılıyor",
-   "link": "https://tr.investing.com/news/stock-market-news/avrupa-havayollar-veri-ihlali-dalgasyla-sarslyor-4193186",
-   "kaynak": "Investing TR",
-   "ts": 1797084499000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1416,8 +1461,8 @@
    "puan": 0
   },
   {
-   "baslik": "Cyberattack onslaught has companies shuffling staff and racing to hire",
-   "link": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+   "baslik": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+   "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
    "kaynak": "CNBC",
    "ts": 1797076801000,
    "bolge": "dunya",
@@ -1425,8 +1470,8 @@
    "puan": 0
   },
   {
-   "baslik": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
-   "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+   "baslik": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+   "link": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
    "kaynak": "CNBC",
    "ts": 1797076801000,
    "bolge": "dunya",
@@ -1911,15 +1956,6 @@
    "puan": 0
   },
   {
-   "baslik": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
-   "link": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
-   "kaynak": "CNBC",
-   "ts": 1797011182000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "AB, Rusya'ya yönelik 22. yaptırım paketinde uzlaştı",
    "link": "https://www.bloomberght.com/ab-rusya-ya-yonelik-22-yaptirim-paketinde-uzlasti-3797510",
    "kaynak": "Bloomberg HT",
@@ -2024,15 +2060,6 @@
    "kaynak": "AA Ekonomi",
    "ts": 1796999635000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Who is Gadi Eisenkot, Israel’s new prime minister?",
-   "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
-   "kaynak": "CNBC",
-   "ts": 1796999299000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -2217,15 +2244,6 @@
    "puan": 0
   },
   {
-   "baslik": "Türkiye 100 tonluk altın üretimi hedefine sorumlu madencilik ilkeleriyle ilerliyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-100-tonluk-altin-uretimi-hedefine-sorumlu-madencilik-ilkeleriyle-ilerliyor/4155427",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796976631000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Trakya 2026'yı 2,7 milyar dolarlık ihracatla kapatmaya hazırlanıyor",
    "link": "https://www.aa.com.tr/tr/ekonomi/trakya-2026yi-2-7-milyar-dolarlik-ihracatla-kapatmaya-hazirlaniyor/4155422",
    "kaynak": "AA Ekonomi",
@@ -2244,29 +2262,11 @@
    "puan": 0
   },
   {
-   "baslik": "İngiltere'de Ekim'de ekonomi durgunlaştı",
-   "link": "https://www.bloomberght.com/ingiltere-de-ekim-de-ekonomi-durgunlasti-3797443",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796976370000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Eski Datça dünyanın en iyi turizm köyleri arasına girdi",
-   "link": "https://www.bloomberght.com/eski-datca-dunyanin-en-iyi-turizm-koyleri-arasina-girdi-3797440",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796975884000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Ekim'de toplam ciro endeksi yıllık yüzde 29 arttı",
-   "link": "https://www.bloomberght.com/ekim-de-toplam-ciro-endeksi-yillik-yuzde-29-artti-3797431",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796974226000,
-   "bolge": "tr",
+   "baslik": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+   "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+   "kaynak": "CNBC",
+   "ts": 1796968801000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   }
