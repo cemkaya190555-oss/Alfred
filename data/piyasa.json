@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T21:25:03+00:00",
+ "guncelleme": "2026-12-12T23:15:29+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47859.68,
-   "degisim": 1.98
+   "deger": 47516.46,
+   "degisim": 1.25
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.734,
+   "fiyat": 5.706,
    "para": "USD",
-   "degisim": 0.92
+   "degisim": 0.43
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 47859.68,
+   "fiyat": 47516.46,
    "para": "USD",
-   "degisim": 1.98
+   "degisim": 1.25
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1462.83,
+   "fiyat": 1454.75,
    "para": "USD",
-   "degisim": 0.98
+   "degisim": 0.42
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -159,9 +159,9 @@
    "degisim": -0.96
   },
   "MINA-USD": {
-   "fiyat": 0.0372,
+   "fiyat": 0.0368,
    "para": "USD",
-   "degisim": -2.79
+   "degisim": -3.84
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.47,
+   "fiyat": 57.03,
    "para": "USD",
-   "degisim": 0.34
+   "degisim": -0.43
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7804,
+   "fiyat": 0.7759,
    "para": "USD",
-   "degisim": 0.73
+   "degisim": 0.15
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -1191,6 +1191,60 @@
  },
  "haberler": [
   {
+   "baslik": "Avrupa, paranın satın alamadığı şeylerde kazanıyor. Peki nasıl?",
+   "link": "https://tr.investing.com/news/economy-news/avrupa-parann-satn-alamadg-seylerde-kazanyor-peki-nasl-4193242",
+   "kaynak": "Investing TR",
+   "ts": 1797113758000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Trump signs funding bill to avoid government shutdown",
+   "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+   "kaynak": "CNBC",
+   "ts": 1797112913000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Primis Financial yöneticisi 37.179 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/primis-financial-yoneticisi-37179-dolarlk-hisse-satn-ald-93CH-4193241",
+   "kaynak": "Investing TR",
+   "ts": 1797112020000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Aura Minerals yöneticisi 1,36 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/aura-minerals-yoneticisi-136-milyon-dolarlk-hisse-satt-93CH-4193240",
+   "kaynak": "Investing TR",
+   "ts": 1797112012000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Avrupa’nın 2027 seçimleri: Siyasi belirsizlik, sınırlı piyasa riski",
+   "link": "https://tr.investing.com/news/economy-news/avrupann-2027-secimleri-siyasi-belirsizlik-snrl-piyasa-riski-4193239",
+   "kaynak": "Investing TR",
+   "ts": 1797111581000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Resmi Gazete'de bugün (13.12.2026)",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-13122026-3797548",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797110505000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "PepsiCo’da CEO değişikliği ve stratejik yeniden yapılanma gündemde",
    "link": "https://tr.investing.com/news/stock-market-news/pepsicoda-ceo-degisikligi-ve-stratejik-yeniden-yaplanma-gundemde-4193236",
    "kaynak": "Investing TR",
@@ -1249,42 +1303,6 @@
    "link": "https://tr.investing.com/news/economy-news/vance-miami-g20-oncesi-ceolara-kuresellesme-donemi-bitti-diyecek-4193228",
    "kaynak": "Investing TR",
    "ts": 1797107085000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Disc Medicine, Faz 2 anemi ilaç verilerini ASH toplantısında sundu",
-   "link": "https://tr.investing.com/news/company-news/disc-medicine-faz-2-anemi-ilac-verilerini-ash-toplantsnda-sundu-93CH-4193223",
-   "kaynak": "Investing TR",
-   "ts": 1797106900000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Moderna’nın mRNA kanser tedavisi miyelom denemesinde %45 yanıt oranı gösterdi",
-   "link": "https://tr.investing.com/news/company-news/modernann-mrna-kanser-tedavisi-miyelom-denemesinde-45-yant-oran-gosterdi-93CH-4193222",
-   "kaynak": "Investing TR",
-   "ts": 1797106896000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Mevduattan yatırıma: Avrupa’da kalıcı bir dönüşüm mü yaşanıyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/mevduattan-yatrma-avrupada-kalc-bir-donusum-mu-yasanyor-4193226",
-   "kaynak": "Investing TR",
-   "ts": 1797106891000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "City Therapeutics, FXI ilaç adayı için Faz 1 verilerini açıkladı",
-   "link": "https://tr.investing.com/news/company-news/city-therapeutics-fxi-ilac-aday-icin-faz-1-verilerini-acklad-93CH-4193215",
-   "kaynak": "Investing TR",
-   "ts": 1797105960000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1729,15 +1747,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Senate passes funding bill, averting government shutdown with hours to spare",
-   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-   "kaynak": "CNBC",
-   "ts": 1797041102000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
@@ -2215,15 +2224,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "UEA küresel petrol arzı beklentilerini düşürdü",
-   "link": "https://www.bloomberght.com/uea-kuresel-petrol-arzi-beklentilerini-dusurdu-3797469",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796980866000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Türkiye'nin elma ihracatının yüzde 16'sı Batı Akdeniz'den",
