@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T15:22:08+00:00",
+ "guncelleme": "2026-12-12T17:23:45+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48182.96,
-   "degisim": 2.67
+   "deger": 47880.26,
+   "degisim": 2.02
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.808,
+   "fiyat": 5.762,
    "para": "USD",
-   "degisim": 2.22
+   "degisim": 1.41
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 48182.96,
+   "fiyat": 47880.26,
    "para": "USD",
-   "degisim": 2.67
+   "degisim": 2.02
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1475.95,
+   "fiyat": 1464.01,
    "para": "USD",
-   "degisim": 1.89
+   "degisim": 1.06
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -159,9 +159,9 @@
    "degisim": -0.96
   },
   "MINA-USD": {
-   "fiyat": 0.0378,
+   "fiyat": 0.0377,
    "para": "USD",
-   "degisim": -1.23
+   "degisim": -1.49
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 58.11,
+   "fiyat": 57.78,
    "para": "USD",
-   "degisim": 1.46
+   "degisim": 0.88
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.785,
+   "fiyat": 0.7827,
    "para": "USD",
-   "degisim": 1.32
+   "degisim": 1.03
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -1191,6 +1191,96 @@
  },
  "haberler": [
   {
+   "baslik": "Uranium Energy’nin CFO’su şirketten 52.000 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/uranium-energynin-cfosu-sirketten-52000-dolarlk-hisse-satn-ald-93CH-4193202",
+   "kaynak": "Investing TR",
+   "ts": 1797095804000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+   "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+   "kaynak": "CNBC",
+   "ts": 1797092925000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Trump, Miami G20 zirvesinin kapanışında Xi’yi akşam yemeğine davet edecek",
+   "link": "https://tr.investing.com/news/economy-news/trump-g20-zirvesinin-kapansnda-xi-ile-aksam-yemegi-yiyecek-4193201",
+   "kaynak": "Investing TR",
+   "ts": 1797091666000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Amtech Systems CEO’su şirket hisselerinden 49.455 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/amtech-systems-ceosu-sirket-hisselerinden-49455-dolar-degerinde-alm-yapt-93CH-4193198",
+   "kaynak": "Investing TR",
+   "ts": 1797091333000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "İngiltere Atom Enerjisi Kurumu'na siber saldırı",
+   "link": "https://www.bloomberght.com/ingiltere-atom-enerjisi-kurumu-na-siber-saldiri-3797542",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797091324000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1797091201000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+   "link": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+   "kaynak": "CNBC",
+   "ts": 1797089594000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "QCR Holdings yöneticisi şirketten 181.000 dolar değerinde hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/qcr-holdings-yoneticisi-sirketten-181000-dolar-degerinde-hisse-satn-ald-93CH-4193197",
+   "kaynak": "Investing TR",
+   "ts": 1797089525000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Milstein Properties, Manhattan’daki iki lüks konut kulesini UBS’e devretti",
+   "link": "https://tr.investing.com/news/stock-market-news/milstein-properties-manhattandaki-iki-luks-konut-kulesini-ubse-devretti-4193195",
+   "kaynak": "Investing TR",
+   "ts": 1797088106000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Beam Therapeutics’in orak hücre tedavisinde ağır kriz görülmedi",
+   "link": "https://tr.investing.com/news/company-news/beam-therapeuticsin-orak-hucre-tedavisinde-agr-kriz-gorulmedi-93CH-4193193",
+   "kaynak": "Investing TR",
+   "ts": 1797087941000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "Belçika'da hükümet düştü: Başbakan De Wever istifa etti",
    "link": "https://www.bloomberght.com/belcika-da-hukumet-dustu-basbakan-de-wever-istifa-etti-3797541",
    "kaynak": "Bloomberg HT",
@@ -1227,6 +1317,15 @@
    "puan": 0
   },
   {
+   "baslik": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
+   "link": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
+   "kaynak": "CNBC",
+   "ts": 1797085801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Lattice Semiconductor SVP Erhaan Shaikh, 214.127 dolarlık hisse sattı",
    "link": "https://tr.investing.com/news/insider-trading-news/lattice-semiconductor-svp-erhaan-shaikh-214127-dolarlk-hisse-satt-93CH-4193188",
    "kaynak": "Investing TR",
@@ -1250,60 +1349,6 @@
    "kaynak": "CNBC",
    "ts": 1797084436000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Stifel Financial CEO, şirketten 1 milyon dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/stifel-financial-ceo-sirketten-1-milyon-dolarlk-hisse-satn-ald-93CH-4193182",
-   "kaynak": "Investing TR",
-   "ts": 1797082312000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ellsworth Growth & Income Fund başkanı 10.250 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ellsworth-growth--income-fund-baskan-10250-dolarlk-hisse-satn-ald-93CH-4193181",
-   "kaynak": "Investing TR",
-   "ts": 1797082303000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Westinghouse Air Brake yöneticisi 382.357 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/westinghouse-air-brake-yoneticisi-382357-dolarlk-hisse-satt-93CH-4193180",
-   "kaynak": "Investing TR",
-   "ts": 1797081415000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "ATN International’ın büyük hissedarı şirket hisselerinden 28.350 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/atn-internationaln-buyuk-hissedar-sirket-hisselerinden-28350-dolar-degerinde-sats-yapt-93CH-4193179",
-   "kaynak": "Investing TR",
-   "ts": 1797081406000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Pete O’Heeron, Liberty Star Uranium & Metals hisselerinden 2.784 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/pete-oheeron-liberty-star-uranium--metals-hisselerinden-2784-dolar-degerinde-sats-yapt-93CH-4193178",
-   "kaynak": "Investing TR",
-   "ts": 1797081402000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "BeOne’ın zanubrutinib kombinasyonu MCL ilerleme riskini yüzde 43 azalttı",
-   "link": "https://tr.investing.com/news/company-news/beonen-zanubrutinib-kombinasyonu-mcl-ilerleme-riskini-yuzde-43-azaltt-93CH-4193173",
-   "kaynak": "Investing TR",
-   "ts": 1797080739000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1414,15 +1459,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-   "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-   "kaynak": "CNBC",
-   "ts": 1797073501000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "7 başlıkla geçen hafta",
@@ -1803,15 +1839,6 @@
    "puan": 0
   },
   {
-   "baslik": "Meta soars in a tough week for the market. What's going right there",
-   "link": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
-   "kaynak": "CNBC",
-   "ts": 1797017002000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "İngiltere, petrol geriliminde Arjantin'e misilleme hazırlığında",
    "link": "https://www.bloomberght.com/ingiltere-petrol-geriliminde-arjantin-e-misilleme-hazirliginda-3797515",
    "kaynak": "Bloomberg HT",
@@ -1888,15 +1915,6 @@
    "link": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
    "kaynak": "CNBC",
    "ts": 1797011182000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "The CoreWeave panic is overdone. Here's why",
-   "link": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
-   "kaynak": "CNBC",
-   "ts": 1797009668000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -2249,24 +2267,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796974226000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Halkın Akademisi Herkese Açık. Herkese Ücretsiz!",
-   "link": "http://pubads.g.doubleclick.net/gampad/clk?id=7504002225&iu=/31903365",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796973809000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-   "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-   "kaynak": "CNBC",
-   "ts": 1796968801000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   }
