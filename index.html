@@ -286,7 +286,7 @@ body.hudon,body.hudon main{background:#070a12}body.hudon nav.nav{background:rgba
 .lg2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:left}
 .prg{background:var(--card);border-radius:16px;padding:12px 14px;margin-bottom:8px}
 .prg small{color:var(--mut)}
-</style>
+.hava{display:flex;gap:8px;align-items:flex-start;margin-top:6px;font-family:var(--hud),monospace;font-size:10.5px;letter-spacing:.06em;line-height:1.55;color:var(--mut)}.hava .hi{font-size:20px;line-height:1}.hava span{display:inline;font-size:inherit;letter-spacing:inherit}.hava .hi{font-size:20px}.hava .ht{color:var(--ink);font-size:13px}.hava .hn{font-weight:600;color:var(--ink)}.hava .hy{color:#7aa7ff}.hava .hk{color:#cfe3ff}</style>
 
 <main id="v" aria-live="polite"></main>
 
@@ -468,6 +468,23 @@ function odemeler(k){const g=S.butce.odemeGun||{},out=[],t=pYmd(k);Object.entrie
   const bas=ekle(dk,-20),od=S.butce.islemler.some(x=>x.tip==='gider'&&x.kat===kat&&x.tarih>=bas&&x.tarih<=k);if(!od)out.push({kat,tarih:dk,g:f});break}});return out}
 function yedekNot(){const a=S.ayar,son=a.sonYedek||a.ilk||Date.now(),n=Date.now();if(a.yedekErtele&&n<a.yedekErtele)return '';if(n-son<30*864e5)return '';
  return `<div class="ynot"><span>${a.sonYedek?'SON YEDEK '+Math.floor((n-a.sonYedek)/864e5)+' GÜN ÖNCE':'HENÜZ YEDEK ALINMADI'} · VERİLER SADECE BU TELEFONDA</span><div><button class="hset" data-a="yedek">YEDEĞİ İNDİR</button><button class="hset" data-a="yErtele">SONRA</button></div></div>`}
+const HKOD=c=>c===0?['☀','AÇIK']:c<=2?['🌤','PARÇALI BULUTLU']:c===3?['☁','KAPALI']:c<=48?['🌫','SİSLİ']:c<=57?['🌦','ÇİSENTİLİ']:c<=67?['🌧','YAĞMURLU']:c<=77?['❄','KARLI']:c<=82?['🌧','SAĞANAK']:c<=86?['🌨','KAR SAĞANAĞI']:['⛈','FIRTINALI'];
+let HV=null;try{HV=JSON.parse(localStorage.getItem('alfred.hava')||'null')}catch(e){}
+function havaHtml(){if(!HV||!HV.d)return `<div class="hava">${HV&&HV.hata?esc(HV.hata):'HAVA DURUMU ALINIYOR…'}</div>`;
+ const d=HV.d,[ik,ad]=HKOD(d.kod),kar=d.kar>0||(d.gkod>=71&&d.gkod<=77)||d.gkod===85||d.gkod===86,yag=!kar&&(d.yag>=0.2||d.ihtimal>=50||(d.gkod>=51&&d.gkod<=67)||(d.gkod>=80&&d.gkod<=82)||d.gkod>=95);
+ const not=kar?`<span class="hn hk">❄ KARLI · ${d.kar>0?d.kar.toLocaleString('tr-TR',{maximumFractionDigits:1})+' CM KAR':'KAR BEKLENİYOR'}</span>`:yag?`<span class="hn hy">☂ YAĞMURLU · %${d.ihtimal} İHTİMAL${d.yag>0?' · '+d.yag.toLocaleString('tr-TR',{maximumFractionDigits:1})+' MM':''}</span>`:`<span class="hn">YAĞIŞ BEKLENMİYOR${d.ihtimal?' · %'+d.ihtimal:''}</span>`;
+ return `<div class="hava"><span class="hi">${ik}</span><span><span class="ht">${Math.round(d.sic)}°</span> ${ad} · ${Math.round(d.min)}° / ${Math.round(d.max)}°${HV.yer?' · '+esc(HV.yer.toLocaleUpperCase('tr-TR')):''}<br>${not}</span></div>`}
+function havaYaz(){const e=document.getElementById('hHava');if(e)e.innerHTML=havaHtml()}
+async function havaGetir(zorla){if(!zorla&&HV&&HV.d&&Date.now()-HV.t<30*60e3){havaYaz();return}
+ const konum=()=>new Promise((ok,no)=>navigator.geolocation?navigator.geolocation.getCurrentPosition(p=>ok([p.coords.latitude,p.coords.longitude]),no,{timeout:12000,maximumAge:30*60e3}):no(new Error('yok')));
+ let lat,lon;try{[lat,lon]=await konum()}catch(e){if(HV&&HV.lat){lat=HV.lat;lon=HV.lon}else{HV={hata:'HAVA İÇİN KONUM İZNİ GEREKLİ'};havaYaz();return}}
+ try{const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(3)}&longitude=${lon.toFixed(3)}&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,rain_sum,showers_sum,snowfall_sum&timezone=auto&forecast_days=1`,{cache:'no-store'});
+  const j=await r.json(),c=j.current,g=j.daily;
+  let yer=(HV&&HV.lat&&Math.abs(HV.lat-lat)<.05&&Math.abs(HV.lon-lon)<.05)?HV.yer:'';
+  if(!yer)try{const q=await (await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=tr`)).json();yer=q.city||q.locality||q.principalSubdivision||''}catch(e){}
+  HV={t:Date.now(),lat,lon,yer,d:{sic:c.temperature_2m,kod:c.weather_code,gkod:g.weather_code[0],max:g.temperature_2m_max[0],min:g.temperature_2m_min[0],ihtimal:g.precipitation_probability_max[0]||0,yag:(g.rain_sum[0]||0)+(g.showers_sum[0]||0),kar:g.snowfall_sum[0]||0}};
+  localStorage.setItem('alfred.hava',JSON.stringify(HV))}catch(e){if(!HV||!HV.d)HV={hata:'HAVA DURUMU ALINAMADI'}}
+ havaYaz()}
 function vBugun(){
  const d=new Date(),k=ymd(d),L=gunListe(k),sm=pad(d.getHours())+':'+pad(d.getMinutes()),sir=L.find(x=>x.bas&&x.bas>=sm&&!x.tamam);
  head('','');
@@ -481,7 +498,7 @@ function vBugun(){
   const fy=v>=1000?n(v,0):v>=100?n(v,1):n(v,2);return `<div class="tg"><b>${ad}</b><span>${b==='$'?'$':''}${fy}${b==='₺'?' ₺':''}</span><em>${Math.abs(d0)<.005?'0,00':(d0>0?'+':'−')+Math.abs(d0).toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})}%</em></div>`}).join('');
  return `<section class="hud">
  <div class="hb"><span class="hbt alf">ALFRED</span><span class="fps"><i class="dot r"></i><span id="hFps">60</span> FPS</span><button class="hset" data-a="git" data-v="ayar" aria-label="Ayarlar">AYAR</button></div>
- <div class="hb2"><div><b>${GUNU[wd(d)-1].toLocaleUpperCase('tr-TR')} ${d.getDate()} ${AY[d.getMonth()].toLocaleUpperCase('tr-TR')}</b></div>
+ <div class="hb2"><div><b>${GUNU[wd(d)-1].toLocaleUpperCase('tr-TR')} ${d.getDate()} ${AY[d.getMonth()].toLocaleUpperCase('tr-TR')}</b><div id="hHava">${havaHtml()}</div></div>
   <div class="hv"><small>SPIN <span id="hSp">0.0</span>°</small></div></div>
  <div class="stage"><canvas id="kdC" aria-label="Dönen iplik torusu" role="img"></canvas>
   <div class="tags">${tg}</div></div>
@@ -1139,7 +1156,7 @@ setInterval(()=>{if(document.visibilityState==='visible')veriYenile()},120000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){veriYenile();senkron(false)}else if(SY.zm){clearTimeout(SY.zm);senkron(false)}});window.addEventListener('online',()=>senkron(false));
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai')&&!location.hostname.includes('claudeusercontent'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});if(navigator.serviceWorker.controller){let y=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!y){y=true;location.reload()}})}}catch(e){}
 {const g={},yeni=[];S.portfoy.varliklar.forEach(v=>{const k=anahtar(v);if(g[k]&&!g[k].ornek&&!v.ornek)birlestir(g[k],v);else{g[k]=v;yeni.push(v)}});if(yeni.length!==S.portfoy.varliklar.length){S.portfoy.varliklar=yeni;kaydet()}}
-SY.iz=ozIz();rota();veriYenile().finally(()=>ozetYaz());setTimeout(()=>ozetYaz(),8000);senkron(false).then(()=>raporOku());
+SY.iz=ozIz();rota();havaGetir();document.addEventListener('visibilitychange',()=>{if(!document.hidden)havaGetir()});veriYenile().finally(()=>ozetYaz());setTimeout(()=>ozetYaz(),8000);senkron(false).then(()=>raporOku());
 }
 </script>
 </body>
