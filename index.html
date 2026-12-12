@@ -286,7 +286,7 @@ body.hudon,body.hudon main{background:#070a12}body.hudon nav.nav{background:rgba
 .lg2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:left}
 .prg{background:var(--card);border-radius:16px;padding:12px 14px;margin-bottom:8px}
 .prg small{color:var(--mut)}
-.hava{display:flex;gap:8px;align-items:flex-start;margin-top:6px;font-family:var(--hud),monospace;font-size:10.5px;letter-spacing:.06em;line-height:1.55;color:var(--mut)}.hava .hi{font-size:20px;line-height:1}.hava span{display:inline;font-size:inherit;letter-spacing:inherit}.hava .hi{font-size:20px}.hava .ht{color:var(--ink);font-size:13px}.hava .hn{font-weight:600;color:var(--ink)}.hava .hy{color:#7aa7ff}.hava .hk{color:#cfe3ff}</style>
+.hava{margin-top:5px;font-family:var(--hud),monospace;font-size:10.5px;letter-spacing:.14em;color:var(--mut)}.hava .ht{color:var(--ink)}</style>
 
 <main id="v" aria-live="polite"></main>
 
@@ -470,10 +470,10 @@ function yedekNot(){const a=S.ayar,son=a.sonYedek||a.ilk||Date.now(),n=Date.now(
  return `<div class="ynot"><span>${a.sonYedek?'SON YEDEK '+Math.floor((n-a.sonYedek)/864e5)+' GÜN ÖNCE':'HENÜZ YEDEK ALINMADI'} · VERİLER SADECE BU TELEFONDA</span><div><button class="hset" data-a="yedek">YEDEĞİ İNDİR</button><button class="hset" data-a="yErtele">SONRA</button></div></div>`}
 const HKOD=c=>c===0?['☀','AÇIK']:c<=2?['🌤','PARÇALI BULUTLU']:c===3?['☁','KAPALI']:c<=48?['🌫','SİSLİ']:c<=57?['🌦','ÇİSENTİLİ']:c<=67?['🌧','YAĞMURLU']:c<=77?['❄','KARLI']:c<=82?['🌧','SAĞANAK']:c<=86?['🌨','KAR SAĞANAĞI']:['⛈','FIRTINALI'];
 let HV=null;try{HV=JSON.parse(localStorage.getItem('alfred.hava')||'null')}catch(e){}
-function havaHtml(){if(!HV||!HV.d)return `<div class="hava">${HV&&HV.hata?esc(HV.hata):'HAVA DURUMU ALINIYOR…'}</div>`;
- const d=HV.d,[ik,ad]=HKOD(d.kod),kar=d.kar>0||(d.gkod>=71&&d.gkod<=77)||d.gkod===85||d.gkod===86,yag=!kar&&(d.yag>=0.2||d.ihtimal>=50||(d.gkod>=51&&d.gkod<=67)||(d.gkod>=80&&d.gkod<=82)||d.gkod>=95);
- const not=kar?`<span class="hn hk">❄ KARLI · ${d.kar>0?d.kar.toLocaleString('tr-TR',{maximumFractionDigits:1})+' CM KAR':'KAR BEKLENİYOR'}</span>`:yag?`<span class="hn hy">☂ YAĞMURLU · %${d.ihtimal} İHTİMAL${d.yag>0?' · '+d.yag.toLocaleString('tr-TR',{maximumFractionDigits:1})+' MM':''}</span>`:`<span class="hn">YAĞIŞ BEKLENMİYOR${d.ihtimal?' · %'+d.ihtimal:''}</span>`;
- return `<div class="hava"><span class="hi">${ik}</span><span><span class="ht">${Math.round(d.sic)}°</span> ${ad} · ${Math.round(d.min)}° / ${Math.round(d.max)}°${HV.yer?' · '+esc(HV.yer.toLocaleUpperCase('tr-TR')):''}<br>${not}</span></div>`}
+function havaHtml(){if(!HV||!HV.d)return `<div class="hava">${HV&&HV.hata?esc(HV.hata):''}</div>`;
+ const d=HV.d,kar=d.kar>0||(d.gkod>=71&&d.gkod<=77)||d.gkod===85||d.gkod===86,yag=!kar&&(d.yag>=0.2||d.ihtimal>=50||(d.gkod>=51&&d.gkod<=67)||(d.gkod>=80&&d.gkod<=82)||d.gkod>=95);
+ const ad=kar?'KARLI':yag?'YAĞMURLU':HKOD(d.kod)[1];
+ return `<div class="hava"><span class="ht">${Math.round(d.sic)}°</span> · ${ad}${HV.yer?' · '+esc(HV.yer.toLocaleUpperCase('tr-TR')):''}</div>`}
 function havaYaz(){const e=document.getElementById('hHava');if(e)e.innerHTML=havaHtml()}
 async function havaGetir(zorla){if(!zorla&&HV&&HV.d&&Date.now()-HV.t<30*60e3){havaYaz();return}
  const konum=()=>new Promise((ok,no)=>navigator.geolocation?navigator.geolocation.getCurrentPosition(p=>ok([p.coords.latitude,p.coords.longitude]),no,{timeout:12000,maximumAge:30*60e3}):no(new Error('yok')));
