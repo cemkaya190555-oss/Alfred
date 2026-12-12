@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T03:45:34+00:00",
+ "guncelleme": "2026-12-12T05:48:12+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47495.0,
-   "degisim": 1.32
+   "deger": 47473.2,
+   "degisim": 1.27
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.771,
+   "fiyat": 5.882,
    "para": "USD",
-   "degisim": 3.4
+   "degisim": 5.39
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.4
   },
   "BTC-USD": {
-   "fiyat": 47495.0,
+   "fiyat": 47473.2,
    "para": "USD",
-   "degisim": 1.32
+   "degisim": 1.27
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1457.38,
+   "fiyat": 1457.01,
    "para": "USD",
-   "degisim": 0.64
+   "degisim": 0.62
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -159,9 +159,9 @@
    "degisim": -2.14
   },
   "MINA-USD": {
-   "fiyat": 0.0378,
+   "fiyat": 0.0381,
    "para": "USD",
-   "degisim": 0.49
+   "degisim": 1.29
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.69,
+   "fiyat": 57.81,
    "para": "USD",
-   "degisim": -0.33
+   "degisim": -0.12
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -219,9 +219,9 @@
    "degisim": -0.0
   },
   "XRP-USD": {
-   "fiyat": 0.7794,
+   "fiyat": 0.7799,
    "para": "USD",
-   "degisim": -0.14
+   "degisim": -0.08
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -1191,22 +1191,94 @@
  },
  "haberler": [
   {
-   "baslik": "Hewlett Packard Enterprise yöneticisi 170.265 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/hewlett-packard-enterprise-yoneticisi-170265-dolarlk-hisse-satt-93CH-4193087",
+   "baslik": "Axos Financial yöneticisi 172.614 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/axos-financial-yoneticisi-172614-dolarlk-hisse-satt-93CH-4193111",
    "kaynak": "Investing TR",
-   "ts": 1797046348000,
+   "ts": 1797052612000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "IonQ yöneticisi John W. Raymond 75.000 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ionq-yoneticisi-john-w-raymond-75000-dolarlk-hisse-satt-93CH-4193086",
+   "baslik": "Cryoport yönetim kurulu üyesi 248.003 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/cryoport-yonetim-kurulu-uyesi-248003-dolarlk-hisse-satt-93CH-4193110",
    "kaynak": "Investing TR",
-   "ts": 1797046320000,
+   "ts": 1797051721000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "Willamette Valley Vineyards başkanı 7.800 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/willamette-valley-vineyards-baskan-7800-dolarlk-hisse-satn-ald-93CH-4193109",
+   "kaynak": "Investing TR",
+   "ts": 1797051709000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Avro Bölgesi hisseleri İngiltere ve İsviçre’ye karşı üstünlüğünü geri kazanabilir mi?",
+   "link": "https://tr.investing.com/news/stock-market-news/avro-bolgesi-hisseleri-ingiltere-ve-isvicreye-kars-ustunlugunu-geri-kazanabilir-mi-4193108",
+   "kaynak": "Investing TR",
+   "ts": 1797051461000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Lee Enterprises yöneticisi 260.713 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lee-enterprises-yoneticisi-260713-dolarlk-hisse-satn-ald-93CH-4193107",
+   "kaynak": "Investing TR",
+   "ts": 1797050880000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Adaptive Biotechnologies yöneticisi 2,22 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/adaptive-biotechnologies-yoneticisi-222-milyon-dolarlk-hisse-satt-93CH-4193106",
+   "kaynak": "Investing TR",
+   "ts": 1797050821000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "International Seaways yöneticisi 593.583 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/international-seaways-yoneticisi-593583-dolarlk-hisse-satt-93CH-4193105",
+   "kaynak": "Investing TR",
+   "ts": 1797050801000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "International Seaways yöneticisi 518.354 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/international-seaways-yoneticisi-518354-dolarlk-hisse-satt-93CH-4193104",
+   "kaynak": "Investing TR",
+   "ts": 1797049928000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "AppTech Payments yöneticisi Albert L. Lord, 110.000 hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/apptech-payments-yoneticisi-albert-l-lord-110000-hisse-satn-ald-93CH-4193103",
+   "kaynak": "Investing TR",
+   "ts": 1797049912000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Iconiq, yeni amiral gemisi girişim fonu için 5,66 milyar dolar topladı",
+   "link": "https://tr.investing.com/news/company-news/iconiq-yeni-amiral-gemisi-girisim-fonu-icin-566-milyar-dolar-toplad-4193101",
+   "kaynak": "Investing TR",
+   "ts": 1797049246000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "ABD Senatosu, hükümetin kapanmasını önlemeye yönelik geçici bütçe tasarısını onayladı",
@@ -1216,78 +1288,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "OpenAI’ın ilk tüketici donanım ürününün tanıtımı 2027’ye ertelendi",
-   "link": "https://tr.investing.com/news/company-news/openain-ilk-tuketici-cihaznn-tantm-2027ye-ertelendi-4193082",
-   "kaynak": "Investing TR",
-   "ts": 1797044464000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Public Policy Holding Company yetkilisi 37.860 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/public-policy-holding-company-yetkilisi-37860-dolarlk-hisse-satt-93CH-4193081",
-   "kaynak": "Investing TR",
-   "ts": 1797043638000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Public Policy Holding Company CEO’su 184.182 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/public-policy-holding-company-ceosu-184182-dolarlk-hisse-satt-93CH-4193080",
-   "kaynak": "Investing TR",
-   "ts": 1797043623000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Paysign yöneticisi 81.827 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/paysign-yoneticisi-81827-dolarlk-hisse-satt-93CH-4193079",
-   "kaynak": "Investing TR",
-   "ts": 1797043612000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "StubHub yöneticisi Mark Streams, 642.171 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/stubhub-yoneticisi-mark-streams-642171-dolarlk-hisse-satt-93CH-4193078",
-   "kaynak": "Investing TR",
-   "ts": 1797042719000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Legoland operatörünün borçları yükselirken Diameter ve Redwood kazanç sağladı",
-   "link": "https://tr.investing.com/news/company-news/legoland-operatorunun-borclar-yukselirken-diameter-ve-redwood-kazanc-saglad-4193076",
-   "kaynak": "Investing TR",
-   "ts": 1797042072000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "HeartFlow CEO, işlem planı kapsamında 1,33 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/heartflow-ceo-islem-plan-kapsamnda-133-milyon-dolarlk-hisse-satt-93CH-4193075",
-   "kaynak": "Investing TR",
-   "ts": 1797041847000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Agora CEO’su Zhao Bin, şirket hisselerinde 205.576 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/agora-ceosu-zhao-bin-sirket-hisselerinde-205576-dolar-degerinde-alm-yapt-93CH-4193074",
-   "kaynak": "Investing TR",
-   "ts": 1797041830000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Senate passes funding bill, averting government shutdown with hours to spare",
