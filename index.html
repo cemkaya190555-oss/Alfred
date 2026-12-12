@@ -882,7 +882,7 @@ function takvim(){const t=bugun();P.tAy=P.tAy||t.slice(0,7);P.tGun=P.tGun||t;con
 /* ---------- iplik torusu ---------- */
 let kdRaf=0;
 function kdBaslat(){cancelAnimationFrame(kdRaf);const c=$('#kdC');if(!c)return;const x=c.getContext('2d');let W=0,H=0,cx=0,cy=0,K=0;
- const NS=300,NP=36,ND=800,TW=Math.PI*2;const iplik=[],dugum=[],kivilcim=[];
+ const NS=300,NP=36,ND=800,TW=Math.PI*2;let yaw=0,yHiz=0,suruk=null;const OTO=TW/45000;const iplik=[],dugum=[],kivilcim=[];
  for(let i=0;i<NS;i++){const u0=Math.random()*TW,tw=(Math.random()-.5)*1.4,a=.06+Math.random()*.16;iplik.push({u0,tw,a,ph:Math.random()*TW})}
  for(let i=0;i<ND;i++)dugum.push({u:Math.random()*TW,v:Math.random()*TW,s:.002+Math.random()*.006,r:Math.random()<.08?1.8:1});
  for(let i=0;i<70;i++)kivilcim.push({u:Math.random()*TW,v:Math.random()*TW,l:.08+Math.random()*.22});
@@ -893,11 +893,11 @@ function kdBaslat(){cancelAnimationFrame(kdRaf);const c=$('#kdC');if(!c)return;c
   let x1=X*Math.cos(rot)-Y*Math.sin(rot),y1=X*Math.sin(rot)+Y*Math.cos(rot);
   // ekseni ekrana yatay çevir: torus yandan, hafif eğik
   const PH=.3;const bx=Z,by=y1,bz=x1;const ax=bx*Math.cos(PH)+bz*Math.sin(PH),az=-bx*Math.sin(PH)+bz*Math.cos(PH),ay=by;const y2=ay*Math.cos(tilt)-az*Math.sin(tilt),z2=ay*Math.sin(tilt)+az*Math.cos(tilt);
-  const p=3.2/(3.2+z2*.5);return [cx+ax*K*p,cy+y2*K*.92*p,z2]};
+  const cyw=Math.cos(yaw),syw=Math.sin(yaw),ax3=ax*cyw+z2*syw,z3=-ax*syw+z2*cyw;const p=3.2/(3.2+z3*.5);return [cx+ax3*K*p,cy+y2*K*.92*p,z3]};
  const az=matchMedia('(prefers-reduced-motion: reduce)').matches;let son=0,fr=0,ft=0;
  const kare=now=>{if(!c.isConnected)return;if(!W){boyut();kdRaf=requestAnimationFrame(kare);return}
   const dt=son?Math.min(48,now-son):16;son=now;fr++;if(now-ft>1000){const e=$('#hFps');if(e)e.textContent=fr;fr=0;ft=now}
-  const rot=now*.00012,tilt=.32,fl=now*.00035;const sp=$('#hSp');if(sp)sp.textContent=((rot*57.3)%360).toFixed(1);
+  const rot=now*.00012,tilt=.32,fl=now*.00035;if(!suruk&&!az){yHiz+=(OTO-yHiz)*Math.min(1,dt*.0025);yaw+=yHiz*dt}const sp=$('#hSp');if(sp)sp.textContent=((((yaw*57.3)%360)+360)%360).toFixed(1);const ay_=Math.abs(Math.cos(yaw));
   x.globalCompositeOperation='source-over';x.fillStyle='#070a12';x.fillRect(0,0,W,H);
   const g=x.createRadialGradient(cx,cy,0,cx,cy,K*1.6);g.addColorStop(0,'rgba(120,150,230,.10)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
   x.globalCompositeOperation='lighter';x.lineWidth=.7;
@@ -906,10 +906,14 @@ function kdBaslat(){cancelAnimationFrame(kdRaf);const c=$('#kdC');if(!c)return;c
   for(const p of dugum){if(!az)p.v+=p.s*dt*.12;const [X,Y,Z]=nok(p.u,p.v,rot,tilt);const al=.35+Z*.4;x.fillStyle=`rgba(235,242,255,${Math.max(.08,al)})`;x.fillRect(X,Y,p.r*1.2,p.r*1.2)}
   for(const q of kivilcim){const [X,Y,Z]=nok(q.u,q.v,rot,tilt);if(Z<-.2)continue;const vx=X-cx,vy=Y-cy,m=Math.hypot(vx,vy)||1;x.strokeStyle='rgba(220,232,255,.35)';x.lineWidth=.6;x.beginPath();x.moveTo(X,Y);x.lineTo(X+vx/m*K*q.l,Y+vy/m*K*q.l);x.stroke();x.fillStyle='rgba(235,242,255,.8)';x.fillRect(X+vx/m*K*q.l-1,Y+vy/m*K*q.l-1,2,2)}
   // merkez: parlak X ve karanlık yarık
-  const cg=x.createRadialGradient(cx,cy,0,cx,cy,K*.5);cg.addColorStop(0,'rgba(240,246,255,.3)');cg.addColorStop(1,'rgba(240,246,255,0)');x.fillStyle=cg;x.beginPath();x.ellipse(cx,cy,K*.45,K*.1,0,0,TW);x.fill();
-  x.globalCompositeOperation='source-over';x.fillStyle='#03050a';x.beginPath();x.ellipse(cx,cy,K*.06,K*.17,0,0,TW);x.fill();
+  const cg=x.createRadialGradient(cx,cy,0,cx,cy,K*.5);cg.addColorStop(0,'rgba(240,246,255,.3)');cg.addColorStop(1,'rgba(240,246,255,0)');x.fillStyle=cg;x.beginPath();x.ellipse(cx,cy,K*(.12+.33*ay_),K*.1,0,0,TW);x.fill();
+  x.globalCompositeOperation='source-over';x.globalAlpha=ay_*ay_;x.fillStyle='#03050a';x.beginPath();x.ellipse(cx,cy,K*.06,K*.17,0,0,TW);x.fill();x.globalAlpha=1;
   if(!az)kdRaf=requestAnimationFrame(kare)};
  kdRaf=requestAnimationFrame(kare);
+ c.style.touchAction='pan-y';let sx=0,st=0;
+ c.onpointerdown=e=>{suruk={x:e.clientX,t:performance.now()};sx=e.clientX;st=suruk.t;yHiz=0};
+ c.onpointermove=e=>{if(!suruk)return;const n=performance.now(),d=e.clientX-suruk.x;yaw+=d*.012;yHiz=n>suruk.t?d*.012/(n-suruk.t):0;suruk={x:e.clientX,t:n}};
+ c.onpointerup=c.onpointercancel=c.onpointerleave=()=>{if(suruk&&performance.now()-suruk.t>80)yHiz=0;yHiz=Math.max(-.02,Math.min(.02,yHiz));suruk=null};
  if(window._kdRo)window._kdRo.disconnect();window._kdRo=new ResizeObserver(boyut);window._kdRo.observe(c)}
 
 /* ---------- trade ---------- */
