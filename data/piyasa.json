@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T00:15:24+00:00",
+ "guncelleme": "2026-12-12T02:02:39+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,15 +33,15 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47139.14,
-   "degisim": 0.56
+   "deger": 47530.37,
+   "degisim": 1.39
   }
  ],
  "fiyatlar": {
   "AAPL": {
    "fiyat": 338.65,
    "para": "USD",
-   "degisim": -0.81
+   "degisim": -3.87
   },
   "AFYON.IS": {
    "fiyat": 10.14,
@@ -51,7 +51,7 @@
   "AMZN": {
    "fiyat": 252.39,
    "para": "USD",
-   "degisim": 1.0
+   "degisim": -2.0
   },
   "ASELS.IS": {
    "fiyat": 349.0,
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.688,
+   "fiyat": 5.744,
    "para": "USD",
-   "degisim": 1.92
+   "degisim": 2.92
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.4
   },
   "BTC-USD": {
-   "fiyat": 47139.14,
+   "fiyat": 47530.37,
    "para": "USD",
-   "degisim": 0.56
+   "degisim": 1.39
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1450.16,
+   "fiyat": 1458.65,
    "para": "USD",
-   "degisim": 0.14
+   "degisim": 0.73
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -126,17 +126,17 @@
   "GDXW": {
    "fiyat": 30.08,
    "para": "USD",
-   "degisim": 0.43
+   "degisim": -7.53
   },
   "GOOG": {
    "fiyat": 264.8,
    "para": "USD",
-   "degisim": -1.32
+   "degisim": -4.95
   },
   "GOOGL": {
    "fiyat": 268.85,
    "para": "USD",
-   "degisim": -1.15
+   "degisim": -4.85
   },
   "KCHOL.IS": {
    "fiyat": 178.6,
@@ -151,7 +151,7 @@
   "META": {
    "fiyat": 687.34,
    "para": "USD",
-   "degisim": 5.85
+   "degisim": 5.55
   },
   "METEN.IS": {
    "fiyat": 19.63,
@@ -159,24 +159,24 @@
    "degisim": -2.14
   },
   "MINA-USD": {
-   "fiyat": 0.0383,
+   "fiyat": 0.0377,
    "para": "USD",
-   "degisim": 1.82
+   "degisim": 0.22
   },
   "MSFT": {
    "fiyat": 439.91,
    "para": "USD",
-   "degisim": -0.38
+   "degisim": -3.93
   },
   "NVDA": {
    "fiyat": 127.53,
    "para": "USD",
-   "degisim": 1.56
+   "degisim": -3.98
   },
   "OKTA": {
    "fiyat": 195.5,
    "para": "USD",
-   "degisim": -0.4
+   "degisim": -6.26
   },
   "SDTTR.IS": {
    "fiyat": 8.94,
@@ -186,12 +186,12 @@
   "SECZ": {
    "fiyat": 4.88,
    "para": "USD",
-   "degisim": -8.79
+   "degisim": -17.01
   },
   "SOL-USD": {
-   "fiyat": 57.32,
+   "fiyat": 57.72,
    "para": "USD",
-   "degisim": -0.97
+   "degisim": -0.27
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -201,7 +201,7 @@
   "TSLA": {
    "fiyat": 349.17,
    "para": "USD",
-   "degisim": 0.37
+   "degisim": 0.04
   },
   "TUPRS.IS": {
    "fiyat": 317.5,
@@ -219,9 +219,9 @@
    "degisim": -0.0
   },
   "XRP-USD": {
-   "fiyat": 0.7749,
+   "fiyat": 0.7793,
    "para": "USD",
-   "degisim": -0.72
+   "degisim": -0.15
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -1191,109 +1191,118 @@
  },
  "haberler": [
   {
-   "baslik": "ChronoScale Holdings, 200 milyon dolarlık Seri D tercihli hisse senedi arzı başlattı",
-   "link": "https://tr.investing.com/news/sec-filings/chronoscale-holdings-200-milyon-dolarlk-seri-d-tercihli-hisse-senedi-arz-baslatt-93CH-4193016",
+   "baslik": "Senate passes funding bill, averting government shutdown with hours to spare",
+   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+   "kaynak": "CNBC",
+   "ts": 1797040719000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "CrowdStrike CEO George Kurtz, şirkete ait 2,39 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sirkete-ait-239-milyon-dolarlk-hisse-satt-93CH-4193069",
    "kaynak": "Investing TR",
-   "ts": 1797033065000,
+   "ts": 1797040076000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Lightspeed, Navan hisselerinden 11,7 milyon dolarlık satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-navan-hisselerinden-117-milyon-dolarlk-sats-yapt-93CH-4193015",
+   "baslik": "Universal Technical Institute yöneticisi 236.168 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/universal-technical-institute-yoneticisi-236168-dolarlk-hisse-satt-93CH-4193068",
    "kaynak": "Investing TR",
-   "ts": 1797032869000,
+   "ts": 1797040016000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Mel Williams, Ridgepost Capital hisselerinden 40.682 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/mel-williams-ridgepost-capital-hisselerinden-40682-dolar-degerinde-sats-yapt-93CH-4193014",
+   "baslik": "Bluejay Diagnostics yöneticisi 29 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/bluejay-diagnostics-yoneticisi-29-dolarlk-hisse-satt-93CH-4193067",
    "kaynak": "Investing TR",
-   "ts": 1797032817000,
+   "ts": 1797040012000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Principal Financial Group siber güvenlik olayı bildirdi, soruşturma başlattı",
-   "link": "https://tr.investing.com/news/sec-filings/principal-financial-group-siber-guvenlik-olay-bildirdi-sorusturma-baslatt-93CH-4193013",
+   "baslik": "Edwards Lifesciences yöneticisi 357.046 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/edwards-lifesciences-yoneticisi-357046-dolarlk-hisse-satt-93CH-4193064",
    "kaynak": "Investing TR",
-   "ts": 1797032812000,
+   "ts": 1797039112000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Hewlett Packard Enterprise yöneticisi Jeremy Cox, 2,32 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/hewlett-packard-enterprise-yoneticisi-jeremy-cox-232-milyon-dolarlk-hisse-satt-93CH-4193063",
+   "kaynak": "Investing TR",
+   "ts": 1797038245000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Q2 Holdings’ın COO’su 240.789 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/q2-holdingsn-coosu-240789-dolarlk-hisse-satt-93CH-4193061",
+   "kaynak": "Investing TR",
+   "ts": 1797038224000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Q2 Holdings yöneticisi Kirk Coleman, 443.257 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/q2-holdings-yoneticisi-kirk-coleman-443257-dolarlk-hisse-satt-93CH-4193062",
+   "kaynak": "Investing TR",
+   "ts": 1797038224000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Linkhome Holdings yönetim kurulu üyesi Xiaoyu Li istifa etti",
+   "link": "https://tr.investing.com/news/sec-filings/linkhome-holdings-yonetim-kurulu-uyesi-xiaoyu-li-istifa-etti-93CH-4193060",
+   "kaynak": "Investing TR",
+   "ts": 1797038193000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Blink Energy, Nasdaq’ta 1’e 30 ters hisse senedi bölünmesi gerçekleştirdi",
-   "link": "https://tr.investing.com/news/sec-filings/blink-energy-nasdaqta-1e-30-ters-hisse-senedi-bolunmesi-gerceklestirdi-93CH-4193012",
+   "baslik": "Cathie Wood’un ARK’ı X-Energy hissesi aldı, Shopify’ı sattı",
+   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-xenergy-hissesi-ald-shopify-satt-93CH-4193059",
    "kaynak": "Investing TR",
-   "ts": 1797032574000,
+   "ts": 1797038183000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Saba Capital, BNY Mellon Strategic Municipals’ta 163.863 dolar değerinde hisse aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-bny-mellon-strategic-municipalsta-163863-dolar-degerinde-hisse-ald-93CH-4193058",
+   "kaynak": "Investing TR",
+   "ts": 1797038176000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+   "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "kaynak": "CNBC",
+   "ts": 1797036312000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
    "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
    "kaynak": "CNBC",
    "ts": 1797032355000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "PetVivo Holdings, hisse başına 0,40 dolar fiyatla 10 milyon hisseye alım opsiyonu tanıdı",
-   "link": "https://tr.investing.com/news/sec-filings/petvivo-holdings-hisse-basna-040-dolar-fiyatla-10-milyon-hisseye-alm-opsiyonu-tand-93CH-4193011",
-   "kaynak": "Investing TR",
-   "ts": 1797032350000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "FTC Solar, kredi anlaşmasını değiştirdi ve 2,14 milyon dolarlık vadeli kredi sağladı",
-   "link": "https://tr.investing.com/news/sec-filings/ftc-solar-kredi-anlasmasn-degistirdi-ve-214-milyon-dolarlk-vadeli-kredi-saglad-93CH-4193010",
-   "kaynak": "Investing TR",
-   "ts": 1797032058000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Bioventus yönetim kurulu üyesi şirket hisselerini 5.575 dolar karşılığında sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/bioventus-yonetim-kurulu-uyesi-sirket-hisselerini-5575-dolar-karslgnda-satt-93CH-4193009",
-   "kaynak": "Investing TR",
-   "ts": 1797031925000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "ACADIA Pharmaceuticals yöneticisi 210.154 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/acadia-pharmaceuticals-yoneticisi-210154-dolarlk-hisse-satt-93CH-4193008",
-   "kaynak": "Investing TR",
-   "ts": 1797031918000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Reddit yöneticisi Mary Porter Gale 490.000 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/reddit-yoneticisi-mary-porter-gale-490000-dolarlk-hisse-satt-93CH-4193007",
-   "kaynak": "Investing TR",
-   "ts": 1797031911000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
-   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-   "kaynak": "CNBC",
-   "ts": 1797029545000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1306,15 +1315,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-   "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-   "kaynak": "CNBC",
-   "ts": 1797027940000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "New York Fed, rezerv yönetimi alımlarına yeniden başlayacak",
@@ -2279,25 +2279,25 @@
     "piyasa": "ABD",
     "fiyat": 687.34,
     "para": "USD",
-    "h1": 9.85,
-    "a1": 9.32,
-    "rsi": 62.5,
-    "sma50": 654.5,
-    "sma200": 627.43,
+    "h1": 9.53,
+    "a1": 7.16,
+    "rsi": 62.2,
+    "sma50": 656.03,
+    "sma200": 627.47,
     "zirveUzak": -11.61,
     "skor": 3.0,
     "gorunum": "Olumlu",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 63: nötr bölge",
-     "Son bir ayda +9,3% (güçlü momentum)"
+     "RSI 62: nötr bölge",
+     "Son bir ayda +7,2% (güçlü momentum)"
     ],
-    "vol": 46.7,
+    "vol": 46.6,
     "risk": "Yüksek",
     "dikkat": [
      "Yüksek oynaklık (yıllık ~%47); fiyat sert dalgalanabilir",
-     "Son bir haftada +9,9%; sert yükselişlerden sonra düzeltme sık görülür"
+     "Son bir haftada +9,5%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
@@ -2357,11 +2357,11 @@
     "piyasa": "ABD",
     "fiyat": 338.65,
     "para": "USD",
-    "h1": -2.09,
-    "a1": -4.77,
-    "rsi": 40.6,
-    "sma50": 345.97,
-    "sma200": 308.96,
+    "h1": -2.36,
+    "a1": -2.83,
+    "rsi": 40.8,
+    "sma50": 345.75,
+    "sma200": 308.62,
     "zirveUzak": -5.55,
     "skor": 0.0,
     "gorunum": "Nötr",
@@ -2370,7 +2370,7 @@
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 41: nötr bölge"
     ],
-    "vol": 26.1,
+    "vol": 27.3,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2426,11 +2426,11 @@
     "piyasa": "ABD",
     "fiyat": 439.91,
     "para": "USD",
-    "h1": -2.24,
-    "a1": -15.59,
+    "h1": -5.82,
+    "a1": -17.49,
     "rsi": 31.8,
-    "sma50": 511.04,
-    "sma200": 448.63,
+    "sma50": 512.46,
+    "sma200": 448.43,
     "zirveUzak": -20.85,
     "skor": -1.0,
     "gorunum": "Nötr",
@@ -2438,12 +2438,12 @@
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 32: nötr bölge",
-     "Son bir ayda -15,6% (zayıf momentum)"
+     "Son bir ayda -17,5% (zayıf momentum)"
     ],
-    "vol": 39.5,
+    "vol": 39.8,
     "risk": "Orta",
     "dikkat": [
-     "Son bir ayda -15,6%; düşüş trendi sürüyor olabilir"
+     "Son bir ayda -17,5%; düşüş trendi sürüyor olabilir"
     ]
    },
    {
@@ -2452,21 +2452,21 @@
     "piyasa": "ABD",
     "fiyat": 252.39,
     "para": "USD",
-    "h1": -0.84,
-    "a1": -5.18,
-    "rsi": 46.7,
-    "sma50": 256.49,
-    "sma200": 248.63,
+    "h1": -2.47,
+    "a1": -6.82,
+    "rsi": 46.3,
+    "sma50": 256.46,
+    "sma200": 248.42,
     "zirveUzak": -11.14,
     "skor": -1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 47: nötr bölge",
-     "Son bir ayda -5,2% (zayıf momentum)"
+     "RSI 46: nötr bölge",
+     "Son bir ayda -6,8% (zayıf momentum)"
     ],
-    "vol": 40.3,
+    "vol": 41.6,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2476,19 +2476,19 @@
     "piyasa": "ABD",
     "fiyat": 349.17,
     "para": "USD",
-    "h1": -14.97,
-    "a1": -10.66,
-    "rsi": 38.6,
-    "sma50": 382.03,
-    "sma200": 379.81,
+    "h1": -17.8,
+    "a1": -8.06,
+    "rsi": 38.4,
+    "sma50": 382.15,
+    "sma200": 380.12,
     "zirveUzak": -28.72,
     "skor": -1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 39: nötr bölge",
-     "Son bir ayda -10,7% (zayıf momentum)"
+     "RSI 38: nötr bölge",
+     "Son bir ayda -8,1% (zayıf momentum)"
     ],
     "vol": 70.9,
     "risk": "Yüksek",
@@ -2552,26 +2552,26 @@
     "piyasa": "ABD",
     "fiyat": 127.53,
     "para": "USD",
-    "h1": -8.13,
-    "a1": -26.59,
-    "rsi": 32.6,
-    "sma50": 184.84,
-    "sma200": 200.23,
+    "h1": -15.3,
+    "a1": -24.49,
+    "rsi": 31.7,
+    "sma50": 186.94,
+    "sma200": 200.53,
     "zirveUzak": -46.69,
     "skor": -3.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 33: nötr bölge",
-     "Son bir ayda -26,6% (zayıf momentum)",
+     "RSI 32: nötr bölge",
+     "Son bir ayda -24,5% (zayıf momentum)",
      "52 haftalık zirvenin -46,7% altında"
     ],
-    "vol": 116.7,
+    "vol": 116.1,
     "risk": "Yüksek",
     "dikkat": [
-     "Yüksek oynaklık (yıllık ~%117); fiyat sert dalgalanabilir",
-     "Son bir ayda -26,6%; düşüş trendi sürüyor olabilir"
+     "Yüksek oynaklık (yıllık ~%116); fiyat sert dalgalanabilir",
+     "Son bir ayda -24,5%; düşüş trendi sürüyor olabilir"
     ]
    },
    {
@@ -2580,11 +2580,11 @@
     "piyasa": "ABD",
     "fiyat": 268.85,
     "para": "USD",
-    "h1": -5.8,
-    "a1": -8.38,
-    "rsi": 37.1,
-    "sma50": 305.07,
-    "sma200": 335.03,
+    "h1": -7.84,
+    "a1": -6.45,
+    "rsi": 37.2,
+    "sma50": 306.39,
+    "sma200": 335.21,
     "zirveUzak": -33.22,
     "skor": -3.0,
     "gorunum": "Zayıf",
@@ -2592,12 +2592,14 @@
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
      "RSI 37: nötr bölge",
-     "Son bir ayda -8,4% (zayıf momentum)",
+     "Son bir ayda -6,4% (zayıf momentum)",
      "52 haftalık zirvenin -33,2% altında"
     ],
-    "vol": 41.5,
-    "risk": "Orta",
-    "dikkat": []
+    "vol": 55.7,
+    "risk": "Yüksek",
+    "dikkat": [
+     "Yüksek oynaklık (yıllık ~%56); fiyat sert dalgalanabilir"
+    ]
    },
    {
     "sembol": "KCHOL",
