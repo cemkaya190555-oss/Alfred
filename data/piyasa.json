@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T05:48:12+00:00",
+ "guncelleme": "2026-12-12T07:55:20+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47473.2,
-   "degisim": 1.27
+   "deger": 47462.25,
+   "degisim": 1.13
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.882,
+   "fiyat": 5.841,
    "para": "USD",
-   "degisim": 5.39
+   "degisim": 2.8
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.4
   },
   "BTC-USD": {
-   "fiyat": 47473.2,
+   "fiyat": 47462.25,
    "para": "USD",
-   "degisim": 1.27
+   "degisim": 1.13
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1457.01,
+   "fiyat": 1458.78,
    "para": "USD",
-   "degisim": 0.62
+   "degisim": 0.7
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -161,7 +161,7 @@
   "MINA-USD": {
    "fiyat": 0.0381,
    "para": "USD",
-   "degisim": 1.29
+   "degisim": -0.44
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.81,
+   "fiyat": 57.87,
    "para": "USD",
-   "degisim": -0.12
+   "degisim": 1.04
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -219,9 +219,9 @@
    "degisim": -0.0
   },
   "XRP-USD": {
-   "fiyat": 0.7799,
+   "fiyat": 0.7785,
    "para": "USD",
-   "degisim": -0.08
+   "degisim": 0.49
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -1191,94 +1191,184 @@
  },
  "haberler": [
   {
-   "baslik": "Axos Financial yöneticisi 172.614 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/axos-financial-yoneticisi-172614-dolarlk-hisse-satt-93CH-4193111",
+   "baslik": "Çin'in yerli üretim \"C919\" uçaklarıyla taşınan yolcu sayısı 10 milyona ulaştı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/cinin-yerli-uretim-c919-ucaklariyla-tasinan-yolcu-sayisi-10-milyona-ulasti/4156504",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797061514000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ABD'de geçici bütçe tasarısı Senatodan geçti",
+   "link": "https://www.bloomberght.com/abd-de-gecici-butce-tasarisi-senatodan-gecti-3797531",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797061268000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "SoftBank, Alice Huang bağlantısı endişesiyle SkyVault yatırımından çıktı",
+   "link": "https://tr.investing.com/news/company-news/softbank-alice-huang-baglants-endisesiyle-skyvault-yatrmndan-ckt-4193131",
    "kaynak": "Investing TR",
-   "ts": 1797052612000,
+   "ts": 1797061183000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Nuveen Churchill Direct Lending yöneticisi 8.504 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/nuveen-churchill-direct-lending-yoneticisi-8504-dolarlk-hisse-satn-ald-93CH-4193130",
+   "kaynak": "Investing TR",
+   "ts": 1797060709000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Cryoport yönetim kurulu üyesi 248.003 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cryoport-yonetim-kurulu-uyesi-248003-dolarlk-hisse-satt-93CH-4193110",
-   "kaynak": "Investing TR",
-   "ts": 1797051721000,
+   "baslik": "Anthropic/Amodei: Endişeler gerçeğe dönüşüyor",
+   "link": "https://www.bloomberght.com/anthropicamodei-endiseler-gercege-donusuyor-3797530",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797060288000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
+   "link": "https://www.bloomberght.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-3797529",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797059877000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Willamette Valley Vineyards başkanı 7.800 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/willamette-valley-vineyards-baskan-7800-dolarlk-hisse-satn-ald-93CH-4193109",
-   "kaynak": "Investing TR",
-   "ts": 1797051709000,
+   "baslik": "TİGEM 1120 ton mahsul buğday satacak",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tigem-1120-ton-mahsul-bugday-satacak/4156487",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797059577000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "Avro Bölgesi hisseleri İngiltere ve İsviçre’ye karşı üstünlüğünü geri kazanabilir mi?",
-   "link": "https://tr.investing.com/news/stock-market-news/avro-bolgesi-hisseleri-ingiltere-ve-isvicreye-kars-ustunlugunu-geri-kazanabilir-mi-4193108",
+   "baslik": "Anthropic, yıllık yeniden yapılanmada CoreWeave’in yerini alarak Nasdaq 100’e katılıyor",
+   "link": "https://tr.investing.com/news/stock-market-news/anthropic-yllk-yeniden-yaplanmada-nasdaq-100e-katlyor-coreweave-ayrlyor-4193128",
    "kaynak": "Investing TR",
-   "ts": 1797051461000,
+   "ts": 1797059167000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Lee Enterprises yöneticisi 260.713 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lee-enterprises-yoneticisi-260713-dolarlk-hisse-satn-ald-93CH-4193107",
+   "baslik": "Trump, yapay zeka destekli siber güvenlik memorandumunu imzaladı",
+   "link": "https://www.bloomberght.com/trump-yapay-zeka-destekli-siber-guvenlik-memorandumunu-imzaladi-3797528",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797059127000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Skydance yöneticisi Gerald Cardinale 11 milyon dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/skydance-yoneticisi-gerald-cardinale-11-milyon-dolarlk-hisse-satn-ald-93CH-4193127",
    "kaynak": "Investing TR",
-   "ts": 1797050880000,
+   "ts": 1797058944000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Adaptive Biotechnologies yöneticisi 2,22 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/adaptive-biotechnologies-yoneticisi-222-milyon-dolarlk-hisse-satt-93CH-4193106",
+   "baslik": "New York Fed rezerv alımlarına yeniden başlıyor",
+   "link": "https://www.bloomberght.com/new-york-fed-rezerv-alimlarina-yeniden-basliyor-3797527",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797058802000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "İran savaşı Körfez’deki deniz taşımacılığını tehdit ediyor",
+   "link": "https://tr.investing.com/news/economy-news/iran-savas-korfezdeki-deniz-tasmaclgn-tehdit-ediyor-4193125",
    "kaynak": "Investing TR",
-   "ts": 1797050821000,
+   "ts": 1797057715000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "International Seaways yöneticisi 593.583 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/international-seaways-yoneticisi-593583-dolarlk-hisse-satt-93CH-4193105",
+   "baslik": "Ethan Allen yönetim kurulu üyesi şirketten 70.780 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ethan-allen-yonetim-kurulu-uyesi-sirketten-70780-dolarlk-hisse-satn-ald-93CH-4193124",
    "kaynak": "Investing TR",
-   "ts": 1797050801000,
+   "ts": 1797057162000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "International Seaways yöneticisi 518.354 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/international-seaways-yoneticisi-518354-dolarlk-hisse-satt-93CH-4193104",
+   "baslik": "Teladoc Health CEO’su Charles Divita III, 135.636 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/teladoc-health-ceosu-charles-divita-iii-135636-dolarlk-hisse-satt-93CH-4193123",
    "kaynak": "Investing TR",
-   "ts": 1797049928000,
+   "ts": 1797057149000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "AppTech Payments yöneticisi Albert L. Lord, 110.000 hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/apptech-payments-yoneticisi-albert-l-lord-110000-hisse-satn-ald-93CH-4193103",
+   "baslik": "CRA International yöneticisi 531.000 dolardan fazla hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/cra-international-yoneticisi-531000-dolardan-fazla-hisse-satt-93CH-4193122",
    "kaynak": "Investing TR",
-   "ts": 1797049912000,
+   "ts": 1797057146000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Tango Therapeutics’in Ar-Ge başkanı 240.000 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/tango-therapeuticsin-arge-baskan-240000-dolarlk-hisse-satt-93CH-4193121",
+   "kaynak": "Investing TR",
+   "ts": 1797057135000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ekonomi ve siyaset gündemi- 12 Aralık 2026",
+   "link": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-12-aralik-2026-3797526",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797057066000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Sprouts Farmers Market yöneticisi 301.663 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/sprouts-farmers-market-yoneticisi-301663-dolarlk-hisse-satt-93CH-4193120",
+   "kaynak": "Investing TR",
+   "ts": 1797056262000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Europe is betting on homegrown energy startups to power its AI ambitions",
+   "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+   "kaynak": "CNBC",
+   "ts": 1797055201000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Iconiq, yeni amiral gemisi girişim fonu için 5,66 milyar dolar topladı",
-   "link": "https://tr.investing.com/news/company-news/iconiq-yeni-amiral-gemisi-girisim-fonu-icin-566-milyar-dolar-toplad-4193101",
-   "kaynak": "Investing TR",
-   "ts": 1797049246000,
-   "bolge": "tr",
+   "baslik": "A pro-business mayor is shaking up France’s presidential race",
+   "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+   "kaynak": "CNBC",
+   "ts": 1797055201000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 1
+   "puan": 0
   },
   {
    "baslik": "ABD Senatosu, hükümetin kapanmasını önlemeye yönelik geçici bütçe tasarısını onayladı",
@@ -1812,15 +1902,6 @@
    "puan": 0
   },
   {
-   "baslik": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-   "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
-   "kaynak": "CNBC",
-   "ts": 1796990609000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 5
-  },
-  {
    "baslik": "Trump'tan Netanyahu değerlendirmesi: Artık zamanı gelmişti",
    "link": "https://www.bloomberght.com/trump-tan-netanyahu-degerlendirmesi-artik-zamani-gelmisti-3797479",
    "kaynak": "Bloomberg HT",
@@ -2073,24 +2154,6 @@
    "puan": 0
   },
   {
-   "baslik": "Motorlu araç sigortalarında hasar ve tazminat işlemlerine yeni düzenleme",
-   "link": "https://www.aa.com.tr/tr/ekonomi/motorlu-arac-sigortalarinda-hasar-ve-tazminat-islemlerine-yeni-duzenleme/4155349",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796974536000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "TCMB'nin aralık ayı Piyasa Katılımcıları Anketi yayımlandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tcmbnin-aralik-ayi-piyasa-katilimcilari-anketi-yayimlandi/4155348",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796974530000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
    "baslik": "Ekim'de toplam ciro endeksi yıllık yüzde 29 arttı",
    "link": "https://www.bloomberght.com/ekim-de-toplam-ciro-endeksi-yillik-yuzde-29-artti-3797431",
    "kaynak": "Bloomberg HT",
@@ -2181,6 +2244,15 @@
    "puan": 1
   },
   {
+   "baslik": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+   "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+   "kaynak": "CNBC",
+   "ts": 1796968801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Petrol Ağustos'tan beri en düşük seviyesinde",
    "link": "https://www.bloomberght.com/petrol-haftayi-dususle-kapatmaya-hazirlaniyor-3797393",
    "kaynak": "Bloomberg HT",
@@ -2194,78 +2266,6 @@
    "link": "https://www.bloomberght.com/kuresel-piyasalarda-satis-derinlesti-3797392",
    "kaynak": "Bloomberg HT",
    "ts": 1796967753000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Benzine zam yapıldı",
-   "link": "https://www.bloomberght.com/benzine-zam-yapildi-3797391",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796966801000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Temsilciler Meclisi'nden Trump'a İran freni",
-   "link": "https://www.bloomberght.com/temsilciler-meclisi-nden-trump-a-iran-freni-3797390",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796966570000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Yapay zekâ hisselerindeki satış doları güçlendirdi",
-   "link": "https://www.bloomberght.com/yapay-zek-hisselerindeki-satis-dolari-guclendirdi-3797389",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796966108000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ekonomi ve siyaset gündemi- 11 Aralık 2026",
-   "link": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-11-aralik-2026-3797388",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796965344000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1796952949000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-   "link": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-   "kaynak": "CNBC",
-   "ts": 1796950576000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-   "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "kaynak": "CNBC",
-   "ts": 1796943214000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Resmi Gazete'de bugün (11.12.2026)",
-   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-11122026-3797387",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796942730000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
