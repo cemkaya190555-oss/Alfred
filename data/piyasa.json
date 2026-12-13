@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T23:15:29+00:00",
+ "guncelleme": "2026-12-13T00:24:55+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47516.46,
-   "degisim": 1.25
+   "deger": 47705.01,
+   "degisim": 1.65
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.706,
+   "fiyat": 5.745,
    "para": "USD",
-   "degisim": 0.43
+   "degisim": 1.11
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 47516.46,
+   "fiyat": 47705.01,
    "para": "USD",
-   "degisim": 1.25
+   "degisim": 1.65
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1454.75,
+   "fiyat": 1462.24,
    "para": "USD",
-   "degisim": 0.42
+   "degisim": 0.94
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -159,9 +159,9 @@
    "degisim": -0.96
   },
   "MINA-USD": {
-   "fiyat": 0.0368,
+   "fiyat": 0.0371,
    "para": "USD",
-   "degisim": -3.84
+   "degisim": -3.05
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.03,
+   "fiyat": 57.41,
    "para": "USD",
-   "degisim": -0.43
+   "degisim": 0.24
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7759,
+   "fiyat": 0.782,
    "para": "USD",
-   "degisim": 0.15
+   "degisim": 0.94
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -1191,6 +1191,24 @@
  },
  "haberler": [
   {
+   "baslik": "’Dot-com doları’ bize ’yapay zeka doları’ hakkında ne öğretebilir?",
+   "link": "https://tr.investing.com/news/stock-market-news/dotcom-dolar-bize-yapay-zeka-dolar-hakknda-ne-ogretebilir-4193245",
+   "kaynak": "Investing TR",
+   "ts": 1797119779000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Oil States International yöneticisi 125.136 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/oil-states-international-yoneticisi-125136-dolarlk-hisse-satt-93CH-4193244",
+   "kaynak": "Investing TR",
+   "ts": 1797118317000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "Avrupa, paranın satın alamadığı şeylerde kazanıyor. Peki nasıl?",
    "link": "https://tr.investing.com/news/economy-news/avrupa-parann-satn-alamadg-seylerde-kazanyor-peki-nasl-4193242",
    "kaynak": "Investing TR",
@@ -1281,29 +1299,11 @@
    "puan": 2
   },
   {
-   "baslik": "Fidelity D&D Bancorp yönetim kurulu başkanı 14.963 dolarlık hisse aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/fidelity-dd-bancorp-yonetim-kurulu-baskan-14963-dolarlk-hisse-ald-93CH-4193230",
-   "kaynak": "Investing TR",
-   "ts": 1797107511000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
    "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
    "kaynak": "CNBC",
    "ts": 1797107294000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Vance, Miami G20 öncesi CEO’lara \"küreselleşme dönemi bitti\" diyecek",
-   "link": "https://tr.investing.com/news/economy-news/vance-miami-g20-oncesi-ceolara-kuresellesme-donemi-bitti-diyecek-4193228",
-   "kaynak": "Investing TR",
-   "ts": 1797107085000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
