@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T05:11:03+00:00",
+ "guncelleme": "2026-12-13T07:17:46+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48402.65,
-   "degisim": 3.14
+   "deger": 48464.36,
+   "degisim": 1.81
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.826,
+   "fiyat": 5.829,
    "para": "USD",
-   "degisim": 2.54
+   "degisim": 1.95
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 48402.65,
+   "fiyat": 48464.36,
    "para": "USD",
-   "degisim": 3.14
+   "degisim": 1.81
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1485.59,
+   "fiyat": 1489.56,
    "para": "USD",
-   "degisim": 2.55
+   "degisim": 2.19
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -161,7 +161,7 @@
   "MINA-USD": {
    "fiyat": 0.0372,
    "para": "USD",
-   "degisim": -2.79
+   "degisim": 0.64
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 58.29,
+   "fiyat": 57.99,
    "para": "USD",
-   "degisim": 1.77
+   "degisim": 1.58
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7901,
+   "fiyat": 0.7903,
    "para": "USD",
-   "degisim": 1.98
+   "degisim": 1.65
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -1191,6 +1191,114 @@
  },
  "haberler": [
   {
+   "baslik": "Rusya, Çin'e doğal gaz taşıyan Sibirya'nın Gücü boru hattının kapasitesini artıracak",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rusya-cine-dogal-gaz-tasiyan-sibiryanin-gucu-boru-hattinin-kapasitesini-artiracak/4157192",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797145847000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "CTT Pharmaceutical yöneticisi şirketten 180 dolar değerinde hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ctt-pharmaceutical-yoneticisi-sirketten-180-dolar-degerinde-hisse-satn-ald-93CH-4193274",
+   "kaynak": "Investing TR",
+   "ts": 1797144406000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ekonomi ve siyaset gündemi- 13 Aralık 2026",
+   "link": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-13-aralik-2026-3797549",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797143922000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İran savaşı enerji krizini derinleştiriyor: ABD, Çin’e petrol ihracatının kesildiğini açıkladı",
+   "link": "https://tr.investing.com/news/economy-news/iran-savas-enerji-krizini-derinlestiriyor-abd-cine-petrol-ihracatnn-kesildigini-acklad-4193272",
+   "kaynak": "Investing TR",
+   "ts": 1797143455000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 6
+  },
+  {
+   "baslik": "Community West Bancshares yöneticisi 46.070 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/community-west-bancshares-yoneticisi-46070-dolarlk-hisse-satn-ald-93CH-4193269",
+   "kaynak": "Investing TR",
+   "ts": 1797141712000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+   "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+   "kaynak": "CNBC",
+   "ts": 1797141601000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Auto industry slump gives booming defense sector a hiring boost",
+   "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+   "kaynak": "CNBC",
+   "ts": 1797141601000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "30 milyar dolarlık cüzdan göçü kripto varlıkları yeniden şekillendiriyor",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-30-milyar-dolarlk-cuzdan-gocuyle-48-bin-dolarn-uzerinde-seyrediyor-4193270",
+   "kaynak": "Investing TR",
+   "ts": 1797141583000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Comfort Systems USA CEO’su 5,66 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/comfort-systems-usa-ceosu-566-milyon-dolarlk-hisse-satt-93CH-4193268",
+   "kaynak": "Investing TR",
+   "ts": 1797139924000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Artivion yöneticisi Lance A. Berry, 373.995 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/artivion-yoneticisi-lance-a-berry-373995-dolarlk-hisse-satt-93CH-4193267",
+   "kaynak": "Investing TR",
+   "ts": 1797139922000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Essential Utilities yöneticisi 11.774 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/essential-utilities-yoneticisi-11774-dolarlk-hisse-satt-93CH-4193266",
+   "kaynak": "Investing TR",
+   "ts": 1797139016000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Crexendo yöneticisi Jon Brinton, 23.450 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/crexendo-yoneticisi-jon-brinton-23450-dolarlk-hisse-satn-ald-93CH-4193263",
+   "kaynak": "Investing TR",
+   "ts": 1797138145000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "Hasbro CFO Gina Goetter şirkete ait 325.535 dolarlık hisse sattı",
    "link": "https://tr.investing.com/news/insider-trading-news/hasbro-cfo-gina-goetter-sirkete-ait-325535-dolarlk-hisse-satt-93CH-4193262",
    "kaynak": "Investing TR",
@@ -1207,78 +1315,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Hindistan’ın 814 milyar dolarlık borsa toparlanması 2027’de sınavla karşı karşıya",
-   "link": "https://tr.investing.com/news/stock-market-news/hindistann-814-milyar-dolarlk-borsa-toparlanmas-2027de-snavla-kars-karsya-4193259",
-   "kaynak": "Investing TR",
-   "ts": 1797136338000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Trump, Putin’in G20 zirvesine sanal olarak katılacağını açıkladı; Zelenskyy davet edilmedi",
-   "link": "https://tr.investing.com/news/economy-news/trump-putinin-g20-zirvesine-sanal-olarak-katlacagn-acklad-zelenskyy-davet-edilmedi-4193257",
-   "kaynak": "Investing TR",
-   "ts": 1797133871000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Yapay zekanın yanıtlaması gereken 5 acil yönetişim sorunu",
-   "link": "https://tr.investing.com/news/stock-market-news/yapay-zekann-yantlamas-gereken-5-acil-yonetisim-sorunu-4193254",
-   "kaynak": "Investing TR",
-   "ts": 1797129286000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Burnham, G20 zirvesinde küresel yapay zeka güvenlik anlaşması arayacak",
-   "link": "https://tr.investing.com/news/economy-news/burnham-g20-zirvesinde-kuresel-yapay-zeka-guvenlik-anlasmas-arayacak-4193252",
-   "kaynak": "Investing TR",
-   "ts": 1797127709000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Citi Trends yönetim kurulu üyesi şirket hissesi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/citi-trends-yonetim-kurulu-uyesi-sirket-hissesi-satn-ald-93CH-4193251",
-   "kaynak": "Investing TR",
-   "ts": 1797126400000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "SK Hynix kaldıraçlı ETF çöküşü Asya’da düzenleyici baskıyı artırdı",
-   "link": "https://tr.investing.com/news/stock-market-news/sk-hynix-kaldracl-etf-cokusu-asyada-duzenleyici-basky-artrd-4193249",
-   "kaynak": "Investing TR",
-   "ts": 1797123417000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Japan Post, Aflac hisselerinden 1,37 milyon dolar elde etti",
-   "link": "https://tr.investing.com/news/insider-trading-news/japan-post-aflac-hisselerinden-137-milyon-dolar-elde-etti-93CH-4193248",
-   "kaynak": "Investing TR",
-   "ts": 1797121023000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Retractable Technologies CEO şirket hissesi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/retractable-technologies-ceo-sirket-hissesi-satn-ald-93CH-4193247",
-   "kaynak": "Investing TR",
-   "ts": 1797120998000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Trump signs funding bill to avoid government shutdown",
@@ -1758,15 +1794,6 @@
    "puan": 0
   },
   {
-   "baslik": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-   "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-   "kaynak": "CNBC",
-   "ts": 1797032355000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
    "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
    "kaynak": "CNBC",
@@ -1886,7 +1913,7 @@
   {
    "baslik": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
    "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "kaynak": "CNBC",
+   "kaynak": "CNBC Finance",
    "ts": 1797018722000,
    "bolge": "dunya",
    "onemli": true,
@@ -2208,15 +2235,6 @@
    "puan": 2
   },
   {
-   "baslik": "EÜAŞ 500 MW'lık batarya projesini yatırım planına aldı",
-   "link": "https://www.bloomberght.com/euas-500-mwlik-batarya-projesini-yatirim-planina-aldi-3797471",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796984816000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "AB, kritik ilaç tedarikindeki sıkıntıları üretimi artırarak aşmayı hedefliyor",
    "link": "https://www.aa.com.tr/tr/ekonomi/ab-kritik-ilac-tedarikindeki-sikintilari-uretimi-artirarak-asmayi-hedefliyor/4155578",
    "kaynak": "AA Ekonomi",
@@ -2235,15 +2253,6 @@
    "puan": 0
   },
   {
-   "baslik": "Trakya 2026'yı 2,7 milyar dolarlık ihracatla kapatmaya hazırlanıyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/trakya-2026yi-2-7-milyar-dolarlik-ihracatla-kapatmaya-hazirlaniyor/4155422",
-   "kaynak": "AA Ekonomi",
-   "ts": 1796976586000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Beyaz et sektörü Çin'e ihracata hazır",
    "link": "https://www.aa.com.tr/tr/ekonomi/beyaz-et-sektoru-cine-ihracata-hazir/4155413",
    "kaynak": "AA Ekonomi",
@@ -2257,15 +2266,6 @@
    "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
    "kaynak": "CNBC",
    "ts": 1796968801000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1796952949000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
