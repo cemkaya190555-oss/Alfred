@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T15:26:44+00:00",
+ "guncelleme": "2026-12-13T17:25:08+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47856.17,
-   "degisim": 0.53
+   "deger": 47779.71,
+   "degisim": 0.37
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.816,
+   "fiyat": 5.773,
    "para": "USD",
-   "degisim": 1.72
+   "degisim": 0.97
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 47856.17,
+   "fiyat": 47779.71,
    "para": "USD",
-   "degisim": 0.53
+   "degisim": 0.37
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1480.06,
+   "fiyat": 1474.0,
    "para": "USD",
-   "degisim": 1.53
+   "degisim": 1.12
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -159,9 +159,9 @@
    "degisim": -0.96
   },
   "MINA-USD": {
-   "fiyat": 0.0374,
+   "fiyat": 0.037,
    "para": "USD",
-   "degisim": 1.18
+   "degisim": 0.1
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.55,
+   "fiyat": 57.74,
    "para": "USD",
-   "degisim": 0.81
+   "degisim": 1.14
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7822,
+   "fiyat": 0.7862,
    "para": "USD",
-   "degisim": 0.61
+   "degisim": 1.13
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -1191,6 +1191,105 @@
  },
  "haberler": [
   {
+   "baslik": "Japan Post Holdings, Aflac hisselerini 1,29 milyon dolara sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/japan-post-holdings-aflac-hisselerini-129-milyon-dolara-satt-93CH-4193326",
+   "kaynak": "Investing TR",
+   "ts": 1797181327000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "RBC Bearings’in Başkan Yardımcısı John Feeney, 78.771 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/rbc-bearingsin-baskan-yardmcs-john-feeney-78771-dolarlk-hisse-satt-93CH-4193325",
+   "kaynak": "Investing TR",
+   "ts": 1797180433000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Artivion yöneticisi Amy Horton, 125.401 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/artivion-yoneticisi-amy-horton-125401-dolarlk-hisse-satt-93CH-4193324",
+   "kaynak": "Investing TR",
+   "ts": 1797178607000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
+   "link": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
+   "kaynak": "CNBC",
+   "ts": 1797177901000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+   "kaynak": "CNBC",
+   "ts": 1797176791000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "4 big things we're watching in the stock market this week",
+   "link": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+   "kaynak": "CNBC",
+   "ts": 1797176454000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Church & Dwight yöneticisi 1,31 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/church--dwight-yoneticisi-131-milyon-dolarlk-hisse-satt-93CH-4193322",
+   "kaynak": "Investing TR",
+   "ts": 1797175924000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Northrim BanCorp yöneticisi Shauna Hegna 1.085 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/northrim-bancorp-yoneticisi-shauna-hegna-1085-dolarlk-hisse-satn-ald-93CH-4193321",
+   "kaynak": "Investing TR",
+   "ts": 1797175889000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Vietnam, ABD’nin sanayi mallarındaki tarifeleri kaldıracak",
+   "link": "https://tr.investing.com/news/economy-news/vietnam-abdnin-sanayi-mallarndaki-tarifeleri-kaldracak-4193320",
+   "kaynak": "Investing TR",
+   "ts": 1797175808000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Özel okul sayısı artıyor, öğrenci azalıyor",
+   "link": "https://www.bloomberght.com/ozel-okul-sayisi-artiyor-ogrenci-azaliyor-3797559",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797175559000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Customers Bancorp CEO’su 359.844 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/customers-bancorp-ceosu-359844-dolarlk-hisse-satn-ald-93CH-4193319",
+   "kaynak": "Investing TR",
+   "ts": 1797175010000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "İran'da doğalgaz kesintileri sürüyor",
    "link": "https://www.bloomberght.com/iran-da-dogalgaz-kesintileri-suruyor-3797558",
    "kaynak": "Bloomberg HT",
@@ -1263,42 +1362,6 @@
    "puan": 0
   },
   {
-   "baslik": "Cullinan’ın CLN-049’u AML denemesinde yüzde 52,6 yanıt oranı gösterdi",
-   "link": "https://tr.investing.com/news/company-news/cullinann-cln049u-aml-denemesinde-yuzde-526-yant-oran-gosterdi-93CH-4193313",
-   "kaynak": "Investing TR",
-   "ts": 1797170739000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Kroger hazinecisi Carin Fike, 445.901 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/kroger-hazinecisi-carin-fike-445901-dolarlk-hisse-satt-93CH-4193312",
-   "kaynak": "Investing TR",
-   "ts": 1797169620000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Kroger’ın kontrolörü Brian Nichols, şirkete ait 75.578 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/krogern-kontroloru-brian-nichols-sirkete-ait-75578-dolarlk-hisse-satt-93CH-4193311",
-   "kaynak": "Investing TR",
-   "ts": 1797169602000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Exxon Mobil, Mozambik ve PNG’de 45 milyar dolarlık LNG projelerini onaylayacak",
-   "link": "https://tr.investing.com/news/company-news/exxon-mobil-mozambik-ve-pngde-45-milyar-dolarlk-lng-projelerini-onaylayacak-4193309",
-   "kaynak": "Investing TR",
-   "ts": 1797169355000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
    "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
    "kaynak": "CNBC",
@@ -1315,15 +1378,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Sypris Solutions yöneticisi 15.826 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/sypris-solutions-yoneticisi-15826-dolarlk-hisse-satt-93CH-4193308",
-   "kaynak": "Investing TR",
-   "ts": 1797166923000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
@@ -1351,24 +1405,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Donaldson CEO’su 12,1 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/donaldson-ceosu-121-milyon-dolarlk-hisse-satt-93CH-4193307",
-   "kaynak": "Investing TR",
-   "ts": 1797165998000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "BofA: Yapay zeka harcama endişeleri bu piyasayı cazip kılıyor",
-   "link": "https://tr.investing.com/news/stock-market-news/bofa-yapay-zeka-harcama-endiseleri-bu-piyasay-cazip-klyor-4193305",
-   "kaynak": "Investing TR",
-   "ts": 1797165335000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Bakan Kacır, Türkiye'nin uzay alanındaki yeni hedeflerini paylaştı",
@@ -1684,15 +1720,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-   "link": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
-   "kaynak": "CNBC",
-   "ts": 1797089594000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 4
   },
   {
    "baslik": "Belçika'da hükümet düştü: Başbakan De Wever istifa etti",
@@ -2037,15 +2064,6 @@
    "puan": 3
   },
   {
-   "baslik": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-   "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-   "kaynak": "CNBC",
-   "ts": 1797025351000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
    "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
    "kaynak": "CNBC",
@@ -2181,15 +2199,6 @@
    "puan": 0
   },
   {
-   "baslik": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-   "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-   "kaynak": "CNBC",
-   "ts": 1797012332000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Yaş meyve sebze üreticilerinden Rusya çağrısı",
    "link": "https://www.bloomberght.com/yas-meyve-sebze-ureticilerinden-rusya-cagrisi-3797511",
    "kaynak": "Bloomberg HT",
@@ -2257,15 +2266,6 @@
    "link": "https://www.bloomberght.com/hurmuz-de-deniz-trafigi-yuzde-80-azaldi-3797496",
    "kaynak": "Bloomberg HT",
    "ts": 1797002284000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "DTÖ: Yapay zeka bağlantılı yatırımlar ticareti destekliyor",
-   "link": "https://www.bloomberght.com/dto-yapay-zeka-baglantili-yatirimlar-ticareti-destekliyor-3797492",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796999965000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
