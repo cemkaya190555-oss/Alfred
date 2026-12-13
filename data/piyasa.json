@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T11:36:24+00:00",
+ "guncelleme": "2026-12-13T13:43:39+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47718.45,
-   "degisim": 0.24
+   "deger": 47937.54,
+   "degisim": 0.7
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.868,
+   "fiyat": 5.82,
    "para": "USD",
-   "degisim": 2.63
+   "degisim": 1.79
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 47718.45,
+   "fiyat": 47937.54,
    "para": "USD",
-   "degisim": 0.24
+   "degisim": 0.7
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1476.89,
+   "fiyat": 1480.44,
    "para": "USD",
-   "degisim": 1.32
+   "degisim": 1.56
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -159,9 +159,9 @@
    "degisim": -0.96
   },
   "MINA-USD": {
-   "fiyat": 0.0374,
+   "fiyat": 0.037,
    "para": "USD",
-   "degisim": 1.18
+   "degisim": 0.1
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.68,
+   "fiyat": 57.53,
    "para": "USD",
-   "degisim": 1.03
+   "degisim": 0.77
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7827,
+   "fiyat": 0.7852,
    "para": "USD",
-   "degisim": 0.68
+   "degisim": 1.0
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -1191,6 +1191,141 @@
  },
  "haberler": [
   {
+   "baslik": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "kaynak": "CNBC",
+   "ts": 1797169254000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+   "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+   "kaynak": "CNBC",
+   "ts": 1797169075000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Sypris Solutions yöneticisi 15.826 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/sypris-solutions-yoneticisi-15826-dolarlk-hisse-satt-93CH-4193308",
+   "kaynak": "Investing TR",
+   "ts": 1797166923000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+   "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+   "kaynak": "CNBC",
+   "ts": 1797166801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "AI is changing how shoppers find gifts this holiday season",
+   "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+   "kaynak": "CNBC",
+   "ts": 1797166801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
+   "link": "https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html",
+   "kaynak": "CNBC",
+   "ts": 1797166801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Donaldson CEO’su 12,1 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/donaldson-ceosu-121-milyon-dolarlk-hisse-satt-93CH-4193307",
+   "kaynak": "Investing TR",
+   "ts": 1797165998000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "BofA: Yapay zeka harcama endişeleri bu piyasayı cazip kılıyor",
+   "link": "https://tr.investing.com/news/stock-market-news/bofa-yapay-zeka-harcama-endiseleri-bu-piyasay-cazip-klyor-4193305",
+   "kaynak": "Investing TR",
+   "ts": 1797165335000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Donaldson’ın hukuk direktörü 1,72 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/donaldsonn-hukuk-direktoru-172-milyon-dolarlk-hisse-satt-93CH-4193303",
+   "kaynak": "Investing TR",
+   "ts": 1797165129000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Bakan Kacır, Türkiye'nin uzay alanındaki yeni hedeflerini paylaştı",
+   "link": "https://www.bloomberght.com/bakan-kacir-turkiye-nin-uzay-alanindaki-yeni-hedeflerini-paylasti-3797555",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797164233000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Legacy Housing’in yüzde 10 hissedarı 488.235 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/legacy-housingin-yuzde-10-hissedar-488235-dolarlk-hisse-satt-93CH-4193302",
+   "kaynak": "Investing TR",
+   "ts": 1797164212000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "2027 Zor Geçecek Ama Umutsuz Değil",
+   "link": "https://www.bloomberght.com/2027-zor-gececek-ama-umutsuz-degil-3797554",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797162647000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Provident Financial yöneticisi 95.384 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/provident-financial-yoneticisi-95384-dolarlk-hisse-satt-93CH-4193301",
+   "kaynak": "Investing TR",
+   "ts": 1797162421000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "InvestingPro Adil Değer modeli, Türk sağlık hissesinde yüzde 41 kazancı öngördü",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-adil-deger-modeli-turk-saglk-hissesinde-yuzde-41-kazanc-ongordu-93CH-4193300",
+   "kaynak": "Investing TR",
+   "ts": 1797162267000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "InvestingPro’nun Adil Değer modeli, CLEBI’nin %37’lik düşüşünü önceden işaret etti",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-clebinin-37lik-dususunu-onceden-isaret-etti-93CH-4193299",
+   "kaynak": "Investing TR",
+   "ts": 1797161955000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Carter Bankshares başkanı şirkete ait 32.556 dolarlık hisse sattı",
    "link": "https://tr.investing.com/news/insider-trading-news/carter-bankshares-baskan-sirkete-ait-32556-dolarlk-hisse-satt-93CH-4193298",
    "kaynak": "Investing TR",
@@ -1209,60 +1344,6 @@
    "puan": 1
   },
   {
-   "baslik": "InvestingPro’nun Adil Değer modeli MP Materials’ın yüzde 48’lik düşüşünü öngördü",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-mp-materialsn-yuzde-48lik-dususunu-ongordu-93CH-4193296",
-   "kaynak": "Investing TR",
-   "ts": 1797159836000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Goldman Sachs, büyüme şoklarına karşı dövizde nasıl pozisyon alınır?",
-   "link": "https://tr.investing.com/news/forex-news/goldman-sachs-buyume-soklarna-kars-dovizde-nasl-pozisyon-alnr-4193295",
-   "kaynak": "Investing TR",
-   "ts": 1797159600000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Wall Street iki faiz artırımını daha kaldırabilir mi? UBS’den 2027 değerlendirmesi",
-   "link": "https://tr.investing.com/news/economy-news/wall-street-iki-faiz-artrmn-daha-kaldrabilir-mi-ubsden-2027-degerlendirmesi-4193294",
-   "kaynak": "Investing TR",
-   "ts": 1797159200000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Galaxy Gaming yöneticisi Bryan Waters, 13.574 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/galaxy-gaming-yoneticisi-bryan-waters-13574-dolarlk-hisse-satn-ald-93CH-4193293",
-   "kaynak": "Investing TR",
-   "ts": 1797158849000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Altın ve gümüşte düşüş bitti mi? Altında 3.745, gümüşte 44,32 dolar kritik",
-   "link": "https://tr.investing.com/news/economy-news/altn-ve-gumuste-dusus-bitti-mi-altnda-3745-gumuste-4432-dolar-kritik-4193292",
-   "kaynak": "Investing TR",
-   "ts": 1797158587000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Citi’nin FOMC sonrası döviz stratejisi: Dolara karşı satılacak 2 para birimi",
-   "link": "https://tr.investing.com/news/forex-news/citinin-fomc-sonras-doviz-stratejisi-dolara-kars-satlacak-2-para-birimi-4193290",
-   "kaynak": "Investing TR",
-   "ts": 1797157431000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 4
-  },
-  {
    "baslik": "Putin: Avrupa'nın olası saldırısına hazırız",
    "link": "https://www.bloomberght.com/putin-avrupa-nin-olasi-saldirisina-haziriz-3797553",
    "kaynak": "Bloomberg HT",
@@ -1272,15 +1353,6 @@
    "puan": 0
   },
   {
-   "baslik": "Ukrayna savaşı Karadeniz ticaretini tehdit ediyor, Rusya’nın toprak kazanımları yavaşlıyor",
-   "link": "https://tr.investing.com/news/economy-news/ukrayna-savas-karadeniz-ticaretini-tehdit-ediyor-rusyann-toprak-kazanmlar-yavaslyor-4193288",
-   "kaynak": "Investing TR",
-   "ts": 1797155522000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Türkiye'de yat turizminin kapasitesi 4 yeni marinayla artacak",
    "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-yat-turizminin-kapasitesi-4-yeni-marinayla-artacak/4157327",
    "kaynak": "AA Ekonomi",
@@ -1288,15 +1360,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Primis Financial yöneticisi şirketten 3.825 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/primis-financial-yoneticisi-sirketten-3825-dolarlk-hisse-satn-ald-93CH-4193287",
-   "kaynak": "Investing TR",
-   "ts": 1797155195000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Türkiye'nin doğal gaz ithalatı ekimde yüzde 0,32 azaldı",
@@ -1920,15 +1983,6 @@
    "puan": 0
   },
   {
-   "baslik": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-   "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-   "kaynak": "CNBC",
-   "ts": 1797036312000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
    "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
    "kaynak": "CNBC",
@@ -1945,15 +1999,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-   "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-   "kaynak": "CNBC",
-   "ts": 1797025404000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Principal outage: What to know as millions of customers can’t access 401(k)s",
@@ -2019,15 +2064,6 @@
    "puan": 0
   },
   {
-   "baslik": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-   "kaynak": "CNBC",
-   "ts": 1797020600000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Japonya savunmaya 5 yılda 411 milyar dolar harcayacak",
    "link": "https://www.bloomberght.com/japonya-savunmaya-5-yilda-411-milyar-dolar-harcayacak-3797522",
    "kaynak": "Bloomberg HT",
@@ -2071,15 +2107,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-   "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-   "kaynak": "CNBC",
-   "ts": 1797015601000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Fed/Barkin: Şirketler artan maliyetleri fiyatlara yansıtmakta kararlı",
@@ -2240,33 +2267,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1796994641000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Ursula von der Leyen'den adaylık açıklaması",
-   "link": "https://www.bloomberght.com/ursula-von-der-leyen-den-adaylik-aciklamasi-3797482",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796993605000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Trump'tan Netanyahu değerlendirmesi: Artık zamanı gelmişti",
-   "link": "https://www.bloomberght.com/trump-tan-netanyahu-degerlendirmesi-artik-zamani-gelmisti-3797479",
-   "kaynak": "Bloomberg HT",
-   "ts": 1796990419000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-   "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-   "kaynak": "CNBC",
-   "ts": 1796968801000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   }
