@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-13T17:25:08+00:00",
+ "guncelleme": "2026-12-13T19:29:51+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.152,
-   "degisim": 0.29
+   "deger": 50.845,
+   "degisim": -0.66
   },
   {
    "ad": "EUR/TRY",
@@ -13,8 +13,8 @@
   },
   {
    "ad": "Gram altın",
-   "deger": 6156.79,
-   "degisim": 0.24
+   "deger": 6119.84,
+   "degisim": -0.72
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47779.71,
-   "degisim": 0.37
+   "deger": 47926.06,
+   "degisim": 0.68
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.773,
+   "fiyat": 5.799,
    "para": "USD",
-   "degisim": 0.97
+   "degisim": 1.42
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 47779.71,
+   "fiyat": 47926.06,
    "para": "USD",
-   "degisim": 0.37
+   "degisim": 0.68
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,9 +99,9 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1474.0,
+   "fiyat": 1475.02,
    "para": "USD",
-   "degisim": 1.12
+   "degisim": 1.19
   },
   "EURTRY=X": {
    "fiyat": 55.1619,
@@ -114,9 +114,9 @@
    "degisim": 1.09
   },
   "GBPTRY=X": {
-   "fiyat": 66.104,
+   "fiyat": 65.7073,
    "para": "TRY",
-   "degisim": -0.94
+   "degisim": -0.62
   },
   "GC=F": {
    "fiyat": 3743.7,
@@ -159,9 +159,9 @@
    "degisim": -0.96
   },
   "MINA-USD": {
-   "fiyat": 0.037,
+   "fiyat": 0.0373,
    "para": "USD",
-   "degisim": 0.1
+   "degisim": 0.91
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.74,
+   "fiyat": 57.78,
    "para": "USD",
-   "degisim": 1.14
+   "degisim": 1.21
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -209,9 +209,9 @@
    "degisim": -4.44
   },
   "USDTRY=X": {
-   "fiyat": 51.152,
+   "fiyat": 50.845,
    "para": "TRY",
-   "degisim": 0.29
+   "degisim": -0.66
   },
   "VEYAS.IS": {
    "fiyat": 71.3,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7862,
+   "fiyat": 0.7889,
    "para": "USD",
-   "degisim": 1.13
+   "degisim": 1.47
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -244,9 +244,9 @@
    "degisim": 1.09
   },
   "GRAM_ALTIN": {
-   "fiyat": 6156.79,
+   "fiyat": 6119.84,
    "para": "TRY",
-   "degisim": 0.24
+   "degisim": -0.72
   }
  },
  "usdtry_gecmis": {
@@ -1187,32 +1187,132 @@
   "2026-12-08": 51.0186,
   "2026-12-09": 51.0648,
   "2026-12-10": 51.0024,
-  "2026-12-11": 51.1839
+  "2026-12-11": 51.1839,
+  "2026-12-13": 50.845
  },
  "haberler": [
   {
-   "baslik": "Japan Post Holdings, Aflac hisselerini 1,29 milyon dolara sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/japan-post-holdings-aflac-hisselerini-129-milyon-dolara-satt-93CH-4193326",
+   "baslik": "Aura Minerals yöneticisi 2 milyon dolarlık hisse satışı bildirdi",
+   "link": "https://tr.investing.com/news/insider-trading-news/aura-minerals-yoneticisi-2-milyon-dolarlk-hisse-sats-bildirdi-93CH-4193338",
    "kaynak": "Investing TR",
-   "ts": 1797181327000,
+   "ts": 1797188545000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "RBC Bearings’in Başkan Yardımcısı John Feeney, 78.771 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rbc-bearingsin-baskan-yardmcs-john-feeney-78771-dolarlk-hisse-satt-93CH-4193325",
+   "baslik": "Willamette Valley Vineyards başkanı 1.195 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/willamette-valley-vineyards-baskan-1195-dolarlk-hisse-satn-ald-93CH-4193337",
    "kaynak": "Investing TR",
-   "ts": 1797180433000,
+   "ts": 1797187586000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Artivion yöneticisi Amy Horton, 125.401 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/artivion-yoneticisi-amy-horton-125401-dolarlk-hisse-satt-93CH-4193324",
+   "baslik": "Yapay zekâ balonu patlıyor mu? Teknoloji devlerini bekleyen finansman sorunu",
+   "link": "https://tr.investing.com/news/economy-news/yapay-zeka-balonu-patlyor-mu-teknoloji-devlerini-bekleyen-finansman-sorunu-4193336",
    "kaynak": "Investing TR",
-   "ts": 1797178607000,
+   "ts": 1797187416000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Airgain yönetim kurulu üyesi James K. Sims, 16.900 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/airgain-yonetim-kurulu-uyesi-james-k-sims-16900-dolarlk-hisse-satn-ald-93CH-4193335",
+   "kaynak": "Investing TR",
+   "ts": 1797186721000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Nexstar Media başkanı 491.220 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/nexstar-media-baskan-491220-dolarlk-hisse-satt-93CH-4193334",
+   "kaynak": "Investing TR",
+   "ts": 1797186708000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "First United CFO, şirket hisselerinden 30.784 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/first-united-cfo-sirket-hisselerinden-30784-dolar-degerinde-sats-yapt-93CH-4193333",
+   "kaynak": "Investing TR",
+   "ts": 1797185805000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Süleyman Seba'nın mirası Akaretler'de yaşayacak",
+   "link": "https://www.bloomberght.com/suleyman-seba-nin-mirasi-akaretler-de-yasayacak-3797560",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797184630000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İsrail Başbakanı Eisenkot’un önümüzdeki hafta Trump ile görüşmesi bekleniyor",
+   "link": "https://tr.investing.com/news/world-news/israil-basbakan-eisenkotun-onumuzdeki-hafta-trump-ile-gorusmesi-bekleniyor-4193331",
+   "kaynak": "Investing TR",
+   "ts": 1797184100000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Carlsmed’in COO’su 16.695 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/carlsmedin-coosu-16695-dolarlk-hisse-satt-93CH-4193330",
+   "kaynak": "Investing TR",
+   "ts": 1797184013000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
+   "link": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
+   "kaynak": "CNBC",
+   "ts": 1797183779000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+   "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+   "kaynak": "CNBC",
+   "ts": 1797183585000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+   "link": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+   "kaynak": "CNBC",
+   "ts": 1797183320000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "LanzaTech’in yüzde 10 hissedarı Ivo Tzenov, şirket hissesi satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lanzatechin-yuzde-10-hissedar-ivo-tzenov-sirket-hissesi-satn-ald-93CH-4193329",
+   "kaynak": "Investing TR",
+   "ts": 1797183138000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Donegal Mutual, Donegal Group hisselerinden 335.104 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/donegal-mutual-donegal-group-hisselerinden-335104-dolar-degerinde-alm-yapt-93CH-4193328",
+   "kaynak": "Investing TR",
+   "ts": 1797182221000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -1236,42 +1336,6 @@
    "puan": 0
   },
   {
-   "baslik": "4 big things we're watching in the stock market this week",
-   "link": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
-   "kaynak": "CNBC",
-   "ts": 1797176454000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Church & Dwight yöneticisi 1,31 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/church--dwight-yoneticisi-131-milyon-dolarlk-hisse-satt-93CH-4193322",
-   "kaynak": "Investing TR",
-   "ts": 1797175924000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Northrim BanCorp yöneticisi Shauna Hegna 1.085 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/northrim-bancorp-yoneticisi-shauna-hegna-1085-dolarlk-hisse-satn-ald-93CH-4193321",
-   "kaynak": "Investing TR",
-   "ts": 1797175889000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Vietnam, ABD’nin sanayi mallarındaki tarifeleri kaldıracak",
-   "link": "https://tr.investing.com/news/economy-news/vietnam-abdnin-sanayi-mallarndaki-tarifeleri-kaldracak-4193320",
-   "kaynak": "Investing TR",
-   "ts": 1797175808000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Özel okul sayısı artıyor, öğrenci azalıyor",
    "link": "https://www.bloomberght.com/ozel-okul-sayisi-artiyor-ogrenci-azaliyor-3797559",
    "kaynak": "Bloomberg HT",
@@ -1281,15 +1345,6 @@
    "puan": 0
   },
   {
-   "baslik": "Customers Bancorp CEO’su 359.844 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/customers-bancorp-ceosu-359844-dolarlk-hisse-satn-ald-93CH-4193319",
-   "kaynak": "Investing TR",
-   "ts": 1797175010000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "İran'da doğalgaz kesintileri sürüyor",
    "link": "https://www.bloomberght.com/iran-da-dogalgaz-kesintileri-suruyor-3797558",
    "kaynak": "Bloomberg HT",
@@ -1297,15 +1352,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Renasant yöneticisi Sean Suggs, 340.909 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/renasant-yoneticisi-sean-suggs-340909-dolarlk-hisse-satt-93CH-4193318",
-   "kaynak": "Investing TR",
-   "ts": 1797174110000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
@@ -1335,24 +1381,6 @@
    "puan": 0
   },
   {
-   "baslik": "Citizens & Northern yönetim kurulu üyesi hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/citizens--northern-yonetim-kurulu-uyesi-hisse-satn-ald-93CH-4193317",
-   "kaynak": "Investing TR",
-   "ts": 1797173203000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Citizens & Northern’da yönetim kurulu üyesi şirket hissesi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/citizens--northernda-yonetim-kurulu-uyesi-sirket-hissesi-satn-ald-93CH-4193316",
-   "kaynak": "Investing TR",
-   "ts": 1797173186000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Ticaret Bakanlığı ve TMO'dan 13 bin ton buğday açıklaması",
    "link": "https://www.bloomberght.com/ticaret-bakanligi-ve-tmo-dan-13-bin-ton-bugday-aciklamasi-3797556",
    "kaynak": "Bloomberg HT",
@@ -1375,15 +1403,6 @@
    "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
    "kaynak": "CNBC",
    "ts": 1797169075000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-   "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-   "kaynak": "CNBC",
-   "ts": 1797166801000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -2028,15 +2047,6 @@
    "puan": 0
   },
   {
-   "baslik": "Europe is betting on homegrown energy startups to power its AI ambitions",
-   "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-   "kaynak": "CNBC",
-   "ts": 1797055201000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "ABD Senatosu, hükümetin kapanmasını önlemeye yönelik geçici bütçe tasarısını onayladı",
    "link": "https://www.aa.com.tr/tr/ekonomi/abd-senatosu-hukumetin-kapanmasini-onlemeye-yonelik-gecici-butce-tasarisini-onayladi/4156440",
    "kaynak": "AA Ekonomi",
@@ -2258,15 +2268,6 @@
    "kaynak": "CNBC",
    "ts": 1797002947000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Hürmüz'de deniz trafiği yüzde 80 azaldı",
-   "link": "https://www.bloomberght.com/hurmuz-de-deniz-trafigi-yuzde-80-azaldi-3797496",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797002284000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   }
