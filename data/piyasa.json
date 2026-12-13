@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-13T21:17:34+00:00",
+ "guncelleme": "2026-12-13T23:16:55+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 50.845,
-   "degisim": -0.66
+   "deger": 51.1895,
+   "degisim": 0.01
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1619,
-   "degisim": -0.95
+   "deger": 55.2363,
+   "degisim": 0.2
   },
   {
    "ad": "Gram altın",
-   "deger": 6119.84,
-   "degisim": -0.72
+   "deger": 6161.3,
+   "degisim": 0.01
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47931.63,
-   "degisim": 0.69
+   "deger": 47678.08,
+   "degisim": 0.16
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.791,
+   "fiyat": 5.757,
    "para": "USD",
-   "degisim": 1.28
+   "degisim": 0.69
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 47931.63,
+   "fiyat": 47678.08,
    "para": "USD",
-   "degisim": 0.69
+   "degisim": 0.16
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,14 +99,14 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1477.58,
+   "fiyat": 1472.67,
    "para": "USD",
-   "degisim": 1.36
+   "degisim": 1.03
   },
   "EURTRY=X": {
-   "fiyat": 55.1619,
+   "fiyat": 55.2363,
    "para": "TRY",
-   "degisim": -0.95
+   "degisim": 0.2
   },
   "GARAN.IS": {
    "fiyat": 138.8,
@@ -114,14 +114,14 @@
    "degisim": 1.09
   },
   "GBPTRY=X": {
-   "fiyat": 65.7073,
+   "fiyat": 66.1865,
    "para": "TRY",
-   "degisim": -0.62
+   "degisim": 0.1
   },
   "GC=F": {
    "fiyat": 3743.7,
    "para": "USD",
-   "degisim": -0.06
+   "degisim": 0.0
   },
   "GDXW": {
    "fiyat": 30.08,
@@ -159,9 +159,9 @@
    "degisim": -0.96
   },
   "MINA-USD": {
-   "fiyat": 0.0373,
+   "fiyat": 0.037,
    "para": "USD",
-   "degisim": 0.91
+   "degisim": 0.1
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.93,
+   "fiyat": 57.52,
    "para": "USD",
-   "degisim": 1.47
+   "degisim": 0.75
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -209,9 +209,9 @@
    "degisim": -4.44
   },
   "USDTRY=X": {
-   "fiyat": 50.845,
+   "fiyat": 51.1895,
    "para": "TRY",
-   "degisim": -0.66
+   "degisim": 0.01
   },
   "VEYAS.IS": {
    "fiyat": 71.3,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7917,
+   "fiyat": 0.7866,
    "para": "USD",
-   "degisim": 1.83
+   "degisim": 1.18
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -244,9 +244,9 @@
    "degisim": 1.09
   },
   "GRAM_ALTIN": {
-   "fiyat": 6119.84,
+   "fiyat": 6161.3,
    "para": "TRY",
-   "degisim": -0.72
+   "degisim": 0.01
   }
  },
  "usdtry_gecmis": {
@@ -1188,9 +1188,99 @@
   "2026-12-09": 51.0648,
   "2026-12-10": 51.0024,
   "2026-12-11": 51.1839,
-  "2026-12-13": 50.845
+  "2026-12-13": 51.2023
  },
  "haberler": [
+  {
+   "baslik": "Uber CEO’su şirkete ait 10 milyon dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/uber-ceosu-sirkete-ait-10-milyon-dolarlk-hisse-satn-ald-93CH-4193351",
+   "kaynak": "Investing TR",
+   "ts": 1797202925000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Primis Financial yöneticisi 24.961 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/primis-financial-yoneticisi-24961-dolarlk-hisse-satn-ald-93CH-4193350",
+   "kaynak": "Investing TR",
+   "ts": 1797202915000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "kaynak": "CNBC",
+   "ts": 1797202051000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "McKesson yöneticisi 98.950 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/mckesson-yoneticisi-98950-dolarlk-hisse-satt-93CH-4193349",
+   "kaynak": "Investing TR",
+   "ts": 1797202008000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Csb Bancorp CEO’su Eddie Steiner 2.815 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/csb-bancorp-ceosu-eddie-steiner-2815-dolarlk-hisse-satn-ald-93CH-4193348",
+   "kaynak": "Investing TR",
+   "ts": 1797201989000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "NWPX Infrastructure CFO şirkete ait 159.780 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/nwpx-infrastructure-cfo-sirkete-ait-159780-dolarlk-hisse-satt-93CH-4193347",
+   "kaynak": "Investing TR",
+   "ts": 1797199343000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "NWPX Infrastructure direktörü Keith Larson, 105.868 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/nwpx-infrastructure-direktoru-keith-larson-105868-dolarlk-hisse-satt-93CH-4193346",
+   "kaynak": "Investing TR",
+   "ts": 1797199320000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "UBS, Avrupa’da kazanç büyümesinin 2027’de hisse senetlerini yukarı taşıyacağını öngörüyor",
+   "link": "https://tr.investing.com/news/stock-market-news/ubs-avrupada-kazanc-buyumesinin-2027de-hisse-senetlerini-yukar-tasyacagn-ongoruyor-4193345",
+   "kaynak": "Investing TR",
+   "ts": 1797198779000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Küresel tanker kıtlığı ham petrol üretimini kısıtlar mı?",
+   "link": "https://tr.investing.com/news/commodities-news/kuresel-tanker-ktlg-ham-petrol-uretimini-kstlar-m-4193342",
+   "kaynak": "Investing TR",
+   "ts": 1797198482000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "AB, Körfez ülkeleriyle işbirliğini geliştirmek istiyor",
+   "link": "https://www.bloomberght.com/ab-korfez-ulkeleriyle-isbirligini-gelistirmek-istiyor-3797562",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797197916000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
    "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
@@ -1237,60 +1327,6 @@
    "puan": 2
   },
   {
-   "baslik": "Aura Minerals yöneticisi 2 milyon dolarlık hisse satışı bildirdi",
-   "link": "https://tr.investing.com/news/insider-trading-news/aura-minerals-yoneticisi-2-milyon-dolarlk-hisse-sats-bildirdi-93CH-4193338",
-   "kaynak": "Investing TR",
-   "ts": 1797188545000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Willamette Valley Vineyards başkanı 1.195 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/willamette-valley-vineyards-baskan-1195-dolarlk-hisse-satn-ald-93CH-4193337",
-   "kaynak": "Investing TR",
-   "ts": 1797187586000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Yapay zekâ balonu patlıyor mu? Teknoloji devlerini bekleyen finansman sorunu",
-   "link": "https://tr.investing.com/news/economy-news/yapay-zeka-balonu-patlyor-mu-teknoloji-devlerini-bekleyen-finansman-sorunu-4193336",
-   "kaynak": "Investing TR",
-   "ts": 1797187416000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Airgain yönetim kurulu üyesi James K. Sims, 16.900 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/airgain-yonetim-kurulu-uyesi-james-k-sims-16900-dolarlk-hisse-satn-ald-93CH-4193335",
-   "kaynak": "Investing TR",
-   "ts": 1797186721000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Nexstar Media başkanı 491.220 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/nexstar-media-baskan-491220-dolarlk-hisse-satt-93CH-4193334",
-   "kaynak": "Investing TR",
-   "ts": 1797186708000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "First United CFO, şirket hisselerinden 30.784 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/first-united-cfo-sirket-hisselerinden-30784-dolar-degerinde-sats-yapt-93CH-4193333",
-   "kaynak": "Investing TR",
-   "ts": 1797185805000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Süleyman Seba'nın mirası Akaretler'de yaşayacak",
    "link": "https://www.bloomberght.com/suleyman-seba-nin-mirasi-akaretler-de-yasayacak-3797560",
    "kaynak": "Bloomberg HT",
@@ -1298,24 +1334,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "İsrail Başbakanı Eisenkot’un önümüzdeki hafta Trump ile görüşmesi bekleniyor",
-   "link": "https://tr.investing.com/news/world-news/israil-basbakan-eisenkotun-onumuzdeki-hafta-trump-ile-gorusmesi-bekleniyor-4193331",
-   "kaynak": "Investing TR",
-   "ts": 1797184100000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Carlsmed’in COO’su 16.695 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/carlsmedin-coosu-16695-dolarlk-hisse-satt-93CH-4193330",
-   "kaynak": "Investing TR",
-   "ts": 1797184013000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
@@ -1822,15 +1840,6 @@
    "puan": 0
   },
   {
-   "baslik": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-   "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-   "kaynak": "CNBC",
-   "ts": 1797077187000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Why the largest used car auction in the U.S. isn't worried about Carvana",
    "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
    "kaynak": "CNBC",
@@ -2252,15 +2261,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Manchester City'nin mali denetimlerine soruşturma",
-   "link": "https://www.bloomberght.com/manchester-city-nin-mali-denetimlerine-sorusturma-3797501",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797004906000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
