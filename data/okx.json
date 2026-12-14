@@ -1,27 +1,46 @@
 {
- "guncelleme": "2026-12-14T21:40:02+00:00",
+ "guncelleme": "2026-12-14T22:53:33+00:00",
  "trader": "Efe",
  "uniqueCode": "245FCB23F543F467",
- "bakiye": 38553.177062473595,
+ "bakiye": 38432.76880173487,
  "acik": [
+  {
+   "subPosId": "4004378838276575232",
+   "instId": "LIT-USDT-SWAP",
+   "posSide": "long",
+   "lever": "3",
+   "openAvgPx": "2.0005",
+   "markPx": "1.9922",
+   "uplRatio": "-0.0124468882779309",
+   "upl": "-31.216300000000736",
+   "margin": "2497.5547333333334",
+   "openTime": "1797287338687",
+   "subPos": "3761",
+   "mgnMode": "cross",
+   "liqPx": "",
+   "notionalUsd": "7486.969775208",
+   "tpTriggerPx": "",
+   "slTriggerPx": "",
+   "oran": 0.064985
+  },
   {
    "subPosId": "4083720545216040964",
    "instId": "BTC-USDT-SWAP",
    "posSide": "long",
    "lever": "5",
    "openAvgPx": "55460.0870496916873621",
-   "markPx": "46375.8",
-   "uplRatio": "-0.8189932195339195",
-   "upl": "-778.5234001585776",
+   "markPx": "45315.9",
+   "uplRatio": "-0.9145484247619912",
+   "upl": "-869.3568301585777",
    "margin": "2195.0980446413642136",
    "openTime": "1794474766652",
    "subPos": "8.57",
    "mgnMode": "isolated",
    "liqPx": "",
-   "notionalUsd": "3970.9085826672003",
+   "notionalUsd": "3880.6211148012003",
    "tpTriggerPx": "",
    "slTriggerPx": "",
-   "oran": 0.056937
+   "oran": 0.057115
   }
  ],
  "gecmis": [
@@ -447,6 +466,15 @@
   }
  ],
  "olaylar": [
+  {
+   "ts": 1797287338687,
+   "tip": "acti",
+   "instId": "LIT-USDT-SWAP",
+   "posSide": "long",
+   "lever": "3",
+   "fiyat": "2.0005",
+   "subPosId": "4004378838276575232"
+  },
   {
    "ts": 1797134821371,
    "tip": "kapatti",
