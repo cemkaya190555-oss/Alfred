@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-14T03:00:37+00:00",
+ "guncelleme": "2026-12-14T05:02:54+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2158,
-   "degisim": 0.06
+   "deger": 51.2182,
+   "degisim": 0.07
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.2503,
-   "degisim": 0.22
+   "deger": 55.2736,
+   "degisim": 0.27
   },
   {
    "ad": "Gram altın",
-   "deger": 6152.78,
-   "degisim": -0.13
+   "deger": 6131.5,
+   "degisim": -0.53
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47606.18,
-   "degisim": 0.01
+   "deger": 47300.03,
+   "degisim": -0.63
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.739,
+   "fiyat": 5.754,
    "para": "USD",
-   "degisim": 0.37
+   "degisim": 0.63
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 47606.18,
+   "fiyat": 47300.03,
    "para": "USD",
-   "degisim": 0.01
+   "degisim": -0.63
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,14 +99,14 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1479.56,
+   "fiyat": 1473.29,
    "para": "USD",
-   "degisim": 1.5
+   "degisim": 1.07
   },
   "EURTRY=X": {
-   "fiyat": 55.2503,
+   "fiyat": 55.2736,
    "para": "TRY",
-   "degisim": 0.22
+   "degisim": 0.27
   },
   "GARAN.IS": {
    "fiyat": 138.8,
@@ -114,14 +114,14 @@
    "degisim": 1.09
   },
   "GBPTRY=X": {
-   "fiyat": 66.1321,
+   "fiyat": 66.1503,
    "para": "TRY",
-   "degisim": 0.02
+   "degisim": 0.05
   },
   "GC=F": {
-   "fiyat": 3736.6,
+   "fiyat": 3723.5,
    "para": "USD",
-   "degisim": -0.19
+   "degisim": -0.6
   },
   "GDXW": {
    "fiyat": 30.08,
@@ -159,9 +159,9 @@
    "degisim": -0.96
   },
   "MINA-USD": {
-   "fiyat": 0.0377,
+   "fiyat": 0.0376,
    "para": "USD",
-   "degisim": 1.99
+   "degisim": 1.72
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.67,
+   "fiyat": 57.88,
    "para": "USD",
-   "degisim": 1.02
+   "degisim": 1.39
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -209,9 +209,9 @@
    "degisim": -4.44
   },
   "USDTRY=X": {
-   "fiyat": 51.2158,
+   "fiyat": 51.2182,
    "para": "TRY",
-   "degisim": 0.06
+   "degisim": 0.07
   },
   "VEYAS.IS": {
    "fiyat": 71.3,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7872,
+   "fiyat": 0.7842,
    "para": "USD",
-   "degisim": 1.25
+   "degisim": 0.87
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -244,9 +244,9 @@
    "degisim": 1.09
   },
   "GRAM_ALTIN": {
-   "fiyat": 6152.78,
+   "fiyat": 6131.5,
    "para": "TRY",
-   "degisim": -0.13
+   "degisim": -0.53
   }
  },
  "usdtry_gecmis": {
@@ -1184,98 +1184,143 @@
   "2026-12-09": 51.0648,
   "2026-12-10": 51.0024,
   "2026-12-11": 51.1839,
-  "2026-12-14": 51.2257
+  "2026-12-14": 51.2245
  },
  "haberler": [
   {
-   "baslik": "Harmony Biosciences yöneticisi 1,45 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/harmony-biosciences-yoneticisi-145-milyon-dolarlk-hisse-satt-93CH-4193382",
+   "baslik": "Japonya’da iş dünyası güveni Aralık çeyreğinde 35 yılın zirvesine ulaştı",
+   "link": "https://tr.investing.com/news/economic-indicators/japonyada-is-dunyas-guveni-aralk-ceyreginde-35-yln-zirvesine-ulast-4193408",
    "kaynak": "Investing TR",
-   "ts": 1797216437000,
+   "ts": 1797223929000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "Dycom CEO, şirket hisselerinden 252.246 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dycom-ceo-sirket-hisselerinden-252246-dolar-degerinde-alm-yapt-93CH-4193381",
-   "kaynak": "Investing TR",
-   "ts": 1797216406000,
+   "baslik": "Otomotiv üretimi Kasım'da geriledi",
+   "link": "https://www.bloomberght.com/otomotiv-uretimi-kasim-da-geriledi-3797563",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797223859000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "Ambiq Micro başkanı Sean Chen, 857.557 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ambiq-micro-baskan-sean-chen-857557-dolarlk-hisse-satt-93CH-4193379",
+   "baslik": "IndiGo, Microsoft kesintisi nedeniyle uçuşları iptal etti; hisseler geriledi",
+   "link": "https://tr.investing.com/news/stock-market-news/indigo-microsoft-kesintisi-nedeniyle-ucuslar-iptal-etti-hisseler-geriledi-4193406",
    "kaynak": "Investing TR",
-   "ts": 1797215579000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ambiq Micro yönetim kurulu üyesi Ker Zhang, 10.530 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ambiq-micro-yonetim-kurulu-uyesi-ker-zhang-10530-dolarlk-hisse-satt-93CH-4193378",
-   "kaynak": "Investing TR",
-   "ts": 1797215521000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "D-Wave Quantum yöneticisi 19.800 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dwave-quantum-yoneticisi-19800-dolarlk-hisse-satt-93CH-4193377",
-   "kaynak": "Investing TR",
-   "ts": 1797215516000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "+%451, +%125, +%120: Piyasa düşerken yapay zeka hisseleri kazanmaya devam ediyor",
-   "link": "https://tr.investing.com/news/stock-market-news/451-125-120-piyasa-duserken-yapay-zeka-hisseleri-kazanmaya-devam-ediyor-4193380",
-   "kaynak": "Investing TR",
-   "ts": 1797215323000,
+   "ts": 1797223839000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Pitney Bowes’un üst yöneticisi Deborah Pfeiffer 342.239 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/pitney-bowesun-ust-yoneticisi-deborah-pfeiffer-342239-dolarlk-hisse-satt-93CH-4193376",
+   "baslik": "Legend Biotech ASH konferansında: CARVYKTI ivmesi ve yeni boru hattı",
+   "link": "https://tr.investing.com/news/transcripts/legend-biotech-ash-konferansnda-carvykti-ivmesi-ve-yeni-boru-hatt-93CH-4193405",
    "kaynak": "Investing TR",
-   "ts": 1797214623000,
+   "ts": 1797223703000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "VeriSign yöneticisi şirkete ait 144.580 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/verisign-yoneticisi-sirkete-ait-144580-dolarlk-hisse-satt-93CH-4193404",
+   "kaynak": "Investing TR",
+   "ts": 1797223608000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Amplitude yöneticisi Nathaniel Crook, 3,9 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/amplitude-yoneticisi-nathaniel-crook-39-milyon-dolarlk-hisse-satt-93CH-4193375",
+   "baslik": "Anthropic hissesi seans sonrası neden düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/anthropic-hissesi-seans-sonras-neden-dusuyor-93CH-4193403",
    "kaynak": "Investing TR",
-   "ts": 1797214611000,
+   "ts": 1797222746000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+   "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+   "kaynak": "CNBC",
+   "ts": 1797222320000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Merkez bankası toplantılarıyla dolu haftada dolar 21 aylık zirvede",
+   "link": "https://tr.investing.com/news/forex-news/merkez-bankas-toplantlaryla-dolu-haftada-dolar-21-aylk-zirvede-4193401",
+   "kaynak": "Investing TR",
+   "ts": 1797221862000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "Century Therapeutics yöneticisi 1.094 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/century-therapeutics-yoneticisi-1094-dolarlk-hisse-satt-93CH-4193399",
+   "kaynak": "Investing TR",
+   "ts": 1797221809000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "2026’da %112, %62, %52: Yapay zekanın seçimlerini indirim bitmeden %55 ucuza alın",
-   "link": "https://tr.investing.com/news/stock-market-news/2026da-112-62-ve-52-yapay-zeka-secimlerine-indirim-bitmeden-55-ucuza-erisin-4193374",
+   "baslik": "Güçlenen dolar ve şahin Fed beklentileriyle altın geriledi",
+   "link": "https://tr.investing.com/news/commodities-news/guclenen-dolar-ve-sahin-fed-beklentileriyle-altn-geriledi-4193397",
    "kaynak": "Investing TR",
-   "ts": 1797213849000,
+   "ts": 1797220826000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Hershey Trust Co., Hershey hisselerinden 3,45 milyon dolarlık satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/hershey-trust-co-hershey-hisselerinden-345-milyon-dolarlk-sats-yapt-93CH-4193394",
+   "kaynak": "Investing TR",
+   "ts": 1797220033000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Restaurant Brands yöneticisi 4,67 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/restaurant-brands-yoneticisi-467-milyon-dolarlk-hisse-satt-93CH-4193373",
+   "baslik": "Chime Financial’ın muhasebe direktörü 642.529 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/chime-financialn-muhasebe-direktoru-642529-dolarlk-hisse-satt-93CH-4193393",
    "kaynak": "Investing TR",
-   "ts": 1797213760000,
+   "ts": 1797220017000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "Microsoft president warns lack of public trust could hold back AI innovation",
+   "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+   "kaynak": "CNBC",
+   "ts": 1797219563000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+   "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+   "kaynak": "CNBC",
+   "ts": 1797218255000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+   "link": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+   "kaynak": "CNBC",
+   "ts": 1797217985000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
@@ -1390,6 +1435,15 @@
    "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
    "kaynak": "CNBC",
    "ts": 1797176791000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "4 big things we're watching in the stock market this week",
+   "link": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+   "kaynak": "CNBC",
+   "ts": 1797176454000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1764,15 +1818,6 @@
    "puan": 0
   },
   {
-   "baslik": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-   "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-   "kaynak": "CNBC",
-   "ts": 1797092925000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "İngiltere Atom Enerjisi Kurumu'na siber saldırı",
    "link": "https://www.bloomberght.com/ingiltere-atom-enerjisi-kurumu-na-siber-saldiri-3797542",
    "kaynak": "Bloomberg HT",
@@ -1809,15 +1854,6 @@
    "puan": 0
   },
   {
-   "baslik": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-   "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-   "kaynak": "CNBC",
-   "ts": 1797080401000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Bakan Uraloğlu: Haydarpaşa Garı'nı yeniden tren sesiyle buluşturmanın mutluluğunu yaşıyoruz",
    "link": "https://www.aa.com.tr/tr/ekonomi/bakan-uraloglu-haydarpasa-garini-yeniden-tren-sesiyle-bulusturmanin-mutlulugunu-yasiyoruz/4156782",
    "kaynak": "AA Ekonomi",
@@ -1838,15 +1874,6 @@
   {
    "baslik": "Why the largest used car auction in the U.S. isn't worried about Carvana",
    "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-   "kaynak": "CNBC",
-   "ts": 1797076801000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
-   "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
    "kaynak": "CNBC",
    "ts": 1797076801000,
    "bolge": "dunya",
@@ -2070,15 +2097,6 @@
    "puan": 0
   },
   {
-   "baslik": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-   "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-   "kaynak": "CNBC",
-   "ts": 1797028158000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "New York Fed, rezerv yönetimi alımlarına yeniden başlayacak",
    "link": "https://www.aa.com.tr/tr/ekonomi/new-york-fed-rezerv-yonetimi-alimlarina-yeniden-baslayacak/4156405",
    "kaynak": "AA Ekonomi",
@@ -2241,28 +2259,10 @@
    "puan": 5
   },
   {
-   "baslik": "Nissan'dan ABD'de 1,4 milyar dolarlık yatırım planı",
-   "link": "https://www.bloomberght.com/nissan-dan-abd-de-1-4-milyar-dolarlik-yatirim-plani-3797502",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797006513000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
    "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
    "kaynak": "CNBC",
    "ts": 1796972521000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Quantumania: How quantum computers work and why they could threaten digital security",
-   "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
-   "kaynak": "CNBC",
-   "ts": 1796968934000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
