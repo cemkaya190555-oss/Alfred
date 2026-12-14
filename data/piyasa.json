@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-13T23:16:55+00:00",
+ "guncelleme": "2026-12-14T00:19:09+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.1895,
-   "degisim": 0.01
+   "deger": 51.2198,
+   "degisim": 0.07
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.2363,
-   "degisim": 0.2
+   "deger": 55.2694,
+   "degisim": 0.26
   },
   {
    "ad": "Gram altın",
-   "deger": 6161.3,
-   "degisim": 0.01
+   "deger": 6203.16,
+   "degisim": 0.69
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47678.08,
-   "degisim": 0.16
+   "deger": 47842.07,
+   "degisim": 0.5
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.757,
+   "fiyat": 5.769,
    "para": "USD",
-   "degisim": 0.69
+   "degisim": 0.9
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 47678.08,
+   "fiyat": 47842.07,
    "para": "USD",
-   "degisim": 0.16
+   "degisim": 0.5
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,14 +99,14 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1472.67,
+   "fiyat": 1477.65,
    "para": "USD",
-   "degisim": 1.03
+   "degisim": 1.37
   },
   "EURTRY=X": {
-   "fiyat": 55.2363,
+   "fiyat": 55.2694,
    "para": "TRY",
-   "degisim": 0.2
+   "degisim": 0.26
   },
   "GARAN.IS": {
    "fiyat": 138.8,
@@ -114,14 +114,14 @@
    "degisim": 1.09
   },
   "GBPTRY=X": {
-   "fiyat": 66.1865,
+   "fiyat": 66.1474,
    "para": "TRY",
-   "degisim": 0.1
+   "degisim": 0.04
   },
   "GC=F": {
-   "fiyat": 3743.7,
+   "fiyat": 3766.9,
    "para": "USD",
-   "degisim": 0.0
+   "degisim": 0.62
   },
   "GDXW": {
    "fiyat": 30.08,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.52,
+   "fiyat": 57.69,
    "para": "USD",
-   "degisim": 0.75
+   "degisim": 1.05
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -209,9 +209,9 @@
    "degisim": -4.44
   },
   "USDTRY=X": {
-   "fiyat": 51.1895,
+   "fiyat": 51.2198,
    "para": "TRY",
-   "degisim": 0.01
+   "degisim": 0.07
   },
   "VEYAS.IS": {
    "fiyat": 71.3,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7866,
+   "fiyat": 0.7893,
    "para": "USD",
-   "degisim": 1.18
+   "degisim": 1.52
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -244,13 +244,12 @@
    "degisim": 1.09
   },
   "GRAM_ALTIN": {
-   "fiyat": 6161.3,
+   "fiyat": 6203.16,
    "para": "TRY",
-   "degisim": 0.01
+   "degisim": 0.69
   }
  },
  "usdtry_gecmis": {
-  "2016-12-05": 3.5111,
   "2016-12-12": 3.4907,
   "2016-12-19": 3.509,
   "2016-12-26": 3.5349,
@@ -669,9 +668,6 @@
   "2024-11-25": 34.6568,
   "2024-12-02": 34.738,
   "2024-12-09": 34.943,
-  "2024-12-11": 34.8451,
-  "2024-12-12": 34.8647,
-  "2024-12-13": 34.9466,
   "2024-12-16": 34.9501,
   "2024-12-17": 34.9566,
   "2024-12-18": 35.0093,
@@ -1188,9 +1184,54 @@
   "2026-12-09": 51.0648,
   "2026-12-10": 51.0024,
   "2026-12-11": 51.1839,
-  "2026-12-13": 51.2023
+  "2026-12-14": 51.2124
  },
  "haberler": [
+  {
+   "baslik": "Climb Bio, ITP ilaç denemesinde %53 trombosit yanıt oranı bildirdi",
+   "link": "https://tr.investing.com/news/company-news/climb-bio-itp-ilac-denemesinde-53-trombosit-yant-oran-bildirdi-93CH-4193360",
+   "kaynak": "Investing TR",
+   "ts": 1797206735000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "BP, Kuzey Denizi işini Serica Energy’ye 3,6 milyar dolara kadar satıyor",
+   "link": "https://tr.investing.com/news/stock-market-news/bp-kuzey-denizi-isini-serica-energyye-36-milyar-dolara-kadar-satyor-4193359",
+   "kaynak": "Investing TR",
+   "ts": 1797205416000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Woolworths, siber saldırının ardından online alışverişin hâlâ kapalı olduğunu açıkladı",
+   "link": "https://tr.investing.com/news/stock-market-news/woolworths-siber-saldrnn-ardndan-online-alsverisin-hala-kapal-oldugunu-acklad-4193356",
+   "kaynak": "Investing TR",
+   "ts": 1797204962000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Iridex’in CFO’su şirket hisselerinden 3.468 dolar değerinde satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/iridexin-cfosu-sirket-hisselerinden-3468-dolar-degerinde-satn-ald-93CH-4193354",
+   "kaynak": "Investing TR",
+   "ts": 1797204718000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Büyük hissedar Global Innovative Platforms hissesi satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/buyuk-hissedar-global-innovative-platforms-hissesi-satn-ald-93CH-4193352",
+   "kaynak": "Investing TR",
+   "ts": 1797203776000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
   {
    "baslik": "Uber CEO’su şirkete ait 10 milyon dolarlık hisse satın aldı",
    "link": "https://tr.investing.com/news/insider-trading-news/uber-ceosu-sirkete-ait-10-milyon-dolarlk-hisse-satn-ald-93CH-4193351",
@@ -1208,6 +1249,24 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+   "kaynak": "CNBC",
+   "ts": 1797202801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+   "kaynak": "CNBC",
+   "ts": 1797202801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Fed's Warsh may not be able to avoid the Cook case much longer",
@@ -1246,33 +1305,6 @@
    "puan": 2
   },
   {
-   "baslik": "NWPX Infrastructure direktörü Keith Larson, 105.868 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/nwpx-infrastructure-direktoru-keith-larson-105868-dolarlk-hisse-satt-93CH-4193346",
-   "kaynak": "Investing TR",
-   "ts": 1797199320000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "UBS, Avrupa’da kazanç büyümesinin 2027’de hisse senetlerini yukarı taşıyacağını öngörüyor",
-   "link": "https://tr.investing.com/news/stock-market-news/ubs-avrupada-kazanc-buyumesinin-2027de-hisse-senetlerini-yukar-tasyacagn-ongoruyor-4193345",
-   "kaynak": "Investing TR",
-   "ts": 1797198779000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Küresel tanker kıtlığı ham petrol üretimini kısıtlar mı?",
-   "link": "https://tr.investing.com/news/commodities-news/kuresel-tanker-ktlg-ham-petrol-uretimini-kstlar-m-4193342",
-   "kaynak": "Investing TR",
-   "ts": 1797198482000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "AB, Körfez ülkeleriyle işbirliğini geliştirmek istiyor",
    "link": "https://www.bloomberght.com/ab-korfez-ulkeleriyle-isbirligini-gelistirmek-istiyor-3797562",
    "kaynak": "Bloomberg HT",
@@ -1300,15 +1332,6 @@
    "puan": 0
   },
   {
-   "baslik": "Retractable Technologies CEO, hisse senedi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/retractable-technologies-ceo-hisse-senedi-satn-ald-93CH-4193340",
-   "kaynak": "Investing TR",
-   "ts": 1797194803000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "THY Yönetim Kurulu Başkanı Şeker, LexTalks'a katıldı",
    "link": "https://www.aa.com.tr/tr/ekonomi/thy-yonetim-kurulu-baskani-seker-lextalksa-katildi/4157678",
    "kaynak": "AA Ekonomi",
@@ -1316,15 +1339,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Sensus Healthcare yönetim kurulu üyesi 89.783 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/sensus-healthcare-yonetim-kurulu-uyesi-89783-dolarlk-hisse-satn-ald-93CH-4193339",
-   "kaynak": "Investing TR",
-   "ts": 1797189406000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Süleyman Seba'nın mirası Akaretler'de yaşayacak",
@@ -1795,26 +1809,8 @@
    "puan": 0
   },
   {
-   "baslik": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-   "link": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
-   "kaynak": "CNBC",
-   "ts": 1797084436000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
    "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-   "kaynak": "CNBC",
-   "ts": 1797080401000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
-   "link": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
    "kaynak": "CNBC",
    "ts": 1797080401000,
    "bolge": "dunya",
@@ -1851,15 +1847,6 @@
   {
    "baslik": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
    "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
-   "kaynak": "CNBC",
-   "ts": 1797076801000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Cyberattack onslaught has companies shuffling staff and racing to hire",
-   "link": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
    "kaynak": "CNBC",
    "ts": 1797076801000,
    "bolge": "dunya",
@@ -2263,10 +2250,19 @@
    "puan": 1
   },
   {
-   "baslik": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-   "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+   "baslik": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+   "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
    "kaynak": "CNBC",
-   "ts": 1797002947000,
+   "ts": 1796972521000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Quantumania: How quantum computers work and why they could threaten digital security",
+   "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+   "kaynak": "CNBC",
+   "ts": 1796968934000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
