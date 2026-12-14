@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-14T00:19:09+00:00",
+ "guncelleme": "2026-12-14T03:00:37+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2198,
-   "degisim": 0.07
+   "deger": 51.2158,
+   "degisim": 0.06
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.2694,
-   "degisim": 0.26
+   "deger": 55.2503,
+   "degisim": 0.22
   },
   {
    "ad": "Gram altın",
-   "deger": 6203.16,
-   "degisim": 0.69
+   "deger": 6152.78,
+   "degisim": -0.13
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47842.07,
-   "degisim": 0.5
+   "deger": 47606.18,
+   "degisim": 0.01
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.29
   },
   "AVAX-USD": {
-   "fiyat": 5.769,
+   "fiyat": 5.739,
    "para": "USD",
-   "degisim": 0.9
+   "degisim": 0.37
   },
   "BIMAS.IS": {
    "fiyat": 375.75,
@@ -69,9 +69,9 @@
    "degisim": -0.07
   },
   "BTC-USD": {
-   "fiyat": 47842.07,
+   "fiyat": 47606.18,
    "para": "USD",
-   "degisim": 0.5
+   "degisim": 0.01
   },
   "CCOLA.IS": {
    "fiyat": 77.1,
@@ -99,14 +99,14 @@
    "degisim": -2.14
   },
   "ETH-USD": {
-   "fiyat": 1477.65,
+   "fiyat": 1479.56,
    "para": "USD",
-   "degisim": 1.37
+   "degisim": 1.5
   },
   "EURTRY=X": {
-   "fiyat": 55.2694,
+   "fiyat": 55.2503,
    "para": "TRY",
-   "degisim": 0.26
+   "degisim": 0.22
   },
   "GARAN.IS": {
    "fiyat": 138.8,
@@ -114,14 +114,14 @@
    "degisim": 1.09
   },
   "GBPTRY=X": {
-   "fiyat": 66.1474,
+   "fiyat": 66.1321,
    "para": "TRY",
-   "degisim": 0.04
+   "degisim": 0.02
   },
   "GC=F": {
-   "fiyat": 3766.9,
+   "fiyat": 3736.6,
    "para": "USD",
-   "degisim": 0.62
+   "degisim": -0.19
   },
   "GDXW": {
    "fiyat": 30.08,
@@ -159,9 +159,9 @@
    "degisim": -0.96
   },
   "MINA-USD": {
-   "fiyat": 0.037,
+   "fiyat": 0.0377,
    "para": "USD",
-   "degisim": 0.1
+   "degisim": 1.99
   },
   "MSFT": {
    "fiyat": 439.91,
@@ -189,9 +189,9 @@
    "degisim": -8.79
   },
   "SOL-USD": {
-   "fiyat": 57.69,
+   "fiyat": 57.67,
    "para": "USD",
-   "degisim": 1.05
+   "degisim": 1.02
   },
   "THYAO.IS": {
    "fiyat": 334.0,
@@ -209,9 +209,9 @@
    "degisim": -4.44
   },
   "USDTRY=X": {
-   "fiyat": 51.2198,
+   "fiyat": 51.2158,
    "para": "TRY",
-   "degisim": 0.07
+   "degisim": 0.06
   },
   "VEYAS.IS": {
    "fiyat": 71.3,
@@ -219,9 +219,9 @@
    "degisim": 0.28
   },
   "XRP-USD": {
-   "fiyat": 0.7893,
+   "fiyat": 0.7872,
    "para": "USD",
-   "degisim": 1.52
+   "degisim": 1.25
   },
   "XU100.IS": {
    "fiyat": 10775.95,
@@ -244,9 +244,9 @@
    "degisim": 1.09
   },
   "GRAM_ALTIN": {
-   "fiyat": 6203.16,
+   "fiyat": 6152.78,
    "para": "TRY",
-   "degisim": 0.69
+   "degisim": -0.13
   }
  },
  "usdtry_gecmis": {
@@ -1184,68 +1184,95 @@
   "2026-12-09": 51.0648,
   "2026-12-10": 51.0024,
   "2026-12-11": 51.1839,
-  "2026-12-14": 51.2124
+  "2026-12-14": 51.2257
  },
  "haberler": [
   {
-   "baslik": "Climb Bio, ITP ilaç denemesinde %53 trombosit yanıt oranı bildirdi",
-   "link": "https://tr.investing.com/news/company-news/climb-bio-itp-ilac-denemesinde-53-trombosit-yant-oran-bildirdi-93CH-4193360",
+   "baslik": "Harmony Biosciences yöneticisi 1,45 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/harmony-biosciences-yoneticisi-145-milyon-dolarlk-hisse-satt-93CH-4193382",
    "kaynak": "Investing TR",
-   "ts": 1797206735000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "BP, Kuzey Denizi işini Serica Energy’ye 3,6 milyar dolara kadar satıyor",
-   "link": "https://tr.investing.com/news/stock-market-news/bp-kuzey-denizi-isini-serica-energyye-36-milyar-dolara-kadar-satyor-4193359",
-   "kaynak": "Investing TR",
-   "ts": 1797205416000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Woolworths, siber saldırının ardından online alışverişin hâlâ kapalı olduğunu açıkladı",
-   "link": "https://tr.investing.com/news/stock-market-news/woolworths-siber-saldrnn-ardndan-online-alsverisin-hala-kapal-oldugunu-acklad-4193356",
-   "kaynak": "Investing TR",
-   "ts": 1797204962000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Iridex’in CFO’su şirket hisselerinden 3.468 dolar değerinde satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/iridexin-cfosu-sirket-hisselerinden-3468-dolar-degerinde-satn-ald-93CH-4193354",
-   "kaynak": "Investing TR",
-   "ts": 1797204718000,
+   "ts": 1797216437000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Büyük hissedar Global Innovative Platforms hissesi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/buyuk-hissedar-global-innovative-platforms-hissesi-satn-ald-93CH-4193352",
+   "baslik": "Dycom CEO, şirket hisselerinden 252.246 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/dycom-ceo-sirket-hisselerinden-252246-dolar-degerinde-alm-yapt-93CH-4193381",
    "kaynak": "Investing TR",
-   "ts": 1797203776000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Uber CEO’su şirkete ait 10 milyon dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/uber-ceosu-sirkete-ait-10-milyon-dolarlk-hisse-satn-ald-93CH-4193351",
-   "kaynak": "Investing TR",
-   "ts": 1797202925000,
+   "ts": 1797216406000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Primis Financial yöneticisi 24.961 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/primis-financial-yoneticisi-24961-dolarlk-hisse-satn-ald-93CH-4193350",
+   "baslik": "Ambiq Micro başkanı Sean Chen, 857.557 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ambiq-micro-baskan-sean-chen-857557-dolarlk-hisse-satt-93CH-4193379",
    "kaynak": "Investing TR",
-   "ts": 1797202915000,
+   "ts": 1797215579000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ambiq Micro yönetim kurulu üyesi Ker Zhang, 10.530 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ambiq-micro-yonetim-kurulu-uyesi-ker-zhang-10530-dolarlk-hisse-satt-93CH-4193378",
+   "kaynak": "Investing TR",
+   "ts": 1797215521000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "D-Wave Quantum yöneticisi 19.800 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/dwave-quantum-yoneticisi-19800-dolarlk-hisse-satt-93CH-4193377",
+   "kaynak": "Investing TR",
+   "ts": 1797215516000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "+%451, +%125, +%120: Piyasa düşerken yapay zeka hisseleri kazanmaya devam ediyor",
+   "link": "https://tr.investing.com/news/stock-market-news/451-125-120-piyasa-duserken-yapay-zeka-hisseleri-kazanmaya-devam-ediyor-4193380",
+   "kaynak": "Investing TR",
+   "ts": 1797215323000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Pitney Bowes’un üst yöneticisi Deborah Pfeiffer 342.239 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/pitney-bowesun-ust-yoneticisi-deborah-pfeiffer-342239-dolarlk-hisse-satt-93CH-4193376",
+   "kaynak": "Investing TR",
+   "ts": 1797214623000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Amplitude yöneticisi Nathaniel Crook, 3,9 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/amplitude-yoneticisi-nathaniel-crook-39-milyon-dolarlk-hisse-satt-93CH-4193375",
+   "kaynak": "Investing TR",
+   "ts": 1797214611000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "2026’da %112, %62, %52: Yapay zekanın seçimlerini indirim bitmeden %55 ucuza alın",
+   "link": "https://tr.investing.com/news/stock-market-news/2026da-112-62-ve-52-yapay-zeka-secimlerine-indirim-bitmeden-55-ucuza-erisin-4193374",
+   "kaynak": "Investing TR",
+   "ts": 1797213849000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Restaurant Brands yöneticisi 4,67 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/restaurant-brands-yoneticisi-467-milyon-dolarlk-hisse-satt-93CH-4193373",
+   "kaynak": "Investing TR",
+   "ts": 1797213760000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -1276,33 +1303,6 @@
    "bolge": "dunya",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "McKesson yöneticisi 98.950 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/mckesson-yoneticisi-98950-dolarlk-hisse-satt-93CH-4193349",
-   "kaynak": "Investing TR",
-   "ts": 1797202008000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Csb Bancorp CEO’su Eddie Steiner 2.815 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/csb-bancorp-ceosu-eddie-steiner-2815-dolarlk-hisse-satn-ald-93CH-4193348",
-   "kaynak": "Investing TR",
-   "ts": 1797201989000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "NWPX Infrastructure CFO şirkete ait 159.780 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/nwpx-infrastructure-cfo-sirkete-ait-159780-dolarlk-hisse-satt-93CH-4193347",
-   "kaynak": "Investing TR",
-   "ts": 1797199343000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "AB, Körfez ülkeleriyle işbirliğini geliştirmek istiyor",
