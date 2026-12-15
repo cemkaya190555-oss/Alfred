@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-15T21:26:54+00:00",
+ "guncelleme": "2026-12-15T23:33:08+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2468,
-   "degisim": 0.09
+   "deger": 51.2429,
+   "degisim": 0.08
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.2401,
-   "degisim": -0.04
+   "deger": 55.1795,
+   "degisim": -0.15
   },
   {
    "ad": "Gram altın",
-   "deger": 6141.67,
-   "degisim": 1.12
+   "deger": 6122.92,
+   "degisim": 0.81
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45205.59,
-   "degisim": -1.07
+   "deger": 44209.87,
+   "degisim": -3.25
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 0.0
   },
   "AVAX-USD": {
-   "fiyat": 5.577,
+   "fiyat": 5.482,
    "para": "USD",
-   "degisim": 0.33
+   "degisim": -1.38
   },
   "BIMAS.IS": {
    "fiyat": 395.75,
@@ -69,9 +69,9 @@
    "degisim": 5.32
   },
   "BTC-USD": {
-   "fiyat": 45205.59,
+   "fiyat": 44209.87,
    "para": "USD",
-   "degisim": -1.07
+   "degisim": -3.25
   },
   "CCOLA.IS": {
    "fiyat": 79.2,
@@ -99,14 +99,14 @@
    "degisim": -0.66
   },
   "ETH-USD": {
-   "fiyat": 1403.48,
+   "fiyat": 1379.15,
    "para": "USD",
-   "degisim": 1.45
+   "degisim": -0.31
   },
   "EURTRY=X": {
-   "fiyat": 55.2401,
+   "fiyat": 55.1795,
    "para": "TRY",
-   "degisim": -0.04
+   "degisim": -0.15
   },
   "GARAN.IS": {
    "fiyat": 137.3,
@@ -114,14 +114,14 @@
    "degisim": -1.08
   },
   "GBPTRY=X": {
-   "fiyat": 65.8488,
+   "fiyat": 65.8164,
    "para": "TRY",
-   "degisim": -0.51
+   "degisim": -0.56
   },
   "GC=F": {
-   "fiyat": 3727.6,
+   "fiyat": 3716.5,
    "para": "USD",
-   "degisim": 1.03
+   "degisim": 0.73
   },
   "GDXW": {
    "fiyat": 28.68,
@@ -159,9 +159,9 @@
    "degisim": 0.36
   },
   "MINA-USD": {
-   "fiyat": 0.034282,
+   "fiyat": 0.034494,
    "para": "USD",
-   "degisim": -3.07
+   "degisim": -2.48
   },
   "MSFT": {
    "fiyat": 422.28,
@@ -189,9 +189,9 @@
    "degisim": -0.82
   },
   "SOL-USD": {
-   "fiyat": 55.78,
+   "fiyat": 54.83,
    "para": "USD",
-   "degisim": -0.02
+   "degisim": -1.73
   },
   "THYAO.IS": {
    "fiyat": 337.5,
@@ -209,9 +209,9 @@
    "degisim": 1.1
   },
   "USDTRY=X": {
-   "fiyat": 51.2468,
+   "fiyat": 51.2429,
    "para": "TRY",
-   "degisim": 0.09
+   "degisim": 0.08
   },
   "VEYAS.IS": {
    "fiyat": 77.75,
@@ -219,9 +219,9 @@
    "degisim": 9.05
   },
   "XRP-USD": {
-   "fiyat": 0.7557,
+   "fiyat": 0.7429,
    "para": "USD",
-   "degisim": 1.44
+   "degisim": -0.28
   },
   "XU100.IS": {
    "fiyat": 10896.56,
@@ -244,9 +244,9 @@
    "degisim": -0.87
   },
   "GRAM_ALTIN": {
-   "fiyat": 6141.67,
+   "fiyat": 6122.92,
    "para": "TRY",
-   "degisim": 1.12
+   "degisim": 0.81
   }
  },
  "usdtry_gecmis": {
@@ -1185,104 +1185,212 @@
   "2026-12-10": 51.0024,
   "2026-12-11": 51.1839,
   "2026-12-14": 51.2009,
-  "2026-12-15": 51.2466
+  "2026-12-15": 51.2589
  },
  "haberler": [
   {
-   "baslik": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
-   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-   "kaynak": "CNBC",
-   "ts": 1797369819000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "NN, Inc. insansı robotik sözleşmeleri kazandı, 50 milyon dolarlık pazar hedefliyor",
-   "link": "https://tr.investing.com/news/company-news/nn-inc-insans-robotik-sozlesmeleri-kazand-50-milyon-dolarlk-pazar-hedefliyor-93CH-4196358",
+   "baslik": "DeFi Development Corp., Seri C tercihli hisse için günlük nakit temettü açıkladı",
+   "link": "https://tr.investing.com/news/sec-filings/defi-development-corp-seri-c-tercihli-hisse-icin-gunluk-nakit-temettu-acklad-93CH-4196464",
    "kaynak": "Investing TR",
-   "ts": 1797369691000,
+   "ts": 1797376849000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Energy Fuels, Almanya’da nadir toprak mıknatısı üretimini genişletmek için mutabakat muhtırası imzaladı",
-   "link": "https://tr.investing.com/news/company-news/energy-fuels-almanyada-nadir-toprak-mknats-uretimini-genisletmek-icin-mutabakat-muhtras-imzalad-93CH-4196357",
+   "baslik": "Zurn Elkay Water Solutions, 401(k) kara dönemini sona erdirdi",
+   "link": "https://tr.investing.com/news/sec-filings/zurn-elkay-water-solutions-401k-kara-donemini-sona-erdirdi-93CH-4196463",
    "kaynak": "Investing TR",
-   "ts": 1797369683000,
+   "ts": 1797376635000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Dave Inc., yönetim kuruluna bankacılık uzmanı Joseph DePaulo’yu ekledi",
-   "link": "https://tr.investing.com/news/company-news/dave-inc-yonetim-kuruluna-bankaclk-uzman-joseph-depauloyu-ekledi-93CH-4196356",
+   "baslik": "Porch Group COO, ticaret planı kapsamında 1,3 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/porch-group-coo-ticaret-plan-kapsamnda-13-milyon-dolarlk-hisse-satt-93CH-4196462",
    "kaynak": "Investing TR",
-   "ts": 1797369667000,
+   "ts": 1797376613000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "IDEX yöneticisi 7.482 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/idex-yoneticisi-7482-dolarlk-hisse-satt-93CH-4196461",
+   "kaynak": "Investing TR",
+   "ts": 1797376589000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+   "kaynak": "CNBC",
+   "ts": 1797376577000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Allarity Therapeutics, başkan ve baş geliştirme sorumlusunu görevden aldı",
+   "link": "https://tr.investing.com/news/sec-filings/allarity-therapeutics-baskan-ve-bas-gelistirme-sorumlusunu-gorevden-ald-93CH-4196460",
+   "kaynak": "Investing TR",
+   "ts": 1797376411000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Excelerate Energy, 75 milyon dolarlık yeni hisse geri alım yetkisi aldı",
-   "link": "https://tr.investing.com/news/company-news/excelerate-energy-75-milyon-dolarlk-yeni-hisse-geri-alm-yetkisi-ald-93CH-4196355",
+   "baslik": "DeFi Capital Markets yeni imtiyazlı ve B Sınıfı hisse senetlerini yetkilendirdi",
+   "link": "https://tr.investing.com/news/sec-filings/defi-capital-markets-yeni-imtiyazl-ve-b-snf-hisse-senetlerini-yetkilendirdi-93CH-4196459",
    "kaynak": "Investing TR",
-   "ts": 1797369665000,
+   "ts": 1797376187000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Allstate, yapay zeka destekli siber saldırıyı bildirdi; müşteri hizmetleri sekteye uğradı",
+   "link": "https://tr.investing.com/news/sec-filings/allstate-yapay-zeka-destekli-siber-saldry-bildirdi-musteri-hizmetleri-sekteye-ugrad-93CH-4196458",
+   "kaynak": "Investing TR",
+   "ts": 1797375978000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Bunker Hill Silver, maden geliştirme için halka arz planı açıkladı",
+   "link": "https://tr.investing.com/news/company-news/bunker-hill-silver-maden-gelistirme-icin-halka-arz-plan-acklad-93CH-4196457",
+   "kaynak": "Investing TR",
+   "ts": 1797375931000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Borr Drilling, Rafael Andrade’yi 1 Ocak’tan itibaren CFO olarak atadı",
+   "link": "https://tr.investing.com/news/company-news/borr-drilling-rafael-andradeyi-1-ocaktan-itibaren-cfo-olarak-atad-93CH-4196456",
+   "kaynak": "Investing TR",
+   "ts": 1797375929000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "What the Uncle Nearest case teaches founders about telling investors the truth",
+   "link": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+   "kaynak": "CNBC",
+   "ts": 1797375919000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Lovesac CEO şirket hisselerinden 10.166 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lovesac-ceo-sirket-hisselerinden-10166-dolar-degerinde-alm-yapt-93CH-4196455",
+   "kaynak": "Investing TR",
+   "ts": 1797375708000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Tyler Technologies, 150 milyon dolarlık hisse geri alım planını hayata geçirdi",
-   "link": "https://tr.investing.com/news/sec-filings/tyler-technologies-150-milyon-dolarlk-hisse-geri-alm-plann-hayata-gecirdi-93CH-4196351",
-   "kaynak": "Investing TR",
-   "ts": 1797369647000,
+   "baslik": "Resmi Gazete'de bugün (16.12.2026)",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-16122026-3797826",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797374823000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Elektronik ve perakende ticarette idari para cezaları artırıldı",
+   "link": "https://www.bloomberght.com/elektronik-ve-perakende-ticarette-idari-para-cezalari-artirildi-3797825",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797374528000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+   "link": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+   "kaynak": "CNBC",
+   "ts": 1797373503000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti/4160652",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797373016000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Yazar kasalarda e-belge ve servis işlemlerine yeni düzenleme",
+   "link": "https://www.bloomberght.com/yazar-kasalarda-e-belge-ve-servis-islemlerine-yeni-duzenleme-3797824",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797372878000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+   "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+   "kaynak": "CNBC",
+   "ts": 1797372767000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Goldman Sachs, çelik görünümüyle Cleveland-Cliffs hissesini \"Al\"a yükseltti",
-   "link": "https://tr.investing.com/news/analyst-ratings/goldman-sachs-celik-gorunumuyle-clevelandcliffs-hissesini-ala-yukseltti-93CH-4196345",
-   "kaynak": "Investing TR",
-   "ts": 1797369488000,
-   "bolge": "tr",
+   "baslik": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+   "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+   "kaynak": "CNBC",
+   "ts": 1797371743000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "Goldman Sachs, konut inşaatındaki zorluklarla CMC hisse notunu düşürdü",
-   "link": "https://tr.investing.com/news/analyst-ratings/goldman-sachs-konut-insaatndaki-zorluklarla-cmc-hisse-notunu-dusurdu-93CH-4196342",
-   "kaynak": "Investing TR",
-   "ts": 1797369474000,
-   "bolge": "tr",
+   "baslik": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+   "link": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+   "kaynak": "CNBC",
+   "ts": 1797371331000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "Jefferies, Lithium Americas hissesini düşürdü; hedef fiyatı 6 dolardan 1 dolara indirdi",
-   "link": "https://tr.investing.com/news/analyst-ratings/jefferies-lithium-americas-hissesini-dusurdu-hedef-fiyat-6-dolardan-1-dolara-indirdi-93CH-4196341",
-   "kaynak": "Investing TR",
-   "ts": 1797369451000,
-   "bolge": "tr",
+   "baslik": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+   "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
+   "kaynak": "CNBC",
+   "ts": 1797371192000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "Horizon Bancorp, Ocak ayında ödenecek hisse başına 0,16 dolarlık temettü açıkladı",
-   "link": "https://tr.investing.com/news/sec-filings/horizon-bancorp-ocak-aynda-odenecek-hisse-basna-016-dolarlk-temettu-acklad-93CH-4196340",
-   "kaynak": "Investing TR",
-   "ts": 1797369409000,
+   "baslik": "TCMB, kredi büyümesine bağlı zorunlu karşılık uygulamalarını uzattı",
+   "link": "https://www.bloomberght.com/tcmb-kredi-buyumesine-bagli-zorunlu-karsilik-uygulamalarini-uzatti-3797823",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797370783000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 2
+   "onemli": true,
+   "puan": 5
   },
   {
-   "baslik": "Natera, ASH 2026’da kan kanseri MRD verilerini paylaştı",
-   "link": "https://tr.investing.com/news/company-news/natera-ash-2026da-kan-kanseri-mrd-verilerini-paylast-93CH-4196331",
-   "kaynak": "Investing TR",
-   "ts": 1797369210000,
+   "baslik": "Dış finansmanda para birimine ilişkin esaslar yeniden düzenlendi",
+   "link": "https://www.bloomberght.com/dis-finansmanda-para-birimine-iliskin-esaslar-yeniden-duzenlendi-3797822",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797370303000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1302,24 +1410,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1797368883000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Oracle pops 10% as analysts applaud earnings momentum",
-   "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-   "kaynak": "CNBC",
-   "ts": 1797368462000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-   "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-   "kaynak": "CNBC",
-   "ts": 1797367779000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1403,15 +1493,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-   "link": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
-   "kaynak": "CNBC",
-   "ts": 1797363432000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Apple starts shipping first U.S.-made Mac minis from Houston",
@@ -1657,24 +1738,6 @@
    "puan": 0
   },
   {
-   "baslik": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
-   "link": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
-   "kaynak": "CNBC",
-   "ts": 1797349938000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "kaynak": "CNBC",
-   "ts": 1797349520000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
    "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
    "kaynak": "CNBC",
@@ -1745,15 +1808,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
-   "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
-   "kaynak": "CNBC",
-   "ts": 1797342237000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 6
   },
   {
    "baslik": "Brezilya, Kanada ve Meksika Trump'a karşı birleşti",
@@ -2161,15 +2215,6 @@
    "puan": 0
   },
   {
-   "baslik": "Ücretli çalışan sayısı ekimde yıllık yüzde 1,2 arttı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ucretli-calisan-sayisi-ekimde-yillik-yuzde-1-2-artti/4159355",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797318943000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "İnşaat üretiminde dört yılın en hızlı düşüşü",
    "link": "https://www.bloomberght.com/insaat-uretiminde-dort-yilin-en-hizli-dususu-3797730",
    "kaynak": "Bloomberg HT",
@@ -2215,24 +2260,6 @@
    "puan": 0
   },
   {
-   "baslik": "Çin'de yavaşlama ekonominin geneline yayılıyor",
-   "link": "https://www.bloomberght.com/cin-de-ekonomik-yavaslama-ekonominin-geneline-yayiliyor-3797714",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797317193000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Teksas ile Meta arasında 1 milyar doları aşan anlaşma",
-   "link": "https://www.bloomberght.com/teksas-ile-meta-arasinda-1-milyar-dolari-asan-anlasma-3797713",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797316763000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "ING Grup 1,2 trilyon avroluk bilançosuyla küresel etkinliğini artırmayı hedefliyor",
    "link": "https://www.aa.com.tr/tr/ekonomi/ing-grup-1-2-trilyon-avroluk-bilancosuyla-kuresel-etkinligini-artirmayi-hedefliyor/4159304",
    "kaynak": "AA Ekonomi",
@@ -2240,33 +2267,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Bakır bir yılın en düşük seviyesinde",
-   "link": "https://www.bloomberght.com/bakir-bir-yilin-en-dusuk-seviyesinde-3797710",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797316032000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Asgari ücrette ikinci toplantı sona erdi",
-   "link": "https://www.bloomberght.com/asgari-ucrette-ikinci-toplanti-3797708",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797315560000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Paraf ile yeni yıl kazanç dolu!",
-   "link": "http://pubads.g.doubleclick.net/gampad/clk?id=7518213537&iu=/31903365",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797314884000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
