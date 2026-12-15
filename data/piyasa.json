@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-14T22:28:22+00:00",
+ "guncelleme": "2026-12-15T00:27:33+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.1967,
-   "degisim": 0.03
+   "deger": 51.2491,
+   "degisim": 0.09
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.025,
-   "degisim": -0.19
+   "deger": 55.0806,
+   "degisim": -0.33
   },
   {
    "ad": "Gram altın",
-   "deger": 6068.02,
-   "degisim": -1.5
+   "deger": 6087.74,
+   "degisim": -1.22
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46262.06,
-   "degisim": -2.78
+   "deger": 45642.82,
+   "degisim": -4.08
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.29
   },
   "AVAX-USD": {
-   "fiyat": 5.599,
+   "fiyat": 5.552,
    "para": "USD",
-   "degisim": -2.59
+   "degisim": -3.41
   },
   "BIMAS.IS": {
    "fiyat": 388.0,
@@ -69,9 +69,9 @@
    "degisim": 3.19
   },
   "BTC-USD": {
-   "fiyat": 46262.06,
+   "fiyat": 45642.82,
    "para": "USD",
-   "degisim": -2.78
+   "degisim": -4.08
   },
   "CCOLA.IS": {
    "fiyat": 80.8,
@@ -99,14 +99,14 @@
    "degisim": -2.27
   },
   "ETH-USD": {
-   "fiyat": 1419.01,
+   "fiyat": 1384.67,
    "para": "USD",
-   "degisim": -3.44
+   "degisim": -5.77
   },
   "EURTRY=X": {
-   "fiyat": 55.025,
+   "fiyat": 55.0806,
    "para": "TRY",
-   "degisim": -0.19
+   "degisim": -0.33
   },
   "GARAN.IS": {
    "fiyat": 137.8,
@@ -114,14 +114,14 @@
    "degisim": 0.36
   },
   "GBPTRY=X": {
-   "fiyat": 65.8319,
+   "fiyat": 65.8255,
    "para": "TRY",
-   "degisim": -0.43
+   "degisim": -0.55
   },
   "GC=F": {
-   "fiyat": 3686.5,
+   "fiyat": 3694.7,
    "para": "USD",
-   "degisim": -1.53
+   "degisim": -1.31
   },
   "GDXW": {
    "fiyat": 28.38,
@@ -159,9 +159,9 @@
    "degisim": 0.55
   },
   "MINA-USD": {
-   "fiyat": 0.0361,
+   "fiyat": 0.0353,
    "para": "USD",
-   "degisim": -2.37
+   "degisim": -4.53
   },
   "MSFT": {
    "fiyat": 428.19,
@@ -189,9 +189,9 @@
    "degisim": 0.41
   },
   "SOL-USD": {
-   "fiyat": 56.12,
+   "fiyat": 55.64,
    "para": "USD",
-   "degisim": -2.36
+   "degisim": -3.19
   },
   "THYAO.IS": {
    "fiyat": 332.75,
@@ -209,9 +209,9 @@
    "degisim": -2.71
   },
   "USDTRY=X": {
-   "fiyat": 51.1967,
+   "fiyat": 51.2491,
    "para": "TRY",
-   "degisim": 0.03
+   "degisim": 0.09
   },
   "VEYAS.IS": {
    "fiyat": 73.5,
@@ -219,9 +219,9 @@
    "degisim": 3.38
   },
   "XRP-USD": {
-   "fiyat": 0.7543,
+   "fiyat": 0.7441,
    "para": "USD",
-   "degisim": -4.02
+   "degisim": -5.32
   },
   "XU100.IS": {
    "fiyat": 10888.3,
@@ -244,9 +244,9 @@
    "degisim": -1.18
   },
   "GRAM_ALTIN": {
-   "fiyat": 6068.02,
+   "fiyat": 6087.74,
    "para": "TRY",
-   "degisim": -1.5
+   "degisim": -1.22
   }
  },
  "usdtry_gecmis": {
@@ -1184,69 +1184,160 @@
   "2026-12-09": 51.0648,
   "2026-12-10": 51.0024,
   "2026-12-11": 51.1839,
-  "2026-12-14": 51.1857
+  "2026-12-14": 51.2009,
+  "2026-12-15": 51.2404
  },
  "haberler": [
+  {
+   "baslik": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+   "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1797293186000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Avustralya tüketici güveni Aralık’ta yükseldi ancak karamsarlık sürüyor",
+   "link": "https://tr.investing.com/news/economic-indicators/avustralya-tuketici-guveni-aralkta-yukseldi-ancak-karamsarlk-suruyor-4194797",
+   "kaynak": "Investing TR",
+   "ts": 1797293017000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "kaynak": "CNBC",
+   "ts": 1797292265000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+   "kaynak": "CNBC",
+   "ts": 1797291695000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+   "link": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
+   "kaynak": "CNBC",
+   "ts": 1797291667000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Genius Sports, Craig-Hallum konferansında nakit akışı ve veri avantajını anlattı",
+   "link": "https://tr.investing.com/news/transcripts/genius-sports-craighallum-konferansnda-nakit-aks-ve-veri-avantajn-anlatt-93CH-4194795",
+   "kaynak": "Investing TR",
+   "ts": 1797291550000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Orange County Bancorp, 401(k) kesintisi sonrası yöneticilere işlem yasağı getirdi",
+   "link": "https://tr.investing.com/news/sec-filings/orange-county-bancorp-401k-kesintisi-sonras-yoneticilere-islem-yasag-getirdi-93CH-4194794",
+   "kaynak": "Investing TR",
+   "ts": 1797291517000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Preformed Line Products’ta üst düzey yönetici değişikliği",
+   "link": "https://tr.investing.com/news/sec-filings/preformed-line-productsta-ust-duzey-yonetici-degisikligi-93CH-4194793",
+   "kaynak": "Investing TR",
+   "ts": 1797291304000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Equinix, 2034 vadeli 750 milyon dolarlık kıdemli tahvil ihraç etti",
+   "link": "https://tr.investing.com/news/sec-filings/equinix-2034-vadeli-750-milyon-dolarlk-kdemli-tahvil-ihrac-etti-93CH-4194790",
+   "kaynak": "Investing TR",
+   "ts": 1797291080000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+   "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+   "kaynak": "CNBC",
+   "ts": 1797290950000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "New England Realty Associates, yatırımcı grubundan satın alma teklifi aldı",
+   "link": "https://tr.investing.com/news/sec-filings/new-england-realty-associates-yatrmc-grubundan-satn-alma-teklifi-ald-93CH-4194789",
+   "kaynak": "Investing TR",
+   "ts": 1797290854000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Kyntra Bio, Nasdaq’ta listeleme uyumunu yeniden kazanmak için süre uzatımı aldı",
+   "link": "https://tr.investing.com/news/sec-filings/kyntra-bio-nasdaqta-listeleme-uyumunu-yeniden-kazanmak-icin-sure-uzatm-ald-93CH-4194788",
+   "kaynak": "Investing TR",
+   "ts": 1797290628000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Woolworths siber saldırısı Inghams’ın tedarik zincirini vurdu",
+   "link": "https://tr.investing.com/news/stock-market-news/woolworths-siber-saldrs-inghamsn-tedarik-zincirini-vurdu-4194786",
+   "kaynak": "Investing TR",
+   "ts": 1797290417000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "NMP Acquisition, yıllık toplantısını 22 Aralık’a erteledi",
+   "link": "https://tr.investing.com/news/sec-filings/nmp-acquisition-yllk-toplantsn-22-aralka-erteledi-93CH-4194785",
+   "kaynak": "Investing TR",
+   "ts": 1797290370000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Daktronics, güvenlik olayı nedeniyle 401(k) planında kara dönem ilan etti",
+   "link": "https://tr.investing.com/news/sec-filings/daktronics-guvenlik-olay-nedeniyle-401k-plannda-kara-donem-ilan-etti-93CH-4194784",
+   "kaynak": "Investing TR",
+   "ts": 1797290150000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Judge dismisses criminal leak case against James Comey",
+   "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+   "kaynak": "CNBC",
+   "ts": 1797288121000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Apple delays AI listening features for Apple Watch to 'address feedback'",
    "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
    "kaynak": "CNBC",
    "ts": 1797287261000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-   "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "kaynak": "CNBC",
-   "ts": 1797286937000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Judge dismisses criminal leak case against James Comey",
-   "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-   "kaynak": "CNBC",
-   "ts": 1797286858000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Ani Pharmaceuticals, Egetis Therapeutics satın alımı için kredi anlaşmasını güncelledi",
-   "link": "https://tr.investing.com/news/sec-filings/ani-pharmaceuticals-egetis-therapeutics-satn-alm-icin-kredi-anlasmasn-guncelledi-93CH-4194758",
-   "kaynak": "Investing TR",
-   "ts": 1797286481000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Narragansett Bancorp, yöneticiler için hisse senedi işlem yasağı duyurdu",
-   "link": "https://tr.investing.com/news/sec-filings/narragansett-bancorp-yoneticiler-icin-hisse-senedi-islem-yasag-duyurdu-93CH-4194757",
-   "kaynak": "Investing TR",
-   "ts": 1797286260000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Relay Therapeutics hissesi neden bugün yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/relay-therapeutics-hissesi-neden-bugun-yukseliyor-93CH-4194755",
-   "kaynak": "Investing TR",
-   "ts": 1797286195000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Papa Johns, 401(k) planı için kara dönem ilan etti",
-   "link": "https://tr.investing.com/news/sec-filings/papa-johns-401k-plan-icin-kara-donem-ilan-etti-93CH-4194754",
-   "kaynak": "Investing TR",
-   "ts": 1797286071000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1260,64 +1351,10 @@
    "puan": 0
   },
   {
-   "baslik": "Versamet, döner kredi limitini 350 milyon dolara yükseltti",
-   "link": "https://tr.investing.com/news/company-news/versamet-doner-kredi-limitini-350-milyon-dolara-yukseltti-93CH-4194752",
-   "kaynak": "Investing TR",
-   "ts": 1797285912000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "MDU Resources Group, 401(k) planı katılımcıları için kara dönem ilan etti",
-   "link": "https://tr.investing.com/news/sec-filings/mdu-resources-group-401k-plan-katlmclar-icin-kara-donem-ilan-etti-93CH-4194751",
-   "kaynak": "Investing TR",
-   "ts": 1797285834000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Türkiye, F-35 teslimatı için S-400’leri elden çıkarmayı kabul etti",
-   "link": "https://tr.investing.com/news/world-news/turkiye-f35-teslimat-icin-s400leri-elden-ckarmay-kabul-etti-4194750",
-   "kaynak": "Investing TR",
-   "ts": 1797285695000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Sigorta ve emeklilik şirketlerinin fon yatırımlarına yeni sınırlar getirildi",
    "link": "https://www.bloomberght.com/sigorta-ve-emeklilik-sirketlerinin-fon-yatirimlarina-yeni-sinirlar-getirildi-3797697",
    "kaynak": "Bloomberg HT",
    "ts": 1797285649000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Erasca hissesi neden düşüyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/erasca-hissesi-neden-dusuyor-93CH-4194748",
-   "kaynak": "Investing TR",
-   "ts": 1797285629000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Lifevantage’ın satış direktörü Cunningham Ocak ayında istifa ediyor",
-   "link": "https://tr.investing.com/news/sec-filings/lifevantagen-sats-direktoru-cunningham-ocak-aynda-istifa-ediyor-93CH-4194747",
-   "kaynak": "Investing TR",
-   "ts": 1797285572000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Seans Sonrası Öne Çıkanlar: ORCL, NET, RLAY, PLAY",
-   "link": "https://tr.investing.com/news/stock-market-news/seans-sonras-one-ckanlar-orcl-net-rlay-play-432SI-4194746",
-   "kaynak": "Investing TR",
-   "ts": 1797285483000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1656,15 +1693,6 @@
    "puan": 0
   },
   {
-   "baslik": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-   "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
-   "kaynak": "CNBC",
-   "ts": 1797259255000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
    "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
    "kaynak": "CNBC",
@@ -1762,15 +1790,6 @@
    "bolge": "dunya",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-   "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-   "kaynak": "CNBC",
-   "ts": 1797253699000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "OPEC talep artışı tahminini 2026 için düşürdü, 2027 için sabit tuttu",
@@ -2246,24 +2265,6 @@
    "kaynak": "CNBC",
    "ts": 1797076801000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Why the largest used car auction in the U.S. isn't worried about Carvana",
-   "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-   "kaynak": "CNBC",
-   "ts": 1797076801000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "İstanbul Ekonomi Zirvesi'nde küresel işbirliğinin geleceği konuşuldu",
-   "link": "https://www.aa.com.tr/tr/ekonomi/istanbul-ekonomi-zirvesinde-kuresel-isbirliginin-gelecegi-konusuldu/4156532",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797063192000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   }
