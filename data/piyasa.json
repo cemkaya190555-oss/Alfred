@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-15T04:55:47+00:00",
+ "guncelleme": "2026-12-15T06:55:55+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2466,
+   "deger": 51.2489,
    "degisim": 0.09
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0521,
-   "degisim": -0.38
+   "deger": 55.0107,
+   "degisim": -0.45
   },
   {
    "ad": "Gram altın",
-   "deger": 6127.15,
-   "degisim": 0.88
+   "deger": 6122.32,
+   "degisim": 0.8
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 44701.05,
-   "degisim": -6.06
+   "deger": 43666.47,
+   "degisim": -8.24
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.29
   },
   "AVAX-USD": {
-   "fiyat": 5.507,
+   "fiyat": 5.445,
    "para": "USD",
-   "degisim": -4.19
+   "degisim": -5.27
   },
   "BIMAS.IS": {
    "fiyat": 388.0,
@@ -69,9 +69,9 @@
    "degisim": 3.19
   },
   "BTC-USD": {
-   "fiyat": 44701.05,
+   "fiyat": 43666.47,
    "para": "USD",
-   "degisim": -6.06
+   "degisim": -8.24
   },
   "CCOLA.IS": {
    "fiyat": 80.8,
@@ -99,14 +99,14 @@
    "degisim": -2.27
   },
   "ETH-USD": {
-   "fiyat": 1377.23,
+   "fiyat": 1356.15,
    "para": "USD",
-   "degisim": -6.28
+   "degisim": -7.72
   },
   "EURTRY=X": {
-   "fiyat": 55.0521,
+   "fiyat": 55.0107,
    "para": "TRY",
-   "degisim": -0.38
+   "degisim": -0.45
   },
   "GARAN.IS": {
    "fiyat": 137.8,
@@ -114,14 +114,14 @@
    "degisim": 0.36
   },
   "GBPTRY=X": {
-   "fiyat": 65.7993,
+   "fiyat": 65.7642,
    "para": "TRY",
-   "degisim": -0.59
+   "degisim": -0.64
   },
   "GC=F": {
-   "fiyat": 3718.8,
+   "fiyat": 3715.7,
    "para": "USD",
-   "degisim": 0.79
+   "degisim": 0.71
   },
   "GDXW": {
    "fiyat": 28.38,
@@ -159,9 +159,9 @@
    "degisim": 0.55
   },
   "MINA-USD": {
-   "fiyat": 0.035289,
+   "fiyat": 0.0346,
    "para": "USD",
-   "degisim": -4.56
+   "degisim": -6.42
   },
   "MSFT": {
    "fiyat": 428.19,
@@ -189,9 +189,9 @@
    "degisim": 0.41
   },
   "SOL-USD": {
-   "fiyat": 55.4,
+   "fiyat": 54.77,
    "para": "USD",
-   "degisim": -3.61
+   "degisim": -4.71
   },
   "THYAO.IS": {
    "fiyat": 332.75,
@@ -209,7 +209,7 @@
    "degisim": -2.71
   },
   "USDTRY=X": {
-   "fiyat": 51.2466,
+   "fiyat": 51.2489,
    "para": "TRY",
    "degisim": 0.09
   },
@@ -219,9 +219,9 @@
    "degisim": 3.38
   },
   "XRP-USD": {
-   "fiyat": 0.7414,
+   "fiyat": 0.7336,
    "para": "USD",
-   "degisim": -5.67
+   "degisim": -6.66
   },
   "XU100.IS": {
    "fiyat": 10888.3,
@@ -244,9 +244,9 @@
    "degisim": -1.18
   },
   "GRAM_ALTIN": {
-   "fiyat": 6127.15,
+   "fiyat": 6122.32,
    "para": "TRY",
-   "degisim": 0.88
+   "degisim": 0.8
   }
  },
  "usdtry_gecmis": {
@@ -1185,23 +1185,185 @@
   "2026-12-10": 51.0024,
   "2026-12-11": 51.1839,
   "2026-12-14": 51.2009,
-  "2026-12-15": 51.2484
+  "2026-12-15": 51.2563
  },
  "haberler": [
   {
-   "baslik": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-   "kaynak": "CNBC",
-   "ts": 1797309783000,
-   "bolge": "dunya",
+   "baslik": "Çin'de ekonomik yavaşlama ekonominin geneline yayılıyor",
+   "link": "https://www.bloomberght.com/cin-de-ekonomik-yavaslama-ekonominin-geneline-yayiliyor-3797714",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797317193000,
+   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "WSFS Financial’ın üst yöneticisi 230.652 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/wsfs-financialn-ust-yoneticisi-230652-dolarlk-hisse-satt-93CH-4194921",
+   "baslik": "Teksas ile Meta arasında 1 milyar doları aşan anlaşma",
+   "link": "https://www.bloomberght.com/teksas-ile-meta-arasinda-1-milyar-dolari-asan-anlasma-3797713",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797316763000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Novartis’in Khondaya ilacı FDA onayı aldı",
+   "link": "https://tr.investing.com/news/stock-market-news/novartisin-khondaya-ilac-fda-onay-ald-93CH-4195002",
    "kaynak": "Investing TR",
-   "ts": 1797309140000,
+   "ts": 1797316322000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Hargreaves Lansdown, siber saldırının ardından servisini durdurdu",
+   "link": "https://tr.investing.com/news/company-news/hargreaves-lansdown-siber-saldrnn-ardndan-servisini-durdurdu-93CH-4195001",
+   "kaynak": "Investing TR",
+   "ts": 1797316266000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Dolar/TL'de son durum ne? 15 Aralık 2026 Euro ve döviz fiyatları…",
+   "link": "https://www.bloomberght.com/dolartlde-son-durum-ne-15-aralik-2026-euro-ve-doviz-fiyatlari-pkh2-3797711",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797316201000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Barclays, Prysmian hisse senedi notunu düşürdü ve fiyat hedefini kıstı",
+   "link": "https://tr.investing.com/news/analyst-ratings/barclays-prysmian-hisse-senedi-notunu-dusurdu-ve-fiyat-hedefini-kst-93CH-4194995",
+   "kaynak": "Investing TR",
+   "ts": 1797316173000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Stellantis, hatalı Takata hava yastığı geri çağırma sürecinde anlaşmaya vardı",
+   "link": "https://tr.investing.com/news/stock-market-news/stellantis-hatal-takata-hava-yastg-geri-cagrma-surecinde-anlasmaya-vard-93CH-4194994",
+   "kaynak": "Investing TR",
+   "ts": 1797316112000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Bakır bir yılın en düşük seviyesinde",
+   "link": "https://www.bloomberght.com/bakir-bir-yilin-en-dusuk-seviyesinde-3797710",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797316032000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Asgari Ücret Tespit Komisyonunun ikinci toplantısı başladı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/asgari-ucret-tespit-komisyonunun-ikinci-toplantisi-basladi/4159291",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797315601000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Asgari ücrette ikinci toplantı",
+   "link": "https://www.bloomberght.com/asgari-ucrette-ikinci-toplanti-3797708",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797315560000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Piper Sandler, Coherent hissesini Fazla Ağırlıklı başlattı, hedef fiyat 330 dolar",
+   "link": "https://tr.investing.com/news/analyst-ratings/piper-sandler-coherent-hissesini-fazla-agrlkl-baslatt-hedef-fiyat-330-dolar-93CH-4194985",
+   "kaynak": "Investing TR",
+   "ts": 1797315498000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Piper Sandler, Figma hisse senedini düşürdü ve fiyat hedefini 20 dolara indirdi",
+   "link": "https://tr.investing.com/news/analyst-ratings/piper-sandler-figma-hisse-senedini-dusurdu-ve-fiyat-hedefini-20-dolara-indirdi-93CH-4194984",
+   "kaynak": "Investing TR",
+   "ts": 1797315485000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Snowflake CEO’su Sridhar Ramaswamy 541.653 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/snowflake-ceosu-sridhar-ramaswamy-541653-dolarlk-hisse-satt-93CH-4194981",
+   "kaynak": "Investing TR",
+   "ts": 1797315468000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Snowflake CEO’su şirket hisselerinden 17.684 dolar gelir elde etti",
+   "link": "https://tr.investing.com/news/insider-trading-news/snowflake-ceosu-sirket-hisselerinden-17684-dolar-gelir-elde-etti-93CH-4194980",
+   "kaynak": "Investing TR",
+   "ts": 1797315447000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Küresel piyasalarda enflasyon ve durgunluk endişeleri ön planda",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-enflasyon-ve-durgunluk-endiseleri-on-planda/4159285",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797315116000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Hal uyuşmazlıklarında hakem heyetine başvurunun parasal sınırı yeniden belirlendi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/hal-uyusmazliklarinda-hakem-heyetine-basvurunun-parasal-siniri-yeniden-belirlendi/4159282",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797314942000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Halkın Akademisi Herkese Açık. Herkese Ücretsiz!",
+   "link": "http://pubads.g.doubleclick.net/gampad/clk?id=7504002225&iu=/31903365",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797314884000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Adaptive Biotechnologies CEO’su 14,84 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/adaptive-biotechnologies-ceosu-1484-milyon-dolarlk-hisse-satt-93CH-4194970",
+   "kaynak": "Investing TR",
+   "ts": 1797314576000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Dolphin Entertainment CEO’su 4.890 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/dolphin-entertainment-ceosu-4890-dolarlk-hisse-satn-ald-93CH-4194969",
+   "kaynak": "Investing TR",
+   "ts": 1797314553000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Petrolde arz fazlası gündemden düşmüyor",
+   "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-gundemden-dusmuyor-3797704",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797313996000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -1210,91 +1372,73 @@
    "baslik": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
    "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
    "kaynak": "CNBC",
-   "ts": 1797308966000,
+   "ts": 1797313025000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Metropolitan Bank yöneticisi 164.000 dolar değerinde hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/metropolitan-bank-yoneticisi-164000-dolar-degerinde-hisse-satn-ald-93CH-4194920",
-   "kaynak": "Investing TR",
-   "ts": 1797308198000,
+   "baslik": "Küresel piyasalarda yapay zeka endişeleri yeniden yükseldi",
+   "link": "https://www.bloomberght.com/kuresel-piyasalarda-yapay-zeka-endiseleri-yeniden-yukseldi-3797702",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797312930000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "Air Industries Group yöneticisi 26.500 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/air-industries-group-yoneticisi-26500-dolarlk-hisse-satn-ald-93CH-4194919",
-   "kaynak": "Investing TR",
-   "ts": 1797307352000,
-   "bolge": "tr",
+   "baslik": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+   "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+   "kaynak": "CNBC",
+   "ts": 1797312872000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "American Shared Hospital Services yönetim kurulu başkanı 51.671 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/american-shared-hospital-services-yonetim-kurulu-baskan-51671-dolarlk-hisse-satn-ald-93CH-4194918",
-   "kaynak": "Investing TR",
-   "ts": 1797307317000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Büyük hissedar Empire Petroleum hisselerinde 39.658 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/buyuk-hissedar-empire-petroleum-hisselerinde-39658-dolar-degerinde-alm-yapt-93CH-4194917",
-   "kaynak": "Investing TR",
-   "ts": 1797307292000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 4
-  },
-  {
-   "baslik": "C1 Fund yöneticisi Scott A. Reed, şirket hisselerinden 29.400 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/c1-fund-yoneticisi-scott-a-reed-sirket-hisselerinden-29400-dolar-degerinde-alm-yapt-93CH-4194916",
-   "kaynak": "Investing TR",
-   "ts": 1797307272000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "TFS Financial’ın risk direktörü şirket hisselerini sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/tfs-financialn-risk-direktoru-sirket-hisselerini-satt-93CH-4194915",
-   "kaynak": "Investing TR",
-   "ts": 1797306403000,
+   "baslik": "Dolarda Asya riski",
+   "link": "https://www.bloomberght.com/dolarda-asya-riski-3797701",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797312582000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Mind Technology yöneticisi Peter Blum, 7.968 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/mind-technology-yoneticisi-peter-blum-7968-dolarlk-hisse-satn-ald-93CH-4194914",
-   "kaynak": "Investing TR",
-   "ts": 1797306394000,
+   "baslik": "Oracle bilançosundan olumlu sinyaller",
+   "link": "https://www.bloomberght.com/oracle-bilancosundan-olumlu-sinyaller-3797700",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797312362000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "1,2 trilyon euroluk bilançoya sahip ING'de şubeler ortadan kalkıyor, mühendislerin sayısı katlanıyor",
+   "link": "https://www.bloomberght.com/1-2-trilyon-euroluk-bilancoya-sahip-ingde-subeler-ortadan-kalkiyor-muhendislerin-sayisi-katlaniyor-3797699",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797311962000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Servet yönetimi satışındaki gecikme Perpetual hisselerini düşürdü",
-   "link": "https://tr.investing.com/news/stock-market-news/servet-yonetimi-satsndaki-gecikme-perpetual-hisselerini-dusurdu-4194912",
-   "kaynak": "Investing TR",
-   "ts": 1797306245000,
-   "bolge": "tr",
+   "baslik": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+   "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+   "kaynak": "CNBC",
+   "ts": 1797311034000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 1
+   "puan": 0
   },
   {
-   "baslik": "Perpetual hisseleri neden düşüyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/perpetual-hisseleri-neden-dusuyor-93CH-4194911",
-   "kaynak": "Investing TR",
-   "ts": 1797306151000,
-   "bolge": "tr",
+   "baslik": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+   "kaynak": "CNBC",
+   "ts": 1797309783000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 1
+   "puan": 0
   },
   {
    "baslik": "China's economy shows continued weakness in November as key economic indicators disappoint",
@@ -1576,15 +1720,6 @@
    "puan": 2
   },
   {
-   "baslik": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-   "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-   "kaynak": "CNBC",
-   "ts": 1797273970000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Doğan Holding, Hepiyi Sigorta paylarını satıyor",
    "link": "https://www.bloomberght.com/dogan-holding-hepiyi-sigorta-paylarinin-65-01-ini-satacak-3797673",
    "kaynak": "Bloomberg HT",
@@ -1713,7 +1848,7 @@
   {
    "baslik": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
    "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "kaynak": "CNBC",
+   "kaynak": "CNBC Finance",
    "ts": 1797258693000,
    "bolge": "dunya",
    "onemli": true,
@@ -1981,15 +2116,6 @@
    "puan": 0
   },
   {
-   "baslik": "Morgan Stanley'den Türk bankalarına kârlılık uyarısı",
-   "link": "https://www.bloomberght.com/morgan-stanleyden-turk-bankalarina-krlilik-uyarisi-3797587",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797236679000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Elektronik haberleşmenin temeli deniz altı kablolarında Türkiye'nin stratejik önemi artıyor",
    "link": "https://www.aa.com.tr/tr/ekonomi/elektronik-haberlesmenin-temeli-deniz-alti-kablolarinda-turkiyenin-stratejik-onemi-artiyor/4157959",
    "kaynak": "AA Ekonomi",
@@ -2044,15 +2170,6 @@
    "puan": 0
   },
   {
-   "baslik": "Bakanlıktan asgari ücrette yapılacak artışın fırsatçılığa dönüşmemesi uyarısı",
-   "link": "https://www.bloomberght.com/bakanliktan-asgari-ucrette-yapilacak-artisin-firsatciliga-donusmemesi-uyarisi-3797586",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797233895000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Ticaret Bakanlığı, asgari ücrette yapılacak artışın fırsatçılığa dönüşmemesi için işletmeleri uyardı",
    "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-asgari-ucrette-yapilacak-artisin-firsatciliga-donusmemesi-icin-isletmeleri-uyardi/4157893",
    "kaynak": "AA Ekonomi",
@@ -2080,46 +2197,10 @@
    "puan": 0
   },
   {
-   "baslik": "BP, Kuzey Denizi'ndeki faaliyetlerini satıyor",
-   "link": "https://www.bloomberght.com/bp-kuzey-denizi-ndeki-faaliyetlerini-3-6-milyar-dolara-serica-energy-ye-satiyor-3797585",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797232658000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Rio Tinto'dan 6 milyar doların üzerinde varlık satışı",
-   "link": "https://www.bloomberght.com/rio-tinto-dan-6-milyar-dolarin-uzerinde-varlik-satisi-3797584",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797232587000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Borsa güne yükselişle başladı",
    "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4157860",
    "kaynak": "AA Ekonomi",
    "ts": 1797231878000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Abdullah Kiğılı hayatını kaybetti",
-   "link": "https://www.bloomberght.com/abdullah-kigili-hayatini-kaybetti-3797582",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797231790000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Altın yeni haftaya düşüşle girdi",
-   "link": "https://www.bloomberght.com/altin-yeni-haftaya-dususle-girdi-3797578",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797231234000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
@@ -2134,15 +2215,6 @@
    "puan": 1
   },
   {
-   "baslik": "Citi'den Türkiye için cari denge analizi",
-   "link": "https://www.bloomberght.com/citi-den-turkiye-icin-cari-denge-analizi-3797576",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797230322000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "TCDD İşletmesi Genel Müdürlüğü 67 engelli ve eski hükümlü/TMY işçi alacak",
    "link": "https://www.aa.com.tr/tr/ekonomi/tcdd-isletmesi-genel-mudurlugu-67-engelli-ve-eski-hukumlu-tmy-isci-alacak/4157830",
    "kaynak": "AA Ekonomi",
@@ -2153,27 +2225,9 @@
   },
   {
    "baslik": "TMSF'den satış ilanı",
-   "link": "https://www.bloomberght.com/tmsf-den-satis-ilani-3797573",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797229541000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Erdoğan, Endonezya Cumhurbaşkanı Subianto ile görüştü",
-   "link": "https://www.bloomberght.com/erdogan-endonezya-cumhurbaskani-subianto-ile-gorustu-3797571",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797229260000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Meta platformlarında kesinti",
-   "link": "https://www.bloomberght.com/meta-platformlarinda-kesinti-3797570",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797229132000,
+   "link": "https://www.aa.com.tr/tr/ekonomi/tmsfden-satis-ilani/4157820",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797229092000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2206,64 +2260,10 @@
    "puan": 0
   },
   {
-   "baslik": "Petrolde arz fazlası gündemi",
-   "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-gundemi-3797569",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797226696000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "THY Yönetim Kurulu Başkanı Şeker, LexTalks'a katıldı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/thy-yonetim-kurulu-baskani-seker-lextalksa-katildi/4157678",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797190717000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Türkiye'de yat turizminin kapasitesi 4 yeni marinayla artacak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-yat-turizminin-kapasitesi-4-yeni-marinayla-artacak/4157327",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797155505000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "COP31, Antalya'nın organizasyon kapasitesini dünya vitrinine taşıdı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/cop31-antalyanin-organizasyon-kapasitesini-dunya-vitrinine-tasidi/4157304",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797153482000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
    "kaynak": "CNBC Finance",
    "ts": 1797098401000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1797091201000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
-   "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
-   "kaynak": "CNBC",
-   "ts": 1797076801000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
