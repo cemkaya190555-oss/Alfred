@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-15T02:58:18+00:00",
+ "guncelleme": "2026-12-15T04:55:47+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2491,
+   "deger": 51.2466,
    "degisim": 0.09
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0372,
-   "degisim": -0.41
+   "deger": 55.0521,
+   "degisim": -0.38
   },
   {
    "ad": "Gram altın",
-   "deger": 6118.72,
-   "degisim": 0.74
+   "deger": 6127.15,
+   "degisim": 0.88
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45272.0,
-   "degisim": -4.86
+   "deger": 44701.05,
+   "degisim": -6.06
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.29
   },
   "AVAX-USD": {
-   "fiyat": 5.5,
+   "fiyat": 5.507,
    "para": "USD",
-   "degisim": -4.31
+   "degisim": -4.19
   },
   "BIMAS.IS": {
    "fiyat": 388.0,
@@ -69,9 +69,9 @@
    "degisim": 3.19
   },
   "BTC-USD": {
-   "fiyat": 45272.0,
+   "fiyat": 44701.05,
    "para": "USD",
-   "degisim": -4.86
+   "degisim": -6.06
   },
   "CCOLA.IS": {
    "fiyat": 80.8,
@@ -99,14 +99,14 @@
    "degisim": -2.27
   },
   "ETH-USD": {
-   "fiyat": 1382.42,
+   "fiyat": 1377.23,
    "para": "USD",
-   "degisim": -5.93
+   "degisim": -6.28
   },
   "EURTRY=X": {
-   "fiyat": 55.0372,
+   "fiyat": 55.0521,
    "para": "TRY",
-   "degisim": -0.41
+   "degisim": -0.38
   },
   "GARAN.IS": {
    "fiyat": 137.8,
@@ -114,14 +114,14 @@
    "degisim": 0.36
   },
   "GBPTRY=X": {
-   "fiyat": 65.7957,
+   "fiyat": 65.7993,
    "para": "TRY",
    "degisim": -0.59
   },
   "GC=F": {
-   "fiyat": 3713.5,
+   "fiyat": 3718.8,
    "para": "USD",
-   "degisim": 0.65
+   "degisim": 0.79
   },
   "GDXW": {
    "fiyat": 28.38,
@@ -159,9 +159,9 @@
    "degisim": 0.55
   },
   "MINA-USD": {
-   "fiyat": 0.0353,
+   "fiyat": 0.035289,
    "para": "USD",
-   "degisim": -4.53
+   "degisim": -4.56
   },
   "MSFT": {
    "fiyat": 428.19,
@@ -189,9 +189,9 @@
    "degisim": 0.41
   },
   "SOL-USD": {
-   "fiyat": 55.38,
+   "fiyat": 55.4,
    "para": "USD",
-   "degisim": -3.64
+   "degisim": -3.61
   },
   "THYAO.IS": {
    "fiyat": 332.75,
@@ -209,7 +209,7 @@
    "degisim": -2.71
   },
   "USDTRY=X": {
-   "fiyat": 51.2491,
+   "fiyat": 51.2466,
    "para": "TRY",
    "degisim": 0.09
   },
@@ -219,9 +219,9 @@
    "degisim": 3.38
   },
   "XRP-USD": {
-   "fiyat": 0.7484,
+   "fiyat": 0.7414,
    "para": "USD",
-   "degisim": -4.78
+   "degisim": -5.67
   },
   "XU100.IS": {
    "fiyat": 10888.3,
@@ -244,9 +244,9 @@
    "degisim": -1.18
   },
   "GRAM_ALTIN": {
-   "fiyat": 6118.72,
+   "fiyat": 6127.15,
    "para": "TRY",
-   "degisim": 0.74
+   "degisim": 0.88
   }
  },
  "usdtry_gecmis": {
@@ -1185,62 +1185,134 @@
   "2026-12-10": 51.0024,
   "2026-12-11": 51.1839,
   "2026-12-14": 51.2009,
-  "2026-12-15": 51.2523
+  "2026-12-15": 51.2484
  },
  "haberler": [
   {
-   "baslik": "Japonya, bütçe baskısı nedeniyle Aegis destroyer yenilemelerini erteleyecek",
-   "link": "https://tr.investing.com/news/stock-market-news/japonya-butce-basks-nedeniyle-aegis-destroyer-yenilemelerini-erteleyecek-93CH-4194808",
-   "kaynak": "Investing TR",
-   "ts": 1797302560000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "baslik": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
    "kaynak": "CNBC",
-   "ts": 1797302261000,
+   "ts": 1797309783000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Çin’de sanayi üretimi beklentilerin altında kaldı, perakende satışlar da zayıf seyretti",
-   "link": "https://tr.investing.com/news/economic-indicators/cinde-sanayi-uretimi-beklentilerin-altnda-kald-perakende-satslar-da-zayf-seyretti-4194807",
+   "baslik": "WSFS Financial’ın üst yöneticisi 230.652 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/wsfs-financialn-ust-yoneticisi-230652-dolarlk-hisse-satt-93CH-4194921",
    "kaynak": "Investing TR",
-   "ts": 1797300803000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Arz fazlası endişeleri Orta Doğu risklerini gölgede bırakırken petrol 4 aylık dip seviyelerde seyrediyor",
-   "link": "https://tr.investing.com/news/commodities-news/arz-fazlas-endiseleri-orta-dogu-risklerini-golgede-brakrken-petrol-4-aylk-dip-seviyelerde-seyrediyor-4194804",
-   "kaynak": "Investing TR",
-   "ts": 1797298317000,
+   "ts": 1797309140000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Cathie Wood’un ARK’ı CRISPR hissesi aldı, NVIDIA sattı",
-   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-crispr-hissesi-ald-nvidia-satt-93CH-4194802",
+   "baslik": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "kaynak": "CNBC",
+   "ts": 1797308966000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Metropolitan Bank yöneticisi 164.000 dolar değerinde hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/metropolitan-bank-yoneticisi-164000-dolar-degerinde-hisse-satn-ald-93CH-4194920",
    "kaynak": "Investing TR",
-   "ts": 1797297328000,
+   "ts": 1797308198000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Air Industries Group yöneticisi 26.500 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/air-industries-group-yoneticisi-26500-dolarlk-hisse-satn-ald-93CH-4194919",
+   "kaynak": "Investing TR",
+   "ts": 1797307352000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "American Shared Hospital Services yönetim kurulu başkanı 51.671 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/american-shared-hospital-services-yonetim-kurulu-baskan-51671-dolarlk-hisse-satn-ald-93CH-4194918",
+   "kaynak": "Investing TR",
+   "ts": 1797307317000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Büyük hissedar Empire Petroleum hisselerinde 39.658 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/buyuk-hissedar-empire-petroleum-hisselerinde-39658-dolar-degerinde-alm-yapt-93CH-4194917",
+   "kaynak": "Investing TR",
+   "ts": 1797307292000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "C1 Fund yöneticisi Scott A. Reed, şirket hisselerinden 29.400 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/c1-fund-yoneticisi-scott-a-reed-sirket-hisselerinden-29400-dolar-degerinde-alm-yapt-93CH-4194916",
+   "kaynak": "Investing TR",
+   "ts": 1797307272000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "TFS Financial’ın risk direktörü şirket hisselerini sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/tfs-financialn-risk-direktoru-sirket-hisselerini-satt-93CH-4194915",
+   "kaynak": "Investing TR",
+   "ts": 1797306403000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Inghams hisseleri neden bugün sert düşüyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/inghams-hisseleri-neden-bugun-sert-dusuyor-93CH-4194801",
+   "baslik": "Mind Technology yöneticisi Peter Blum, 7.968 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/mind-technology-yoneticisi-peter-blum-7968-dolarlk-hisse-satn-ald-93CH-4194914",
    "kaynak": "Investing TR",
-   "ts": 1797296866000,
+   "ts": 1797306394000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Servet yönetimi satışındaki gecikme Perpetual hisselerini düşürdü",
+   "link": "https://tr.investing.com/news/stock-market-news/servet-yonetimi-satsndaki-gecikme-perpetual-hisselerini-dusurdu-4194912",
+   "kaynak": "Investing TR",
+   "ts": 1797306245000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "Perpetual hisseleri neden düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/perpetual-hisseleri-neden-dusuyor-93CH-4194911",
+   "kaynak": "Investing TR",
+   "ts": 1797306151000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "kaynak": "CNBC",
+   "ts": 1797305400000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Read the email threatening to end the Lakers' TV deal",
+   "link": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+   "kaynak": "CNBC",
+   "ts": 1797304671000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
@@ -1248,15 +1320,6 @@
    "kaynak": "CNBC",
    "ts": 1797294614000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Teknoloji kayıplarının ardından ABD vadeli işlemleri yükseliyor; Oracle artıda",
-   "link": "https://tr.investing.com/news/stock-market-news/teknoloji-kayplarnn-ardndan-abd-vadeli-islemleri-yukseliyor-oracle-artda-4194799",
-   "kaynak": "Investing TR",
-   "ts": 1797294018000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1270,15 +1333,6 @@
    "puan": 3
   },
   {
-   "baslik": "Avustralya tüketici güveni Aralık’ta yükseldi ancak karamsarlık sürüyor",
-   "link": "https://tr.investing.com/news/economic-indicators/avustralya-tuketici-guveni-aralkta-yukseldi-ancak-karamsarlk-suruyor-4194797",
-   "kaynak": "Investing TR",
-   "ts": 1797293017000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
    "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
    "kaynak": "CNBC",
@@ -1286,42 +1340,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-   "kaynak": "CNBC",
-   "ts": 1797291695000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Genius Sports, Craig-Hallum konferansında nakit akışı ve veri avantajını anlattı",
-   "link": "https://tr.investing.com/news/transcripts/genius-sports-craighallum-konferansnda-nakit-aks-ve-veri-avantajn-anlatt-93CH-4194795",
-   "kaynak": "Investing TR",
-   "ts": 1797291550000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Orange County Bancorp, 401(k) kesintisi sonrası yöneticilere işlem yasağı getirdi",
-   "link": "https://tr.investing.com/news/sec-filings/orange-county-bancorp-401k-kesintisi-sonras-yoneticilere-islem-yasag-getirdi-93CH-4194794",
-   "kaynak": "Investing TR",
-   "ts": 1797291517000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Preformed Line Products’ta üst düzey yönetici değişikliği",
-   "link": "https://tr.investing.com/news/sec-filings/preformed-line-productsta-ust-duzey-yonetici-degisikligi-93CH-4194793",
-   "kaynak": "Investing TR",
-   "ts": 1797291304000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
@@ -1639,15 +1657,6 @@
    "puan": 0
   },
   {
-   "baslik": "Surging demand for office space gives new life to the Chrysler Building",
-   "link": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html",
-   "kaynak": "CNBC",
-   "ts": 1797263660000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Çin'den ABD'nin çip ihracatı kısıtlamalarına tepki",
    "link": "https://www.bloomberght.com/cin-den-abd-nin-cip-ihracati-kisitlamalarina-tepki-3797644",
    "kaynak": "Bloomberg HT",
@@ -1664,15 +1673,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
-   "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
-   "kaynak": "CNBC",
-   "ts": 1797262066000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Borsa günü yükselişle tamamladı",
