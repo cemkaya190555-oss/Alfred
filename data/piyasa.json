@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T00:27:33+00:00",
+ "guncelleme": "2026-12-15T02:58:18+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -8,18 +8,18 @@
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0806,
-   "degisim": -0.33
+   "deger": 55.0372,
+   "degisim": -0.41
   },
   {
    "ad": "Gram altın",
-   "deger": 6087.74,
-   "degisim": -1.22
+   "deger": 6118.72,
+   "degisim": 0.74
   },
   {
    "ad": "BIST 100",
    "deger": 10888.3,
-   "degisim": 0.45
+   "degisim": 1.04
   },
   {
    "ad": "S&P 500",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45642.82,
-   "degisim": -4.08
+   "deger": 45272.0,
+   "degisim": -4.86
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.29
   },
   "AVAX-USD": {
-   "fiyat": 5.552,
+   "fiyat": 5.5,
    "para": "USD",
-   "degisim": -3.41
+   "degisim": -4.31
   },
   "BIMAS.IS": {
    "fiyat": 388.0,
@@ -69,9 +69,9 @@
    "degisim": 3.19
   },
   "BTC-USD": {
-   "fiyat": 45642.82,
+   "fiyat": 45272.0,
    "para": "USD",
-   "degisim": -4.08
+   "degisim": -4.86
   },
   "CCOLA.IS": {
    "fiyat": 80.8,
@@ -99,14 +99,14 @@
    "degisim": -2.27
   },
   "ETH-USD": {
-   "fiyat": 1384.67,
+   "fiyat": 1382.42,
    "para": "USD",
-   "degisim": -5.77
+   "degisim": -5.93
   },
   "EURTRY=X": {
-   "fiyat": 55.0806,
+   "fiyat": 55.0372,
    "para": "TRY",
-   "degisim": -0.33
+   "degisim": -0.41
   },
   "GARAN.IS": {
    "fiyat": 137.8,
@@ -114,14 +114,14 @@
    "degisim": 0.36
   },
   "GBPTRY=X": {
-   "fiyat": 65.8255,
+   "fiyat": 65.7957,
    "para": "TRY",
-   "degisim": -0.55
+   "degisim": -0.59
   },
   "GC=F": {
-   "fiyat": 3694.7,
+   "fiyat": 3713.5,
    "para": "USD",
-   "degisim": -1.31
+   "degisim": 0.65
   },
   "GDXW": {
    "fiyat": 28.38,
@@ -189,9 +189,9 @@
    "degisim": 0.41
   },
   "SOL-USD": {
-   "fiyat": 55.64,
+   "fiyat": 55.38,
    "para": "USD",
-   "degisim": -3.19
+   "degisim": -3.64
   },
   "THYAO.IS": {
    "fiyat": 332.75,
@@ -219,14 +219,14 @@
    "degisim": 3.38
   },
   "XRP-USD": {
-   "fiyat": 0.7441,
+   "fiyat": 0.7484,
    "para": "USD",
-   "degisim": -5.32
+   "degisim": -4.78
   },
   "XU100.IS": {
    "fiyat": 10888.3,
    "para": "TRY",
-   "degisim": 0.45
+   "degisim": 1.04
   },
   "YGGYO.IS": {
    "fiyat": 174.1,
@@ -244,9 +244,9 @@
    "degisim": -1.18
   },
   "GRAM_ALTIN": {
-   "fiyat": 6087.74,
+   "fiyat": 6118.72,
    "para": "TRY",
-   "degisim": -1.22
+   "degisim": 0.74
   }
  },
  "usdtry_gecmis": {
@@ -1185,9 +1185,81 @@
   "2026-12-10": 51.0024,
   "2026-12-11": 51.1839,
   "2026-12-14": 51.2009,
-  "2026-12-15": 51.2404
+  "2026-12-15": 51.2523
  },
  "haberler": [
+  {
+   "baslik": "Japonya, bütçe baskısı nedeniyle Aegis destroyer yenilemelerini erteleyecek",
+   "link": "https://tr.investing.com/news/stock-market-news/japonya-butce-basks-nedeniyle-aegis-destroyer-yenilemelerini-erteleyecek-93CH-4194808",
+   "kaynak": "Investing TR",
+   "ts": 1797302560000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "kaynak": "CNBC",
+   "ts": 1797302261000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çin’de sanayi üretimi beklentilerin altında kaldı, perakende satışlar da zayıf seyretti",
+   "link": "https://tr.investing.com/news/economic-indicators/cinde-sanayi-uretimi-beklentilerin-altnda-kald-perakende-satslar-da-zayf-seyretti-4194807",
+   "kaynak": "Investing TR",
+   "ts": 1797300803000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Arz fazlası endişeleri Orta Doğu risklerini gölgede bırakırken petrol 4 aylık dip seviyelerde seyrediyor",
+   "link": "https://tr.investing.com/news/commodities-news/arz-fazlas-endiseleri-orta-dogu-risklerini-golgede-brakrken-petrol-4-aylk-dip-seviyelerde-seyrediyor-4194804",
+   "kaynak": "Investing TR",
+   "ts": 1797298317000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Cathie Wood’un ARK’ı CRISPR hissesi aldı, NVIDIA sattı",
+   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-crispr-hissesi-ald-nvidia-satt-93CH-4194802",
+   "kaynak": "Investing TR",
+   "ts": 1797297328000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Inghams hisseleri neden bugün sert düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/inghams-hisseleri-neden-bugun-sert-dusuyor-93CH-4194801",
+   "kaynak": "Investing TR",
+   "ts": 1797296866000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+   "link": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+   "kaynak": "CNBC",
+   "ts": 1797294614000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Teknoloji kayıplarının ardından ABD vadeli işlemleri yükseliyor; Oracle artıda",
+   "link": "https://tr.investing.com/news/stock-market-news/teknoloji-kayplarnn-ardndan-abd-vadeli-islemleri-yukseliyor-oracle-artda-4194799",
+   "kaynak": "Investing TR",
+   "ts": 1797294018000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
    "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
@@ -1225,15 +1297,6 @@
    "puan": 0
   },
   {
-   "baslik": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
-   "link": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
-   "kaynak": "CNBC",
-   "ts": 1797291667000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Genius Sports, Craig-Hallum konferansında nakit akışı ve veri avantajını anlattı",
    "link": "https://tr.investing.com/news/transcripts/genius-sports-craighallum-konferansnda-nakit-aks-ve-veri-avantajn-anlatt-93CH-4194795",
    "kaynak": "Investing TR",
@@ -1261,65 +1324,11 @@
    "puan": 0
   },
   {
-   "baslik": "Equinix, 2034 vadeli 750 milyon dolarlık kıdemli tahvil ihraç etti",
-   "link": "https://tr.investing.com/news/sec-filings/equinix-2034-vadeli-750-milyon-dolarlk-kdemli-tahvil-ihrac-etti-93CH-4194790",
-   "kaynak": "Investing TR",
-   "ts": 1797291080000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
    "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
    "kaynak": "CNBC",
    "ts": 1797290950000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "New England Realty Associates, yatırımcı grubundan satın alma teklifi aldı",
-   "link": "https://tr.investing.com/news/sec-filings/new-england-realty-associates-yatrmc-grubundan-satn-alma-teklifi-ald-93CH-4194789",
-   "kaynak": "Investing TR",
-   "ts": 1797290854000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Kyntra Bio, Nasdaq’ta listeleme uyumunu yeniden kazanmak için süre uzatımı aldı",
-   "link": "https://tr.investing.com/news/sec-filings/kyntra-bio-nasdaqta-listeleme-uyumunu-yeniden-kazanmak-icin-sure-uzatm-ald-93CH-4194788",
-   "kaynak": "Investing TR",
-   "ts": 1797290628000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Woolworths siber saldırısı Inghams’ın tedarik zincirini vurdu",
-   "link": "https://tr.investing.com/news/stock-market-news/woolworths-siber-saldrs-inghamsn-tedarik-zincirini-vurdu-4194786",
-   "kaynak": "Investing TR",
-   "ts": 1797290417000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "NMP Acquisition, yıllık toplantısını 22 Aralık’a erteledi",
-   "link": "https://tr.investing.com/news/sec-filings/nmp-acquisition-yllk-toplantsn-22-aralka-erteledi-93CH-4194785",
-   "kaynak": "Investing TR",
-   "ts": 1797290370000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Daktronics, güvenlik olayı nedeniyle 401(k) planında kara dönem ilan etti",
-   "link": "https://tr.investing.com/news/sec-filings/daktronics-guvenlik-olay-nedeniyle-401k-plannda-kara-donem-ilan-etti-93CH-4194784",
-   "kaynak": "Investing TR",
-   "ts": 1797290150000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1475,15 +1484,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
-   "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-   "kaynak": "CNBC",
-   "ts": 1797277402000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
@@ -1846,15 +1846,6 @@
    "puan": 2
   },
   {
-   "baslik": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
-   "link": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
-   "kaynak": "CNBC",
-   "ts": 1797249422000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Türk-İş'ten işçi lehine vergi düzenlemesi talebi",
    "link": "https://www.bloomberght.com/turk-is-ten-isci-lehine-vergi-duzenlemesi-talebi-3797604",
    "kaynak": "Bloomberg HT",
@@ -2130,6 +2121,15 @@
    "kaynak": "Bloomberg HT",
    "ts": 1797231234000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+   "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "kaynak": "CNBC",
+   "ts": 1797230945000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 1
   },
