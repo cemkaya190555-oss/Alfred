@@ -883,7 +883,7 @@ function takvim(){const t=bugun();P.tAy=P.tAy||t.slice(0,7);P.tGun=P.tGun||t;con
 /* ---------- iplik torusu ---------- */
 let kdRaf=0;
 function kdBaslat(){cancelAnimationFrame(kdRaf);const c=$('#kdC');if(!c)return;const x=c.getContext('2d');let W=0,H=0,cx=0,cy=0,K=0;
- const GIR=2.6,TW=Math.PI*2,RT=.74,NS=560,NP=8,NSP=320,rnd=Math.random;
+ const GIR=1.6,TW=Math.PI*2,RT=.74,NS=420,NP=8,NSP=240,rnd=Math.random;
  // sabit yönelim: eksen yatay, sağ ağız izleyiciye dönük (KY), hafif yatık (KR)
  const KY0=-.7,KR=.13,cR=Math.cos(KR),sR=Math.sin(KR);let yaw=KY0,yHiz=0,suruk=null,cY=1,sY=0;
  const iplik=[...Array(NS)].map(()=>{const k=1+(rnd()*3|0);return {u0:rnd()*TW,hx:(rnd()<.5?-1:1)*(.15+rnd()*1.1),v0:rnd()*TW,j:[...Array(NP+1)].map(()=>(rnd()-.5)*.22),w:rnd()}});
@@ -894,7 +894,7 @@ function kdBaslat(){cancelAnimationFrame(kdRaf);const c=$('#kdC');if(!c)return;c
  const don=(X,Y,Z)=>{const a1=Z*cY+X*sY,c1=-Z*sY+X*cY,b0=-Y;return [a1*cR-b0*sR,a1*sR+b0*cR,c1]};
  const nok=(u,v)=>{const cv=Math.cos(v),q=1+RT*cv,[a,b,z]=don(q*Math.cos(u),q*Math.sin(u),RT*Math.sin(v)),pp=3.6/(3.6-z*.45);return [cx+a*K*pp,cy+b*K*pp,z,pp]};
  const az=matchMedia('(prefers-reduced-motion: reduce)').matches;let son=0,fr=0,ft=0,rot=0,akis=0;
- const NB=4,ALF=[.025,.07,.15,.3];
+ const NB=4,ALF=[.03,.085,.22,.5];
  const kare=now=>{if(!c.isConnected)return;if(!W){boyut();kdRaf=requestAnimationFrame(kare);return}
   const dt=son?Math.min(48,now-son):16;son=now;fr++;if(now-ft>1000){const e=$('#hFps');if(e)e.textContent=fr;fr=0;ft=now}
   if(!az){rot+=dt*.00008;akis+=dt*.00013}if(!suruk){yaw+=yHiz*dt;yHiz*=Math.pow(.996,dt);yaw+=(KY0-yaw)*Math.min(1,dt*.0005)}
@@ -902,14 +902,14 @@ function kdBaslat(){cancelAnimationFrame(kdRaf);const c=$('#kdC');if(!c)return;c
   const sp=$('#hSp');if(sp)sp.textContent=((rot*57.2958)%360).toFixed(1);
   x.fillStyle='#070a12';x.fillRect(0,0,W,H);
   const g=x.createRadialGradient(cx,cy,0,cx,cy,K*2.4);g.addColorStop(0,'rgba(90,120,200,.09)');g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
-  x.globalCompositeOperation='lighter';
+  
   // iplikler: her parça kendi derinliğine göre parlaklık kovasına
   const kb=[...Array(NB*3)].map(()=>new Path2D());let px=0,py=0,pz=0,pc=0;
   for(const t of iplik){for(let k=0;k<=NP;k++){const s=k/NP,v=t.v0+s*TW+akis,cv=Math.cos(v),u=t.u0+rot+t.hx*s*TW+t.j[k]+GIR*(1-cv)*(1-cv)*.25+.06*Math.sin(fl+t.w*9+k),[X,Y,Z]=nok(u,v);
     if(k){const zm=(Z+pz)/2,ic=(cv+pc)/2<-.2?1:0;let bi=Math.max(0,Math.min(NB-1,((zm+1.5)/3.1*NB)|0));if(ic&&zm<0)bi=0;else if(ic)bi=Math.max(0,bi-1);const P=kb[(t.w<.16?NB:t.w>.92?2*NB:0)+bi];P.moveTo(px,py);P.lineTo(X,Y)}
     px=X;py=Y;pz=Z;pc=cv}}
   x.lineWidth=.55;
-  for(let i=0;i<NB;i++){x.strokeStyle=`rgba(212,224,255,${ALF[i]})`;x.stroke(kb[i]);x.strokeStyle=`rgba(170,236,220,${ALF[i]*.9})`;x.stroke(kb[NB+i]);x.strokeStyle=`rgba(248,222,160,${ALF[i]*.8})`;x.stroke(kb[2*NB+i])}
+  for(let i=0;i<NB;i++){x.strokeStyle=`rgba(226,234,255,${ALF[i]})`;x.stroke(kb[i]);x.strokeStyle=`rgba(170,236,220,${ALF[i]*.9})`;x.stroke(kb[NB+i]);x.strokeStyle=`rgba(248,222,160,${ALF[i]*.8})`;x.stroke(kb[2*NB+i])}
   // dikenler
   const dk=new Path2D(),uc=new Path2D();
   for(const s of diken){const u=s.u+rot,cv=Math.cos(s.v),[X,Y,Z,pp]=nok(u,s.v);if(Z<-.9)continue;
