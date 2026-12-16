@@ -1,8 +1,8 @@
 {
- "surum": 8,
- "tarih": "2026-12-16T14:21:53+00:00",
+ "surum": 9,
+ "tarih": "2026-12-16T14:36:41+00:00",
  "onerilen_risk": {
-  "gunluk": 0.05
+  "gunluk": 0.08
  },
  "teyit": {
   "gunluk": false
@@ -10,527 +10,607 @@
  "strateji": {
   "gunluk": {
    "gun": 1149.0,
-   "sinyal": 656,
-   "acilan": 239,
-   "kazanma": 0.424,
-   "ort_r": 0.16,
-   "risk": 0.05,
-   "getiri": 6.8858,
-   "aylik": 0.0554,
-   "max_dusus": 0.5172,
+   "sinyal": 675,
+   "acilan": 262,
+   "kazanma": 0.508,
+   "ort_r": 0.164,
+   "risk": 0.08,
+   "getiri": 9.4381,
+   "aylik": 0.0632,
+   "max_dusus": 0.5803,
    "senaryo": {
     "0.02": {
-     "getiri": 2.3004,
-     "max_dusus": 0.321,
-     "islem": 239,
+     "getiri": 2.071,
+     "max_dusus": 0.3029,
+     "islem": 262,
      "durdu": false,
-     "aylik": 0.0317
+     "aylik": 0.0297
     },
     "0.03": {
-     "getiri": 3.2792,
-     "max_dusus": 0.4071,
-     "islem": 239,
+     "getiri": 3.5544,
+     "max_dusus": 0.3707,
+     "islem": 262,
      "durdu": false,
-     "aylik": 0.0387
+     "aylik": 0.0404
     },
     "0.05": {
-     "getiri": 6.8858,
-     "max_dusus": 0.5172,
-     "islem": 239,
+     "getiri": 5.8424,
+     "max_dusus": 0.4865,
+     "islem": 262,
      "durdu": false,
-     "aylik": 0.0554
+     "aylik": 0.0515
     },
     "0.08": {
-     "getiri": 7.7539,
-     "max_dusus": 0.6109,
-     "islem": 239,
+     "getiri": 9.4381,
+     "max_dusus": 0.5803,
+     "islem": 262,
      "durdu": false,
-     "aylik": 0.0583
+     "aylik": 0.0632
     }
    },
    "sembol": {
     "BTCUSDT": {
      "islem": 13,
-     "toplam_r": 0.62,
-     "kazanma": 0.462
+     "toplam_r": 2.46,
+     "kazanma": 0.538
     },
     "ETHUSDT": {
      "islem": 10,
-     "toplam_r": 0.13,
-     "kazanma": 0.5
+     "toplam_r": 2.9,
+     "kazanma": 0.7
     },
     "SOLUSDT": {
-     "islem": 9,
-     "toplam_r": 0.64,
-     "kazanma": 0.444
+     "islem": 12,
+     "toplam_r": 0.47,
+     "kazanma": 0.667
     },
     "BNBUSDT": {
      "islem": 13,
-     "toplam_r": -3.63,
+     "toplam_r": -4.26,
      "kazanma": 0.385
     },
     "XRPUSDT": {
      "islem": 12,
-     "toplam_r": 11.51,
+     "toplam_r": 4.87,
      "kazanma": 0.5
     },
     "DOGEUSDT": {
      "islem": 9,
-     "toplam_r": 1.57,
-     "kazanma": 0.333
+     "toplam_r": 4.44,
+     "kazanma": 0.667
     },
     "NEARUSDT": {
      "islem": 9,
-     "toplam_r": -0.19,
-     "kazanma": 0.556
+     "toplam_r": 1.51,
+     "kazanma": 0.778
     },
     "GC=F": {
-     "islem": 13,
-     "toplam_r": 17.16,
-     "kazanma": 0.692
+     "islem": 14,
+     "toplam_r": 12.76,
+     "kazanma": 0.714
     },
     "SI=F": {
      "islem": 16,
-     "toplam_r": 11.25,
-     "kazanma": 0.438
+     "toplam_r": 10.47,
+     "kazanma": 0.5
     },
     "HG=F": {
      "islem": 15,
-     "toplam_r": 9.15,
+     "toplam_r": 8.88,
      "kazanma": 0.533
     },
     "CL=F": {
      "islem": 10,
-     "toplam_r": -10.83,
-     "kazanma": 0.1
+     "toplam_r": -4.0,
+     "kazanma": 0.4
     },
     "NG=F": {
-     "islem": 12,
-     "toplam_r": -14.86,
-     "kazanma": 0.083
+     "islem": 13,
+     "toplam_r": -8.98,
+     "kazanma": 0.308
     },
     "ES=F": {
      "islem": 9,
-     "toplam_r": 10.89,
+     "toplam_r": 9.33,
      "kazanma": 0.556
     },
     "NQ=F": {
      "islem": 11,
-     "toplam_r": 7.99,
+     "toplam_r": 5.73,
      "kazanma": 0.455
     },
     "YM=F": {
-     "islem": 10,
-     "toplam_r": 2.85,
-     "kazanma": 0.5
+     "islem": 11,
+     "toplam_r": 2.36,
+     "kazanma": 0.545
     },
     "RTY=F": {
-     "islem": 11,
-     "toplam_r": -1.38,
-     "kazanma": 0.455
+     "islem": 13,
+     "toplam_r": -5.66,
+     "kazanma": 0.462
     },
     "NVDA": {
-     "islem": 16,
-     "toplam_r": 4.71,
-     "kazanma": 0.5
+     "islem": 15,
+     "toplam_r": 7.94,
+     "kazanma": 0.467
     },
     "AAPL": {
      "islem": 15,
-     "toplam_r": -5.95,
-     "kazanma": 0.333
+     "toplam_r": -0.74,
+     "kazanma": 0.467
     },
     "MSFT": {
      "islem": 12,
-     "toplam_r": 6.33,
-     "kazanma": 0.5
+     "toplam_r": 9.11,
+     "kazanma": 0.583
     },
     "AMZN": {
      "islem": 12,
-     "toplam_r": -7.94,
-     "kazanma": 0.333
+     "toplam_r": -5.73,
+     "kazanma": 0.417
     },
     "GOOGL": {
      "islem": 13,
-     "toplam_r": 3.25,
-     "kazanma": 0.462
+     "toplam_r": 4.77,
+     "kazanma": 0.538
     },
     "META": {
      "islem": 12,
-     "toplam_r": 2.07,
-     "kazanma": 0.333
+     "toplam_r": 5.04,
+     "kazanma": 0.5
     },
     "TSLA": {
      "islem": 10,
-     "toplam_r": 1.61,
+     "toplam_r": -0.93,
      "kazanma": 0.4
     },
     "AVGO": {
-     "islem": 16,
-     "toplam_r": -3.71,
-     "kazanma": 0.438
+     "islem": 14,
+     "toplam_r": -1.11,
+     "kazanma": 0.5
     },
     "AMD": {
      "islem": 17,
-     "toplam_r": 5.49,
+     "toplam_r": 0.03,
      "kazanma": 0.529
     },
     "NFLX": {
-     "islem": 13,
-     "toplam_r": 12.01,
-     "kazanma": 0.692
+     "islem": 12,
+     "toplam_r": 10.74,
+     "kazanma": 0.667
     },
     "COST": {
-     "islem": 15,
-     "toplam_r": 4.61,
-     "kazanma": 0.4
+     "islem": 17,
+     "toplam_r": 3.98,
+     "kazanma": 0.529
     },
     "JPM": {
-     "islem": 12,
-     "toplam_r": 1.57,
-     "kazanma": 0.417
+     "islem": 13,
+     "toplam_r": 5.44,
+     "kazanma": 0.615
     },
     "V": {
      "islem": 14,
-     "toplam_r": -2.75,
-     "kazanma": 0.357
+     "toplam_r": -2.12,
+     "kazanma": 0.429
     },
     "MA": {
-     "islem": 13,
-     "toplam_r": 0.48,
-     "kazanma": 0.385
+     "islem": 14,
+     "toplam_r": -1.6,
+     "kazanma": 0.429
     },
     "UNH": {
      "islem": 10,
-     "toplam_r": -4.07,
-     "kazanma": 0.2
+     "toplam_r": -0.85,
+     "kazanma": 0.3
     },
     "LLY": {
      "islem": 9,
-     "toplam_r": 7.7,
+     "toplam_r": 4.44,
      "kazanma": 0.444
     },
     "XOM": {
-     "islem": 11,
-     "toplam_r": 1.21,
-     "kazanma": 0.455
+     "islem": 12,
+     "toplam_r": -5.86,
+     "kazanma": 0.333
     },
     "CVX": {
-     "islem": 11,
-     "toplam_r": 1.78,
-     "kazanma": 0.455
+     "islem": 12,
+     "toplam_r": -1.5,
+     "kazanma": 0.417
     },
     "BAC": {
-     "islem": 13,
-     "toplam_r": 4.54,
-     "kazanma": 0.538
+     "islem": 15,
+     "toplam_r": 2.67,
+     "kazanma": 0.6
     },
     "WMT": {
      "islem": 15,
-     "toplam_r": 5.34,
+     "toplam_r": 3.47,
      "kazanma": 0.4
     },
     "ORCL": {
-     "islem": 14,
-     "toplam_r": 3.73,
-     "kazanma": 0.429
+     "islem": 15,
+     "toplam_r": 4.35,
+     "kazanma": 0.467
     },
     "CRM": {
      "islem": 13,
-     "toplam_r": 0.73,
+     "toplam_r": -1.75,
      "kazanma": 0.462
     },
     "ADBE": {
-     "islem": 11,
-     "toplam_r": -4.53,
-     "kazanma": 0.455
+     "islem": 12,
+     "toplam_r": -2.46,
+     "kazanma": 0.667
     },
     "INTC": {
      "islem": 16,
-     "toplam_r": 0.62,
-     "kazanma": 0.312
+     "toplam_r": -1.79,
+     "kazanma": 0.375
     },
     "QCOM": {
-     "islem": 13,
-     "toplam_r": -4.37,
-     "kazanma": 0.231
+     "islem": 14,
+     "toplam_r": -2.97,
+     "kazanma": 0.357
     },
     "MU": {
      "islem": 21,
-     "toplam_r": 7.42,
-     "kazanma": 0.429
+     "toplam_r": 7.27,
+     "kazanma": 0.524
     },
     "PLTR": {
-     "islem": 14,
-     "toplam_r": 7.51,
-     "kazanma": 0.429
+     "islem": 16,
+     "toplam_r": 12.62,
+     "kazanma": 0.688
     },
     "COIN": {
-     "islem": 12,
-     "toplam_r": 12.56,
-     "kazanma": 0.667
+     "islem": 13,
+     "toplam_r": 6.88,
+     "kazanma": 0.769
     },
     "MSTR": {
-     "islem": 15,
-     "toplam_r": 18.13,
-     "kazanma": 0.667
+     "islem": 17,
+     "toplam_r": 9.22,
+     "kazanma": 0.706
     },
     "UBER": {
      "islem": 13,
-     "toplam_r": -0.27,
-     "kazanma": 0.385
+     "toplam_r": -0.55,
+     "kazanma": 0.462
     },
     "SHOP": {
      "islem": 15,
-     "toplam_r": -2.09,
-     "kazanma": 0.267
+     "toplam_r": 1.5,
+     "kazanma": 0.4
     },
     "TLT": {
      "islem": 10,
-     "toplam_r": -7.19,
-     "kazanma": 0.2
+     "toplam_r": -3.06,
+     "kazanma": 0.4
     },
     "XLE": {
-     "islem": 12,
-     "toplam_r": 1.08,
-     "kazanma": 0.417
+     "islem": 11,
+     "toplam_r": 5.23,
+     "kazanma": 0.545
     },
     "XLF": {
      "islem": 16,
-     "toplam_r": -10.11,
-     "kazanma": 0.25
+     "toplam_r": -3.18,
+     "kazanma": 0.438
     },
     "SMH": {
      "islem": 20,
-     "toplam_r": 0.61,
-     "kazanma": 0.4
+     "toplam_r": -1.23,
+     "kazanma": 0.45
     }
    },
    "teyit": false,
    "cikis": {
-    "ad": "atr_don",
-    "hedef": "atr",
+    "ad": "fib_don",
+    "hedef": "fib",
     "mom": true,
     "iz2": 3.0
    },
-   "kismi_oran": 0.427
+   "kismi_oran": 0.521
   }
  },
  "karsilastirma": {
   "gunluk_teyitli_iz": {
-   "sinyal": 514,
+   "sinyal": 517,
    "acilan": 216,
-   "kazanma": 0.255,
-   "ort_r": 0.315,
-   "getiri": 1.3267,
-   "aylik": 0.0223,
+   "kazanma": 0.253,
+   "ort_r": 0.313,
+   "getiri": 1.3886,
+   "aylik": 0.023,
    "max_dusus": 0.3719,
    "kismi_oran": 0.0
   },
   "gunluk_teyitli_iz_don": {
-   "sinyal": 517,
+   "sinyal": 520,
    "acilan": 216,
-   "kazanma": 0.265,
-   "ort_r": 0.352,
-   "getiri": 1.8381,
-   "aylik": 0.0276,
+   "kazanma": 0.263,
+   "ort_r": 0.35,
+   "getiri": 1.9136,
+   "aylik": 0.0283,
    "max_dusus": 0.3709,
    "kismi_oran": 0.029
   },
   "gunluk_teyitli_atr": {
-   "sinyal": 526,
-   "acilan": 226,
-   "kazanma": 0.424,
-   "ort_r": 0.172,
-   "getiri": -0.0186,
-   "aylik": -0.0005,
-   "max_dusus": 0.4328,
-   "kismi_oran": 0.42
+   "sinyal": 532,
+   "acilan": 235,
+   "kazanma": 0.449,
+   "ort_r": 0.156,
+   "getiri": 0.7207,
+   "aylik": 0.0143,
+   "max_dusus": 0.5891,
+   "kismi_oran": 0.449
   },
   "gunluk_teyitli_atr_iz2": {
-   "sinyal": 573,
-   "acilan": 274,
-   "kazanma": 0.419,
-   "ort_r": 0.111,
-   "getiri": -0.4194,
-   "aylik": -0.0141,
-   "max_dusus": 0.4993,
-   "kismi_oran": 0.414
+   "sinyal": 581,
+   "acilan": 285,
+   "kazanma": 0.441,
+   "ort_r": 0.1,
+   "getiri": -0.2721,
+   "aylik": -0.0083,
+   "max_dusus": 0.4753,
+   "kismi_oran": 0.439
   },
   "gunluk_teyitli_atr_don": {
-   "sinyal": 529,
-   "acilan": 227,
-   "kazanma": 0.429,
-   "ort_r": 0.18,
-   "getiri": -0.03,
-   "aylik": -0.0008,
-   "max_dusus": 0.4305,
-   "kismi_oran": 0.425
+   "sinyal": 535,
+   "acilan": 239,
+   "kazanma": 0.454,
+   "ort_r": 0.162,
+   "getiri": 0.5892,
+   "aylik": 0.0122,
+   "max_dusus": 0.5985,
+   "kismi_oran": 0.454
   },
   "gunluk_teyitli_atr_don_iz2": {
-   "sinyal": 574,
-   "acilan": 275,
-   "kazanma": 0.425,
-   "ort_r": 0.122,
-   "getiri": -0.4087,
-   "aylik": -0.0136,
-   "max_dusus": 0.497,
-   "kismi_oran": 0.42
+   "sinyal": 582,
+   "acilan": 288,
+   "kazanma": 0.447,
+   "ort_r": 0.11,
+   "getiri": -0.2741,
+   "aylik": -0.0083,
+   "max_dusus": 0.4771,
+   "kismi_oran": 0.445
   },
   "gunluk_teyitli_fib": {
-   "sinyal": 540,
-   "acilan": 240,
-   "kazanma": 0.481,
-   "ort_r": 0.135,
-   "getiri": 0.2862,
-   "aylik": 0.0066,
-   "max_dusus": 0.5864,
-   "kismi_oran": 0.48
+   "sinyal": 541,
+   "acilan": 252,
+   "kazanma": 0.503,
+   "ort_r": 0.151,
+   "getiri": 0.1944,
+   "aylik": 0.0046,
+   "max_dusus": 0.5852,
+   "kismi_oran": 0.505
   },
   "gunluk_teyitli_fib_iz2": {
-   "sinyal": 587,
-   "acilan": 293,
-   "kazanma": 0.479,
-   "ort_r": 0.109,
-   "getiri": -0.3345,
-   "aylik": -0.0106,
-   "max_dusus": 0.4855,
-   "kismi_oran": 0.475
+   "sinyal": 591,
+   "acilan": 295,
+   "kazanma": 0.499,
+   "ort_r": 0.126,
+   "getiri": 0.0084,
+   "aylik": 0.0002,
+   "max_dusus": 0.5008,
+   "kismi_oran": 0.499
   },
   "gunluk_teyitli_fib_don": {
-   "sinyal": 542,
-   "acilan": 243,
-   "kazanma": 0.485,
-   "ort_r": 0.141,
-   "getiri": 0.3737,
-   "aylik": 0.0083,
-   "max_dusus": 0.5857,
-   "kismi_oran": 0.483
+   "sinyal": 543,
+   "acilan": 255,
+   "kazanma": 0.506,
+   "ort_r": 0.157,
+   "getiri": 0.3865,
+   "aylik": 0.0086,
+   "max_dusus": 0.5913,
+   "kismi_oran": 0.508
   },
   "gunluk_teyitli_fib_don_iz2": {
-   "sinyal": 588,
-   "acilan": 296,
-   "kazanma": 0.483,
-   "ort_r": 0.114,
-   "getiri": -0.3336,
-   "aylik": -0.0105,
-   "max_dusus": 0.487,
-   "kismi_oran": 0.48
+   "sinyal": 592,
+   "acilan": 297,
+   "kazanma": 0.503,
+   "ort_r": 0.13,
+   "getiri": 0.0137,
+   "aylik": 0.0004,
+   "max_dusus": 0.5015,
+   "kismi_oran": 0.503
+  },
+  "gunluk_teyitli_destek": {
+   "sinyal": 534,
+   "acilan": 235,
+   "kazanma": 0.433,
+   "ort_r": 0.131,
+   "getiri": 1.3674,
+   "aylik": 0.0228,
+   "max_dusus": 0.5848,
+   "kismi_oran": 0.431
+  },
+  "gunluk_teyitli_destek_iz2": {
+   "sinyal": 580,
+   "acilan": 283,
+   "kazanma": 0.429,
+   "ort_r": 0.107,
+   "getiri": -0.1523,
+   "aylik": -0.0043,
+   "max_dusus": 0.4795,
+   "kismi_oran": 0.426
+  },
+  "gunluk_teyitli_destek_don": {
+   "sinyal": 537,
+   "acilan": 239,
+   "kazanma": 0.439,
+   "ort_r": 0.142,
+   "getiri": 1.1175,
+   "aylik": 0.0198,
+   "max_dusus": 0.5974,
+   "kismi_oran": 0.438
+  },
+  "gunluk_teyitli_destek_don_iz2": {
+   "sinyal": 582,
+   "acilan": 286,
+   "kazanma": 0.436,
+   "ort_r": 0.118,
+   "getiri": -0.1408,
+   "aylik": -0.004,
+   "max_dusus": 0.4795,
+   "kismi_oran": 0.433
   },
   "gunluk_teyitsiz_iz": {
-   "sinyal": 625,
+   "sinyal": 628,
    "acilan": 216,
-   "kazanma": 0.253,
-   "ort_r": 0.38,
-   "getiri": 7.0659,
+   "kazanma": 0.25,
+   "ort_r": 0.379,
+   "getiri": 7.0556,
    "aylik": 0.056,
-   "max_dusus": 0.5471,
+   "max_dusus": 0.548,
    "kismi_oran": 0.0
   },
   "gunluk_teyitsiz_iz_don": {
-   "sinyal": 641,
+   "sinyal": 644,
    "acilan": 224,
-   "kazanma": 0.275,
-   "ort_r": 0.34,
-   "getiri": 4.0349,
-   "aylik": 0.0431,
-   "max_dusus": 0.4849,
-   "kismi_oran": 0.066
+   "kazanma": 0.272,
+   "ort_r": 0.339,
+   "getiri": 4.1575,
+   "aylik": 0.0438,
+   "max_dusus": 0.4855,
+   "kismi_oran": 0.065
   },
   "gunluk_teyitsiz_atr": {
-   "sinyal": 640,
-   "acilan": 225,
-   "kazanma": 0.419,
-   "ort_r": 0.163,
-   "getiri": 5.2427,
-   "aylik": 0.049,
-   "max_dusus": 0.5663,
-   "kismi_oran": 0.411
+   "sinyal": 649,
+   "acilan": 239,
+   "kazanma": 0.444,
+   "ort_r": 0.157,
+   "getiri": 7.6958,
+   "aylik": 0.0581,
+   "max_dusus": 0.5906,
+   "kismi_oran": 0.442
   },
   "gunluk_teyitsiz_atr_iz2": {
-   "sinyal": 716,
-   "acilan": 290,
-   "kazanma": 0.422,
-   "ort_r": 0.109,
-   "getiri": 0.8034,
-   "aylik": 0.0155,
-   "max_dusus": 0.5606,
-   "kismi_oran": 0.415
+   "sinyal": 729,
+   "acilan": 306,
+   "kazanma": 0.443,
+   "ort_r": 0.103,
+   "getiri": 0.6975,
+   "aylik": 0.0139,
+   "max_dusus": 0.4411,
+   "kismi_oran": 0.442
   },
   "gunluk_teyitsiz_atr_don": {
-   "sinyal": 656,
-   "acilan": 239,
-   "kazanma": 0.424,
-   "ort_r": 0.16,
-   "getiri": 6.8858,
-   "aylik": 0.0554,
-   "max_dusus": 0.5172,
-   "kismi_oran": 0.427
+   "sinyal": 665,
+   "acilan": 254,
+   "kazanma": 0.448,
+   "ort_r": 0.154,
+   "getiri": 5.4063,
+   "aylik": 0.0497,
+   "max_dusus": 0.5408,
+   "kismi_oran": 0.457
   },
   "gunluk_teyitsiz_atr_don_iz2": {
-   "sinyal": 721,
-   "acilan": 287,
-   "kazanma": 0.427,
-   "ort_r": 0.117,
-   "getiri": 1.1676,
-   "aylik": 0.0204,
-   "max_dusus": 0.5033,
-   "kismi_oran": 0.429
+   "sinyal": 734,
+   "acilan": 308,
+   "kazanma": 0.448,
+   "ort_r": 0.111,
+   "getiri": 1.3075,
+   "aylik": 0.0221,
+   "max_dusus": 0.5893,
+   "kismi_oran": 0.455
   },
   "gunluk_teyitsiz_fib": {
-   "sinyal": 654,
-   "acilan": 254,
-   "kazanma": 0.488,
-   "ort_r": 0.163,
-   "getiri": 1.5734,
-   "aylik": 0.025,
-   "max_dusus": 0.5395,
-   "kismi_oran": 0.485
+   "sinyal": 659,
+   "acilan": 259,
+   "kazanma": 0.51,
+   "ort_r": 0.173,
+   "getiri": 6.3281,
+   "aylik": 0.0534,
+   "max_dusus": 0.5803,
+   "kismi_oran": 0.511
   },
   "gunluk_teyitsiz_fib_iz2": {
-   "sinyal": 730,
-   "acilan": 310,
-   "kazanma": 0.488,
-   "ort_r": 0.153,
-   "getiri": 1.8506,
-   "aylik": 0.0277,
-   "max_dusus": 0.4781,
-   "kismi_oran": 0.485
+   "sinyal": 740,
+   "acilan": 323,
+   "kazanma": 0.507,
+   "ort_r": 0.15,
+   "getiri": 1.8655,
+   "aylik": 0.0279,
+   "max_dusus": 0.5625,
+   "kismi_oran": 0.508
   },
   "gunluk_teyitsiz_fib_don": {
-   "sinyal": 670,
-   "acilan": 258,
-   "kazanma": 0.488,
-   "ort_r": 0.155,
-   "getiri": 5.363,
-   "aylik": 0.0495,
-   "max_dusus": 0.5178,
-   "kismi_oran": 0.497
+   "sinyal": 675,
+   "acilan": 262,
+   "kazanma": 0.508,
+   "ort_r": 0.164,
+   "getiri": 9.4381,
+   "aylik": 0.0632,
+   "max_dusus": 0.5803,
+   "kismi_oran": 0.521
   },
   "gunluk_teyitsiz_fib_don_iz2": {
-   "sinyal": 736,
-   "acilan": 311,
-   "kazanma": 0.489,
+   "sinyal": 745,
+   "acilan": 318,
+   "kazanma": 0.507,
+   "ort_r": 0.15,
+   "getiri": 2.4167,
+   "aylik": 0.0326,
+   "max_dusus": 0.4317,
+   "kismi_oran": 0.518
+  },
+  "gunluk_teyitsiz_destek": {
+   "sinyal": 649,
+   "acilan": 246,
+   "kazanma": 0.436,
    "ort_r": 0.149,
-   "getiri": 1.7288,
-   "aylik": 0.0266,
-   "max_dusus": 0.4398,
-   "kismi_oran": 0.496
+   "getiri": 3.6431,
+   "aylik": 0.0409,
+   "max_dusus": 0.5325,
+   "kismi_oran": 0.436
+  },
+  "gunluk_teyitsiz_destek_iz2": {
+   "sinyal": 727,
+   "acilan": 302,
+   "kazanma": 0.436,
+   "ort_r": 0.113,
+   "getiri": 2.4026,
+   "aylik": 0.0325,
+   "max_dusus": 0.5915,
+   "kismi_oran": 0.436
+  },
+  "gunluk_teyitsiz_destek_don": {
+   "sinyal": 665,
+   "acilan": 246,
+   "kazanma": 0.441,
+   "ort_r": 0.145,
+   "getiri": 5.4336,
+   "aylik": 0.0498,
+   "max_dusus": 0.5318,
+   "kismi_oran": 0.451
+  },
+  "gunluk_teyitsiz_destek_don_iz2": {
+   "sinyal": 733,
+   "acilan": 302,
+   "kazanma": 0.442,
+   "ort_r": 0.12,
+   "getiri": 1.9498,
+   "aylik": 0.0286,
+   "max_dusus": 0.5055,
+   "kismi_oran": 0.45
   }
  },
  "cikis": {
   "gunluk": {
-   "ad": "atr_don",
-   "hedef": "atr",
+   "ad": "fib_don",
+   "hedef": "fib",
    "mom": true,
    "iz2": 3.0
   }
  },
  "gun": 1149.0,
- "acilan": 239,
- "kazanma": 0.424,
- "ort_r": 0.16,
- "getiri": 6.8858,
- "aylik": 0.0554,
- "max_dusus": 0.5172,
- "islem": 656
+ "acilan": 262,
+ "kazanma": 0.508,
+ "ort_r": 0.164,
+ "getiri": 9.4381,
+ "aylik": 0.0632,
+ "max_dusus": 0.5803,
+ "islem": 675
 }
