@@ -82,6 +82,11 @@ if AGRESIF:
     KADEME = (0.25, 0.45)
 ATR_STOP = 1.8
 ATR_HEDEF = 3.6
+# Günlük trend çıkışları: kademeli kâr alma (iki hedef), hedef 1'den sonra başa baş stop, dönüş işaretinde (RSI+MACD+akış) kısmi çıkış.
+H_PAY = (0.4, 0.5)          # hedef 1'de pozisyonun %40'ı, hedef 2'de kalanın yarısı (başlangıcın %30'u) kapanır
+CIKIS_ADAY = [dict(ad=f"{h or 'iz'}{'_don' if m else ''}{'_iz2' if z == 2.0 else ''}", hedef=h, mom=m, iz2=z)
+              for h in (None, "atr", "fib") for m in (False, True) for z in (3.0, 2.0) if h or z == 3.0]
+CIKIS_VARSAYILAN = dict(ad="fib_don_iz2", hedef="fib", mom=True, iz2=2.0)
 HOSTLAR = ["https://data-api.binance.vision", "https://api.binance.com", "https://api1.binance.com"]
 UA = {"User-Agent": "Mozilla/5.0 Alfred-ClaudeTrade"}
 
@@ -309,7 +314,8 @@ def sinyal_gun_i(G, md, i, teyit=True):
     if teyit and not ok:
         return None
     return (aday[0], aday[1] + "\n" + yaz.replace("mumda", "günde") +
-            "\nPozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.", a[i])
+            "\nKâr kademeli alınır: Hedef 1'de %40, Hedef 2'de %30; Hedef 1'den sonra zarar-kes girişe çekilir. "
+            "Kalan kısım trend sürdükçe iz süren stopla taşınır; dönüş işaretinde (RSI + MACD + talep/arz) kalanın yarısı kapanır.", a[i])
 
 
 def sinyal_gun(md, teyit=True):
@@ -317,6 +323,38 @@ def sinyal_gun(md, teyit=True):
     if len(md) < 210:
         return None
     return sinyal_gun_i(gostergeler(md), md, len(md) - 1, teyit)
+
+
+def gun_hedefler(md, i, g0, a, L, tip):
+    """Kademeli kâr hedefleri. fib: 55 günlük salınımın 1,272 ve 1,618 Fibonacci uzantıları; atr: girişten 3 ve 6 ATR."""
+    if not tip:
+        return []
+    if tip == "atr":
+        t = [g0 + 3 * a, g0 + 6 * a] if L else [g0 - 3 * a, g0 - 6 * a]
+    else:
+        pen = md[max(0, i - G_DONCHIAN):i] or md[:1]
+        yuk, dus = max(x["h"] for x in pen), min(x["l"] for x in pen)
+        rng = yuk - dus
+        if L:
+            t = [max(dus + 1.272 * rng, g0 + 1.5 * a), max(dus + 1.618 * rng, g0 + 2.5 * a)]
+        else:
+            t = [min(yuk - 1.272 * rng, g0 - 1.5 * a), min(yuk - 1.618 * rng, g0 - 2.5 * a)]
+    if L:
+        t[1] = max(t[1], t[0] + 0.5 * a)
+    else:
+        t[1] = min(t[1], t[0] - 0.5 * a)
+    return t
+
+
+def donus_isareti(G, j, L):
+    """Trend yorulması: RSI aşırı bölgede + MACD histogramı ters döndü + talep/arz karşı tarafa geçti."""
+    if j < 2:
+        return False, ""
+    r, h, h0 = G["rsi"][j], G["hist"][j], G["hist"][j - 1]
+    oran = G["d20"][j] / G["v20"][j] if G["v20"][j] else 0.0
+    ok = (r > 70 and h < h0 and oran < 0) if L else (r < 30 and h > h0 and oran > 0)
+    return ok, (f"dönüş işareti: RSI {r:.0f}, MACD histogramı {'düşüşe' if L else 'yükselişe'} döndü, "
+                f"{'satıcılar' if L else 'alıcılar'} baskın (%{oran*100:+.1f})").replace('.', ',')
 
 
 # ---------------- hesap ----------------
@@ -330,6 +368,16 @@ def yeni_hesap():
             "kurallar": {"max_kayip": MAX_KAYIP, "max_kaldirac": MAX_KALDIRAC, "max_pozisyon": MAX_POZ, "komisyon": KOMISYON},
             "benchmark": {}, "acik": [], "kapali": [], "gunluk": [], "notlar": [], "islenen_emirler": [],
             "gider": {"komisyon": 0.0, "fonlama": 0.0}}
+
+
+def cikis_ayar():
+    """Geçmiş testin seçtiği çıkış kuralı (günlük trend)."""
+    try:
+        with open(BT_DOSYA, encoding="utf-8") as f:
+            c = json.load(f).get("cikis", {}).get("gunluk")
+        return dict(c) if c else dict(CIKIS_VARSAYILAN)
+    except Exception:
+        return dict(CIKIS_VARSAYILAN)
 
 
 def teyit_ac(strateji):
@@ -397,6 +445,64 @@ def kapat(d, p, fiyat, neden, ts, bildir):
     isaret = "✅" if net >= 0 else "🔻"
     bildir(f"{isaret} <b>Claude işlemi kapattı</b>\n{p['sembol']} · {'LONG' if p['yon']=='long' else 'SHORT'} · {p['kaldirac']}x\n"
            f"{p['giris']:,.6g} → {fiyat:,.6g} ({neden})\nSonuç: {net:+.2f} $ (giderler düşülmüş)")
+
+
+def kismi_kapat(d, p, fiyat, oran, neden, ts, bildir):
+    """Pozisyonun bir kısmını kapatır, kârı/zararı gerçekleştirir; kalan pozisyon aynı kurallarla devam eder."""
+    q = p["miktar"] * oran
+    if q <= 0:
+        return
+    kom = fiyat * q * KOMISYON
+    brut = (1 if p["yon"] == "long" else -1) * (fiyat - p["giris"]) * q
+    marj, gid = p["marjin"] * oran, p.get("gider", 0) * oran
+    d["nakit"] += marj + brut - kom
+    d["gider"]["komisyon"] += kom
+    p["miktar"] -= q
+    p["marjin"] -= marj
+    p["gider"] = p.get("gider", 0) - gid
+    net = brut - kom - gid
+    k = {k: p.get(k) for k in ("id", "sembol", "ad", "yon", "kaldirac", "giris", "ilkStop", "zararKes", "acilis", "gerekce",
+                                "kaynak", "strateji")}
+    sure = (ts - p["acilis_ms"]) / 3600000 if p.get("acilis_ms") else None
+    k.update({"kismi": True, "miktar": q, "marjin": marj, "cikis": fiyat, "neden": neden, "kapanis": simdi_iso(ts / 1000),
+              "sonuc_usd": round(net, 2), "brut_usd": round(brut, 2), "gider_usd": round(kom + gid, 2),
+              "sonuc_yuzde": round(net / marj * 100, 2) if marj else None, "sure_saat": round(sure, 1) if sure is not None else None,
+              "ozkaynak_sonra": round(d["nakit"] + sum(x["marjin"] + pnl(x, x["guncel"]) for x in d["acik"]), 2)})
+    d["kapali"].insert(0, k)
+    p["risk_usd"] = round(max(0.0, (p["giris"] - p["zararKes"]) if p["yon"] == "long" else (p["zararKes"] - p["giris"])) * p["miktar"], 2)
+    bildir(f"💰 Claude kısmi kâr aldı: {p['sembol']} {neden} · {net:+.2f} $")
+
+
+def hedef_kontrol(d, p, x, ts, bildir):
+    """Günlük trend pozisyonunda mum içinde hedef geldiyse kademeli kâr al; hedef 1'den sonra stop başa baş."""
+    L = p["yon"] == "long"
+    for h in p.get("hedefler", []):
+        if h.get("alindi"):
+            continue
+        if (L and x["h"] >= h["fiyat"]) or (not L and x["l"] <= h["fiyat"]):
+            f = max(h["fiyat"], x["o"]) if L else min(h["fiyat"], x["o"])
+            h["alindi"] = simdi_iso(ts / 1000)
+            kismi_kapat(d, p, f, h["oran"], f"{h['ad']} · pozisyonun %{round(h['oran']*100)}" + {40: "'ı", 50: "'si", 30: "'u"}.get(round(h['oran']*100), "") + " kapandı", ts, bildir)
+            p["kismi"] = True
+            basa_bas = p["giris"] * (1 + 2 * KOMISYON) if L else p["giris"] * (1 - 2 * KOMISYON)
+            p["zararKes"] = max(p["zararKes"], basa_bas) if L else min(p["zararKes"], basa_bas)
+            p["iz"] = min(p.get("iz", G_ATR_IZ), (p.get("cikis") or {}).get("iz2", G_ATR_IZ))
+        else:
+            break
+    kalan = [h for h in p.get("hedefler", []) if not h.get("alindi")]
+    p["hedef"] = kalan[0]["fiyat"] if kalan else None
+
+
+def hedef_kur(p, md, i, a):
+    """Açılışta (ya da sonradan) günlük pozisyona kademeli hedefleri yazar."""
+    ck = cikis_ayar()
+    p["cikis"] = ck
+    p.setdefault("iz", G_ATR_IZ)
+    L = p["yon"] == "long"
+    t = gun_hedefler(md, i, p["giris"], a, L, ck.get("hedef"))
+    adlar = ("Fib 1,272" if ck.get("hedef") == "fib" else "3 ATR", "Fib 1,618" if ck.get("hedef") == "fib" else "6 ATR")
+    p["hedefler"] = [{"ad": f"Hedef {n+1} ({adlar[n]})", "fiyat": round(v, 6), "oran": H_PAY[n]} for n, v in enumerate(t)]
+    p["hedef"] = p["hedefler"][0]["fiyat"] if p["hedefler"] else None
 
 
 def kaldirac_sec(buyukluk, oz, fiyat, stop):
@@ -477,6 +583,7 @@ def yonet(d, p, m15, bildir):
             if x["l"] <= p["zararKes"]:
                 return kapat(d, p, min(p["zararKes"], x["o"]), "zarar-kes" if p["zararKes"] < p["giris"] else "iz süren stop", x["t"], bildir)
             if p.get("strateji") == "gunluk":
+                hedef_kontrol(d, p, x, x["t"], bildir)
                 continue
             if x["h"] >= p["hedef"]:
                 return kapat(d, p, max(p["hedef"], x["o"]), "hedef", x["t"], bildir)
@@ -489,6 +596,7 @@ def yonet(d, p, m15, bildir):
             if x["h"] >= p["zararKes"]:
                 return kapat(d, p, max(p["zararKes"], x["o"]), "zarar-kes" if p["zararKes"] > p["giris"] else "iz süren stop", x["t"], bildir)
             if p.get("strateji") == "gunluk":
+                hedef_kontrol(d, p, x, x["t"], bildir)
                 continue
             if x["l"] <= p["hedef"]:
                 return kapat(d, p, min(p["hedef"], x["o"]), "hedef", x["t"], bildir)
@@ -514,18 +622,30 @@ def yonet(d, p, m15, bildir):
 
 def gun_yonet(d, p, md, ts, bildir):
     """Günlük kapanışta: iz süren stopu (chandelier) yükselt, trend ilerlediyse pozisyonu büyüt."""
-    md = [x for x in md if x["kapanis"] < ts and x["t"] >= p["acilis_ms"] - 86400000]
-    tum = [x for x in md]
+    kap = [x for x in md if x["kapanis"] < ts]
+    tum = [x for x in kap if x["t"] >= p["acilis_ms"] - 86400000]
     if not tum:
         return
     a = p.get("atr") or (abs(p["giris"] - p["ilkStop"]) / G_ATR_STOP)
     L = p["yon"] == "long"
-    uc = max(x["h"] for x in tum) if L else min(x["l"] for x in tum)
-    yeni_stop = uc - G_ATR_IZ * a if L else uc + G_ATR_IZ * a
-    p["zararKes"] = max(p["zararKes"], yeni_stop) if L else min(p["zararKes"], yeni_stop)
+    if "hedefler" not in p:      # eski pozisyon: hedefleri açılış günündeki 55 günlük salınımdan kur
+        i0 = max(0, len(kap) - len(tum) - 1)
+        hedef_kur(p, kap, i0, a)
+    ck = p.get("cikis") or {}
     son = tum[-1]["c"]
+    if ck.get("mom") and not p.get("donus_alindi") and len(kap) > 60 and ((son > p["giris"]) if L else (son < p["giris"])):
+        ok, yaz = donus_isareti(gostergeler(kap), len(kap) - 1, L)
+        if ok:
+            kismi_kapat(d, p, son, 0.5, "Kâr alma · " + yaz + " · kalanın %50'si kapandı", ts, bildir)
+            p["donus_alindi"] = True
+            p["kismi"] = True
+            p["iz"] = min(p.get("iz", G_ATR_IZ), 1.5)
+    iz = p.get("iz", G_ATR_IZ)
+    uc = max(x["h"] for x in tum) if L else min(x["l"] for x in tum)
+    yeni_stop = uc - iz * a if L else uc + iz * a
+    p["zararKes"] = max(p["zararKes"], yeni_stop) if L else min(p["zararKes"], yeni_stop)
     ilerleme = (son - p["son_ekleme"]) if L else (p["son_ekleme"] - son)
-    if ilerleme >= G_EKLEME * a and len(p.get("eklemeler", [])) < G_MAX_EK and not d["durduruldu"]:
+    if ilerleme >= G_EKLEME * a and len(p.get("eklemeler", [])) < G_MAX_EK and not d["durduruldu"] and not p.get("kismi"):
         oz = d["ozkaynak"]
         risk = min(oz * risk_kademe(onerilen_risk("gunluk"), 1 - oz / d["zirve"]), RISK_BUTCE * oz - acik_risk(d))
         if risk <= oz * 0.003:
@@ -636,9 +756,11 @@ def bt_sembol(m1, m4, teyit=True, G1=None, G4=None):
     return islemler
 
 
-def bt_gun(md, kripto, teyit=True, G=None):
-    """Günlük trend stratejisinin simülasyonu (ekleme ve iz süren stop dahil); sonuç R cinsinden."""
+def bt_gun(md, kripto, teyit=True, G=None, cik=None):
+    """Günlük trend stratejisinin simülasyonu: ekleme, iz süren stop ve (cik ile) kademeli kâr alma / başa baş / dönüş çıkışı.
+    Sonuç R cinsinden; kısmi çıkışların gerçekleşen kârı dahil."""
     G = G or gostergeler(md)
+    cik = cik or {}
     out, i, n = [], 210, len(md)
     while i < n - 1:
         sg = sinyal_gun_i(G, md, i, teyit)
@@ -650,26 +772,47 @@ def bt_gun(md, kripto, teyit=True, G=None):
         g0 = md[i + 1]["o"]
         stop = g0 - G_ATR_STOP * a if L else g0 + G_ATR_STOP * a
         birimler = [(g0, 1 / abs(g0 - stop))]          # (giriş, miktar) — her birim 1R risk
+        hed = gun_hedefler(md, i + 1, g0, a, L, cik.get("hedef"))
+        pay_or = (H_PAY[0], (1 - H_PAY[0]) * H_PAY[1])  # başlangıca göre: %40, %30
+        pay, gercek, hi, iz, don, kismi = 1.0, 0.0, 0, G_ATR_IZ, False, False
+        kar = lambda P: sum(q * ((P - g) if L else (g - P)) for g, q in birimler)
         son_ek, uc, j, cikis = g0, g0, i + 1, None
         while j < n:
             x = md[j]
             if (L and x["l"] <= stop) or (not L and x["h"] >= stop):
                 cikis = min(stop, x["o"]) if L else max(stop, x["o"])
                 break
+            while hi < len(hed) and ((L and x["h"] >= hed[hi]) or (not L and x["l"] <= hed[hi])):
+                f = max(hed[hi], x["o"]) if L else min(hed[hi], x["o"])
+                gercek += pay_or[hi] * kar(f)
+                pay -= pay_or[hi]
+                hi += 1
+                kismi = True
+                gort = sum(q * g for g, q in birimler) / sum(q for g, q in birimler)
+                bb = gort * (1 + 2 * KOMISYON) if L else gort * (1 - 2 * KOMISYON)
+                stop = max(stop, bb) if L else min(stop, bb)
+                iz = min(iz, cik.get("iz2", G_ATR_IZ))
+            if cik.get("mom") and not don and ((x["c"] > birimler[0][0]) if L else (x["c"] < birimler[0][0])):
+                ok, _ = donus_isareti(G, j, L)
+                if ok:
+                    gercek += pay * 0.5 * kar(x["c"])
+                    pay *= 0.5
+                    don, kismi = True, True
+                    iz = min(iz, 1.5)
             uc = max(uc, x["h"]) if L else min(uc, x["l"])
-            stop = max(stop, uc - G_ATR_IZ * a) if L else min(stop, uc + G_ATR_IZ * a)
+            stop = max(stop, uc - iz * a) if L else min(stop, uc + iz * a)
             ilerleme = (x["c"] - son_ek) if L else (son_ek - x["c"])
-            if ilerleme >= G_EKLEME * a and len(birimler) <= G_MAX_EK and abs(x["c"] - stop) > 0:
+            if not kismi and ilerleme >= G_EKLEME * a and len(birimler) <= G_MAX_EK and abs(x["c"] - stop) > 0:
                 birimler.append((x["c"], 1 / abs(x["c"] - stop)))
                 son_ek = x["c"]
             j += 1
         if cikis is None:
             cikis = md[-1]["c"]
         gun = j - i
-        r = sum(q * ((cikis - g) if L else (g - cikis)) for g, q in birimler)
+        r = gercek + pay * kar(cikis)
         gider = sum(q * g * (2 * KOMISYON + (FONLAMA_8S * 3 * gun if kripto else 0)) for g, q in birimler)
         out.append({"t": md[i + 1]["t"], "bitis": md[min(j, n - 1)]["kapanis"], "yon": yon, "r": round(r - gider, 3),
-                    "gun": gun, "ek": len(birimler) - 1})
+                    "gun": gun, "ek": len(birimler) - 1, "kismi": hi + (1 if don else 0)})
         i = j + 1
     return out
 
@@ -723,17 +866,17 @@ def geriye_test():
             veri[s] = (m1, m4, md, gostergeler(m1), gostergeler(m4), gostergeler(md) if len(md) >= 300 else None)
         except Exception as e:
             print("BT veri hatası", s, e)
-    out = {"surum": 7, "tarih": simdi_iso(), "onerilen_risk": {}, "teyit": {}, "strateji": {}, "karsilastirma": {}}
+    out = {"surum": 8, "tarih": simdi_iso(), "onerilen_risk": {}, "teyit": {}, "strateji": {}, "karsilastirma": {}}
     for ad_ in [x for x in ("saatlik", "gunluk") if MAX_POZ[x] > 0]:
         en_iyi = None
-        for teyit in (True, False):
+        for teyit, cik in [(t, c) for t in (True, False) for c in (CIKIS_ADAY if ad_ == "gunluk" else [None])]:
             isl, sym, gunler = [], {}, []
             for s, (m1, m4, md, G1, G4, Gd) in veri.items():
                 if ad_ == "saatlik" and len(m1) >= 300:
                     x = bt_sembol(m1, m4, teyit, G1, G4)
                     gunler.append((m1[-1]["t"] - m1[100]["t"]) / 864e5)
                 elif ad_ == "gunluk" and Gd:
-                    x = bt_gun(md, kripto_mu(s), teyit, Gd)
+                    x = bt_gun(md, kripto_mu(s), teyit, Gd, cik)
                     gunler.append((md[-1]["t"] - md[210]["t"]) / 864e5)
                 else:
                     continue
@@ -747,17 +890,22 @@ def geriye_test():
             sc = sen[str(r if r else RISK_ADAY[0])]
             sonuc = {"gun": round(g, 1), "sinyal": len(isl), "acilan": sc["islem"], "kazanma": ozet(isl)["kazanma"],
                      "ort_r": round(sum(x["r"] for x in isl) / len(isl), 3), "risk": r, "getiri": sc["getiri"],
-                     "aylik": sc["aylik"], "max_dusus": sc["max_dusus"], "senaryo": sen, "sembol": sym, "teyit": teyit}
-            out["karsilastirma"][f"{ad_}_{'teyitli' if teyit else 'teyitsiz'}"] = {k: sonuc[k] for k in
-                ("sinyal", "acilan", "kazanma", "ort_r", "getiri", "aylik", "max_dusus")}
+                     "aylik": sc["aylik"], "max_dusus": sc["max_dusus"], "senaryo": sen, "sembol": sym, "teyit": teyit,
+                     "cikis": cik, "kismi_oran": round(sum(1 for x in isl if x.get("kismi")) / len(isl), 3)}
+            out["karsilastirma"][f"{ad_}_{'teyitli' if teyit else 'teyitsiz'}" + (f"_{cik['ad']}" if cik else "")] = {k: sonuc[k] for k in
+                ("sinyal", "acilan", "kazanma", "ort_r", "getiri", "aylik", "max_dusus", "kismi_oran")}
             sonuc["getiri"] = sonuc["getiri"] if r else sen[str(RISK_ADAY[0])]["getiri"]
             puan = sonuc["getiri"] / max(sonuc["max_dusus"], 0.02)       # getiri / düşüş
+            if ad_ == "gunluk" and cik and not cik.get("hedef"):
+                continue          # hedefsiz (sadece iz süren stop) çıkış yalnız karşılaştırma için: kâr kademeli alınmalı
             if en_iyi is None or puan > en_iyi[0]:
                 en_iyi = (puan, sonuc)
         if en_iyi:
             out["strateji"][ad_] = en_iyi[1]
             out["onerilen_risk"][ad_] = en_iyi[1]["risk"]
             out["teyit"][ad_] = en_iyi[1]["teyit"]
+            if en_iyi[1].get("cikis"):
+                out.setdefault("cikis", {})[ad_] = en_iyi[1]["cikis"]
     ana = out["strateji"].get("gunluk") or out["strateji"].get("saatlik") or {}
     out.update({k: ana.get(k) for k in ("gun", "acilan", "kazanma", "ort_r", "getiri", "aylik", "max_dusus")})
     out["islem"] = ana.get("sinyal")
@@ -776,6 +924,7 @@ def calis(bildir):
     mds = {}
     from concurrent.futures import ThreadPoolExecutor
     acik_s = [p["sembol"] for p in d["acik"]]
+    hedefsiz = {p["sembol"] for p in d["acik"] if p.get("strateji") == "gunluk" and "hedefler" not in p}
 
     def getir(s):
         out = {}
@@ -784,7 +933,7 @@ def calis(bildir):
                 out["m15"] = mumlar(s, "15m", 40)
             if s in liste:
                 out["m1"] = mumlar(s, "1h", 500)
-            if gun_tarama and (s in liste or s in acik_s):
+            if (gun_tarama and (s in liste or s in acik_s)) or s in hedefsiz:
                 out["md"] = mumlar(s, "1d", 300)
         except Exception as e:
             print("Veri hatası:", e)
@@ -839,6 +988,15 @@ def calis(bildir):
             "İşlem başı risk her motor için geçmiş testte en büyük düşüşü %20'nin altında tutan en yüksek seviye (en fazla %3). "
             "Kaldıraç 10x'e kadar; sadece marjini azaltmak için kullanılır, tasfiye her zaman zarar-kesin çok ötesinde. "
             "Hesap %10 düşerse risk yarıya, %20 düşerse çeyreğe iner; %29'da her şey kapanır.")})
+    if d.get("cikis_surum") != 1:
+        d["cikis_surum"] = 1
+        d["notlar"].insert(0, {"tarih": datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d"), "metin":
+            "Çıkış kuralları değişti: günlük trend pozisyonlarında kâr artık kademeli alınıyor. Hedef 1'de (55 günlük salınımın "
+            "Fibonacci 1,272 uzantısı ya da girişten 3 ATR) pozisyonun %40'ı, Hedef 2'de (1,618 ya da 6 ATR) kalanın yarısı kapanır; "
+            "Hedef 1'den sonra zarar-kes giriş fiyatına çekilir, böylece kârdaki pozisyon zararla kapanmaz ve iz mesafesi daralır. "
+            "RSI aşırı bölgedeyken MACD ters döner ve talep/arz karşı tarafa geçerse (dönüş işareti) kalanın yarısı kapanır. "
+            "Hangi hedef türü ve iz mesafesinin kullanılacağına geçmiş test karar verir; kalan kısım trend sürdükçe taşınır. "
+            "Açık pozisyonlara da hedefler eklendi."})
     for p in list(d["acik"]):   # köklü olmayan coin pozisyonu kalmışsa kapat
         if kripto_mu(p["sembol"]) and p["sembol"][:-4] not in KOKLU and p["sembol"] in fiyatlar:
             kapat(d, p, fiyatlar[p["sembol"]], "liste dışı coin (spekülatif)", ts, bildir)
@@ -879,6 +1037,7 @@ def calis(bildir):
             stop = fiyat - G_ATR_STOP * a if yon == "long" else fiyat + G_ATR_STOP * a
             if ac(d, s, yon, fiyat, stop, None, gerekce, "strateji", ts, bildir, strateji="gunluk"):
                 d["acik"][-1]["atr"] = a
+                hedef_kur(d["acik"][-1], kapali, len(kapali), a)
         for s in m1s:   # saatlik
             if sayi_("saatlik") >= MAX_POZ["saatlik"] or any(p["sembol"] == s for p in d["acik"]):
                 continue
@@ -919,7 +1078,7 @@ if __name__ == "__main__":
         print(m.replace("\n", " | "))
     try:
         b_ = json.load(open(BT_DOSYA, encoding="utf-8"))
-        bt_eski = b_.get("surum") != 7 or (time.time() - datetime.fromisoformat(b_["tarih"]).timestamp()) > 7 * 86400
+        bt_eski = b_.get("surum") != 8 or (time.time() - datetime.fromisoformat(b_["tarih"]).timestamp()) > 7 * 86400
     except Exception:
         bt_eski = True
     if bt_eski or "--bt" in sys.argv:
