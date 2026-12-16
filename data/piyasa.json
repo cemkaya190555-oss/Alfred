@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-16T02:55:10+00:00",
+ "guncelleme": "2026-12-16T03:56:25+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2685,
-   "degisim": 0.22
+   "deger": 51.2763,
+   "degisim": 0.23
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0927,
-   "degisim": 0.14
+   "deger": 55.1129,
+   "degisim": 0.17
   },
   {
    "ad": "Gram altın",
-   "deger": 6108.34,
-   "degisim": 0.66
+   "deger": 6106.96,
+   "degisim": -0.67
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 44847.61,
-   "degisim": -1.86
+   "deger": 44757.91,
+   "degisim": -2.05
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 0.0
   },
   "AVAX-USD": {
-   "fiyat": 5.583,
+   "fiyat": 5.582,
    "para": "USD",
-   "degisim": 0.44
+   "degisim": 0.42
   },
   "BIMAS.IS": {
    "fiyat": 395.75,
@@ -69,9 +69,9 @@
    "degisim": 5.32
   },
   "BTC-USD": {
-   "fiyat": 44847.61,
+   "fiyat": 44757.91,
    "para": "USD",
-   "degisim": -1.86
+   "degisim": -2.05
   },
   "CCOLA.IS": {
    "fiyat": 79.2,
@@ -99,14 +99,14 @@
    "degisim": -0.66
   },
   "ETH-USD": {
-   "fiyat": 1397.7,
+   "fiyat": 1400.56,
    "para": "USD",
-   "degisim": 1.03
+   "degisim": 1.24
   },
   "EURTRY=X": {
-   "fiyat": 55.0927,
+   "fiyat": 55.1129,
    "para": "TRY",
-   "degisim": 0.14
+   "degisim": 0.17
   },
   "GARAN.IS": {
    "fiyat": 137.3,
@@ -114,14 +114,14 @@
    "degisim": -1.08
   },
   "GBPTRY=X": {
-   "fiyat": 65.7611,
+   "fiyat": 65.7553,
    "para": "TRY",
-   "degisim": -0.06
+   "degisim": -0.07
   },
   "GC=F": {
-   "fiyat": 3705.8,
+   "fiyat": 3704.4,
    "para": "USD",
-   "degisim": 0.44
+   "degisim": -0.9
   },
   "GDXW": {
    "fiyat": 28.68,
@@ -159,9 +159,9 @@
    "degisim": 0.36
   },
   "MINA-USD": {
-   "fiyat": 0.035245,
+   "fiyat": 0.035275,
    "para": "USD",
-   "degisim": -0.35
+   "degisim": -0.26
   },
   "MSFT": {
    "fiyat": 422.28,
@@ -189,9 +189,9 @@
    "degisim": -0.41
   },
   "SOL-USD": {
-   "fiyat": 55.55,
+   "fiyat": 55.78,
    "para": "USD",
-   "degisim": -0.44
+   "degisim": -0.02
   },
   "THYAO.IS": {
    "fiyat": 337.5,
@@ -209,9 +209,9 @@
    "degisim": 1.1
   },
   "USDTRY=X": {
-   "fiyat": 51.2685,
+   "fiyat": 51.2763,
    "para": "TRY",
-   "degisim": 0.22
+   "degisim": 0.23
   },
   "VEYAS.IS": {
    "fiyat": 77.75,
@@ -219,9 +219,9 @@
    "degisim": 9.05
   },
   "XRP-USD": {
-   "fiyat": 0.7437,
+   "fiyat": 0.7439,
    "para": "USD",
-   "degisim": -0.17
+   "degisim": -0.14
   },
   "XU100.IS": {
    "fiyat": 10896.56,
@@ -244,9 +244,9 @@
    "degisim": -0.87
   },
   "GRAM_ALTIN": {
-   "fiyat": 6108.34,
+   "fiyat": 6106.96,
    "para": "TRY",
-   "degisim": 0.66
+   "degisim": -0.67
   }
  },
  "usdtry_gecmis": {
@@ -1186,9 +1186,81 @@
   "2026-12-11": 51.1839,
   "2026-12-14": 51.2009,
   "2026-12-15": 51.1574,
-  "2026-12-16": 51.2641
+  "2026-12-16": 51.2759
  },
  "haberler": [
+  {
+   "baslik": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+   "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+   "kaynak": "CNBC",
+   "ts": 1797392423000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Bitcoin, faiz artışı endişeleriyle 45.000 doların altında sıkıştı",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-faiz-arts-endiseleriyle-45000-dolarn-altnda-skst-4196525",
+   "kaynak": "Investing TR",
+   "ts": 1797392040000,
+   "bolge": "kripto",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Yapay zeka endişeleri ve Fed’in şahin tutumu Asya borsalarını baskı altına aldı",
+   "link": "https://tr.investing.com/news/stock-market-news/yapay-zeka-endiseleri-ve-fedin-sahin-tutumu-asya-borsalarn-bask-altna-ald-4196524",
+   "kaynak": "Investing TR",
+   "ts": 1797391992000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Guidewire yöneticisi Karl Alexander Vollert 23.899 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/guidewire-yoneticisi-karl-alexander-vollert-23899-dolarlk-hisse-satt-93CH-4196522",
+   "kaynak": "Investing TR",
+   "ts": 1797391929000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Unity Software CFO, 2,5 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/unity-software-cfo-25-milyon-dolarlk-hisse-satt-93CH-4196519",
+   "kaynak": "Investing TR",
+   "ts": 1797391018000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "AXT CEO Morris Young’ın aile üyeleri 8,05 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/axt-ceo-morris-youngn-aile-uyeleri-805-milyon-dolarlk-hisse-satt-93CH-4196517",
+   "kaynak": "Investing TR",
+   "ts": 1797390197000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "TSMC, Teksas’ta 22,6 milyar dolarlık çip fabrikası için yer seçti",
+   "link": "https://tr.investing.com/news/stock-market-news/tsmc-teksasta-226-milyar-dolarlk-cip-fabrikas-icin-yer-secti-93CH-4196518",
+   "kaynak": "Investing TR",
+   "ts": 1797390197000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "NVIDIA hisseleri neden mesai sonrası düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/nvidia-hisseleri-neden-mesai-sonras-dusuyor-93CH-4196516",
+   "kaynak": "Investing TR",
+   "ts": 1797389891000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
   {
    "baslik": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
    "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
@@ -1199,91 +1271,28 @@
    "puan": 0
   },
   {
-   "baslik": "Verisk Analytics CFO, 84.852 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/verisk-analytics-cfo-84852-dolarlk-hisse-satt-93CH-4196511",
+   "baslik": "Commercial Vehicle Group yöneticisi 49.000 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/commercial-vehicle-group-yoneticisi-49000-dolarlk-hisse-satn-ald-93CH-4196515",
    "kaynak": "Investing TR",
-   "ts": 1797388309000,
+   "ts": 1797389223000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "OpenAI, ABD’li veri satışlarının Çin’e yapılmasını incelenmesi için Kongre’ye çağrıda bulundu",
-   "link": "https://tr.investing.com/news/stock-market-news/openai-abdli-veri-satslarnn-cine-yaplmasn-incelenmesi-icin-kongreye-cagrda-bulundu-4196509",
+   "baslik": "Canton Strategic Holdings CEO’su şirketten 88.403 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/canton-strategic-holdings-ceosu-sirketten-88403-dolarlk-hisse-satn-ald-93CH-4196514",
    "kaynak": "Investing TR",
-   "ts": 1797387877000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "SEALSQ, hisse başına 3,00 dolar fiyatla 150 milyon dolar topladı",
-   "link": "https://tr.investing.com/news/company-news/sealsq-hisse-basna-300-dolar-fiyatla-150-milyon-dolar-toplad-93CH-4196508",
-   "kaynak": "Investing TR",
-   "ts": 1797387478000,
+   "ts": 1797389200000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Rimini Street yöneticisi 629.015 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-629015-dolarlk-hisse-satt-93CH-4196507",
+   "baslik": "Canton Strategic Holdings’ın COO’su 23.966 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/canton-strategic-holdingsn-coosu-23966-dolarlk-hisse-satn-ald-93CH-4196513",
    "kaynak": "Investing TR",
-   "ts": 1797387437000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "1stdibs.com CFO Thomas J. Etergino 130.902 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/1stdibscom-cfo-thomas-j-etergino-130902-dolarlk-hisse-satt-93CH-4196506",
-   "kaynak": "Investing TR",
-   "ts": 1797387427000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Onewater Marine’in yönetim kurulu başkanı 206.598 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/onewater-marinein-yonetim-kurulu-baskan-206598-dolarlk-hisse-satn-ald-93CH-4196505",
-   "kaynak": "Investing TR",
-   "ts": 1797387399000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "2026’da %213 kazandıran yapay zeka hisse senetleri: 2027 için en iyi seçimler",
-   "link": "https://tr.investing.com/news/stock-market-news/2026da-213-kazandran-yapay-zeka-hisse-senetleri-2027-icin-en-iyi-secimler-4196504",
-   "kaynak": "Investing TR",
-   "ts": 1797387167000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Arz fazlası endişesiyle petrol 4 ayın dibinde; ABD stokları odakta",
-   "link": "https://tr.investing.com/news/commodities-news/arz-fazlas-endisesiyle-petrol-4-ayn-dibinde-abd-stoklar-odakta-4196502",
-   "kaynak": "Investing TR",
-   "ts": 1797386789000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "RBC, Avustralya’daki Yarra Capital Management satın alımını tamamladı",
-   "link": "https://tr.investing.com/news/company-news/rbc-avustralyadaki-yarra-capital-management-satn-almn-tamamlad-93CH-4196501",
-   "kaynak": "Investing TR",
-   "ts": 1797386713000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Natera yönetim kurulu üyesi Chapman, 99.739 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/natera-yonetim-kurulu-uyesi-chapman-99739-dolarlk-hisse-satt-93CH-4196499",
-   "kaynak": "Investing TR",
-   "ts": 1797386533000,
+   "ts": 1797389189000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -1368,15 +1377,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-   "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-   "kaynak": "CNBC",
-   "ts": 1797372767000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "People from all walks of life are using AI more than ever before, CNBC survey finds",
