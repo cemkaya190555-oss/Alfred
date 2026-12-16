@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-16T03:56:25+00:00",
+ "guncelleme": "2026-12-16T04:56:40+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2763,
-   "degisim": 0.23
+   "deger": 51.2789,
+   "degisim": 0.24
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1129,
-   "degisim": 0.17
+   "deger": 55.1001,
+   "degisim": 0.15
   },
   {
    "ad": "Gram altın",
-   "deger": 6106.96,
-   "degisim": -0.67
+   "deger": 6107.77,
+   "degisim": -0.66
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 44757.91,
-   "degisim": -2.05
+   "deger": 44938.44,
+   "degisim": -1.66
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 0.0
   },
   "AVAX-USD": {
-   "fiyat": 5.582,
+   "fiyat": 5.597,
    "para": "USD",
-   "degisim": 0.42
+   "degisim": 0.69
   },
   "BIMAS.IS": {
    "fiyat": 395.75,
@@ -69,9 +69,9 @@
    "degisim": 5.32
   },
   "BTC-USD": {
-   "fiyat": 44757.91,
+   "fiyat": 44938.44,
    "para": "USD",
-   "degisim": -2.05
+   "degisim": -1.66
   },
   "CCOLA.IS": {
    "fiyat": 79.2,
@@ -99,14 +99,14 @@
    "degisim": -0.66
   },
   "ETH-USD": {
-   "fiyat": 1400.56,
+   "fiyat": 1406.44,
    "para": "USD",
-   "degisim": 1.24
+   "degisim": 1.66
   },
   "EURTRY=X": {
-   "fiyat": 55.1129,
+   "fiyat": 55.1001,
    "para": "TRY",
-   "degisim": 0.17
+   "degisim": 0.15
   },
   "GARAN.IS": {
    "fiyat": 137.3,
@@ -114,14 +114,14 @@
    "degisim": -1.08
   },
   "GBPTRY=X": {
-   "fiyat": 65.7553,
+   "fiyat": 65.7258,
    "para": "TRY",
-   "degisim": -0.07
+   "degisim": -0.11
   },
   "GC=F": {
-   "fiyat": 3704.4,
+   "fiyat": 3704.7,
    "para": "USD",
-   "degisim": -0.9
+   "degisim": -0.89
   },
   "GDXW": {
    "fiyat": 28.68,
@@ -159,9 +159,9 @@
    "degisim": 0.36
   },
   "MINA-USD": {
-   "fiyat": 0.035275,
+   "fiyat": 0.034795,
    "para": "USD",
-   "degisim": -0.26
+   "degisim": -1.62
   },
   "MSFT": {
    "fiyat": 422.28,
@@ -189,9 +189,9 @@
    "degisim": -0.41
   },
   "SOL-USD": {
-   "fiyat": 55.78,
+   "fiyat": 55.86,
    "para": "USD",
-   "degisim": -0.02
+   "degisim": 0.12
   },
   "THYAO.IS": {
    "fiyat": 337.5,
@@ -209,9 +209,9 @@
    "degisim": 1.1
   },
   "USDTRY=X": {
-   "fiyat": 51.2763,
+   "fiyat": 51.2789,
    "para": "TRY",
-   "degisim": 0.23
+   "degisim": 0.24
   },
   "VEYAS.IS": {
    "fiyat": 77.75,
@@ -219,9 +219,9 @@
    "degisim": 9.05
   },
   "XRP-USD": {
-   "fiyat": 0.7439,
+   "fiyat": 0.7461,
    "para": "USD",
-   "degisim": -0.14
+   "degisim": 0.15
   },
   "XU100.IS": {
    "fiyat": 10896.56,
@@ -244,9 +244,9 @@
    "degisim": -0.87
   },
   "GRAM_ALTIN": {
-   "fiyat": 6106.96,
+   "fiyat": 6107.77,
    "para": "TRY",
-   "degisim": -0.67
+   "degisim": -0.66
   }
  },
  "usdtry_gecmis": {
@@ -1186,9 +1186,117 @@
   "2026-12-11": 51.1839,
   "2026-12-14": 51.2009,
   "2026-12-15": 51.1574,
-  "2026-12-16": 51.2759
+  "2026-12-16": 51.2806
  },
  "haberler": [
+  {
+   "baslik": "CoreWeave CFO Nitin Agrawal 2,74 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/coreweave-cfo-nitin-agrawal-274-milyon-dolarlk-hisse-satt-93CH-4196543",
+   "kaynak": "Investing TR",
+   "ts": 1797395574000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "ProKidney hissesinde büyük ortak 10 milyon dolarlık alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/prokidney-hissesinde-buyuk-ortak-10-milyon-dolarlk-alm-yapt-93CH-4196542",
+   "kaynak": "Investing TR",
+   "ts": 1797395540000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Home Bancorp yöneticisi Chris P. Rader 27.030 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/home-bancorp-yoneticisi-chris-p-rader-27030-dolarlk-hisse-satn-ald-93CH-4196541",
+   "kaynak": "Investing TR",
+   "ts": 1797395533000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Tarsus Pharmaceuticals yöneticisi 1,27 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-yoneticisi-127-milyon-dolarlk-hisse-satt-93CH-4196540",
+   "kaynak": "Investing TR",
+   "ts": 1797395525000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Lutnick, Nvidia çipleri ihracat kontrollerini Senato duruşması öncesinde savundu",
+   "link": "https://tr.investing.com/news/stock-market-news/lutnick-nvidia-cipleri-ihracat-kontrollerini-senato-durusmas-oncesinde-savundu-4196539",
+   "kaynak": "Investing TR",
+   "ts": 1797395027000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Trinity Capital yöneticisi Irma Lockridge yaklaşık 100.000 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/trinity-capital-yoneticisi-irma-lockridge-yaklask-100000-dolarlk-hisse-satn-ald-93CH-4196537",
+   "kaynak": "Investing TR",
+   "ts": 1797394616000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Trinity Capital yöneticisi 16.630 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/trinity-capital-yoneticisi-16630-dolarlk-hisse-satn-ald-93CH-4196536",
+   "kaynak": "Investing TR",
+   "ts": 1797394615000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "kaynak": "CNBC",
+   "ts": 1797394412000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "SPK'dan fon rehberinde yeni düzenlemeler",
+   "link": "https://www.bloomberght.com/spk-dan-fon-rehberinde-yeni-duzenlemeler-3797827",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797394231000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Adam Portnoy, Seven Hills Realty Trust hisselerinde 504.785 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/adam-portnoy-seven-hills-realty-trust-hisselerinde-504785-dolar-degerinde-alm-yapt-93CH-4196535",
+   "kaynak": "Investing TR",
+   "ts": 1797393750000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Arista Networks COO şirkete ait 187.330 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/arista-networks-coo-sirkete-ait-187330-dolarlk-hisse-satt-93CH-4196534",
+   "kaynak": "Investing TR",
+   "ts": 1797393714000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Dolar güçlendikçe altın fiyatları geriledi",
+   "link": "https://tr.investing.com/news/commodities-news/dolar-guclendikce-altn-fiyatlar-geriledi-4196533",
+   "kaynak": "Investing TR",
+   "ts": 1797393587000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
    "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
@@ -1199,69 +1307,6 @@
    "puan": 2
   },
   {
-   "baslik": "Bitcoin, faiz artışı endişeleriyle 45.000 doların altında sıkıştı",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-faiz-arts-endiseleriyle-45000-dolarn-altnda-skst-4196525",
-   "kaynak": "Investing TR",
-   "ts": 1797392040000,
-   "bolge": "kripto",
-   "onemli": true,
-   "puan": 5
-  },
-  {
-   "baslik": "Yapay zeka endişeleri ve Fed’in şahin tutumu Asya borsalarını baskı altına aldı",
-   "link": "https://tr.investing.com/news/stock-market-news/yapay-zeka-endiseleri-ve-fedin-sahin-tutumu-asya-borsalarn-bask-altna-ald-4196524",
-   "kaynak": "Investing TR",
-   "ts": 1797391992000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
-  },
-  {
-   "baslik": "Guidewire yöneticisi Karl Alexander Vollert 23.899 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/guidewire-yoneticisi-karl-alexander-vollert-23899-dolarlk-hisse-satt-93CH-4196522",
-   "kaynak": "Investing TR",
-   "ts": 1797391929000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Unity Software CFO, 2,5 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/unity-software-cfo-25-milyon-dolarlk-hisse-satt-93CH-4196519",
-   "kaynak": "Investing TR",
-   "ts": 1797391018000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "AXT CEO Morris Young’ın aile üyeleri 8,05 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/axt-ceo-morris-youngn-aile-uyeleri-805-milyon-dolarlk-hisse-satt-93CH-4196517",
-   "kaynak": "Investing TR",
-   "ts": 1797390197000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "TSMC, Teksas’ta 22,6 milyar dolarlık çip fabrikası için yer seçti",
-   "link": "https://tr.investing.com/news/stock-market-news/tsmc-teksasta-226-milyar-dolarlk-cip-fabrikas-icin-yer-secti-93CH-4196518",
-   "kaynak": "Investing TR",
-   "ts": 1797390197000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "NVIDIA hisseleri neden mesai sonrası düşüyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/nvidia-hisseleri-neden-mesai-sonras-dusuyor-93CH-4196516",
-   "kaynak": "Investing TR",
-   "ts": 1797389891000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
    "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
    "kaynak": "CNBC",
@@ -1269,33 +1314,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Commercial Vehicle Group yöneticisi 49.000 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/commercial-vehicle-group-yoneticisi-49000-dolarlk-hisse-satn-ald-93CH-4196515",
-   "kaynak": "Investing TR",
-   "ts": 1797389223000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Canton Strategic Holdings CEO’su şirketten 88.403 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/canton-strategic-holdings-ceosu-sirketten-88403-dolarlk-hisse-satn-ald-93CH-4196514",
-   "kaynak": "Investing TR",
-   "ts": 1797389200000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Canton Strategic Holdings’ın COO’su 23.966 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/canton-strategic-holdingsn-coosu-23966-dolarlk-hisse-satn-ald-93CH-4196513",
-   "kaynak": "Investing TR",
-   "ts": 1797389189000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -1545,15 +1563,6 @@
    "link": "https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html",
    "kaynak": "CNBC",
    "ts": 1797361830000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
-   "link": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
-   "kaynak": "CNBC",
-   "ts": 1797361795000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -2241,15 +2250,6 @@
    "bolge": "kripto",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "İmalat sanayisinde yıllık istihdam kaybı 52 bini aştı",
-   "link": "https://www.bloomberght.com/ucretli-calisan-sayisi-3797715",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797317323000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "ING Grup 1,2 trilyon avroluk bilançosuyla küresel etkinliğini artırmayı hedefliyor",
