@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-16T22:48:26+00:00",
+ "guncelleme": "2026-12-16T23:46:03+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2881,
-   "degisim": 0.26
+   "deger": 51.2872,
+   "degisim": 0.25
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.8115,
-   "degisim": -0.37
+   "deger": 54.7327,
+   "degisim": -0.52
   },
   {
    "ad": "Gram altın",
-   "deger": 6062.36,
-   "degisim": -1.4
+   "deger": 6080.72,
+   "degisim": -1.1
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 44004.63,
-   "degisim": -0.52
+   "deger": 43929.65,
+   "degisim": -0.69
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -4.02
   },
   "AVAX-USD": {
-   "fiyat": 5.65,
+   "fiyat": 5.663,
    "para": "USD",
-   "degisim": 2.82
+   "degisim": 3.05
   },
   "BIMAS.IS": {
    "fiyat": 382.75,
@@ -69,9 +69,9 @@
    "degisim": -1.35
   },
   "BTC-USD": {
-   "fiyat": 44004.63,
+   "fiyat": 43929.65,
    "para": "USD",
-   "degisim": -0.52
+   "degisim": -0.69
   },
   "CCOLA.IS": {
    "fiyat": 79.45,
@@ -99,14 +99,14 @@
    "degisim": -2.25
   },
   "ETH-USD": {
-   "fiyat": 1355.9,
+   "fiyat": 1354.41,
    "para": "USD",
-   "degisim": -1.72
+   "degisim": -1.82
   },
   "EURTRY=X": {
-   "fiyat": 54.8115,
+   "fiyat": 54.7327,
    "para": "TRY",
-   "degisim": -0.37
+   "degisim": -0.52
   },
   "GARAN.IS": {
    "fiyat": 136.1,
@@ -114,14 +114,14 @@
    "degisim": -1.23
   },
   "GBPTRY=X": {
-   "fiyat": 65.4632,
+   "fiyat": 65.3768,
    "para": "TRY",
-   "degisim": -0.51
+   "degisim": -0.64
   },
   "GC=F": {
-   "fiyat": 3676.5,
+   "fiyat": 3687.7,
    "para": "USD",
-   "degisim": -1.65
+   "degisim": -1.35
   },
   "GDXW": {
    "fiyat": 28.345,
@@ -159,9 +159,9 @@
    "degisim": -1.66
   },
   "MINA-USD": {
-   "fiyat": 0.034217,
+   "fiyat": 0.034179,
    "para": "USD",
-   "degisim": -0.1
+   "degisim": -0.21
   },
   "MSFT": {
    "fiyat": 422.29,
@@ -189,9 +189,9 @@
    "degisim": -5.76
   },
   "SOL-USD": {
-   "fiyat": 54.37,
+   "fiyat": 54.16,
    "para": "USD",
-   "degisim": -0.91
+   "degisim": -1.29
   },
   "THYAO.IS": {
    "fiyat": 327.75,
@@ -209,9 +209,9 @@
    "degisim": 0.46
   },
   "USDTRY=X": {
-   "fiyat": 51.2881,
+   "fiyat": 51.2872,
    "para": "TRY",
-   "degisim": 0.26
+   "degisim": 0.25
   },
   "VEYAS.IS": {
    "fiyat": 72.0,
@@ -219,9 +219,9 @@
    "degisim": -2.04
   },
   "XRP-USD": {
-   "fiyat": 0.7335,
+   "fiyat": 0.7327,
    "para": "USD",
-   "degisim": -1.05
+   "degisim": -1.16
   },
   "XU100.IS": {
    "fiyat": 10707.79,
@@ -244,9 +244,9 @@
    "degisim": 1.48
   },
   "GRAM_ALTIN": {
-   "fiyat": 6062.36,
+   "fiyat": 6080.72,
    "para": "TRY",
-   "degisim": -1.4
+   "degisim": -1.1
   }
  },
  "usdtry_gecmis": {
@@ -1186,9 +1186,144 @@
   "2026-12-11": 51.1839,
   "2026-12-14": 51.2009,
   "2026-12-15": 51.1574,
-  "2026-12-16": 51.2988
+  "2026-12-16": 51.2872
  },
  "haberler": [
+  {
+   "baslik": "Par Technology yönetim kurulu başkanı James C. Stoffel, 2027 yılında emekli olacak",
+   "link": "https://tr.investing.com/news/sec-filings/par-technology-yonetim-kurulu-baskan-james-c-stoffel-2027-ylnda-emekli-olacak-93CH-4198096",
+   "kaynak": "Investing TR",
+   "ts": 1797463173000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Hershey Trust, üç günde 5,2 milyon dolarlık Hershey hissesi sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/hershey-trust-uc-gunde-52-milyon-dolarlk-hershey-hissesi-satt-93CH-4198095",
+   "kaynak": "Investing TR",
+   "ts": 1797463121000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+   "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+   "kaynak": "CNBC",
+   "ts": 1797463094000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Dollar Tree’nin CIO’su Robert Aflatooni, 331.318 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/dollar-treenin-ciosu-robert-aflatooni-331318-dolarlk-hisse-satt-93CH-4198094",
+   "kaynak": "Investing TR",
+   "ts": 1797463021000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "First Busey yönetim kurulu üyesi Jensen, 121.000 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/first-busey-yonetim-kurulu-uyesi-jensen-121000-dolarlk-hisse-satn-ald-93CH-4198093",
+   "kaynak": "Investing TR",
+   "ts": 1797463007000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Saba Capital, BNY Mellon Strategic Municipals’ta 25.000 dolar hisse aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-bny-mellon-strategic-municipalsta-25000-dolar-hisse-ald-93CH-4198092",
+   "kaynak": "Investing TR",
+   "ts": 1797462972000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "ImmuCell, yöneticilerin hisse senedi opsiyonlarının hakediş takvimini revize etti",
+   "link": "https://tr.investing.com/news/sec-filings/immucell-yoneticilerin-hisse-senedi-opsiyonlarnn-hakedis-takvimini-revize-etti-93CH-4198091",
+   "kaynak": "Investing TR",
+   "ts": 1797462937000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+   "link": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+   "kaynak": "CNBC",
+   "ts": 1797462842000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Gran Tierra, 1,33 milyar dolarlık Kolombiya-Ekvador satışını tamamladı ve borçsuz hale geldi",
+   "link": "https://tr.investing.com/news/company-news/gran-tierra-133-milyar-dolarlk-kolombiyaekvador-satsn-tamamlad-ve-borcsuz-hale-geldi-93CH-4198090",
+   "kaynak": "Investing TR",
+   "ts": 1797462824000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Waste Connections, yapay zeka konferansında büyük atılımını duyurdu",
+   "link": "https://tr.investing.com/news/transcripts/waste-connections-yapay-zeka-konferansnda-buyuk-atlmn-duyurdu-93CH-4198089",
+   "kaynak": "Investing TR",
+   "ts": 1797462760000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "kaynak": "CNBC",
+   "ts": 1797462729000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+   "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+   "kaynak": "CNBC",
+   "ts": 1797462684000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "United Natural Foods hissedarları yönetim kurulu, hisse planı ve ana sözleşme değişikliğini onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/united-natural-foods-hissedarlar-yonetim-kurulu-hisse-plan-ve-ana-sozlesme-degisikligini-onaylad-93CH-4198087",
+   "kaynak": "Investing TR",
+   "ts": 1797462668000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "kaynak": "CNBC",
+   "ts": 1797462602000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "S&P MidCap 400 ve SmallCap 600 değişiklikleriyle SS&C, Miami International ve KBR yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/sp-midcap-400-ve-smallcap-600-degisiklikleriyle-ssc-miami-international-ve-kbr-yukseldi-4198085",
+   "kaynak": "Investing TR",
+   "ts": 1797462526000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
    "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
@@ -1208,96 +1343,6 @@
    "puan": 0
   },
   {
-   "baslik": "Ovintiv, sistem yenilenmesinin ardından çalışan emeklilik planı işlem askısını kaldırdı",
-   "link": "https://tr.investing.com/news/sec-filings/ovintiv-sistem-yenilenmesinin-ardndan-calsan-emeklilik-plan-islem-asksn-kaldrd-93CH-4198063",
-   "kaynak": "Investing TR",
-   "ts": 1797461003000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Cytosorbents, Nasdaq’ın özsermaye şartını yeniden karşıladı",
-   "link": "https://tr.investing.com/news/sec-filings/cytosorbents-nasdaqn-ozsermaye-sartn-yeniden-karslad-93CH-4198062",
-   "kaynak": "Investing TR",
-   "ts": 1797460779000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "SLR Investment Corp. 2030 vadeli 135 milyon dolarlık tahvil ihraç etti",
-   "link": "https://tr.investing.com/news/sec-filings/slr-investment-corp-2030-vadeli-135-milyon-dolarlk-tahvil-ihrac-etti-93CH-4198060",
-   "kaynak": "Investing TR",
-   "ts": 1797460542000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "HBT Financial hissesi 30 milyon dolarlık geri alım programının ardından yükseldi",
-   "link": "https://tr.investing.com/news/stock-market-news/hbt-financial-hissesi-30-milyon-dolarlk-geri-alm-programnn-ardndan-yukseldi-4198059",
-   "kaynak": "Investing TR",
-   "ts": 1797460408000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Hecla Mining denetim firmasını değiştiriyor ve şirket tüzüğünü güncelliyor",
-   "link": "https://tr.investing.com/news/sec-filings/hecla-mining-denetim-firmasn-degistiriyor-ve-sirket-tuzugunu-guncelliyor-93CH-4198054",
-   "kaynak": "Investing TR",
-   "ts": 1797460272000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Zeta Global hisseleri 400 milyon dolarlık geri alım programıyla yükseldi",
-   "link": "https://tr.investing.com/news/stock-market-news/zeta-global-hisseleri-400-milyon-dolarlk-geri-alm-programyla-yukseldi-4198055",
-   "kaynak": "Investing TR",
-   "ts": 1797460226000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ersodetug Faz 3 hedefini tutturdu, Rezolute hisseleri yükseldi",
-   "link": "https://tr.investing.com/news/stock-market-news/ersodetug-faz-3-hedefini-tutturdu-rezolute-hisseleri-yukseldi-4198053",
-   "kaynak": "Investing TR",
-   "ts": 1797460136000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Fluor, Azerbaycan rafinerisi sözleşmesiyle hisse değer kazandı",
-   "link": "https://tr.investing.com/news/stock-market-news/fluor-azerbaycan-rafinerisi-sozlesmesiyle-hisse-deger-kazand-4198051",
-   "kaynak": "Investing TR",
-   "ts": 1797460055000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "International Media Acquisition, iş birleşimi süresini 18 ay uzattı",
-   "link": "https://tr.investing.com/news/sec-filings/international-media-acquisition-is-birlesimi-suresini-18-ay-uzatt-93CH-4198047",
-   "kaynak": "Investing TR",
-   "ts": 1797460027000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Protara Therapeutics hissesi halka arz duyurusunun ardından düştü",
-   "link": "https://tr.investing.com/news/stock-market-news/protara-therapeutics-hissesi-halka-arz-duyurusunun-ardndan-dustu-4198048",
-   "kaynak": "Investing TR",
-   "ts": 1797459972000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Charles Schwab's Thinkorswim trading platform experiencing outage",
    "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
    "kaynak": "CNBC",
@@ -1305,24 +1350,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
-   "link": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
-   "kaynak": "CNBC",
-   "ts": 1797458915000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "kaynak": "CNBC",
-   "ts": 1797456568000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 4
   },
   {
    "baslik": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
@@ -1424,15 +1451,6 @@
    "puan": 0
   },
   {
-   "baslik": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "kaynak": "CNBC",
-   "ts": 1797452016000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Bessent: Fed her zaman aynı politika aracına başvurmamalı",
    "link": "https://www.bloomberght.com/bessent-fed-her-zaman-ayni-politika-aracina-basvurmamali-3797959",
    "kaynak": "Bloomberg HT",
@@ -1473,15 +1491,6 @@
    "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
    "kaynak": "CNBC",
    "ts": 1797448544000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-   "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-   "kaynak": "CNBC",
-   "ts": 1797447748000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1554,15 +1563,6 @@
    "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
    "kaynak": "CNBC",
    "ts": 1797443848000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-   "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-   "kaynak": "CNBC",
-   "ts": 1797443521000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
