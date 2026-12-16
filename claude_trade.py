@@ -85,8 +85,8 @@ ATR_HEDEF = 3.6
 # Günlük trend çıkışları: kademeli kâr alma (iki hedef), hedef 1'den sonra başa baş stop, dönüş işaretinde (RSI+MACD+akış) kısmi çıkış.
 H_PAY = (0.4, 0.5)          # hedef 1'de pozisyonun %40'ı, hedef 2'de kalanın yarısı (başlangıcın %30'u) kapanır
 CIKIS_ADAY = [dict(ad=f"{h or 'iz'}{'_don' if m else ''}{'_iz2' if z == 2.0 else ''}", hedef=h, mom=m, iz2=z)
-              for h in (None, "atr", "fib") for m in (False, True) for z in (3.0, 2.0) if h or z == 3.0]
-CIKIS_VARSAYILAN = dict(ad="fib_don_iz2", hedef="fib", mom=True, iz2=2.0)
+              for h in (None, "atr", "fib", "destek") for m in (False, True) for z in (3.0, 2.0) if h or z == 3.0]
+CIKIS_VARSAYILAN = dict(ad="destek_don", hedef="destek", mom=True, iz2=3.0)
 HOSTLAR = ["https://data-api.binance.vision", "https://api.binance.com", "https://api1.binance.com"]
 UA = {"User-Agent": "Mozilla/5.0 Alfred-ClaudeTrade"}
 
@@ -325,25 +325,52 @@ def sinyal_gun(md, teyit=True):
     return sinyal_gun_i(gostergeler(md), md, len(md) - 1, teyit)
 
 
+def seviyeler(md, i, L, n=250, k=5):
+    """Son ~1 yılın dönüş noktaları: short için dipler (destek), long için tepeler (direnç); yakından uzağa."""
+    bas = max(k, i - n)
+    out = []
+    for j in range(bas, i - k):
+        if L:
+            v = md[j]["h"]
+            if all(v >= md[t]["h"] for t in range(j - k, j + k + 1) if t != j):
+                out.append(v)
+        else:
+            v = md[j]["l"]
+            if all(v <= md[t]["l"] for t in range(j - k, j + k + 1) if t != j):
+                out.append(v)
+    pen = md[bas:i]
+    if pen:
+        out.append(max(x["h"] for x in pen) if L else min(x["l"] for x in pen))
+    return sorted(set(out)) if L else sorted(set(out), reverse=True)
+
+
 def gun_hedefler(md, i, g0, a, L, tip):
-    """Kademeli kâr hedefleri. fib: 55 günlük salınımın 1,272 ve 1,618 Fibonacci uzantıları; atr: girişten 3 ve 6 ATR."""
+    """Kademeli kâr hedefleri, her zaman makul bir sınır içinde:
+    destek: son 1 yılın gerçek dip/tepe seviyeleri (seviyenin hemen önünde kâr alınır);
+    fib: 55 günlük salınımın 1,272 / 1,618 uzantıları; atr: girişten 3 / 6 ATR.
+    Sınır: Hedef 1 en fazla min(3,5 ATR, %12), Hedef 2 en fazla min(6 ATR, %20) uzakta; en az 1,5 ATR."""
     if not tip:
         return []
+    yon = 1 if L else -1
+    m1, m2 = min(3.5 * a, 0.12 * g0), min(6 * a, 0.20 * g0)
+    alt1, alt2 = min(1.5 * a, m1), min(2.5 * a, m2)
     if tip == "atr":
-        t = [g0 + 3 * a, g0 + 6 * a] if L else [g0 - 3 * a, g0 - 6 * a]
-    else:
+        d = [3 * a, 6 * a]
+    elif tip == "fib":
         pen = md[max(0, i - G_DONCHIAN):i] or md[:1]
         yuk, dus = max(x["h"] for x in pen), min(x["l"] for x in pen)
         rng = yuk - dus
-        if L:
-            t = [max(dus + 1.272 * rng, g0 + 1.5 * a), max(dus + 1.618 * rng, g0 + 2.5 * a)]
-        else:
-            t = [min(yuk - 1.272 * rng, g0 - 1.5 * a), min(yuk - 1.618 * rng, g0 - 2.5 * a)]
-    if L:
-        t[1] = max(t[1], t[0] + 0.5 * a)
+        d = [(dus + 1.272 * rng - g0), (dus + 1.618 * rng - g0)] if L else [(g0 - (yuk - 1.272 * rng)), (g0 - (yuk - 1.618 * rng))]
     else:
-        t[1] = min(t[1], t[0] - 0.5 * a)
-    return t
+        sev = [abs(v - g0) for v in seviyeler(md, i, L) if (v - g0) * yon > 0]
+        sev = [x - 0.15 * a for x in sev if x - 0.15 * a >= alt1]      # seviyenin biraz önünde kâr al
+        d1 = sev[0] if sev else m1
+        d2 = next((x for x in sev if x >= d1 + 1.0 * a), m2)
+        d = [d1, d2]
+    d1 = max(alt1, min(d[0], m1))
+    d2 = max(d1 + 0.75 * a, alt2, min(d[1], m2))
+    d2 = min(d2, max(m2, d1 + 0.75 * a))
+    return [g0 + yon * d1, g0 + yon * d2]
 
 
 def donus_isareti(G, j, L):
@@ -500,9 +527,11 @@ def hedef_kur(p, md, i, a):
     p.setdefault("iz", G_ATR_IZ)
     L = p["yon"] == "long"
     t = gun_hedefler(md, i, p["giris"], a, L, ck.get("hedef"))
-    adlar = ("Fib 1,272" if ck.get("hedef") == "fib" else "3 ATR", "Fib 1,618" if ck.get("hedef") == "fib" else "6 ATR")
+    adlar = {"fib": ("Fib 1,272", "Fib 1,618"), "destek": ("destek" if not L else "direnç", "sonraki " + ("destek" if not L else "direnç")),
+             "atr": ("3 ATR", "6 ATR")}.get(ck.get("hedef"), ("", ""))
     p["hedefler"] = [{"ad": f"Hedef {n+1} ({adlar[n]})", "fiyat": round(v, 6), "oran": H_PAY[n]} for n, v in enumerate(t)]
     p["hedef"] = p["hedefler"][0]["fiyat"] if p["hedefler"] else None
+    p["hedef_surum"] = 2
 
 
 def kaldirac_sec(buyukluk, oz, fiyat, stop):
@@ -628,7 +657,7 @@ def gun_yonet(d, p, md, ts, bildir):
         return
     a = p.get("atr") or (abs(p["giris"] - p["ilkStop"]) / G_ATR_STOP)
     L = p["yon"] == "long"
-    if "hedefler" not in p:      # eski pozisyon: hedefleri açılış günündeki 55 günlük salınımdan kur
+    if "hedefler" not in p or (p.get("hedef_surum") != 2 and not any(h.get("alindi") for h in p.get("hedefler", []))):
         i0 = max(0, len(kap) - len(tum) - 1)
         hedef_kur(p, kap, i0, a)
     ck = p.get("cikis") or {}
@@ -866,7 +895,7 @@ def geriye_test():
             veri[s] = (m1, m4, md, gostergeler(m1), gostergeler(m4), gostergeler(md) if len(md) >= 300 else None)
         except Exception as e:
             print("BT veri hatası", s, e)
-    out = {"surum": 8, "tarih": simdi_iso(), "onerilen_risk": {}, "teyit": {}, "strateji": {}, "karsilastirma": {}}
+    out = {"surum": 9, "tarih": simdi_iso(), "onerilen_risk": {}, "teyit": {}, "strateji": {}, "karsilastirma": {}}
     for ad_ in [x for x in ("saatlik", "gunluk") if MAX_POZ[x] > 0]:
         en_iyi = None
         for teyit, cik in [(t, c) for t in (True, False) for c in (CIKIS_ADAY if ad_ == "gunluk" else [None])]:
@@ -924,7 +953,7 @@ def calis(bildir):
     mds = {}
     from concurrent.futures import ThreadPoolExecutor
     acik_s = [p["sembol"] for p in d["acik"]]
-    hedefsiz = {p["sembol"] for p in d["acik"] if p.get("strateji") == "gunluk" and "hedefler" not in p}
+    hedefsiz = {p["sembol"] for p in d["acik"] if p.get("strateji") == "gunluk" and p.get("hedef_surum") != 2}
 
     def getir(s):
         out = {}
@@ -988,8 +1017,14 @@ def calis(bildir):
             "İşlem başı risk her motor için geçmiş testte en büyük düşüşü %20'nin altında tutan en yüksek seviye (en fazla %3). "
             "Kaldıraç 10x'e kadar; sadece marjini azaltmak için kullanılır, tasfiye her zaman zarar-kesin çok ötesinde. "
             "Hesap %10 düşerse risk yarıya, %20 düşerse çeyreğe iner; %29'da her şey kapanır.")})
-    if d.get("cikis_surum") != 1:
-        d["cikis_surum"] = 1
+    if d.get("cikis_surum") == 1:
+        d["cikis_surum"] = 2
+        d["notlar"].insert(0, {"tarih": datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d"), "metin":
+            "Hedefler gerçekçi hale getirildi: kâr artık son bir yılın gerçek destek/direnç seviyelerinin hemen önünde alınıyor. "
+            "Hedef 1 girişten en fazla 3,5 ATR ya da %12, Hedef 2 en fazla 6 ATR ya da %20 uzakta olabilir; çok oynak hisselerde "
+            "bile hedefler ulaşılabilir mesafede kalır. Henüz hedefi alınmamış açık pozisyonların hedefleri yeniden hesaplandı."})
+    if d.get("cikis_surum") != 2:
+        d["cikis_surum"] = 2
         d["notlar"].insert(0, {"tarih": datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%d"), "metin":
             "Çıkış kuralları değişti: günlük trend pozisyonlarında kâr artık kademeli alınıyor. Hedef 1'de (55 günlük salınımın "
             "Fibonacci 1,272 uzantısı ya da girişten 3 ATR) pozisyonun %40'ı, Hedef 2'de (1,618 ya da 6 ATR) kalanın yarısı kapanır; "
@@ -1078,7 +1113,7 @@ if __name__ == "__main__":
         print(m.replace("\n", " | "))
     try:
         b_ = json.load(open(BT_DOSYA, encoding="utf-8"))
-        bt_eski = b_.get("surum") != 8 or (time.time() - datetime.fromisoformat(b_["tarih"]).timestamp()) > 7 * 86400
+        bt_eski = b_.get("surum") != 9 or (time.time() - datetime.fromisoformat(b_["tarih"]).timestamp()) > 7 * 86400
     except Exception:
         bt_eski = True
     if bt_eski or "--bt" in sys.argv:
