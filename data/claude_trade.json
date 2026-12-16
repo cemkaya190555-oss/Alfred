@@ -2,8 +2,8 @@
  "baslangic": "2026-12-09",
  "sermaye": 1000.0,
  "nakit": 821.0520349656239,
- "ozkaynak": 1051.96,
- "zirve": 1052.12,
+ "ozkaynak": 1059.08,
+ "zirve": 1059.08,
  "durduruldu": false,
  "kurallar": {
   "max_kayip": 0.3,
@@ -34,19 +34,19 @@
    "risk_oran": 0.015,
    "kaldirac": 6,
    "giris": 60.30098889877045,
-   "guncel": 57.61000061035156,
+   "guncel": 57.72999954223633,
    "miktar": 4.045846423055706,
    "marjin": 40.661423373802045,
    "zararKes": 64.08289331885145,
    "ilkStop": 67.01824565307933,
-   "hedef": 55.032105,
+   "hedef": 53.06487,
    "risk_usd": 15.3,
    "tasfiye": 70.8055,
    "acilis": "2026-12-09T21:17:34+00:00",
    "son_kontrol": 1797369300000,
    "son_fonlama": 1796851054543,
    "gider": 0.12198427012140613,
-   "kz_usd": 10.8,
+   "kz_usd": 10.28,
    "gerekce": "Günlük grafikte 55 günün dibi (63.29) kırıldı; fiyat 200 günlük ortalamanın (73.14) altında, 50 günlük ortalama 200'ün altında → güçlü düşüş trendi. Pozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -61,24 +61,25 @@
    "birim_risk": 14.98,
    "atr": 2.179298383302046,
    "cikis": {
-    "ad": "atr_don",
-    "hedef": "atr",
+    "ad": "destek_don_iz2",
+    "hedef": "destek",
     "mom": true,
-    "iz2": 3.0
+    "iz2": 2.0
    },
    "iz": 3.0,
    "hedefler": [
     {
-     "ad": "Hedef 1 (3 ATR)",
-     "fiyat": 55.032105,
+     "ad": "Hedef 1 (destek)",
+     "fiyat": 53.06487,
      "oran": 0.4
     },
     {
-     "ad": "Hedef 2 (6 ATR)",
-     "fiyat": 48.494209,
+     "ad": "Hedef 2 (sonraki destek)",
+     "fiyat": 48.240791,
      "oran": 0.5
     }
-   ]
+   ],
+   "hedef_surum": 2
   },
   {
    "id": "ADBE-1796881702087",
@@ -92,19 +93,19 @@
    "risk_oran": 0.015,
    "kaldirac": 5,
    "giris": 208.10000610351562,
-   "guncel": 198.1199951171875,
+   "guncel": 196.3350067138672,
    "miktar": 0.6634373845187832,
    "marjin": 27.612264753531843,
    "zararKes": 223.7591076797401,
    "ilkStop": 230.26592611820791,
-   "hedef": 181.500902,
+   "hedef": 191.44995,
    "risk_usd": 14.71,
    "tasfiye": 245.558007,
    "acilis": "2026-12-10T05:48:22+00:00",
    "son_kontrol": 1797369300000,
    "son_fonlama": 1796881702087,
    "gider": 0.06903066188382961,
-   "kz_usd": 6.55,
+   "kz_usd": 7.74,
    "gerekce": "Günlük grafikte 55 günün dibi (213.4) kırıldı; fiyat 200 günlük ortalamanın (253.8) altında, 50 günlük ortalama 200'ün altında → güçlü düşüş trendi. Pozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -113,24 +114,25 @@
    "birim_risk": 14.71,
    "atr": 8.866368005876916,
    "cikis": {
-    "ad": "atr_don",
-    "hedef": "atr",
+    "ad": "destek_don_iz2",
+    "hedef": "destek",
     "mom": true,
-    "iz2": 3.0
+    "iz2": 2.0
    },
    "iz": 3.0,
    "hedefler": [
     {
-     "ad": "Hedef 1 (3 ATR)",
-     "fiyat": 181.500902,
+     "ad": "Hedef 1 (destek)",
+     "fiyat": 191.44995,
      "oran": 0.4
     },
     {
-     "ad": "Hedef 2 (6 ATR)",
-     "fiyat": 154.901798,
+     "ad": "Hedef 2 (sonraki destek)",
+     "fiyat": 166.480005,
      "oran": 0.5
     }
-   ]
+   ],
+   "hedef_surum": 2
   },
   {
    "id": "BAC-1797023693864",
@@ -144,19 +146,19 @@
    "risk_oran": 0.025028295189638766,
    "kaldirac": 9,
    "giris": 45.31999969482422,
-   "guncel": 44.209999084472656,
+   "guncel": 43.95000076293945,
    "miktar": 8.915075370038032,
    "marjin": 44.89235700549539,
    "zararKes": 47.0756733444991,
    "ilkStop": 48.19139325847745,
-   "hedef": 41.874327,
+   "hedef": 41.300049,
    "risk_usd": 25.6,
    "tasfiye": 49.852,
    "acilis": "2026-12-11T21:14:53+00:00",
    "son_kontrol": 1797369300000,
    "son_fonlama": 1797023693864,
    "gider": 0.20201560652472927,
-   "kz_usd": 9.69,
+   "kz_usd": 12.01,
    "gerekce": "Günlük grafikte 55 günün dibi (45.95) kırıldı; fiyat 200 günlük ortalamanın (53.84) altında, 50 günlük ortalama 200'ün altında → düşüş trendi.\nTalep/arz: son 20 günde para akışı hacmin %-25,2'i (satıcılar baskın); MACD histogramı -0.155 (güçleniyor); RSI 26.\nPozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -165,24 +167,25 @@
    "birim_risk": 25.6,
    "atr": 1.14855742546129,
    "cikis": {
-    "ad": "atr_don",
-    "hedef": "atr",
+    "ad": "destek_don_iz2",
+    "hedef": "destek",
     "mom": true,
-    "iz2": 3.0
+    "iz2": 2.0
    },
    "iz": 3.0,
    "hedefler": [
     {
-     "ad": "Hedef 1 (3 ATR)",
-     "fiyat": 41.874327,
+     "ad": "Hedef 1 (destek)",
+     "fiyat": 41.300049,
      "oran": 0.4
     },
     {
-     "ad": "Hedef 2 (6 ATR)",
+     "ad": "Hedef 2 (sonraki destek)",
      "fiyat": 38.428655,
      "oran": 0.5
     }
-   ]
+   ],
+   "hedef_surum": 2
   },
   {
    "id": "JPM-1797120695944",
@@ -196,19 +199,19 @@
    "risk_oran": 0.015,
    "kaldirac": 9,
    "giris": 296.5176368166283,
-   "guncel": 290.4100036621094,
+   "guncel": 288.989990234375,
    "miktar": 1.6830882702961627,
    "marjin": 55.45170627355607,
    "zararKes": 311.6428192861694,
    "ilkStop": 321.53567765221146,
-   "hedef": 280.537173,
+   "hedef": 282.868141,
    "risk_usd": 25.46,
    "tasfiye": 333.189993,
    "acilis": "2026-12-13T00:11:35+00:00",
    "son_kontrol": 1797369300000,
    "son_fonlama": 1797120695944,
    "gider": 0.24953267823100234,
-   "kz_usd": 10.16,
+   "kz_usd": 12.42,
    "gerekce": "Günlük grafikte 55 günün dibi (303) kırıldı; fiyat 200 günlük ortalamanın (328.6) altında, 50 günlük ortalama 200'ün altında → düşüş trendi.\nTalep/arz: son 20 günde para akışı hacmin %-34,0'i (satıcılar baskın); MACD histogramı -1.5 (güçleniyor); RSI 30.\nPozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -223,24 +226,25 @@
    "birim_risk": 15.34,
    "atr": 7.454273502290843,
    "cikis": {
-    "ad": "atr_don",
-    "hedef": "atr",
+    "ad": "destek_don_iz2",
+    "hedef": "destek",
     "mom": true,
-    "iz2": 3.0
+    "iz2": 2.0
    },
    "iz": 3.0,
    "hedefler": [
     {
-     "ad": "Hedef 1 (3 ATR)",
-     "fiyat": 280.537173,
+     "ad": "Hedef 1 (destek)",
+     "fiyat": 282.868141,
      "oran": 0.4
     },
     {
-     "ad": "Hedef 2 (6 ATR)",
-     "fiyat": 258.174353,
+     "ad": "Hedef 2 (sonraki destek)",
+     "fiyat": 251.791996,
      "oran": 0.5
     }
-   ]
+   ],
+   "hedef_surum": 2
   },
   {
    "id": "CRM-1797120695944",
@@ -254,19 +258,19 @@
    "risk_oran": 0.011843467143349018,
    "kaldirac": 4,
    "giris": 164.5500030517578,
-   "guncel": 161.10000610351562,
+   "guncel": 158.0,
    "miktar": 0.5518838647137714,
    "marjin": 22.703122905716743,
    "zararKes": 185.89202021273977,
    "ilkStop": 186.49335526354616,
-   "hedef": 138.21798,
+   "hedef": 147.636608,
    "risk_usd": 12.11,
    "tasfiye": 201.573754,
    "acilis": "2026-12-13T00:11:35+00:00",
    "son_kontrol": 1797369300000,
    "son_fonlama": 1797120695944,
    "gider": 0.04540624581143349,
-   "kz_usd": 1.86,
+   "kz_usd": 3.57,
    "gerekce": "Günlük grafikte 55 günün dibi (166.9) kırıldı; fiyat 200 günlük ortalamanın (208.8) altında, 50 günlük ortalama 200'ün altında → düşüş trendi.\nTalep/arz: son 20 günde para akışı hacmin %-18,5'i (satıcılar baskın); MACD histogramı -1.3 (güçleniyor); RSI 24.\nPozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -275,24 +279,25 @@
    "birim_risk": 12.11,
    "atr": 8.777340884715336,
    "cikis": {
-    "ad": "atr_don",
-    "hedef": "atr",
+    "ad": "destek_don_iz2",
+    "hedef": "destek",
     "mom": true,
-    "iz2": 3.0
+    "iz2": 2.0
    },
    "iz": 3.0,
    "hedefler": [
     {
-     "ad": "Hedef 1 (3 ATR)",
-     "fiyat": 138.21798,
+     "ad": "Hedef 1 (destek)",
+     "fiyat": 147.636608,
      "oran": 0.4
     },
     {
-     "ad": "Hedef 2 (6 ATR)",
-     "fiyat": 111.885958,
+     "ad": "Hedef 2 (sonraki destek)",
+     "fiyat": 131.640002,
      "oran": 0.5
     }
-   ]
+   ],
+   "hedef_surum": 2
   }
  ],
  "kapali": [
@@ -483,10 +488,14 @@
   },
   {
    "tarih": "2026-12-16",
-   "ozkaynak": 1051.96
+   "ozkaynak": 1059.08
   }
  ],
  "notlar": [
+  {
+   "tarih": "2026-12-16",
+   "metin": "Hedefler gerçekçi hale getirildi: kâr artık son bir yılın gerçek destek/direnç seviyelerinin hemen önünde alınıyor. Hedef 1 girişten en fazla 3,5 ATR ya da %12, Hedef 2 en fazla 6 ATR ya da %20 uzakta olabilir; çok oynak hisselerde bile hedefler ulaşılabilir mesafede kalır. Henüz hedefi alınmamış açık pozisyonların hedefleri yeniden hesaplandı."
+  },
   {
    "tarih": "2026-12-16",
    "metin": "Çıkış kuralları değişti: günlük trend pozisyonlarında kâr artık kademeli alınıyor. Hedef 1'de (55 günlük salınımın Fibonacci 1,272 uzantısı ya da girişten 3 ATR) pozisyonun %40'ı, Hedef 2'de (1,618 ya da 6 ATR) kalanın yarısı kapanır; Hedef 1'den sonra zarar-kes giriş fiyatına çekilir, böylece kârdaki pozisyon zararla kapanmaz ve iz mesafesi daralır. RSI aşırı bölgedeyken MACD ters döner ve talep/arz karşı tarafa geçerse (dönüş işareti) kalanın yarısı kapanır. Hangi hedef türü ve iz mesafesinin kullanılacağına geçmiş test karar verir; kalan kısım trend sürdükçe taşınır. Açık pozisyonlara da hedefler eklendi."
@@ -1107,68 +1116,68 @@
   "YM=F:1797426000000",
   "RTY=F:1797426000000"
  ],
- "guncelleme": "2026-12-16T14:12:42+00:00",
+ "guncelleme": "2026-12-16T14:32:21+00:00",
  "fiyatlar": {
-  "BTCUSDT": 43692.35,
-  "ETHUSDT": 1366.48,
-  "SOLUSDT": 54.94,
-  "BNBUSDT": 425.84,
-  "XRPUSDT": 0.7306,
-  "DOGEUSDT": 0.04359,
+  "BTCUSDT": 43617.66,
+  "ETHUSDT": 1349.43,
+  "SOLUSDT": 54.74,
+  "BNBUSDT": 424.3,
+  "XRPUSDT": 0.7298,
+  "DOGEUSDT": 0.04345,
   "ZECUSDT": 790.04,
-  "NEARUSDT": 2.194,
+  "NEARUSDT": 2.178,
   "ENAUSDT": 0.1002,
   "NVDABUSDT": 131.26,
   "EDENUSDT": 0.14514,
   "UUSDT": 1.0003,
   "HYPEUSDT": 62.86,
-  "GC=F": 3659.0,
-  "SI=F": 42.240002,
+  "GC=F": 3661.600098,
+  "SI=F": 42.299999,
   "CL=F": 77.989998,
-  "ES=F": 7002.75,
-  "NQ=F": 26390.25,
-  "NVDA": 119.220001,
-  "AAPL": 327.679993,
-  "MSFT": 422.279999,
-  "TSLA": 366.179993,
-  "META": 657.719971,
-  "AMZN": 250.869995,
-  "GOOGL": 262.570007,
-  "AMD": 415.790009,
-  "COIN": 90.300003,
-  "HG=F": 5.326,
-  "NG=F": 3.97,
-  "YM=F": 48137.0,
-  "RTY=F": 2617.100098,
-  "AVGO": 349.950012,
-  "NFLX": 58.57,
-  "COST": 1011.809998,
-  "JPM": 290.410004,
-  "V": 417.059998,
-  "MA": 639.880005,
-  "UNH": 337.76001,
-  "LLY": 1347.47998,
-  "XOM": 146.630005,
-  "CVX": 191.419998,
-  "BAC": 44.209999,
-  "WMT": 120.360001,
-  "ORCL": 108.32,
-  "CRM": 161.100006,
-  "ADBE": 198.119995,
-  "INTC": 51.32,
-  "QCOM": 145.979996,
-  "MU": 743.26001,
-  "PLTR": 177.960007,
-  "MSTR": 56.759998,
-  "UBER": 57.610001,
-  "SHOP": 168.520004,
-  "TLT": 82.330002,
-  "XLE": 56.959999,
-  "XLF": 52.810001,
-  "SMH": 409.579987
+  "ES=F": 6998.75,
+  "NQ=F": 26392.5,
+  "NVDA": 122.910004,
+  "AAPL": 324.970001,
+  "MSFT": 424.079987,
+  "TSLA": 363.390015,
+  "META": 664.929993,
+  "AMZN": 248.339996,
+  "GOOGL": 262.067413,
+  "AMD": 437.304993,
+  "COIN": 88.885002,
+  "HG=F": 5.351,
+  "NG=F": 3.953,
+  "YM=F": 48097.0,
+  "RTY=F": 2615.899902,
+  "AVGO": 364.019989,
+  "NFLX": 58.709999,
+  "COST": 1000.76001,
+  "JPM": 288.98999,
+  "V": 413.464691,
+  "MA": 633.840027,
+  "UNH": 329.23999,
+  "LLY": 1324.349976,
+  "XOM": 147.470001,
+  "CVX": 192.384995,
+  "BAC": 43.950001,
+  "WMT": 119.730003,
+  "ORCL": 113.610497,
+  "CRM": 158.0,
+  "ADBE": 196.335007,
+  "INTC": 53.716599,
+  "QCOM": 151.720001,
+  "MU": 792.189087,
+  "PLTR": 180.550003,
+  "MSTR": 55.284,
+  "UBER": 57.73,
+  "SHOP": 168.339996,
+  "TLT": 81.790001,
+  "XLE": 57.25,
+  "XLF": 52.599998,
+  "SMH": 428.850006
  },
  "strateji_surum": 2,
  "marjin_surum": 2,
- "risk_seviyesi": 24.9,
- "cikis_surum": 1
+ "risk_seviyesi": 24.7,
+ "cikis_surum": 2
 }
