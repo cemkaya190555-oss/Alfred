@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-16T21:53:03+00:00",
+ "guncelleme": "2026-12-16T22:48:26+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2684,
-   "degisim": 0.22
+   "deger": 51.2881,
+   "degisim": 0.26
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.7192,
-   "degisim": -0.54
+   "deger": 54.8115,
+   "degisim": -0.37
   },
   {
    "ad": "Gram altın",
-   "deger": 6063.33,
-   "degisim": -1.38
+   "deger": 6062.36,
+   "degisim": -1.4
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 43960.14,
-   "degisim": -0.62
+   "deger": 44004.63,
+   "degisim": -0.52
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -4.02
   },
   "AVAX-USD": {
-   "fiyat": 5.625,
+   "fiyat": 5.65,
    "para": "USD",
-   "degisim": 2.36
+   "degisim": 2.82
   },
   "BIMAS.IS": {
    "fiyat": 382.75,
@@ -69,9 +69,9 @@
    "degisim": -1.35
   },
   "BTC-USD": {
-   "fiyat": 43960.14,
+   "fiyat": 44004.63,
    "para": "USD",
-   "degisim": -0.62
+   "degisim": -0.52
   },
   "CCOLA.IS": {
    "fiyat": 79.45,
@@ -99,14 +99,14 @@
    "degisim": -2.25
   },
   "ETH-USD": {
-   "fiyat": 1349.64,
+   "fiyat": 1355.9,
    "para": "USD",
-   "degisim": -2.17
+   "degisim": -1.72
   },
   "EURTRY=X": {
-   "fiyat": 54.7192,
+   "fiyat": 54.8115,
    "para": "TRY",
-   "degisim": -0.54
+   "degisim": -0.37
   },
   "GARAN.IS": {
    "fiyat": 136.1,
@@ -114,14 +114,14 @@
    "degisim": -1.23
   },
   "GBPTRY=X": {
-   "fiyat": 65.3815,
+   "fiyat": 65.4632,
    "para": "TRY",
-   "degisim": -0.63
+   "degisim": -0.51
   },
   "GC=F": {
-   "fiyat": 3678.5,
+   "fiyat": 3676.5,
    "para": "USD",
-   "degisim": -1.59
+   "degisim": -1.65
   },
   "GDXW": {
    "fiyat": 28.345,
@@ -159,9 +159,9 @@
    "degisim": -1.66
   },
   "MINA-USD": {
-   "fiyat": 0.03397,
+   "fiyat": 0.034217,
    "para": "USD",
-   "degisim": -0.82
+   "degisim": -0.1
   },
   "MSFT": {
    "fiyat": 422.29,
@@ -189,9 +189,9 @@
    "degisim": -5.76
   },
   "SOL-USD": {
-   "fiyat": 54.07,
+   "fiyat": 54.37,
    "para": "USD",
-   "degisim": -1.46
+   "degisim": -0.91
   },
   "THYAO.IS": {
    "fiyat": 327.75,
@@ -209,9 +209,9 @@
    "degisim": 0.46
   },
   "USDTRY=X": {
-   "fiyat": 51.2684,
+   "fiyat": 51.2881,
    "para": "TRY",
-   "degisim": 0.22
+   "degisim": 0.26
   },
   "VEYAS.IS": {
    "fiyat": 72.0,
@@ -219,9 +219,9 @@
    "degisim": -2.04
   },
   "XRP-USD": {
-   "fiyat": 0.7284,
+   "fiyat": 0.7335,
    "para": "USD",
-   "degisim": -1.74
+   "degisim": -1.05
   },
   "XU100.IS": {
    "fiyat": 10707.79,
@@ -244,9 +244,9 @@
    "degisim": 1.48
   },
   "GRAM_ALTIN": {
-   "fiyat": 6063.33,
+   "fiyat": 6062.36,
    "para": "TRY",
-   "degisim": -1.38
+   "degisim": -1.4
   }
  },
  "usdtry_gecmis": {
@@ -1186,96 +1186,132 @@
   "2026-12-11": 51.1839,
   "2026-12-14": 51.2009,
   "2026-12-15": 51.1574,
-  "2026-12-16": 51.2782
+  "2026-12-16": 51.2988
  },
  "haberler": [
   {
-   "baslik": "Fox Factory, CEO geçiş sürecinde yöneticilere hisse senedi ödülü verdi",
-   "link": "https://tr.investing.com/news/sec-filings/fox-factory-ceo-gecis-surecinde-yoneticilere-hisse-senedi-odulu-verdi-93CH-4198019",
-   "kaynak": "Investing TR",
-   "ts": 1797457369000,
-   "bolge": "tr",
+   "baslik": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+   "kaynak": "CNBC",
+   "ts": 1797461146000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 1
+   "puan": 0
   },
   {
-   "baslik": "Great Elm Group yönetim kurulu üyesi Eric Scheyer, yıllık toplantının ardından ayrıldı",
-   "link": "https://tr.investing.com/news/company-news/great-elm-group-yonetim-kurulu-uyesi-eric-scheyer-yllk-toplantnn-ardndan-ayrld-93CH-4198017",
+   "baslik": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "kaynak": "CNBC",
+   "ts": 1797461042000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Ovintiv, sistem yenilenmesinin ardından çalışan emeklilik planı işlem askısını kaldırdı",
+   "link": "https://tr.investing.com/news/sec-filings/ovintiv-sistem-yenilenmesinin-ardndan-calsan-emeklilik-plan-islem-asksn-kaldrd-93CH-4198063",
    "kaynak": "Investing TR",
-   "ts": 1797457253000,
+   "ts": 1797461003000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Lennar hissesi neden bugün sert düştü?",
-   "link": "https://tr.investing.com/news/stock-market-news/lennar-hissesi-neden-bugun-sert-dustu-93CH-4198014",
+   "baslik": "Cytosorbents, Nasdaq’ın özsermaye şartını yeniden karşıladı",
+   "link": "https://tr.investing.com/news/sec-filings/cytosorbents-nasdaqn-ozsermaye-sartn-yeniden-karslad-93CH-4198062",
    "kaynak": "Investing TR",
-   "ts": 1797457084000,
+   "ts": 1797460779000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Nu Skin Enterprises, tüzüğünü münhasır forum hükümleriyle güncelledi",
-   "link": "https://tr.investing.com/news/sec-filings/nu-skin-enterprises-tuzugunu-munhasr-forum-hukumleriyle-guncelledi-93CH-4198012",
+   "baslik": "SLR Investment Corp. 2030 vadeli 135 milyon dolarlık tahvil ihraç etti",
+   "link": "https://tr.investing.com/news/sec-filings/slr-investment-corp-2030-vadeli-135-milyon-dolarlk-tahvil-ihrac-etti-93CH-4198060",
    "kaynak": "Investing TR",
-   "ts": 1797457059000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Alcoa’nın iştirakleri 1 milyar dolarlık tahvil tekliflerini fiyatladı",
-   "link": "https://tr.investing.com/news/company-news/alcoann-istirakleri-1-milyar-dolarlk-tahvil-tekliflerini-fiyatlad-93CH-4198011",
-   "kaynak": "Investing TR",
-   "ts": 1797457046000,
+   "ts": 1797460542000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Truist Financial, PSEG’in CEO’su LaRossa’yı yönetim kuruluna atadı",
-   "link": "https://tr.investing.com/news/company-news/truist-financial-psegin-ceosu-larossay-yonetim-kuruluna-atad-93CH-4198010",
+   "baslik": "HBT Financial hissesi 30 milyon dolarlık geri alım programının ardından yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/hbt-financial-hissesi-30-milyon-dolarlk-geri-alm-programnn-ardndan-yukseldi-4198059",
    "kaynak": "Investing TR",
-   "ts": 1797457030000,
+   "ts": 1797460408000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Hecla Mining denetim firmasını değiştiriyor ve şirket tüzüğünü güncelliyor",
+   "link": "https://tr.investing.com/news/sec-filings/hecla-mining-denetim-firmasn-degistiriyor-ve-sirket-tuzugunu-guncelliyor-93CH-4198054",
+   "kaynak": "Investing TR",
+   "ts": 1797460272000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Stratum Holdings yıllık toplantısında yöneticilerini seçti ve denetçisini onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/stratum-holdings-yllk-toplantsnda-yoneticilerini-secti-ve-denetcisini-onaylad-93CH-4198007",
+   "baslik": "Zeta Global hisseleri 400 milyon dolarlık geri alım programıyla yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/zeta-global-hisseleri-400-milyon-dolarlk-geri-alm-programyla-yukseldi-4198055",
    "kaynak": "Investing TR",
-   "ts": 1797456840000,
+   "ts": 1797460226000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 0
+   "puan": 2
   },
   {
-   "baslik": "Alarm.com yönetim kurulu üyesi şirket hisselerini sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/alarmcom-yonetim-kurulu-uyesi-sirket-hisselerini-satt-93CH-4198006",
+   "baslik": "Ersodetug Faz 3 hedefini tutturdu, Rezolute hisseleri yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/ersodetug-faz-3-hedefini-tutturdu-rezolute-hisseleri-yukseldi-4198053",
    "kaynak": "Investing TR",
-   "ts": 1797456722000,
+   "ts": 1797460136000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Advanced Drainage Systems, çalışan planı işlemlerinin geçici olarak askıya alındığını duyurdu",
-   "link": "https://tr.investing.com/news/sec-filings/advanced-drainage-systems-calsan-plan-islemlerinin-gecici-olarak-askya-alndgn-duyurdu-93CH-4198002",
+   "baslik": "Fluor, Azerbaycan rafinerisi sözleşmesiyle hisse değer kazandı",
+   "link": "https://tr.investing.com/news/stock-market-news/fluor-azerbaycan-rafinerisi-sozlesmesiyle-hisse-deger-kazand-4198051",
    "kaynak": "Investing TR",
-   "ts": 1797456588000,
+   "ts": 1797460055000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "International Media Acquisition, iş birleşimi süresini 18 ay uzattı",
+   "link": "https://tr.investing.com/news/sec-filings/international-media-acquisition-is-birlesimi-suresini-18-ay-uzatt-93CH-4198047",
+   "kaynak": "Investing TR",
+   "ts": 1797460027000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Organigram, Moncton tesisi için AB-GMP sertifikası aldı",
-   "link": "https://tr.investing.com/news/company-news/organigram-moncton-tesisi-icin-abgmp-sertifikas-ald-93CH-4198001",
+   "baslik": "Protara Therapeutics hissesi halka arz duyurusunun ardından düştü",
+   "link": "https://tr.investing.com/news/stock-market-news/protara-therapeutics-hissesi-halka-arz-duyurusunun-ardndan-dustu-4198048",
    "kaynak": "Investing TR",
-   "ts": 1797456569000,
+   "ts": 1797459972000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+   "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "kaynak": "CNBC",
+   "ts": 1797459081000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
+   "link": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
+   "kaynak": "CNBC",
+   "ts": 1797458915000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1323,15 +1359,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 5
-  },
-  {
-   "baslik": "Charles Schwab's thinkorswim trading platform experiencing outage",
-   "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-   "kaynak": "CNBC",
-   "ts": 1797455162000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Google, çocuklara izinsiz Gemini açtığı iddiaları için 1 milyar dolar ödeyecek",
@@ -1397,15 +1424,6 @@
    "puan": 0
   },
   {
-   "baslik": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
-   "link": "https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html",
-   "kaynak": "CNBC",
-   "ts": 1797452616000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
    "kaynak": "CNBC",
@@ -1446,15 +1464,6 @@
    "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
    "kaynak": "CNBC",
    "ts": 1797450034000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "kaynak": "CNBC",
-   "ts": 1797449870000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1638,15 +1647,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-   "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-   "kaynak": "CNBC",
-   "ts": 1797436629000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Apple ve Micron'dan 8,5 milyar dolarlık çip anlaşması",
