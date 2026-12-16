@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-16T01:27:26+00:00",
+ "guncelleme": "2026-12-16T02:55:10+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2728,
-   "degisim": 0.23
+   "deger": 51.2685,
+   "degisim": 0.22
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1948,
-   "degisim": 0.32
+   "deger": 55.0927,
+   "degisim": 0.14
   },
   {
    "ad": "Gram altın",
-   "deger": 6126.82,
-   "degisim": 0.96
+   "deger": 6108.34,
+   "degisim": 0.66
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 44547.82,
-   "degisim": -2.51
+   "deger": 44847.61,
+   "degisim": -1.86
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 0.0
   },
   "AVAX-USD": {
-   "fiyat": 5.532,
+   "fiyat": 5.583,
    "para": "USD",
-   "degisim": -0.48
+   "degisim": 0.44
   },
   "BIMAS.IS": {
    "fiyat": 395.75,
@@ -69,9 +69,9 @@
    "degisim": 5.32
   },
   "BTC-USD": {
-   "fiyat": 44547.82,
+   "fiyat": 44847.61,
    "para": "USD",
-   "degisim": -2.51
+   "degisim": -1.86
   },
   "CCOLA.IS": {
    "fiyat": 79.2,
@@ -99,14 +99,14 @@
    "degisim": -0.66
   },
   "ETH-USD": {
-   "fiyat": 1388.1,
+   "fiyat": 1397.7,
    "para": "USD",
-   "degisim": 0.34
+   "degisim": 1.03
   },
   "EURTRY=X": {
-   "fiyat": 55.1948,
+   "fiyat": 55.0927,
    "para": "TRY",
-   "degisim": 0.32
+   "degisim": 0.14
   },
   "GARAN.IS": {
    "fiyat": 137.3,
@@ -114,14 +114,14 @@
    "degisim": -1.08
   },
   "GBPTRY=X": {
-   "fiyat": 65.8275,
+   "fiyat": 65.7611,
    "para": "TRY",
-   "degisim": 0.04
+   "degisim": -0.06
   },
   "GC=F": {
-   "fiyat": 3716.7,
+   "fiyat": 3705.8,
    "para": "USD",
-   "degisim": 0.73
+   "degisim": 0.44
   },
   "GDXW": {
    "fiyat": 28.68,
@@ -159,9 +159,9 @@
    "degisim": 0.36
   },
   "MINA-USD": {
-   "fiyat": 0.034692,
+   "fiyat": 0.035245,
    "para": "USD",
-   "degisim": -1.91
+   "degisim": -0.35
   },
   "MSFT": {
    "fiyat": 422.28,
@@ -189,9 +189,9 @@
    "degisim": -0.41
   },
   "SOL-USD": {
-   "fiyat": 55.08,
+   "fiyat": 55.55,
    "para": "USD",
-   "degisim": -1.28
+   "degisim": -0.44
   },
   "THYAO.IS": {
    "fiyat": 337.5,
@@ -209,9 +209,9 @@
    "degisim": 1.1
   },
   "USDTRY=X": {
-   "fiyat": 51.2728,
+   "fiyat": 51.2685,
    "para": "TRY",
-   "degisim": 0.23
+   "degisim": 0.22
   },
   "VEYAS.IS": {
    "fiyat": 77.75,
@@ -219,9 +219,9 @@
    "degisim": 9.05
   },
   "XRP-USD": {
-   "fiyat": 0.7412,
+   "fiyat": 0.7437,
    "para": "USD",
-   "degisim": -0.5
+   "degisim": -0.17
   },
   "XU100.IS": {
    "fiyat": 10896.56,
@@ -244,9 +244,9 @@
    "degisim": -0.87
   },
   "GRAM_ALTIN": {
-   "fiyat": 6126.82,
+   "fiyat": 6108.34,
    "para": "TRY",
-   "degisim": 0.96
+   "degisim": 0.66
   }
  },
  "usdtry_gecmis": {
@@ -1186,122 +1186,122 @@
   "2026-12-11": 51.1839,
   "2026-12-14": 51.2009,
   "2026-12-15": 51.1574,
-  "2026-12-16": 51.2725
+  "2026-12-16": 51.2641
  },
  "haberler": [
   {
-   "baslik": "Japonya’nın imalat faaliyeti Aralık’ta hız kazandı, PMI verileri gösterdi",
-   "link": "https://tr.investing.com/news/economic-indicators/japonyann-imalat-faaliyeti-aralkta-hz-kazand-pmi-verileri-gosterdi-4196492",
+   "baslik": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+   "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+   "kaynak": "CNBC",
+   "ts": 1797389669000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Verisk Analytics CFO, 84.852 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/verisk-analytics-cfo-84852-dolarlk-hisse-satt-93CH-4196511",
    "kaynak": "Investing TR",
-   "ts": 1797384159000,
+   "ts": 1797388309000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "OpenAI, ABD’li veri satışlarının Çin’e yapılmasını incelenmesi için Kongre’ye çağrıda bulundu",
+   "link": "https://tr.investing.com/news/stock-market-news/openai-abdli-veri-satslarnn-cine-yaplmasn-incelenmesi-icin-kongreye-cagrda-bulundu-4196509",
+   "kaynak": "Investing TR",
+   "ts": 1797387877000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "C3.ai CEO’su Thomas Siebel, 2,6 milyon dolarlık şirket hissesi sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/c3ai-ceosu-thomas-siebel-26-milyon-dolarlk-sirket-hissesi-satt-93CH-4196491",
+   "baslik": "SEALSQ, hisse başına 3,00 dolar fiyatla 150 milyon dolar topladı",
+   "link": "https://tr.investing.com/news/company-news/sealsq-hisse-basna-300-dolar-fiyatla-150-milyon-dolar-toplad-93CH-4196508",
    "kaynak": "Investing TR",
-   "ts": 1797383864000,
+   "ts": 1797387478000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "Rimini Street yöneticisi 629.015 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-629015-dolarlk-hisse-satt-93CH-4196507",
+   "kaynak": "Investing TR",
+   "ts": 1797387437000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "1stdibs.com CFO Thomas J. Etergino 130.902 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/1stdibscom-cfo-thomas-j-etergino-130902-dolarlk-hisse-satt-93CH-4196506",
+   "kaynak": "Investing TR",
+   "ts": 1797387427000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Onewater Marine’in yönetim kurulu başkanı 206.598 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/onewater-marinein-yonetim-kurulu-baskan-206598-dolarlk-hisse-satn-ald-93CH-4196505",
+   "kaynak": "Investing TR",
+   "ts": 1797387399000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "2026’da %213 kazandıran yapay zeka hisse senetleri: 2027 için en iyi seçimler",
+   "link": "https://tr.investing.com/news/stock-market-news/2026da-213-kazandran-yapay-zeka-hisse-senetleri-2027-icin-en-iyi-secimler-4196504",
+   "kaynak": "Investing TR",
+   "ts": 1797387167000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Arz fazlası endişesiyle petrol 4 ayın dibinde; ABD stokları odakta",
+   "link": "https://tr.investing.com/news/commodities-news/arz-fazlas-endisesiyle-petrol-4-ayn-dibinde-abd-stoklar-odakta-4196502",
+   "kaynak": "Investing TR",
+   "ts": 1797386789000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "RBC, Avustralya’daki Yarra Capital Management satın alımını tamamladı",
+   "link": "https://tr.investing.com/news/company-news/rbc-avustralyadaki-yarra-capital-management-satn-almn-tamamlad-93CH-4196501",
+   "kaynak": "Investing TR",
+   "ts": 1797386713000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Natera yönetim kurulu üyesi Chapman, 99.739 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/natera-yonetim-kurulu-uyesi-chapman-99739-dolarlk-hisse-satt-93CH-4196499",
+   "kaynak": "Investing TR",
+   "ts": 1797386533000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+   "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+   "kaynak": "CNBC",
+   "ts": 1797384639000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
    "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
    "kaynak": "CNBC",
    "ts": 1797383808000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Faiz artışı korkuları ve teknoloji kayıpları Wall Street’i vurdu",
-   "link": "https://tr.investing.com/news/stock-market-news/faiz-arts-korkular-ve-teknoloji-kayplar-wall-streeti-vurdu-4196490",
-   "kaynak": "Investing TR",
-   "ts": 1797383753000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Cathie Wood’un ARK’ı Nvidia hissesi sattı, Absci ve Circle Internet aldı",
-   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-nvidia-hissesi-satt-absci-ve-circle-internet-ald-93CH-4196488",
-   "kaynak": "Investing TR",
-   "ts": 1797383314000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-   "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-   "kaynak": "CNBC",
-   "ts": 1797382947000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Matson’ın üst düzey yöneticisi şirket hisselerini sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/matsonn-ust-duzey-yoneticisi-sirket-hisselerini-satt-93CH-4196487",
-   "kaynak": "Investing TR",
-   "ts": 1797382921000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Cingulate yöneticisi Peter J. Werth, 206.892 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cingulate-yoneticisi-peter-j-werth-206892-dolarlk-hisse-satt-93CH-4196486",
-   "kaynak": "Investing TR",
-   "ts": 1797382917000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Codexis, yeni CCO’suna 750.000 hisse senedi opsiyonu verdi",
-   "link": "https://tr.investing.com/news/company-news/codexis-yeni-ccosuna-750000-hisse-senedi-opsiyonu-verdi-93CH-4196485",
-   "kaynak": "Investing TR",
-   "ts": 1797382628000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Nvidia CEO Huang, Kongre ifadesinde daha fazla evlilik dışı ilişki yaşadığını kabul etti",
-   "link": "https://tr.investing.com/news/stock-market-news/nvidia-ceo-huang-kongre-ifadesinde-daha-fazla-evlilik-ds-iliski-yasadgn-kabul-etti-4196483",
-   "kaynak": "Investing TR",
-   "ts": 1797382210000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Oruka Therapeutics yöneticisi 952.000 dolardan fazla hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/oruka-therapeutics-yoneticisi-952000-dolardan-fazla-hisse-satt-93CH-4196482",
-   "kaynak": "Investing TR",
-   "ts": 1797382030000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Liberty 77 Capital, Flagstar Bank hisselerini 50,1 milyon dolara satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/liberty-77-capital-flagstar-bank-hisselerini-501-milyon-dolara-satn-ald-93CH-4196481",
-   "kaynak": "Investing TR",
-   "ts": 1797381177000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-   "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-   "kaynak": "CNBC",
-   "ts": 1797378099000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1512,15 +1512,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Apple starts shipping first U.S.-made Mac minis from Houston",
-   "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-   "kaynak": "CNBC",
-   "ts": 1797362847000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Fed/Williams: 2027'de ilave sıkılaşma gerekebilir",
@@ -1883,15 +1874,6 @@
    "puan": 0
   },
   {
-   "baslik": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
-   "link": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
-   "kaynak": "CNBC",
-   "ts": 1797339522000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "İran'dan ABD'ye yanıt: Petrolümüz var ve satıyoruz",
    "link": "https://www.bloomberght.com/iran-dan-abd-ye-yanit-petrolumuz-var-ve-satiyoruz-3797759",
    "kaynak": "Bloomberg HT",
@@ -2099,6 +2081,15 @@
    "puan": 0
   },
   {
+   "baslik": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+   "link": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+   "kaynak": "CNBC",
+   "ts": 1797323628000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "TİM, gelecek yıl üretim ve ihracatın büyümeye daha pozitif katkı yapmasını öngörüyor",
    "link": "https://www.aa.com.tr/tr/ekonomi/tim-gelecek-yil-uretim-ve-ihracatin-buyumeye-daha-pozitif-katki-yapmasini-ongoruyor/4159483",
    "kaynak": "AA Ekonomi",
@@ -2268,6 +2259,15 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+   "kaynak": "CNBC",
+   "ts": 1797309783000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   }
  ],
  "analiz": {
