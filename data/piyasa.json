@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-17T21:52:09+00:00",
+ "guncelleme": "2026-12-17T22:48:01+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2966,
-   "degisim": 0.12
+   "deger": 51.3914,
+   "degisim": 0.31
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1114,
-   "degisim": -0.11
+   "deger": 55.1338,
+   "degisim": -0.07
   },
   {
    "ad": "Gram altın",
-   "deger": 6122.9,
-   "degisim": 2.15
+   "deger": 6136.86,
+   "degisim": 2.38
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45923.17,
-   "degisim": 4.4
+   "deger": 45748.18,
+   "degisim": 4.0
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.72
   },
   "AVAX-USD": {
-   "fiyat": 6.031,
+   "fiyat": 5.997,
    "para": "USD",
-   "degisim": 6.29
+   "degisim": 5.69
   },
   "BIMAS.IS": {
    "fiyat": 392.25,
@@ -69,9 +69,9 @@
    "degisim": -0.88
   },
   "BTC-USD": {
-   "fiyat": 45923.17,
+   "fiyat": 45748.18,
    "para": "USD",
-   "degisim": 4.4
+   "degisim": 4.0
   },
   "CCOLA.IS": {
    "fiyat": 80.2,
@@ -99,14 +99,14 @@
    "degisim": -0.4
   },
   "ETH-USD": {
-   "fiyat": 1490.62,
+   "fiyat": 1475.73,
    "para": "USD",
-   "degisim": 9.7
+   "degisim": 8.6
   },
   "EURTRY=X": {
-   "fiyat": 55.1114,
+   "fiyat": 55.1338,
    "para": "TRY",
-   "degisim": -0.11
+   "degisim": -0.07
   },
   "GARAN.IS": {
    "fiyat": 138.7,
@@ -114,14 +114,14 @@
    "degisim": 1.02
   },
   "GBPTRY=X": {
-   "fiyat": 65.6147,
+   "fiyat": 65.7427,
    "para": "TRY",
-   "degisim": -0.35
+   "degisim": -0.15
   },
   "GC=F": {
-   "fiyat": 3712.6,
+   "fiyat": 3714.2,
    "para": "USD",
-   "degisim": 2.03
+   "degisim": 2.07
   },
   "GDXW": {
    "fiyat": 28.9545,
@@ -159,9 +159,9 @@
    "degisim": 1.52
   },
   "MINA-USD": {
-   "fiyat": 0.037313,
+   "fiyat": 0.037148,
    "para": "USD",
-   "degisim": 8.99
+   "degisim": 8.51
   },
   "MSFT": {
    "fiyat": 439.2,
@@ -189,9 +189,9 @@
    "degisim": 9.61
   },
   "SOL-USD": {
-   "fiyat": 57.84,
+   "fiyat": 57.33,
    "para": "USD",
-   "degisim": 6.81
+   "degisim": 5.86
   },
   "THYAO.IS": {
    "fiyat": 331.0,
@@ -209,9 +209,9 @@
    "degisim": 2.26
   },
   "USDTRY=X": {
-   "fiyat": 51.2966,
+   "fiyat": 51.3914,
    "para": "TRY",
-   "degisim": 0.12
+   "degisim": 0.31
   },
   "VEYAS.IS": {
    "fiyat": 76.85,
@@ -219,9 +219,9 @@
    "degisim": -1.16
   },
   "XRP-USD": {
-   "fiyat": 0.7794,
+   "fiyat": 0.7741,
    "para": "USD",
-   "degisim": 6.32
+   "degisim": 5.59
   },
   "XU100.IS": {
    "fiyat": 10891.46,
@@ -244,9 +244,9 @@
    "degisim": 4.14
   },
   "GRAM_ALTIN": {
-   "fiyat": 6122.9,
+   "fiyat": 6136.86,
    "para": "TRY",
-   "degisim": 2.15
+   "degisim": 2.38
   }
  },
  "usdtry_gecmis": {
@@ -1187,17 +1187,188 @@
   "2026-12-14": 51.2009,
   "2026-12-15": 51.1574,
   "2026-12-16": 51.2349,
-  "2026-12-17": 51.2962
+  "2026-12-17": 51.3634
  },
  "haberler": [
+  {
+   "baslik": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+   "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+   "kaynak": "CNBC",
+   "ts": 1797546977000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Pineapple Financial yetkisiz transferlerin ardından fonları geri aldı",
+   "link": "https://tr.investing.com/news/sec-filings/pineapple-financial-yetkisiz-transferlerin-ardndan-fonlar-geri-ald-93CH-4199459",
+   "kaynak": "Investing TR",
+   "ts": 1797546699000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Globa Terra, NASDAQ’ta 5,8 milyon B Serisi hissesini A Serisi’ne dönüştürdü",
+   "link": "https://tr.investing.com/news/sec-filings/globa-terra-nasdaqta-58-milyon-b-serisi-hissesini-a-serisine-donusturdu-93CH-4199458",
+   "kaynak": "Investing TR",
+   "ts": 1797546476000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "FTC ve DOJ, ters acquihire işlemlerine antitröst denetimini sıkılaştırdı",
+   "link": "https://tr.investing.com/news/stock-market-news/ftc-ve-doj-ters-acquihire-islemlerine-antitrost-denetimini-sklastrd-4199457",
+   "kaynak": "Investing TR",
+   "ts": 1797546230000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "AGCO, CEO Eric Hansotia’ya 15 milyon dolarlık özel hisse ödülü verdi",
+   "link": "https://tr.investing.com/news/sec-filings/agco-ceo-eric-hansotiaya-15-milyon-dolarlk-ozel-hisse-odulu-verdi-93CH-4199454",
+   "kaynak": "Investing TR",
+   "ts": 1797546213000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "S&P, yaşlanan nüfusun kamu maliyesine etkisine dikkat çekti",
+   "link": "https://www.bloomberght.com/s-p-yaslanan-nufusun-kamu-maliyesine-etkisine-dikkat-cekti-3798170",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797546160000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Minnova, PL Altın Madeni projesi için 3 milyon dolarlık özel yerleşim tamamladı",
+   "link": "https://tr.investing.com/news/company-news/minnova-pl-altn-madeni-projesi-icin-3-milyon-dolarlk-ozel-yerlesim-tamamlad-93CH-4199453",
+   "kaynak": "Investing TR",
+   "ts": 1797546085000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "First Mid Bancshares, 2027 için yeni hisse geri alım programını onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/first-mid-bancshares-2027-icin-yeni-hisse-geri-alm-programn-onaylad-93CH-4199452",
+   "kaynak": "Investing TR",
+   "ts": 1797545979000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Beta Bionics yöneticisi 664.550 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/beta-bionics-yoneticisi-664550-dolarlk-hisse-satt-93CH-4199451",
+   "kaynak": "Investing TR",
+   "ts": 1797545845000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Beta Bionics yönetim kurulu üyesi Christy Jones, 57.776 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/beta-bionics-yonetim-kurulu-uyesi-christy-jones-57776-dolarlk-hisse-satt-93CH-4199450",
+   "kaynak": "Investing TR",
+   "ts": 1797545812000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Eledon Pharmaceuticals, 75 milyon dolarlık hisse satış anlaşmasını feshetti",
+   "link": "https://tr.investing.com/news/sec-filings/eledon-pharmaceuticals-75-milyon-dolarlk-hisse-sats-anlasmasn-feshetti-93CH-4199449",
+   "kaynak": "Investing TR",
+   "ts": 1797545746000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "Nike misses earnings and revenue estimates as sales drop in all key markets",
    "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
    "kaynak": "CNBC",
-   "ts": 1797543412000,
+   "ts": 1797545731000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "Resmi Gazete'de bugün (18.12.2026)",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-18122026-3798168",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797545648000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Quartzsea Acquisition, yıllık toplantı uyumu nedeniyle Nasdaq’tan uyarı aldı",
+   "link": "https://tr.investing.com/news/sec-filings/quartzsea-acquisition-yllk-toplant-uyumu-nedeniyle-nasdaqtan-uyar-ald-93CH-4199447",
+   "kaynak": "Investing TR",
+   "ts": 1797545435000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Nükleer alandaki idari para cezaları artırıldı",
+   "link": "https://www.bloomberght.com/nukleer-alandaki-idari-para-cezalari-artirildi-3798166",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797545314000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+   "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+   "kaynak": "CNBC",
+   "ts": 1797545298000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+   "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "kaynak": "CNBC",
+   "ts": 1797544894000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "TCMB'den bankacılık ücretlerine yeni düzenleme",
+   "link": "https://www.bloomberght.com/tcmb-den-bankacilik-ucretlerine-yeni-duzenleme-3798164",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797544851000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Mevduat sigortası üst limiti 1,6 milyon liraya yükseltildi",
+   "link": "https://www.bloomberght.com/mevduat-sigortasi-ust-limiti-1-6-milyon-liraya-yukseltildi-3798163",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797544143000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+   "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+   "kaynak": "CNBC",
+   "ts": 1797543631000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "NYC Council passes delivery bill that targets Amazon’s package network",
@@ -1209,15 +1380,6 @@
    "puan": 0
   },
   {
-   "baslik": "Micron beats on earnings as revenue more than quadruples",
-   "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-   "kaynak": "CNBC",
-   "ts": 1797542963000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "BDDK'dan kredi kartı ve ihtiyaç kredisi borçlarına 48 ay yapılandırma",
    "link": "https://www.bloomberght.com/bddk-dan-kredi-karti-ve-ihtiyac-kredisi-borclarina-48-ay-yapilandirma-3798162",
    "kaynak": "Bloomberg HT",
@@ -1225,24 +1387,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "BDDK'den kredi kartı ve ihtiyaç kredisi borçlarının yapılandırılmasına yönelik düzenleme",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bddkden-kredi-karti-ve-ihtiyac-kredisi-borclarinin-yapilandirilmasina-yonelik-duzenleme/4163260",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797542838000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "TCMB'den kredi kartı azami faiz oranları, finansal tüketici ve ticari müşterilere uygulanan ücretlere ilişkin düzenleme",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tcmbden-kredi-karti-azami-faiz-oranlari-finansal-tuketici-ve-ticari-musterilere-uygulanan-ucretlere-iliskin-duzenleme/4163257",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797542630000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
   },
   {
    "baslik": "TCMB, kredi kartı faizlerinde esas alınan borç sınırlarını yükseltti",
@@ -1281,15 +1425,6 @@
    "puan": 0
   },
   {
-   "baslik": "Stifel, AN2 Therapeutics hissini \"Al\" tavsiyesiyle başlattı; hedef fiyat 11 dolar",
-   "link": "https://tr.investing.com/news/analyst-ratings/stifel-an2-therapeutics-hissini-al-tavsiyesiyle-baslatt-hedef-fiyat-11-dolar-93CH-4199323",
-   "kaynak": "Investing TR",
-   "ts": 1797541912000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
    "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
    "kaynak": "CNBC",
@@ -1297,69 +1432,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "MetaVia, varantlı 5 milyon dolarlık özel yerleştirmeyi kapattı",
-   "link": "https://tr.investing.com/news/company-news/metavia-varantl-5-milyon-dolarlk-ozel-yerlestirmeyi-kapatt-93CH-4199312",
-   "kaynak": "Investing TR",
-   "ts": 1797541539000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "LIS Technologies, Nasdaq borsasında hisse başına 6 dolardan 18,6 milyon dolar topladı",
-   "link": "https://tr.investing.com/news/company-news/lis-technologies-nasdaq-borsasnda-hisse-basna-6-dolardan-186-milyon-dolar-toplad-93CH-4199310",
-   "kaynak": "Investing TR",
-   "ts": 1797541537000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 4
-  },
-  {
-   "baslik": "Scholastic, Sasha Quinton’ı CEO olarak atadı; Peter Warwick görevden ayrılıyor",
-   "link": "https://tr.investing.com/news/company-news/scholastic-sasha-quinton-ceo-olarak-atad-peter-warwick-gorevden-ayrlyor-93CH-4199311",
-   "kaynak": "Investing TR",
-   "ts": 1797541537000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Prelude, PDAC için PRMT5 ve daraxonrasib kombinasyon denemesi planlıyor",
-   "link": "https://tr.investing.com/news/company-news/prelude-pdac-icin-prmt5-ve-daraxonrasib-kombinasyon-denemesi-planlyor-93CH-4199309",
-   "kaynak": "Investing TR",
-   "ts": 1797541523000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Werewolf Therapeutics hissedarları Ambros birleşmesini onayladı",
-   "link": "https://tr.investing.com/news/company-news/werewolf-therapeutics-hissedarlar-ambros-birlesmesini-onaylad-93CH-4199308",
-   "kaynak": "Investing TR",
-   "ts": 1797541517000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Old National, hisse geri alım programını 700 milyon dolara yükseltti",
-   "link": "https://tr.investing.com/news/company-news/old-national-hisse-geri-alm-programn-700-milyon-dolara-yukseltti-93CH-4199307",
-   "kaynak": "Investing TR",
-   "ts": 1797541514000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "BXP yöneticisi şirkete ait 150 bin dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/bxp-yoneticisi-sirkete-ait-150-bin-dolarlk-hisse-satt-93CH-4199305",
-   "kaynak": "Investing TR",
-   "ts": 1797541347000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Erakçi: Yaptırımlar arttıkça müzakere şartlarımız ağırlaşacak",
@@ -1371,15 +1443,6 @@
    "puan": 2
   },
   {
-   "baslik": "Westamerica Bancorporation 2 milyon hisselik geri alım planını onayladı",
-   "link": "https://tr.investing.com/news/company-news/westamerica-bancorporation-2-milyon-hisselik-geri-alm-plann-onaylad-93CH-4199303",
-   "kaynak": "Investing TR",
-   "ts": 1797541025000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
    "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
    "kaynak": "CNBC",
@@ -1387,15 +1450,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Atlantic American, koşullu olarak Nasdaq’ta kalmaya devam edecek",
-   "link": "https://tr.investing.com/news/sec-filings/atlantic-american-kosullu-olarak-nasdaqta-kalmaya-devam-edecek-93CH-4199300",
-   "kaynak": "Investing TR",
-   "ts": 1797540861000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
@@ -1432,15 +1486,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Çip şirketi Micron, New York'ta 25 milyar dolarlık gelişmiş paketleme tesisi kuracak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/cip-sirketi-micron-new-yorkta-25-milyar-dolarlik-gelismis-paketleme-tesisi-kuracak/4163198",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797538124000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "ABD Ticaret Bakanı'ndan Nvidia çipleriyle ilgili iddialara yanıt",
@@ -1520,15 +1565,6 @@
    "kaynak": "CNBC",
    "ts": 1797534904000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "ABD Ticaret Bakanı Lutnick, Nvidia çiplerinin Çin'e yönlendirilmesiyle ilgili Senatoda ifade verdi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abd-ticaret-bakani-lutnick-nvidia-ciplerinin-cine-yonlendirilmesiyle-ilgili-senatoda-ifade-verdi/4163157",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797534618000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1623,15 +1659,6 @@
    "puan": 0
   },
   {
-   "baslik": "İş dünyası, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/is-dunyasi-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4163051",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797526093000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "How to protect your money and data from AI threats — and prepare for outages",
    "link": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
    "kaynak": "CNBC",
@@ -1639,33 +1666,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Alman Silahlı Kuvvetlerinden Rheinmetall'e 1 milyar avroyu aşan mühimmat siparişi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/alman-silahli-kuvvetlerinden-rheinmetalle-1-milyar-avroyu-asan-muhimmat-siparisi/4163010",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797523659000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "ECB Başkanı Lagarde'dan 'kalıcı enerji şoku' ve 'belirsizlik' vurgusu",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ecb-baskani-lagardedan-kalici-enerji-soku-ve-belirsizlik-vurgusu/4162982",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797522230000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4162972",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797521639000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
@@ -1695,24 +1695,6 @@
    "puan": 2
   },
   {
-   "baslik": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "kaynak": "CNBC",
-   "ts": 1797520191000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 7
-  },
-  {
-   "baslik": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-   "link": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-   "kaynak": "CNBC",
-   "ts": 1797519868000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
    "link": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
    "kaynak": "CNBC",
@@ -1735,15 +1717,6 @@
    "link": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
    "kaynak": "CNBC",
    "ts": 1797517544000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "The VIP events topping the calendar for the ultra-wealthy in 2027",
-   "link": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
-   "kaynak": "CNBC",
-   "ts": 1797516693000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1803,15 +1776,6 @@
    "puan": 1
   },
   {
-   "baslik": "ECB, enflasyon baskılarına karşı üç temel politika faizini 25'er baz puan artırdı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ecb-enflasyon-baskilarina-karsi-uc-temel-politika-faizini-25er-baz-puan-artirdi/4162807",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797513701000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 8
-  },
-  {
    "baslik": "Fed/Hammack: 2027'de birkaç faiz artışı daha gerekecek",
    "link": "https://www.bloomberght.com/fedhammack-2027de-birkac-faiz-artisi-daha-gerekecek-3798060",
    "kaynak": "Bloomberg HT",
@@ -1819,15 +1783,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 5
-  },
-  {
-   "baslik": "60 saniyede ekonomide bugün (17 Aralık 2026)",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-17-aralik-2026/4162794",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797513006000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Avrupa Merkez Bankası'ndan yılın son toplantısında faiz artışı kararı",
@@ -1848,15 +1803,6 @@
    "puan": 0
   },
   {
-   "baslik": "Avrupa Parlamentosu \"Made in EU\" kuralları için müzakerelere başlama kararı aldı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-parlamentosu-made-in-eu-kurallari-icin-muzakerelere-baslama-karari-aldi/4162760",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797511410000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Kanser aşısı haberi Merck ve Moderna'nın hisselerini fırlattı",
    "link": "https://www.bloomberght.com/kanser-asisi-haberi-merck-ve-moderna-nin-hisselerini-firlatti-3798054",
    "kaynak": "Bloomberg HT",
@@ -1864,24 +1810,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Tiran'da Türkiye-Arnavutluk İş Forumu düzenlendi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tiranda-turkiye-arnavutluk-is-forumu-duzenlendi/4162710",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797509517000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "İngiltere Merkez Bankası politika faizini yüzde 4'te sabit bıraktı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ingiltere-merkez-bankasi-politika-faizini-yuzde-4te-sabit-birakti/4162698",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797508998000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
   },
   {
    "baslik": "Faizi değiştirmeyen İngiltere'den Şubat sinyali",
@@ -1893,28 +1821,10 @@
    "puan": 2
   },
   {
-   "baslik": "Bankacılık sektörünün kredi hacmi 29 trilyon 803 milyar lira oldu",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-803-milyar-lira-oldu/4162689",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797508409000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "TCMB rezervlerinde toparlanma",
    "link": "https://www.bloomberght.com/tcmb-rezervlerinde-toparlanma-3798043",
    "kaynak": "Bloomberg HT",
    "ts": 1797507974000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Merkez Bankası Para Politikası Kurulu Toplantı Özeti yayımlandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-para-politikasi-kurulu-toplanti-ozeti-yayimlandi/4162659",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797507391000,
    "bolge": "tr",
    "onemli": true,
    "puan": 3
@@ -1954,15 +1864,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Avro Bölgesi'nde enflasyon enerji fiyatlarındaki yavaşlamayla kasımda yüzde 3,7'ye geriledi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-enflasyon-enerji-fiyatlarindaki-yavaslamayla-kasimda-yuzde-3-7ye-geriledi/4162635",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797505817000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "TCMB: Enflasyonda gıda dışı gruplarda olumlu görünüm izlendi",
@@ -2010,15 +1911,6 @@
    "puan": 5
   },
   {
-   "baslik": "AB'de 100 avroluk sepet Türkiye'de 53 avroya doluyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abde-100-avroluk-sepet-turkiyede-53-avroya-doluyor/4162599",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797504634000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "ING'den yeni dolar/TL tahmini",
    "link": "https://www.bloomberght.com/ing-den-yeni-dolartl-tahmini-3798008",
    "kaynak": "Bloomberg HT",
@@ -2026,24 +1918,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Türkiye-Arnavutluk Ekonomi ve Ticaret Ortak Komitesinin kurulmasına ilişkin protokol imzalandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-arnavutluk-ekonomi-ve-ticaret-ortak-komitesinin-kurulmasina-iliskin-protokol-imzalandi/4162583",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797504090000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "İstanbul Havalimanı günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-gunluk-ortalama-1318-ucusla-avrupanin-en-yogun-havalimani/4162569",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797503685000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Beyaz ette rekor büyümenin ardından yavaşlama bekleniyor",
@@ -2073,37 +1947,10 @@
    "puan": 0
   },
   {
-   "baslik": "AJet'ten KKTC uçuşlarında indirimli bilet kampanyası",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ajetten-kktc-ucuslarinda-indirimli-bilet-kampanyasi-/4162466",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797500566000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çin ve ABD, geçici tarife uzlaşmasının süresini uzatmak için çalışacak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/cin-ve-abd-gecici-tarife-uzlasmasinin-suresini-uzatmak-icin-calisacak/4162460",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797500175000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "MSB'den S-400 ve F-35 açıklaması",
    "link": "https://www.bloomberght.com/msb-den-s-400-ve-f-35-aciklamasi-3797999",
    "kaynak": "Bloomberg HT",
    "ts": 1797499136000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Taksi esnafına \"mali cihaz\" zorunluluğu için hasılat esaslı kazanç tespiti imkanı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/taksi-esnafina-mali-cihaz-zorunlulugu-icin-hasilat-esasli-kazanc-tespiti-imkani/4162365",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797498052000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2118,60 +1965,6 @@
    "puan": 1
   },
   {
-   "baslik": "Konut fiyatlarındaki yıllık artış 6,5 senenin en düşüğünde",
-   "link": "https://www.aa.com.tr/tr/ekonomi/konut-fiyatlarindaki-yillik-artis-6-5-senenin-en-dusugunde/4162314",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797496207000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Dolardaki ralli küresel piyasalarda \"dot-com\" krizi korkusunu tetikledi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/dolardaki-ralli-kuresel-piyasalarda-dot-com-krizi-korkusunu-tetikledi/4162303",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797495912000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Türk tarımı 2026'da rekor üretim ve ihracatla vites yükseltti",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turk-tarimi-2026da-rekor-uretim-ve-ihracatla-vites-yukseltti/4162292",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797495426000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Küresel faiz politikalarının gelecek yıl emtia piyasasının yönü üzerinde belirleyici olması bekleniyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-faiz-politikalarinin-gelecek-yil-emtia-piyasasinin-yonu-uzerinde-belirleyici-olmasi-bekleniyor/4162287",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797495237000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Kripto para ekosisteminde yapay zekanın \"risk\" ve \"çözüm\" ikilemi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kripto-para-ekosisteminde-yapay-zekanin-risk-ve-cozum-ikilemi/4162283",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797495142000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/hurmuzde-artan-saldirilarla-petrolun-yolu-uzadi-faturasi-kabardi/4162280",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797494950000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Denizbank 388 milyon dolar tutarında kaynak temin etti",
    "link": "https://www.bloomberght.com/denizbank-388-milyon-dolar-tutarinda-kaynak-temin-etti-3797990",
    "kaynak": "Bloomberg HT",
@@ -2179,24 +1972,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Birleşik Krallık İstanbul Başkonsolosu Reed'den Türkiye ile enerjide uzun vadeli ortaklık mesajı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/birlesik-krallik-istanbul-baskonsolosu-reedden-turkiye-ile-enerjide-uzun-vadeli-ortaklik-mesaji/4162271",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797494798000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Türkiye yollarındaki elektrikli otomobil sayısı 515 bini aştı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-yollarindaki-elektrikli-otomobil-sayisi-515-bini-asti/4162266",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797494532000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "\"ABD Dışişleri Bakanlığı Nvidia'yı aylar önce uyardı\"",
@@ -2235,38 +2010,74 @@
    "puan": 1
   },
   {
-   "baslik": "Kısa vadeli dış borç stoku Ekim'de ılımlı geriledi",
-   "link": "https://www.bloomberght.com/kisa-vadeli-dis-borc-stoku-ekim-3797975",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797490533000,
-   "bolge": "tr",
+   "baslik": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1797484060000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "AB liderlerinden Hernandez de Cos'a onay",
-   "link": "https://www.bloomberght.com/ab-liderlerinden-de-cosa-onay-3797973",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797490320000,
-   "bolge": "tr",
+   "baslik": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1797464919000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Küresel piyasalar yapay zekada olumlu haberlerle nefes aldı",
-   "link": "https://www.bloomberght.com/kuresel-piyasalar-yapay-zekada-olumlu-haberlerle-nefes-aldi-3797968",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797486108000,
-   "bolge": "tr",
+   "baslik": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1797461042000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Arjantin teknik resesyona girdi",
-   "link": "https://www.bloomberght.com/arjantin-teknik-resesyona-girdi-3797967",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797485376000,
-   "bolge": "tr",
+   "baslik": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+   "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1797459081000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1797366866000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 6
+  },
+  {
+   "baslik": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+   "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1797362723000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1797305400000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+   "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+   "kaynak": "CNBC Finance",
+   "ts": 1797293186000,
+   "bolge": "dunya",
    "onemli": true,
    "puan": 3
   }
@@ -2625,8 +2436,8 @@
   },
   {
    "ad": "AA Ekonomi",
-   "ok": true,
-   "sayi": 30
+   "ok": false,
+   "hata": "The read operation timed out"
   },
   {
    "ad": "Investing TR",
