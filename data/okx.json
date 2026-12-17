@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-17T20:18:21+00:00",
+ "guncelleme": "2026-12-17T20:57:28+00:00",
  "trader": "Efe",
  "uniqueCode": "245FCB23F543F467",
- "bakiye": 34449.3368656476,
+ "bakiye": 35158.04609629214,
  "acik": [
   {
    "subPosId": "4195466612474720257",
@@ -10,18 +10,18 @@
    "posSide": "short",
    "lever": "3",
    "openAvgPx": "139.89",
-   "markPx": "139.05",
-   "uplRatio": "0.0180141539781252",
-   "upl": "21.015959999999374",
-   "margin": "1159.63065",
+   "markPx": "138.21",
+   "uplRatio": "0.0360283079562508",
+   "upl": "42.03191999999946",
+   "margin": "1152.62533",
    "openTime": "1797537048551",
    "subPos": "25.019",
    "mgnMode": "cross",
    "liqPx": "",
-   "notionalUsd": "3475.0999577745",
+   "notionalUsd": "3454.2452202105",
    "tpTriggerPx": "",
    "slTriggerPx": "",
-   "oran": 0.033662
+   "oran": 0.032784
   },
   {
    "subPosId": "4083720545216040964",
@@ -29,18 +29,18 @@
    "posSide": "long",
    "lever": "5",
    "openAvgPx": "50953.1280011968121278",
-   "markPx": "45937.5",
-   "uplRatio": "-0.4921805783031613",
-   "upl": "-664.5707101585776",
+   "markPx": "46075.4",
+   "uplRatio": "-0.4786485337153629",
+   "upl": "-646.2989601585774",
    "margin": "2592.6347613577431824",
    "openTime": "1794474766652",
    "subPos": "13.25",
    "mgnMode": "isolated",
    "liqPx": "",
-   "notionalUsd": "6080.0842265625",
+   "notionalUsd": "6098.580259975",
    "tpTriggerPx": "",
    "slTriggerPx": "",
-   "oran": 0.075259
+   "oran": 0.073742
   }
  ],
  "gecmis": [
