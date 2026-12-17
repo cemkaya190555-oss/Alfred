@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-17T04:58:29+00:00",
+ "guncelleme": "2026-12-17T05:55:52+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.3031,
-   "degisim": 0.13
+   "deger": 51.2906,
+   "degisim": 0.11
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.8379,
-   "degisim": -0.61
+   "deger": 54.8808,
+   "degisim": -0.53
   },
   {
    "ad": "Gram altın",
-   "deger": 6101.25,
-   "degisim": 1.79
+   "deger": 6099.6,
+   "degisim": 1.76
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 44954.0,
-   "degisim": 1.63
+   "deger": 45017.93,
+   "degisim": 1.77
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -4.02
   },
   "AVAX-USD": {
-   "fiyat": 5.795,
+   "fiyat": 5.843,
    "para": "USD",
-   "degisim": 5.45
+   "degisim": 6.33
   },
   "BIMAS.IS": {
    "fiyat": 382.75,
@@ -69,9 +69,9 @@
    "degisim": -1.35
   },
   "BTC-USD": {
-   "fiyat": 44954.0,
+   "fiyat": 45017.93,
    "para": "USD",
-   "degisim": 1.63
+   "degisim": 1.77
   },
   "CCOLA.IS": {
    "fiyat": 79.45,
@@ -99,14 +99,14 @@
    "degisim": -2.25
   },
   "ETH-USD": {
-   "fiyat": 1394.59,
+   "fiyat": 1401.09,
    "para": "USD",
-   "degisim": 1.09
+   "degisim": 1.56
   },
   "EURTRY=X": {
-   "fiyat": 54.8379,
+   "fiyat": 54.8808,
    "para": "TRY",
-   "degisim": -0.61
+   "degisim": -0.53
   },
   "GARAN.IS": {
    "fiyat": 136.1,
@@ -114,12 +114,12 @@
    "degisim": -1.23
   },
   "GBPTRY=X": {
-   "fiyat": 65.5106,
+   "fiyat": 65.4938,
    "para": "TRY",
-   "degisim": -0.5
+   "degisim": -0.53
   },
   "GC=F": {
-   "fiyat": 3699.0,
+   "fiyat": 3698.9,
    "para": "USD",
    "degisim": 1.65
   },
@@ -159,9 +159,9 @@
    "degisim": -1.66
   },
   "MINA-USD": {
-   "fiyat": 0.035253,
+   "fiyat": 0.03532,
    "para": "USD",
-   "degisim": 2.93
+   "degisim": 3.12
   },
   "MSFT": {
    "fiyat": 422.29,
@@ -189,9 +189,9 @@
    "degisim": -5.76
   },
   "SOL-USD": {
-   "fiyat": 55.45,
+   "fiyat": 55.55,
    "para": "USD",
-   "degisim": 1.06
+   "degisim": 1.24
   },
   "THYAO.IS": {
    "fiyat": 327.75,
@@ -209,9 +209,9 @@
    "degisim": 0.46
   },
   "USDTRY=X": {
-   "fiyat": 51.3031,
+   "fiyat": 51.2906,
    "para": "TRY",
-   "degisim": 0.13
+   "degisim": 0.11
   },
   "VEYAS.IS": {
    "fiyat": 72.0,
@@ -219,9 +219,9 @@
    "degisim": -2.04
   },
   "XRP-USD": {
-   "fiyat": 0.7435,
+   "fiyat": 0.7472,
    "para": "USD",
-   "degisim": 0.3
+   "degisim": 0.8
   },
   "XU100.IS": {
    "fiyat": 10707.79,
@@ -244,9 +244,9 @@
    "degisim": 1.48
   },
   "GRAM_ALTIN": {
-   "fiyat": 6101.25,
+   "fiyat": 6099.6,
    "para": "TRY",
-   "degisim": 1.79
+   "degisim": 1.76
   }
  },
  "usdtry_gecmis": {
@@ -1187,89 +1187,170 @@
   "2026-12-14": 51.2009,
   "2026-12-15": 51.1574,
   "2026-12-16": 51.2349,
-  "2026-12-17": 51.2892
+  "2026-12-17": 51.302
  },
  "haberler": [
   {
-   "baslik": "LifeMD yönetim kurulu üyesi şirket hissesi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lifemd-yonetim-kurulu-uyesi-sirket-hissesi-satn-ald-93CH-4198192",
+   "baslik": "Merkez Bankası reeskont ve avans faiz oranlarını düşürdü",
+   "link": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-reeskont-ve-avans-faiz-oranlarini-dusurdu/4162121",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797486502000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Küresel piyasalar yapay zekada olumlu haberlerle nefes aldı",
+   "link": "https://www.bloomberght.com/kuresel-piyasalar-yapay-zekada-olumlu-haberlerle-nefes-aldi-3797968",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797486108000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İhracatı yasak ve kotaya tabi doğal çiçek soğanları belirlendi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ihracati-yasak-ve-kotaya-tabi-dogal-cicek-soganlari-belirlendi/4162115",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797485857000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Nidec hissesi neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/nidec-hissesi-neden-bugun-yukseliyor-93CH-4198223",
    "kaynak": "Investing TR",
-   "ts": 1797482142000,
+   "ts": 1797485661000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Sprouts Farmers Market CEO’su şirket hisselerinden 991.839 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/sprouts-farmers-market-ceosu-sirket-hisselerinden-991839-dolar-degerinde-sats-yapt-93CH-4198191",
+   "baslik": "Ouster’ın CTO’su 502.632 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/oustern-ctosu-502632-dolarlk-hisse-satt-93CH-4198222",
    "kaynak": "Investing TR",
-   "ts": 1797481967000,
+   "ts": 1797485530000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Jack in the Box COO, 23.247 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/jack-in-the-box-coo-23247-dolarlk-hisse-satt-93CH-4198190",
+   "baslik": "Kodiak AI CFO, 6.558 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/kodiak-ai-cfo-6558-dolarlk-hisse-satt-93CH-4198221",
    "kaynak": "Investing TR",
-   "ts": 1797481954000,
+   "ts": 1797485514000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Towerview, Gyrodyne hisselerinde 4.350 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/towerview-gyrodyne-hisselerinde-4350-dolar-degerinde-alm-yapt-93CH-4198189",
-   "kaynak": "Investing TR",
-   "ts": 1797481929000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "ContextLogic yöneticisi Paul S. Levy, şirket hisselerinden 967.809 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/contextlogic-yoneticisi-paul-s-levy-sirket-hisselerinden-967809-dolar-degerinde-alm-yapt-93CH-4198188",
-   "kaynak": "Investing TR",
-   "ts": 1797481926000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Singapur’un petrol dışı ihracatı Kasım’da beklentilerin altında kaldı",
-   "link": "https://tr.investing.com/news/economic-indicators/singapurun-petrol-ds-ihracat-kasmda-beklentilerin-altnda-kald-4198187",
-   "kaynak": "Investing TR",
-   "ts": 1797481441000,
+   "baslik": "Arjantin teknik resesyona girdi",
+   "link": "https://www.bloomberght.com/arjantin-teknik-resesyona-girdi-3797967",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797485376000,
    "bolge": "tr",
    "onemli": true,
    "puan": 3
   },
   {
-   "baslik": "Lee Enterprises yöneticisi 41.415 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lee-enterprises-yoneticisi-41415-dolarlk-hisse-satn-ald-93CH-4198185",
-   "kaynak": "Investing TR",
-   "ts": 1797481036000,
+   "baslik": "İran'ın tanker saldırıları petrol fiyatlarını yükseltti",
+   "link": "https://www.bloomberght.com/iranin-tanker-saldirilari-petrol-fiyatlarini-yukseltti-3797966",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797484815000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Boyd Gaming yönetim kurulu üyesi Spadafor, 50.000 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/boyd-gaming-yonetim-kurulu-uyesi-spadafor-50000-dolarlk-hisse-satt-93CH-4198184",
+   "baslik": "Nidec hisseleri denetçi onayı olmaksızın güçlü görünümle yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/nidec-hisseleri-denetci-onay-olmakszn-guclu-gorunumle-yukseldi-4198217",
    "kaynak": "Investing TR",
-   "ts": 1797480137000,
+   "ts": 1797484748000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Meta COO şirkete ait 1 milyon dolardan fazla hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/meta-coo-sirkete-ait-1-milyon-dolardan-fazla-hisse-satt-93CH-4198216",
+   "kaynak": "Investing TR",
+   "ts": 1797484644000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Gilead, Arcus Biosciences hisselerini 86 milyon dolara sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/gilead-arcus-biosciences-hisselerini-86-milyon-dolara-satt-93CH-4198183",
+   "baslik": "Tyler Technologies CFO, 801.836 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/tyler-technologies-cfo-801836-dolarlk-hisse-satt-93CH-4198215",
    "kaynak": "Investing TR",
-   "ts": 1797480113000,
+   "ts": 1797484635000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "Ouster CEO’su 813.333 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ouster-ceosu-813333-dolarlk-hisse-satt-93CH-4198214",
+   "kaynak": "Investing TR",
+   "ts": 1797484619000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Trump ve Şi'den çip sektöründe işbirliği mesajı",
+   "link": "https://www.bloomberght.com/trump-ve-siden-cip-sektorunde-isbirligi-mesaji-3797965",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797484521000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Anthropic, Nvidia’dan 17 milyar dolarlık çip almak için görüşmelere başladı",
+   "link": "https://tr.investing.com/news/stock-market-news/anthropic-nvidiadan-17-milyar-dolarlk-cip-almak-icin-gorusmelere-baslad-4198213",
+   "kaynak": "Investing TR",
+   "ts": 1797484520000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "ABD Senatosu Çin otomobillerine yasağı onayladı",
+   "link": "https://www.bloomberght.com/abd-senatosu-cin-otomobillerine-yasagi-onayladi-3797964",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797484105000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "kaynak": "CNBC",
+   "ts": 1797484060000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "PACS Group yöneticisi Mark Hancock 14,1 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/pacs-group-yoneticisi-mark-hancock-141-milyon-dolarlk-hisse-satt-93CH-4198211",
+   "kaynak": "Investing TR",
+   "ts": 1797483988000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Citi, 2027 için en beğendiği Avrupa oyun ve internet hisselerini açıkladı",
+   "link": "https://tr.investing.com/news/stock-market-news/citi-2027-icin-en-begendigi-avrupa-oyun-ve-internet-hisselerini-acklad-4198209",
+   "kaynak": "Investing TR",
+   "ts": 1797483735000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
@@ -1279,15 +1360,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Airbnb CEO Brian Chesky, 45,45 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/airbnb-ceo-brian-chesky-4545-milyon-dolarlk-hisse-satt-93CH-4198179",
-   "kaynak": "Investing TR",
-   "ts": 1797479247000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Beyond the hype: The race to bring robots into everyday life in Asia",
@@ -1610,15 +1682,6 @@
    "kaynak": "AA Ekonomi",
    "ts": 1797443935000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-   "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-   "kaynak": "CNBC",
-   "ts": 1797443848000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -2118,15 +2181,6 @@
    "puan": 2
   },
   {
-   "baslik": "Türkiye'de geçen yıl doğan girişimlerin istihdam oluşturma payı yüzde 5,1 oldu",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-gecen-yil-dogan-girisimlerin-istihdam-olusturma-payi-yuzde-5-1-oldu/4160885",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797408024000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "ING Başekonomisti Blom'dan Fed ve AMB için yakın vadede sınırlı sıkılaşma öngörüsü",
    "link": "https://www.bloomberght.com/ing-basekonomisti-blom-dan-fed-ve-amb-icin-yakin-vadede-sinirli-sikilasma-ongorusu-3797868",
    "kaynak": "Bloomberg HT",
@@ -2152,15 +2206,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "E-ticarete ilişkin ihlallerde uygulanacak idari para cezaları yeniden belirlendi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/e-ticarete-iliskin-ihlallerde-uygulanacak-idari-para-cezalari-yeniden-belirlendi/4160846",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797406452000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Altın faiz artışı beklentisiyle düşüşte",
@@ -2224,51 +2269,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Çin'de resesyon olasılığı yeniden BofA'nın radarında",
-   "link": "https://www.bloomberght.com/cin-de-resesyon-olasiligi-yeniden-bofa-nin-radarinda-3797837",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797402664000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "37 kadının düşü 74 ülkeye ulaştı",
-   "link": "https://www.bloomberght.com/37-kadinin-dusu-74-ulkeye-ulasti-3797834",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797402283000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Türkiye Hayat Emeklilik'ten BES'te Yıl Sonuna Özel Devlet Katkısı Fırsatı",
-   "link": "https://www.bloomberght.com/turkiye-hayat-emeklilikten-beste-yil-sonuna-ozel-devlet-katkisi-firsati-3797833",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797401467000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Küresel piyasalarda Fed ve yapay zeka endişeleri sürüyor",
-   "link": "https://www.bloomberght.com/kuresel-piyasalarda-fed-ve-yapay-zeka-endiseleri-suruyor-3797832",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797400308000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Dolar Nisan 2025'ten bu yana en yüksek seviyede",
-   "link": "https://www.bloomberght.com/dolar-nisan-2025ten-bu-yana-en-yuksek-seviyede-3797831",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797399305000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   }
  ],
  "analiz": {
