@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-17T15:53:51+00:00",
+ "guncelleme": "2026-12-17T16:56:40+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2999,
+   "deger": 51.2994,
    "degisim": 0.13
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0151,
-   "degisim": -0.29
+   "deger": 55.07,
+   "degisim": -0.19
   },
   {
    "ad": "Gram altın",
-   "deger": 6081.9,
-   "degisim": 1.47
+   "deger": 6093.72,
+   "degisim": 1.66
   },
   {
    "ad": "BIST 100",
@@ -23,25 +23,25 @@
   },
   {
    "ad": "S&P 500",
-   "deger": 7133.56,
-   "degisim": 2.29
+   "deger": 7167.97,
+   "degisim": 2.78
   },
   {
    "ad": "Nasdaq",
-   "deger": 24155.88,
-   "degisim": 3.02
+   "deger": 24307.63,
+   "degisim": 3.66
   },
   {
    "ad": "Bitcoin",
-   "deger": 45445.92,
-   "degisim": 3.31
+   "deger": 45667.52,
+   "degisim": 3.82
   }
  ],
  "fiyatlar": {
   "AAPL": {
-   "fiyat": 326.651,
+   "fiyat": 328.9,
    "para": "USD",
-   "degisim": 0.02
+   "degisim": 0.71
   },
   "AFYON.IS": {
    "fiyat": 10.07,
@@ -49,7 +49,7 @@
    "degisim": 0.7
   },
   "AMZN": {
-   "fiyat": 258.75,
+   "fiyat": 258.76,
    "para": "USD",
    "degisim": 3.38
   },
@@ -59,9 +59,9 @@
    "degisim": 1.84
   },
   "AVAX-USD": {
-   "fiyat": 5.961,
+   "fiyat": 5.98,
    "para": "USD",
-   "degisim": 5.05
+   "degisim": 5.39
   },
   "BIMAS.IS": {
    "fiyat": 392.25,
@@ -69,9 +69,9 @@
    "degisim": 2.48
   },
   "BTC-USD": {
-   "fiyat": 45445.92,
+   "fiyat": 45667.52,
    "para": "USD",
-   "degisim": 3.31
+   "degisim": 3.82
   },
   "CCOLA.IS": {
    "fiyat": 80.2,
@@ -99,14 +99,14 @@
    "degisim": 1.36
   },
   "ETH-USD": {
-   "fiyat": 1465.28,
+   "fiyat": 1475.95,
    "para": "USD",
-   "degisim": 7.83
+   "degisim": 8.62
   },
   "EURTRY=X": {
-   "fiyat": 55.0151,
+   "fiyat": 55.07,
    "para": "TRY",
-   "degisim": -0.29
+   "degisim": -0.19
   },
   "GARAN.IS": {
    "fiyat": 138.7,
@@ -114,29 +114,29 @@
    "degisim": 1.91
   },
   "GBPTRY=X": {
-   "fiyat": 65.3865,
+   "fiyat": 65.5326,
    "para": "TRY",
-   "degisim": -0.69
+   "degisim": -0.47
   },
   "GC=F": {
-   "fiyat": 3687.5,
+   "fiyat": 3694.7,
    "para": "USD",
-   "degisim": 1.34
+   "degisim": 1.54
   },
   "GDXW": {
-   "fiyat": 28.8022,
+   "fiyat": 28.72,
    "para": "USD",
-   "degisim": 1.61
+   "degisim": 1.32
   },
   "GOOG": {
-   "fiyat": 273.33,
+   "fiyat": 274.31,
    "para": "USD",
-   "degisim": 4.34
+   "degisim": 4.71
   },
   "GOOGL": {
-   "fiyat": 277.39,
+   "fiyat": 278.33,
    "para": "USD",
-   "degisim": 4.28
+   "degisim": 4.64
   },
   "KCHOL.IS": {
    "fiyat": 179.6,
@@ -149,9 +149,9 @@
    "degisim": 1.86
   },
   "META": {
-   "fiyat": 700.44,
+   "fiyat": 707.0,
    "para": "USD",
-   "degisim": 3.32
+   "degisim": 4.29
   },
   "METEN.IS": {
    "fiyat": 20.0,
@@ -159,24 +159,24 @@
    "degisim": 2.04
   },
   "MINA-USD": {
-   "fiyat": 0.037339,
+   "fiyat": 0.03726,
    "para": "USD",
-   "degisim": 9.07
+   "degisim": 8.84
   },
   "MSFT": {
-   "fiyat": 438.655,
+   "fiyat": 441.36,
    "para": "USD",
-   "degisim": 3.88
+   "degisim": 4.52
   },
   "NVDA": {
-   "fiyat": 133.971,
+   "fiyat": 136.475,
    "para": "USD",
-   "degisim": 8.67
+   "degisim": 10.7
   },
   "OKTA": {
-   "fiyat": 214.05,
+   "fiyat": 212.43,
    "para": "USD",
-   "degisim": 2.15
+   "degisim": 1.38
   },
   "SDTTR.IS": {
    "fiyat": 9.98,
@@ -184,14 +184,14 @@
    "degisim": -3.95
   },
   "SECZ": {
-   "fiyat": 5.01,
+   "fiyat": 4.95,
    "para": "USD",
-   "degisim": 9.39
+   "degisim": 8.08
   },
   "SOL-USD": {
-   "fiyat": 57.13,
+   "fiyat": 57.49,
    "para": "USD",
-   "degisim": 5.5
+   "degisim": 6.16
   },
   "THYAO.IS": {
    "fiyat": 331.0,
@@ -199,9 +199,9 @@
    "degisim": 0.99
   },
   "TSLA": {
-   "fiyat": 375.7,
+   "fiyat": 378.08,
    "para": "USD",
-   "degisim": 3.34
+   "degisim": 3.99
   },
   "TUPRS.IS": {
    "fiyat": 328.25,
@@ -209,7 +209,7 @@
    "degisim": 1.08
   },
   "USDTRY=X": {
-   "fiyat": 51.2999,
+   "fiyat": 51.2994,
    "para": "TRY",
    "degisim": 0.13
   },
@@ -219,9 +219,9 @@
    "degisim": 6.74
   },
   "XRP-USD": {
-   "fiyat": 0.7678,
+   "fiyat": 0.7705,
    "para": "USD",
-   "degisim": 4.74
+   "degisim": 5.1
   },
   "XU100.IS": {
    "fiyat": 10891.46,
@@ -234,19 +234,19 @@
    "degisim": -0.34
   },
   "^GSPC": {
-   "fiyat": 7133.56,
+   "fiyat": 7167.97,
    "para": "USD",
-   "degisim": 2.29
+   "degisim": 2.78
   },
   "^IXIC": {
-   "fiyat": 24155.877,
+   "fiyat": 24307.63,
    "para": "USD",
-   "degisim": 3.02
+   "degisim": 3.66
   },
   "GRAM_ALTIN": {
-   "fiyat": 6081.9,
+   "fiyat": 6093.72,
    "para": "TRY",
-   "degisim": 1.47
+   "degisim": 1.66
   }
  },
  "usdtry_gecmis": {
@@ -1187,14 +1187,203 @@
   "2026-12-14": 51.2009,
   "2026-12-15": 51.1574,
   "2026-12-16": 51.2349,
-  "2026-12-17": 51.301
+  "2026-12-17": 51.299
  },
  "haberler": [
+  {
+   "baslik": "İş dünyası, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/is-dunyasi-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4163051",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797526093000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+   "kaynak": "CNBC",
+   "ts": 1797526061000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "kaynak": "CNBC",
+   "ts": 1797526060000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "House of Doge, temerrüt bildirimi ve başvurusunu geri çekmesinin ardından Nasdaq’tan siliniyor",
+   "link": "https://tr.investing.com/news/sec-filings/house-of-doge-temerrut-bildirimi-ve-basvurusunu-geri-cekmesinin-ardndan-nasdaqtan-siliniyor-93CH-4199177",
+   "kaynak": "Investing TR",
+   "ts": 1797525832000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Sinclair Inc hissesi 52 haftanın en yüksek seviyesi olan 17,35 dolara ulaştı",
+   "link": "https://tr.investing.com/news/company-news/sinclair-inc-hissesi-52-haftann-en-yuksek-seviyesi-olan-1735-dolara-ulast-93CH-4199176",
+   "kaynak": "Investing TR",
+   "ts": 1797525792000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "House votes to override Trump veto of Epstein files bill",
    "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
    "kaynak": "CNBC",
-   "ts": 1797522640000,
+   "ts": 1797525164000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "BlackRock MuniHoldings Fund yöneticisi 2.590 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/blackrock-muniholdings-fund-yoneticisi-2590-dolarlk-hisse-satt-93CH-4199174",
+   "kaynak": "Investing TR",
+   "ts": 1797525097000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "İngiltere Merkez Bankası’ndan sürpriz karar: Faiz sabit, sterlin geriledi",
+   "link": "https://tr.investing.com/news/economy-news/ingiltere-merkez-bankasndan-surpriz-karar-faiz-sabit-sterlin-geriledi-4199172",
+   "kaynak": "Investing TR",
+   "ts": 1797524962000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "kaynak": "CNBC",
+   "ts": 1797524851000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 6
+  },
+  {
+   "baslik": "Broadcom, Palo Alto merkezinde 122 çalışanını işten çıkarıyor",
+   "link": "https://tr.investing.com/news/stock-market-news/broadcom-palo-alto-merkezinde-122-calsann-isten-ckaryor-4199171",
+   "kaynak": "Investing TR",
+   "ts": 1797524839000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "How to protect your money and data from AI threats — and prepare for outages",
+   "link": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
+   "kaynak": "CNBC",
+   "ts": 1797524782000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+   "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+   "kaynak": "CNBC",
+   "ts": 1797524761000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Webull hisseleri, X platformuyla entegrasyonun ardından yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/webull-hisseleri-x-platformuyla-entegrasyonun-ardndan-yukseldi-4199167",
+   "kaynak": "Investing TR",
+   "ts": 1797524566000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "FuelCell Energy, 2026 4. çeyrek kazanç beklentisini karşılayamadı",
+   "link": "https://tr.investing.com/news/transcripts/fuelcell-energy-2026-4-ceyrek-kazanc-beklentisini-karslayamad-93CH-4199166",
+   "kaynak": "Investing TR",
+   "ts": 1797524558000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "SPX Technologies hisseleri, 61 milyon dolarlık Aries Industries satın alımının ardından yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/spx-technologies-hisseleri-61-milyon-dolarlk-aries-industries-satn-almnn-ardndan-yukseldi-4199164",
+   "kaynak": "Investing TR",
+   "ts": 1797524353000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "kaynak": "CNBC",
+   "ts": 1797524307000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+   "kaynak": "CNBC",
+   "ts": 1797524241000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "IMTE, 22 Aralık’ta 1’e 6 ters hisse senedi bölünmesi gerçekleştirecek",
+   "link": "https://tr.investing.com/news/company-news/imte-22-aralkta-1e-6-ters-hisse-senedi-bolunmesi-gerceklestirecek-93CH-4199163",
+   "kaynak": "Investing TR",
+   "ts": 1797524231000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Cyberhawk, pilot başına 4 drone için FAA muafiyeti aldı; Ondas hisseleri yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/cyberhawk-pilot-basna-4-drone-icin-faa-muafiyeti-ald-ondas-hisseleri-yukseldi-4199162",
+   "kaynak": "Investing TR",
+   "ts": 1797523870000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Alman Silahlı Kuvvetlerinden Rheinmetall'e 1 milyar avroyu aşan mühimmat siparişi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/alman-silahli-kuvvetlerinden-rheinmetalle-1-milyar-avroyu-asan-muhimmat-siparisi/4163010",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797523659000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "kaynak": "CNBC",
+   "ts": 1797523478000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "We're adding to our position in a consumer stock that's out of favor",
+   "link": "https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html",
+   "kaynak": "CNBC",
+   "ts": 1797523464000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1209,64 +1398,10 @@
    "puan": 3
   },
   {
-   "baslik": "Aramark, İspanyol tedarik firması Coperama’yı satın aldı",
-   "link": "https://tr.investing.com/news/company-news/aramark-ispanyol-tedarik-firmas-coperamay-satn-ald-93CH-4199132",
-   "kaynak": "Investing TR",
-   "ts": 1797522068000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-   "kaynak": "CNBC",
-   "ts": 1797522036000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Fitch, Japonya’nın kredi notunu ’A’ olarak teyit etti: Enflasyon borç düşüşünü destekliyor",
-   "link": "https://tr.investing.com/news/world-news/fitch-japonyann-kredi-notunu-a-olarak-teyit-etti-enflasyon-borc-dususunu-destekliyor-4199131",
-   "kaynak": "Investing TR",
-   "ts": 1797521989000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
-  },
-  {
-   "baslik": "Fed’in Goolsbee’si: Yapay zeka talebi kalıcı enflasyon riski yaratıyor",
-   "link": "https://tr.investing.com/news/economy-news/fedin-goolsbeesi-yapay-zeka-talebi-kalc-enflasyon-riski-yaratyor-4199123",
-   "kaynak": "Investing TR",
-   "ts": 1797521755000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 6
-  },
-  {
-   "baslik": "Thinkorswim arızası ikinci güne taşındı, Schwab yatırımcıları çaresiz kaldı",
-   "link": "https://tr.investing.com/news/stock-market-news/thinkorswim-arzas-ikinci-gune-tasnd-schwab-yatrmclar-caresiz-kald-4199122",
-   "kaynak": "Investing TR",
-   "ts": 1797521733000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Borsa günü yükselişle tamamladı",
    "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4162972",
    "kaynak": "AA Ekonomi",
    "ts": 1797521639000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Vanguard S&P 500 ETF bugün neden yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/vanguard-sp-500-etf-bugun-neden-yukseliyor-93CH-4199118",
-   "kaynak": "Investing TR",
-   "ts": 1797521562000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
@@ -1290,51 +1425,6 @@
    "puan": 1
   },
   {
-   "baslik": "Direxion Daily Semiconductor Bull 3X Shares bugün neden yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/direxion-daily-semiconductor-bull-3x-shares-bugun-neden-yukseliyor-93CH-4199114",
-   "kaynak": "Investing TR",
-   "ts": 1797521365000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "SPDR S&P 500 ETF Trust bugün neden yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/spdr-sp-500-etf-trust-bugun-neden-yukseliyor-93CH-4199113",
-   "kaynak": "Investing TR",
-   "ts": 1797521322000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Invesco QQQ bugün neden yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/invesco-qqq-bugun-neden-yukseliyor-93CH-4199111",
-   "kaynak": "Investing TR",
-   "ts": 1797521221000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Velocity Financial, Toorak Capital platform satın alımını tamamladı",
-   "link": "https://tr.investing.com/news/company-news/velocity-financial-toorak-capital-platform-satn-almn-tamamlad-93CH-4199108",
-   "kaynak": "Investing TR",
-   "ts": 1797521123000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Jefferies’ten 2027 için en iyi ABD moda hisse senetleri",
-   "link": "https://tr.investing.com/news/stock-market-news/jefferiesten-2027-icin-en-iyi-abd-moda-hisse-senetleri-4199109",
-   "kaynak": "Investing TR",
-   "ts": 1797521061000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Micron'dan New York'ta 25 milyar dolarlık çip yatırımı",
    "link": "https://www.bloomberght.com/micron-dan-new-york-ta-25-milyar-dolarlik-cip-yatirimi-3798128",
    "kaynak": "Bloomberg HT",
@@ -1344,22 +1434,13 @@
    "puan": 1
   },
   {
-   "baslik": "Opet, AB'nin Rusya'ya karşı yaptırım paketi kapsamında listeye alındı",
-   "link": "https://www.bloomberght.com/opet-ab-nin-rusya-ya-karsi-yaptirim-paketi-kapsaminda-listeye-alindi-3798127",
+   "baslik": "AB'nin Rusya'ya karşı yaptırım paketinde Opet kararı",
+   "link": "https://www.bloomberght.com/ab-nin-rusya-ya-karsi-yaptirim-paketinde-opet-karari-3798127",
    "kaynak": "Bloomberg HT",
    "ts": 1797520462000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-   "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-   "kaynak": "CNBC",
-   "ts": 1797520268000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -1407,15 +1488,6 @@
    "puan": 0
   },
   {
-   "baslik": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "kaynak": "CNBC",
-   "ts": 1797517928000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 6
-  },
-  {
    "baslik": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
    "kaynak": "CNBC",
@@ -1452,15 +1524,6 @@
    "puan": 0
   },
   {
-   "baslik": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-   "link": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
-   "kaynak": "CNBC",
-   "ts": 1797516241000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Türkiye turizmde sıra atladı",
    "link": "https://www.bloomberght.com/turkiye-turizmde-sira-atladi-3798107",
    "kaynak": "Bloomberg HT",
@@ -1477,15 +1540,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "kaynak": "CNBC",
-   "ts": 1797515601000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
@@ -1621,15 +1675,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 5
-  },
-  {
-   "baslik": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-   "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-   "kaynak": "CNBC",
-   "ts": 1797508801000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Faizi değiştirmeyen İngiltere'den Şubat sinyali",
@@ -1983,15 +2028,6 @@
    "puan": 0
   },
   {
-   "baslik": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-   "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-   "kaynak": "CNBC",
-   "ts": 1797494466000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "\"ABD Dışişleri Bakanlığı Nvidia'yı aylar önce uyardı\"",
    "link": "https://www.bloomberght.com/abd-disisleri-bakanligi-nvidia-yi-aylar-once-uyardi-3797988",
    "kaynak": "Bloomberg HT",
@@ -2091,24 +2127,6 @@
    "puan": 0
   },
   {
-   "baslik": "Vergi Denetim Kurulu 100 müfettiş yardımcısı alacak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/vergi-denetim-kurulu-100-mufettis-yardimcisi-alacak/4162167",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797489804000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Mevzuata aykırı indirimli satış reklamlarına yıl başından beri 47 milyon lirayı aşan ceza",
-   "link": "https://www.aa.com.tr/tr/ekonomi/mevzuata-aykiri-indirimli-satis-reklamlarina-yil-basindan-beri-47-milyon-lirayi-asan-ceza/4162156",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797489043000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Dolar ne kadar oldu? 17 Aralık 2026, Dolar kurunda son durum ne?",
    "link": "https://www.bloomberght.com/dolar-ne-kadar-oldu-17-aralik-2026-dolar-kurunda-son-durum-ne-pkh2-3797970",
    "kaynak": "Bloomberg HT",
@@ -2190,15 +2208,6 @@
    "puan": 0
   },
   {
-   "baslik": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-   "link": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
-   "kaynak": "CNBC",
-   "ts": 1797462842000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
    "kaynak": "CNBC Finance",
@@ -2260,15 +2269,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "Samsung'dan ABD'de 133 milyar dolarlık çip yatırımı",
-   "link": "https://www.bloomberght.com/samsung-dan-abd-de-133-milyar-dolarlik-cip-yatirimi-3797953",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797447531000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   }
  ],
  "analiz": {
@@ -2277,40 +2277,41 @@
     "sembol": "META",
     "ad": "Meta",
     "piyasa": "ABD",
-    "fiyat": 700.44,
+    "fiyat": 707.0,
     "para": "USD",
-    "h1": 7.87,
-    "a1": 13.18,
-    "rsi": 62.8,
-    "sma50": 649.8,
-    "sma200": 627.79,
-    "zirveUzak": -9.92,
+    "h1": 8.88,
+    "a1": 14.24,
+    "rsi": 63.9,
+    "sma50": 649.93,
+    "sma200": 627.82,
+    "zirveUzak": -9.08,
     "skor": 3.0,
     "gorunum": "Olumlu",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 63: nötr bölge",
-     "Son bir ayda +13,2% (güçlü momentum)"
+     "RSI 64: nötr bölge",
+     "Son bir ayda +14,2% (güçlü momentum)"
     ],
-    "vol": 49.0,
+    "vol": 49.6,
     "risk": "Yüksek",
     "dikkat": [
-     "Yüksek oynaklık (yıllık ~%49); fiyat sert dalgalanabilir"
+     "Yüksek oynaklık (yıllık ~%50); fiyat sert dalgalanabilir",
+     "Son bir haftada +8,9%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
     "sembol": "AMZN",
     "ad": "Amazon",
     "piyasa": "ABD",
-    "fiyat": 258.75,
+    "fiyat": 258.76,
     "para": "USD",
     "h1": 3.55,
-    "a1": 0.33,
+    "a1": 0.34,
     "rsi": 52.8,
     "sma50": 256.37,
     "sma200": 249.48,
-    "zirveUzak": -8.9,
+    "zirveUzak": -8.89,
     "skor": 2.0,
     "gorunum": "Olumlu",
     "nedenler": [
@@ -2373,26 +2374,26 @@
     "sembol": "TSLA",
     "ad": "Tesla",
     "piyasa": "ABD",
-    "fiyat": 375.7,
+    "fiyat": 378.08,
     "para": "USD",
-    "h1": 8.0,
-    "a1": -1.16,
-    "rsi": 49.3,
-    "sma50": 381.23,
-    "sma200": 379.13,
-    "zirveUzak": -23.13,
+    "h1": 8.68,
+    "a1": -0.53,
+    "rsi": 50.1,
+    "sma50": 381.28,
+    "sma200": 379.15,
+    "zirveUzak": -22.64,
     "skor": 0.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 49: nötr bölge"
+     "RSI 50: nötr bölge"
     ],
-    "vol": 71.9,
+    "vol": 72.2,
     "risk": "Yüksek",
     "dikkat": [
      "Yüksek oynaklık (yıllık ~%72); fiyat sert dalgalanabilir",
-     "Son bir haftada +8,0%; sert yükselişlerden sonra düzeltme sık görülür"
+     "Son bir haftada +8,7%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
@@ -2445,23 +2446,23 @@
     "sembol": "AAPL",
     "ad": "Apple",
     "piyasa": "ABD",
-    "fiyat": 326.65,
+    "fiyat": 328.9,
     "para": "USD",
-    "h1": -4.33,
-    "a1": -7.18,
-    "rsi": 32.5,
-    "sma50": 345.5,
-    "sma200": 310.25,
-    "zirveUzak": -8.89,
+    "h1": -3.67,
+    "a1": -6.54,
+    "rsi": 35.4,
+    "sma50": 345.55,
+    "sma200": 310.26,
+    "zirveUzak": -8.27,
     "skor": -1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 33: nötr bölge",
-     "Son bir ayda -7,2% (zayıf momentum)"
+     "RSI 35: nötr bölge",
+     "Son bir ayda -6,5% (zayıf momentum)"
     ],
-    "vol": 20.0,
+    "vol": 20.2,
     "risk": "Düşük",
     "dikkat": []
    },
@@ -2469,23 +2470,23 @@
     "sembol": "MSFT",
     "ad": "Microsoft",
     "piyasa": "ABD",
-    "fiyat": 438.65,
+    "fiyat": 441.36,
     "para": "USD",
-    "h1": -0.67,
-    "a1": -13.35,
-    "rsi": 36.8,
-    "sma50": 503.23,
-    "sma200": 449.18,
-    "zirveUzak": -21.08,
+    "h1": -0.05,
+    "a1": -12.82,
+    "rsi": 38.1,
+    "sma50": 503.28,
+    "sma200": 449.2,
+    "zirveUzak": -20.59,
     "skor": -1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 37: nötr bölge",
-     "Son bir ayda -13,4% (zayıf momentum)"
+     "RSI 38: nötr bölge",
+     "Son bir ayda -12,8% (zayıf momentum)"
     ],
-    "vol": 34.1,
+    "vol": 34.9,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2517,23 +2518,23 @@
     "sembol": "GOOGL",
     "ad": "Alphabet",
     "piyasa": "ABD",
-    "fiyat": 277.39,
+    "fiyat": 278.33,
     "para": "USD",
-    "h1": 1.99,
-    "a1": -1.0,
-    "rsi": 46.1,
-    "sma50": 298.76,
+    "h1": 2.33,
+    "a1": -0.67,
+    "rsi": 46.7,
+    "sma50": 298.78,
     "sma200": 334.27,
-    "zirveUzak": -31.1,
+    "zirveUzak": -30.87,
     "skor": -2.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 46: nötr bölge",
-     "52 haftalık zirvenin -31,1% altında"
+     "RSI 47: nötr bölge",
+     "52 haftalık zirvenin -30,9% altında"
     ],
-    "vol": 42.7,
+    "vol": 43.0,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2565,27 +2566,28 @@
     "sembol": "NVDA",
     "ad": "NVIDIA",
     "piyasa": "ABD",
-    "fiyat": 133.97,
+    "fiyat": 136.47,
     "para": "USD",
-    "h1": 6.69,
-    "a1": -13.82,
-    "rsi": 41.3,
-    "sma50": 175.85,
-    "sma200": 199.12,
-    "zirveUzak": -44.0,
+    "h1": 8.68,
+    "a1": -12.21,
+    "rsi": 43.0,
+    "sma50": 175.9,
+    "sma200": 199.13,
+    "zirveUzak": -42.95,
     "skor": -3.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 41: nötr bölge",
-     "Son bir ayda -13,8% (zayıf momentum)",
-     "52 haftalık zirvenin -44,0% altında"
+     "RSI 43: nötr bölge",
+     "Son bir ayda -12,2% (zayıf momentum)",
+     "52 haftalık zirvenin -43,0% altında"
     ],
-    "vol": 120.6,
+    "vol": 122.1,
     "risk": "Yüksek",
     "dikkat": [
-     "Yüksek oynaklık (yıllık ~%121); fiyat sert dalgalanabilir"
+     "Yüksek oynaklık (yıllık ~%122); fiyat sert dalgalanabilir",
+     "Son bir haftada +8,7%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
