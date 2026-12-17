@@ -1,49 +1,44 @@
 {
- "guncelleme": "2026-12-17T06:45:41+00:00",
+ "guncelleme": "2026-12-17T07:44:48+00:00",
  "trader": "Efe",
  "uniqueCode": "245FCB23F543F467",
- "bakiye": 32986.35637772628,
+ "bakiye": 32995.285419646076,
  "acik": [
-  {
-   "subPosId": "4026614509154144256",
-   "instId": "LIT-USDT-SWAP",
-   "posSide": "short",
-   "lever": "3",
-   "openAvgPx": "2.459",
-   "markPx": "2.4503",
-   "uplRatio": "0.0106140707604719",
-   "upl": "26.535000000000466",
-   "margin": "2491.1383333333333",
-   "openTime": "1797476465405",
-   "subPos": "3050",
-   "mgnMode": "cross",
-   "liqPx": "",
-   "notionalUsd": "7463.77429465",
-   "tpTriggerPx": "",
-   "slTriggerPx": "",
-   "oran": 0.07552
-  },
   {
    "subPosId": "4083720545216040964",
    "instId": "BTC-USDT-SWAP",
    "posSide": "long",
    "lever": "5",
    "openAvgPx": "50953.1280011968121278",
-   "markPx": "45202.7",
-   "uplRatio": "-0.564286063169836",
-   "upl": "-761.931710158578",
+   "markPx": "45237.7",
+   "uplRatio": "-0.5608515340866382",
+   "upl": "-757.2942101585779",
    "margin": "2593.3569744593732077",
    "openTime": "1794474766652",
    "subPos": "13.25",
    "mgnMode": "isolated",
    "liqPx": "",
-   "notionalUsd": "5981.6314785025",
+   "notionalUsd": "5986.682575795",
    "tpTriggerPx": "",
    "slTriggerPx": "",
-   "oran": 0.078619
+   "oran": 0.078598
   }
  ],
  "gecmis": [
+  {
+   "subPosId": "4193433779421917185",
+   "instId": "LIT-USDT-SWAP",
+   "posSide": "short",
+   "lever": "3.0",
+   "openAvgPx": "2.459",
+   "closeAvgPx": "2.4486522950819672",
+   "pnl": "31.56050000000004",
+   "pnlRatio": "0.0116324868224441",
+   "openTime": "1797476465405",
+   "closeTime": "1797491159185",
+   "subPos": "3050",
+   "mgnMode": "cross"
+  },
   {
    "subPosId": "4092713482729889794",
    "instId": "BTC-USDT-SWAP",
@@ -449,23 +444,19 @@
    "closeTime": "1793898620754",
    "subPos": "3289",
    "mgnMode": "cross"
-  },
-  {
-   "subPosId": "4067202324904349697",
-   "instId": "LIT-USDT-SWAP",
-   "posSide": "short",
-   "lever": "3.0",
-   "openAvgPx": "3.3610560286866877",
-   "closeAvgPx": "3.3253",
-   "pnl": "159.5434000000005174",
-   "pnlRatio": "0.0318844787122609",
-   "openTime": "1793714474902",
-   "closeTime": "1793838437846",
-   "subPos": "4462",
-   "mgnMode": "cross"
   }
  ],
  "olaylar": [
+  {
+   "ts": 1797493488090,
+   "tip": "kapatti",
+   "instId": "LIT-USDT-SWAP",
+   "posSide": "short",
+   "lever": "3",
+   "fiyat": "2.4503",
+   "pnlRatio": null,
+   "subPosId": "4026614509154144256"
+  },
   {
    "ts": 1797476465405,
    "tip": "acti",
