@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-17T03:54:51+00:00",
+ "guncelleme": "2026-12-17T04:58:29+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.2919,
-   "degisim": 0.11
+   "deger": 51.3031,
+   "degisim": 0.13
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.881,
-   "degisim": -0.53
+   "deger": 54.8379,
+   "degisim": -0.61
   },
   {
    "ad": "Gram altın",
-   "deger": 6092.17,
-   "degisim": 1.64
+   "deger": 6101.25,
+   "degisim": 1.79
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45058.19,
-   "degisim": 1.86
+   "deger": 44954.0,
+   "degisim": 1.63
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -4.02
   },
   "AVAX-USD": {
-   "fiyat": 5.818,
+   "fiyat": 5.795,
    "para": "USD",
-   "degisim": 5.87
+   "degisim": 5.45
   },
   "BIMAS.IS": {
    "fiyat": 382.75,
@@ -69,9 +69,9 @@
    "degisim": -1.35
   },
   "BTC-USD": {
-   "fiyat": 45058.19,
+   "fiyat": 44954.0,
    "para": "USD",
-   "degisim": 1.86
+   "degisim": 1.63
   },
   "CCOLA.IS": {
    "fiyat": 79.45,
@@ -99,14 +99,14 @@
    "degisim": -2.25
   },
   "ETH-USD": {
-   "fiyat": 1395.74,
+   "fiyat": 1394.59,
    "para": "USD",
-   "degisim": 1.17
+   "degisim": 1.09
   },
   "EURTRY=X": {
-   "fiyat": 54.881,
+   "fiyat": 54.8379,
    "para": "TRY",
-   "degisim": -0.53
+   "degisim": -0.61
   },
   "GARAN.IS": {
    "fiyat": 136.1,
@@ -114,14 +114,14 @@
    "degisim": -1.23
   },
   "GBPTRY=X": {
-   "fiyat": 65.4873,
+   "fiyat": 65.5106,
    "para": "TRY",
-   "degisim": -0.54
+   "degisim": -0.5
   },
   "GC=F": {
-   "fiyat": 3694.3,
+   "fiyat": 3699.0,
    "para": "USD",
-   "degisim": 1.53
+   "degisim": 1.65
   },
   "GDXW": {
    "fiyat": 28.345,
@@ -159,9 +159,9 @@
    "degisim": -1.66
   },
   "MINA-USD": {
-   "fiyat": 0.035111,
+   "fiyat": 0.035253,
    "para": "USD",
-   "degisim": 2.51
+   "degisim": 2.93
   },
   "MSFT": {
    "fiyat": 422.29,
@@ -189,9 +189,9 @@
    "degisim": -5.76
   },
   "SOL-USD": {
-   "fiyat": 55.42,
+   "fiyat": 55.45,
    "para": "USD",
-   "degisim": 1.01
+   "degisim": 1.06
   },
   "THYAO.IS": {
    "fiyat": 327.75,
@@ -209,9 +209,9 @@
    "degisim": 0.46
   },
   "USDTRY=X": {
-   "fiyat": 51.2919,
+   "fiyat": 51.3031,
    "para": "TRY",
-   "degisim": 0.11
+   "degisim": 0.13
   },
   "VEYAS.IS": {
    "fiyat": 72.0,
@@ -219,9 +219,9 @@
    "degisim": -2.04
   },
   "XRP-USD": {
-   "fiyat": 0.7434,
+   "fiyat": 0.7435,
    "para": "USD",
-   "degisim": 0.28
+   "degisim": 0.3
   },
   "XU100.IS": {
    "fiyat": 10707.79,
@@ -244,9 +244,9 @@
    "degisim": 1.48
   },
   "GRAM_ALTIN": {
-   "fiyat": 6092.17,
+   "fiyat": 6101.25,
    "para": "TRY",
-   "degisim": 1.64
+   "degisim": 1.79
   }
  },
  "usdtry_gecmis": {
@@ -1187,9 +1187,90 @@
   "2026-12-14": 51.2009,
   "2026-12-15": 51.1574,
   "2026-12-16": 51.2349,
-  "2026-12-17": 51.3011
+  "2026-12-17": 51.2892
  },
  "haberler": [
+  {
+   "baslik": "LifeMD yönetim kurulu üyesi şirket hissesi satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lifemd-yonetim-kurulu-uyesi-sirket-hissesi-satn-ald-93CH-4198192",
+   "kaynak": "Investing TR",
+   "ts": 1797482142000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Sprouts Farmers Market CEO’su şirket hisselerinden 991.839 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/sprouts-farmers-market-ceosu-sirket-hisselerinden-991839-dolar-degerinde-sats-yapt-93CH-4198191",
+   "kaynak": "Investing TR",
+   "ts": 1797481967000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Jack in the Box COO, 23.247 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/jack-in-the-box-coo-23247-dolarlk-hisse-satt-93CH-4198190",
+   "kaynak": "Investing TR",
+   "ts": 1797481954000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Towerview, Gyrodyne hisselerinde 4.350 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/towerview-gyrodyne-hisselerinde-4350-dolar-degerinde-alm-yapt-93CH-4198189",
+   "kaynak": "Investing TR",
+   "ts": 1797481929000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "ContextLogic yöneticisi Paul S. Levy, şirket hisselerinden 967.809 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/contextlogic-yoneticisi-paul-s-levy-sirket-hisselerinden-967809-dolar-degerinde-alm-yapt-93CH-4198188",
+   "kaynak": "Investing TR",
+   "ts": 1797481926000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Singapur’un petrol dışı ihracatı Kasım’da beklentilerin altında kaldı",
+   "link": "https://tr.investing.com/news/economic-indicators/singapurun-petrol-ds-ihracat-kasmda-beklentilerin-altnda-kald-4198187",
+   "kaynak": "Investing TR",
+   "ts": 1797481441000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Lee Enterprises yöneticisi 41.415 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lee-enterprises-yoneticisi-41415-dolarlk-hisse-satn-ald-93CH-4198185",
+   "kaynak": "Investing TR",
+   "ts": 1797481036000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Boyd Gaming yönetim kurulu üyesi Spadafor, 50.000 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/boyd-gaming-yonetim-kurulu-uyesi-spadafor-50000-dolarlk-hisse-satt-93CH-4198184",
+   "kaynak": "Investing TR",
+   "ts": 1797480137000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Gilead, Arcus Biosciences hisselerini 86 milyon dolara sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/gilead-arcus-biosciences-hisselerini-86-milyon-dolara-satt-93CH-4198183",
+   "kaynak": "Investing TR",
+   "ts": 1797480113000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
    "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
@@ -1198,6 +1279,15 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Airbnb CEO Brian Chesky, 45,45 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/airbnb-ceo-brian-chesky-4545-milyon-dolarlk-hisse-satt-93CH-4198179",
+   "kaynak": "Investing TR",
+   "ts": 1797479247000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
   },
   {
    "baslik": "Beyond the hype: The race to bring robots into everyday life in Asia",
@@ -1209,87 +1299,6 @@
    "puan": 0
   },
   {
-   "baslik": "Samsung Electronics hisseleri neden bugün yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/samsung-electronics-hisseleri-neden-bugun-yukseliyor-93CH-4198177",
-   "kaynak": "Investing TR",
-   "ts": 1797478828000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Hafıza devi bugün rapor veriyor: YZ’nin seçtiği bu hisse daha sessiz bir fırsat mı?",
-   "link": "https://tr.investing.com/news/stock-market-news/hafza-devi-bugun-rapor-veriyor-yznin-sectigi-bu-hisse-daha-sessiz-bir-frsat-m-4198176",
-   "kaynak": "Investing TR",
-   "ts": 1797478521000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Mbx Biosciences CEO’su 1,24 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/mbx-biosciences-ceosu-124-milyon-dolarlk-hisse-satt-93CH-4198175",
-   "kaynak": "Investing TR",
-   "ts": 1797478328000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Çip hisselerindeki yükselişle Asya borsaları toparlandı; merkez bankası kararları bekleniyor",
-   "link": "https://tr.investing.com/news/stock-market-news/cip-hisselerindeki-yukselisle-asya-borsalar-toparland-merkez-bankas-kararlar-bekleniyor-4198172",
-   "kaynak": "Investing TR",
-   "ts": 1797477725000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
-  },
-  {
-   "baslik": "Marqeta yöneticisi 4,88 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/marqeta-yoneticisi-488-milyon-dolarlk-hisse-satt-93CH-4198171",
-   "kaynak": "Investing TR",
-   "ts": 1797477433000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Zoom CEO Eric Yuan, şirkete ait yaklaşık 2 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/zoom-ceo-eric-yuan-sirkete-ait-yaklask-2-milyon-dolarlk-hisse-satt-93CH-4198170",
-   "kaynak": "Investing TR",
-   "ts": 1797477430000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ring Energy CEO’su McKinney, şirket hisselerinden 45.635 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ring-energy-ceosu-mckinney-sirket-hisselerinden-45635-dolar-degerinde-alm-yapt-93CH-4198169",
-   "kaynak": "Investing TR",
-   "ts": 1797477423000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Lumexa Imaging CEO’su Caitlin Zulla 107.573 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lumexa-imaging-ceosu-caitlin-zulla-107573-dolarlk-hisse-satt-93CH-4198168",
-   "kaynak": "Investing TR",
-   "ts": 1797477414000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Lumexa Imaging yöneticisi 6.087 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lumexa-imaging-yoneticisi-6087-dolarlk-hisse-satt-93CH-4198167",
-   "kaynak": "Investing TR",
-   "ts": 1797476782000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Plastik poşet fiyatı yeni yılda 1 lira 30 kuruş olacak",
    "link": "https://www.aa.com.tr/tr/ekonomi/plastik-poset-fiyati-yeni-yilda-1-lira-30-kurus-olacak/4162093",
    "kaynak": "AA Ekonomi",
@@ -1297,15 +1306,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Lumexa Imaging CFO, vergi yükümlülüğü için 33.286 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lumexa-imaging-cfo-vergi-yukumlulugu-icin-33286-dolarlk-hisse-satt-93CH-4198166",
-   "kaynak": "Investing TR",
-   "ts": 1797476558000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
