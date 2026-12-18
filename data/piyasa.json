@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-18T04:58:54+00:00",
+ "guncelleme": "2026-12-18T05:54:28+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.3978,
-   "degisim": 0.28
+   "deger": 51.3691,
+   "degisim": 0.22
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1362,
-   "degisim": 0.7
+   "deger": 55.2176,
+   "degisim": 0.85
   },
   {
    "ad": "Gram altın",
-   "deger": 6096.48,
-   "degisim": -0.94
+   "deger": 6100.34,
+   "degisim": -0.88
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 44579.95,
-   "degisim": 1.34
+   "deger": 44748.5,
+   "degisim": 1.73
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.72
   },
   "AVAX-USD": {
-   "fiyat": 5.891,
+   "fiyat": 5.896,
    "para": "USD",
-   "degisim": 3.82
+   "degisim": 3.91
   },
   "BIMAS.IS": {
    "fiyat": 392.25,
@@ -69,9 +69,9 @@
    "degisim": -0.88
   },
   "BTC-USD": {
-   "fiyat": 44579.95,
+   "fiyat": 44748.5,
    "para": "USD",
-   "degisim": 1.34
+   "degisim": 1.73
   },
   "CCOLA.IS": {
    "fiyat": 80.2,
@@ -99,14 +99,14 @@
    "degisim": -0.4
   },
   "ETH-USD": {
-   "fiyat": 1425.1,
+   "fiyat": 1428.83,
    "para": "USD",
-   "degisim": 4.88
+   "degisim": 5.15
   },
   "EURTRY=X": {
-   "fiyat": 55.1362,
+   "fiyat": 55.2176,
    "para": "TRY",
-   "degisim": 0.7
+   "degisim": 0.85
   },
   "GARAN.IS": {
    "fiyat": 138.7,
@@ -114,14 +114,14 @@
    "degisim": 1.02
   },
   "GBPTRY=X": {
-   "fiyat": 65.6935,
+   "fiyat": 65.7508,
    "para": "TRY",
-   "degisim": 0.33
+   "degisim": 0.42
   },
   "GC=F": {
-   "fiyat": 3689.3,
+   "fiyat": 3693.7,
    "para": "USD",
-   "degisim": -1.21
+   "degisim": -1.1
   },
   "GDXW": {
    "fiyat": 28.9545,
@@ -159,9 +159,9 @@
    "degisim": 1.52
   },
   "MINA-USD": {
-   "fiyat": 0.03678,
+   "fiyat": 0.036429,
    "para": "USD",
-   "degisim": 7.43
+   "degisim": 6.41
   },
   "MSFT": {
    "fiyat": 439.2,
@@ -189,9 +189,9 @@
    "degisim": 3.29
   },
   "SOL-USD": {
-   "fiyat": 55.42,
+   "fiyat": 55.61,
    "para": "USD",
-   "degisim": 2.34
+   "degisim": 2.69
   },
   "THYAO.IS": {
    "fiyat": 331.0,
@@ -209,9 +209,9 @@
    "degisim": 2.26
   },
   "USDTRY=X": {
-   "fiyat": 51.3978,
+   "fiyat": 51.3691,
    "para": "TRY",
-   "degisim": 0.28
+   "degisim": 0.22
   },
   "VEYAS.IS": {
    "fiyat": 76.85,
@@ -219,9 +219,9 @@
    "degisim": -1.16
   },
   "XRP-USD": {
-   "fiyat": 0.7613,
+   "fiyat": 0.7615,
    "para": "USD",
-   "degisim": 3.85
+   "degisim": 3.88
   },
   "XU100.IS": {
    "fiyat": 10891.46,
@@ -244,9 +244,9 @@
    "degisim": 4.14
   },
   "GRAM_ALTIN": {
-   "fiyat": 6096.48,
+   "fiyat": 6100.34,
    "para": "TRY",
-   "degisim": -0.94
+   "degisim": -0.88
   }
  },
  "usdtry_gecmis": {
@@ -1187,98 +1187,143 @@
   "2026-12-15": 51.1574,
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
-  "2026-12-18": 51.3939
+  "2026-12-18": 51.4117
  },
  "haberler": [
   {
-   "baslik": "SoundHound AI’ın COO’su vergi yükümlülükleri için hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ain-coosu-vergi-yukumlulukleri-icin-hisse-satt-93CH-4199577",
+   "baslik": "Taksicilerin hasılat esaslı vergilemeden yararlanmasına ilişkin tebliğ Resmi Gazete'de",
+   "link": "https://www.aa.com.tr/tr/ekonomi/taksicilerin-hasilat-esasli-vergilemeden-yararlanmasina-iliskin-teblig-resmi-gazetede/4163326",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797572834000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Beta Bionics yöneticisi şirkete ait 138.643 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/beta-bionics-yoneticisi-sirkete-ait-138643-dolarlk-hisse-satt-93CH-4199600",
    "kaynak": "Investing TR",
-   "ts": 1797569217000,
+   "ts": 1797571991000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Star Equity Holdings CEO, tercihli hisselerden 18.100 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/star-equity-holdings-ceo-tercihli-hisselerden-18100-dolar-degerinde-sats-yapt-93CH-4199599",
+   "kaynak": "Investing TR",
+   "ts": 1797571988000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "ABD'de çip politikaları tartışması",
+   "link": "https://www.bloomberght.com/abd-de-cip-politikalari-tartismasi-3798188",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797571960000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Thomas James, Raymond James Financial hisselerinden 19,41 milyon dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/thomas-james-raymond-james-financial-hisselerinden-1941-milyon-dolar-degerinde-sats-yapt-93CH-4199597",
+   "kaynak": "Investing TR",
+   "ts": 1797571955000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Chime Financial yöneticisi James Feuille 14 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/chime-financial-yoneticisi-james-feuille-14-milyon-dolarlk-hisse-satt-93CH-4199596",
+   "kaynak": "Investing TR",
+   "ts": 1797571954000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Goldman Sachs, yakıt maliyetleri düşerken 2027 için üç havacılık hissesi seçti",
+   "link": "https://tr.investing.com/news/stock-market-news/goldman-sachs-yakt-maliyetleri-duserken-2027-icin-uc-havaclk-hissesi-secti-4199598",
+   "kaynak": "Investing TR",
+   "ts": 1797571917000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Kuaishou Technology hisseleri neden düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/kuaishou-technology-hisseleri-neden-dusuyor-93CH-4199594",
+   "kaynak": "Investing TR",
+   "ts": 1797571916000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "SoundHound AI CEO, vergi yükümlülüğü için 392.145 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ai-ceo-vergi-yukumlulugu-icin-392145-dolarlk-hisse-satt-93CH-4199576",
+   "baslik": "Küresel piyasalar yapay zekada iyimser tarafa geçti",
+   "link": "https://www.bloomberght.com/kuresel-piyasalar-yapay-zekada-iyimser-tarafa-gecti-3798187",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797571673000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Protagonist Therapeutics yöneticisi 4,3 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/protagonist-therapeutics-yoneticisi-43-milyon-dolarlk-hisse-satt-93CH-4199591",
    "kaynak": "Investing TR",
-   "ts": 1797569213000,
+   "ts": 1797571299000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "SoundHound AI yöneticisi 44.572 adet A sınıfı hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ai-yoneticisi-44572-adet-a-snf-hisse-satt-93CH-4199573",
+   "baslik": "Renesas Electronics, ABD’li Aras’ı 2,25 milyar dolara satın alıyor",
+   "link": "https://tr.investing.com/news/stock-market-news/renesas-electronics-abdli-aras-225-milyar-dolara-satn-alyor-4199590",
    "kaynak": "Investing TR",
-   "ts": 1797568346000,
+   "ts": 1797571074000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Palantir yönetim kurulu üyesi Moore, 2,87 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/palantir-yonetim-kurulu-uyesi-moore-287-milyon-dolarlk-hisse-satt-93CH-4199574",
+   "baslik": "Oric Pharmaceuticals’ın CMO’su vergi için 102.606 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/oric-pharmaceuticalsn-cmosu-vergi-icin-102606-dolarlk-hisse-satt-93CH-4199588",
    "kaynak": "Investing TR",
-   "ts": 1797568346000,
+   "ts": 1797571056000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "SoundHound AI yöneticisi James Ming Hom, 106.972 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ai-yoneticisi-james-ming-hom-106972-dolarlk-hisse-satt-93CH-4199575",
+   "baslik": "Oric Pharmaceuticals CEO’su vergi için 349.882 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/oric-pharmaceuticals-ceosu-vergi-icin-349882-dolarlk-hisse-satt-93CH-4199587",
    "kaynak": "Investing TR",
-   "ts": 1797568346000,
+   "ts": 1797571045000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "NextNav CEO Mariam Sorond, şirkete ait 24.120 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/nextnav-ceo-mariam-sorond-sirkete-ait-24120-dolarlk-hisse-satt-93CH-4199572",
-   "kaynak": "Investing TR",
-   "ts": 1797568310000,
-   "bolge": "tr",
+   "baslik": "How managers can coach their teams as AI changes the job",
+   "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+   "kaynak": "CNBC",
+   "ts": 1797570061000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "Vaxcyte’ın finans SVP’si Elvia Cowan, 782.188 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/vaxcyten-finans-svpsi-elvia-cowan-782188-dolarlk-hisse-satt-93CH-4199571",
-   "kaynak": "Investing TR",
-   "ts": 1797567444000,
-   "bolge": "tr",
+   "baslik": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+   "kaynak": "CNBC",
+   "ts": 1797570052000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Sembcorp destekli Senoko, Singapur’da 1,92 milyar dolarlık yatırım planlıyor",
-   "link": "https://tr.investing.com/news/stock-market-news/sembcorp-destekli-senoko-singapurda-192-milyar-dolarlk-yatrm-planlyor-4199570",
-   "kaynak": "Investing TR",
-   "ts": 1797567357000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "BOJ faiz artışının ardından yen kazanımlarını koruyor, dolar sekizinci haftalık yükselişe göz kırpıyor",
-   "link": "https://tr.investing.com/news/forex-news/boj-faiz-artsnn-ardndan-yen-kazanmlarn-koruyor-dolar-sekizinci-haftalk-yukselise-goz-krpyor-4199566",
-   "kaynak": "Investing TR",
-   "ts": 1797566785000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Travere Therapeutics yöneticisi Ron Squarer 1,65 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/travere-therapeutics-yoneticisi-ron-squarer-165-milyon-dolarlk-hisse-satt-93CH-4199564",
-   "kaynak": "Investing TR",
-   "ts": 1797566585000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
    "baslik": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
@@ -1486,24 +1531,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-   "kaynak": "CNBC",
-   "ts": 1797542003000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-   "kaynak": "CNBC",
-   "ts": 1797541837000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Erakçi: Yaptırımlar arttıkça müzakere şartlarımız ağırlaşacak",
@@ -2208,15 +2235,6 @@
    "puan": 1
   },
   {
-   "baslik": "Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/hurmuzde-artan-saldirilarla-petrolun-yolu-uzadi-faturasi-kabardi/4162280",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797494950000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Denizbank 388 milyon dolar tutarında kaynak temin etti",
    "link": "https://www.bloomberght.com/denizbank-388-milyon-dolar-tutarinda-kaynak-temin-etti-3797990",
    "kaynak": "Bloomberg HT",
@@ -2239,24 +2257,6 @@
    "link": "https://www.bloomberght.com/abd-disisleri-bakanligi-nvidia-yi-aylar-once-uyardi-3797988",
    "kaynak": "Bloomberg HT",
    "ts": 1797493539000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Altın fiyatı teknoloji hisselerindeki yükselişe eşlik etti",
-   "link": "https://www.bloomberght.com/altin-fiyati-teknoloji-hisselerindeki-yukselise-eslik-etti-3797987",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797492463000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Konut satışlarında yıllık düşüş serisi 5. ayında",
-   "link": "https://www.bloomberght.com/konut-satislari-kasim-da-yuzde-11-4-azaldi-3797985",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797491038000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
