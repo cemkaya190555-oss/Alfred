@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-18T01:15:58+00:00",
+ "guncelleme": "2026-12-18T02:05:03+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.3532,
-   "degisim": 0.19
+   "deger": 51.4052,
+   "degisim": 0.29
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.238,
-   "degisim": 0.89
+   "deger": 55.1653,
+   "degisim": 0.75
   },
   {
    "ad": "Gram altın",
-   "deger": 6132.8,
-   "degisim": 2.27
+   "deger": 6155.7,
+   "degisim": 0.02
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45224.55,
-   "degisim": 2.81
+   "deger": 45060.16,
+   "degisim": 2.44
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.72
   },
   "AVAX-USD": {
-   "fiyat": 5.972,
+   "fiyat": 5.955,
    "para": "USD",
-   "degisim": 5.25
+   "degisim": 4.95
   },
   "BIMAS.IS": {
    "fiyat": 392.25,
@@ -69,9 +69,9 @@
    "degisim": -0.88
   },
   "BTC-USD": {
-   "fiyat": 45224.55,
+   "fiyat": 45060.16,
    "para": "USD",
-   "degisim": 2.81
+   "degisim": 2.44
   },
   "CCOLA.IS": {
    "fiyat": 80.2,
@@ -99,14 +99,14 @@
    "degisim": -0.4
   },
   "ETH-USD": {
-   "fiyat": 1450.28,
+   "fiyat": 1445.42,
    "para": "USD",
-   "degisim": 6.73
+   "degisim": 6.37
   },
   "EURTRY=X": {
-   "fiyat": 55.238,
+   "fiyat": 55.1653,
    "para": "TRY",
-   "degisim": 0.89
+   "degisim": 0.75
   },
   "GARAN.IS": {
    "fiyat": 138.7,
@@ -114,14 +114,14 @@
    "degisim": 1.02
   },
   "GBPTRY=X": {
-   "fiyat": 65.7263,
+   "fiyat": 65.7392,
    "para": "TRY",
-   "degisim": 0.38
+   "degisim": 0.4
   },
   "GC=F": {
-   "fiyat": 3714.5,
+   "fiyat": 3724.6,
    "para": "USD",
-   "degisim": 2.08
+   "degisim": -0.27
   },
   "GDXW": {
    "fiyat": 28.9545,
@@ -159,9 +159,9 @@
    "degisim": 1.52
   },
   "MINA-USD": {
-   "fiyat": 0.03701,
+   "fiyat": 0.03709,
    "para": "USD",
-   "degisim": 8.11
+   "degisim": 8.34
   },
   "MSFT": {
    "fiyat": 439.2,
@@ -189,9 +189,9 @@
    "degisim": 3.29
   },
   "SOL-USD": {
-   "fiyat": 56.34,
+   "fiyat": 56.01,
    "para": "USD",
-   "degisim": 4.04
+   "degisim": 3.43
   },
   "THYAO.IS": {
    "fiyat": 331.0,
@@ -209,9 +209,9 @@
    "degisim": 2.26
   },
   "USDTRY=X": {
-   "fiyat": 51.3532,
+   "fiyat": 51.4052,
    "para": "TRY",
-   "degisim": 0.19
+   "degisim": 0.29
   },
   "VEYAS.IS": {
    "fiyat": 76.85,
@@ -219,9 +219,9 @@
    "degisim": -1.16
   },
   "XRP-USD": {
-   "fiyat": 0.7729,
+   "fiyat": 0.7694,
    "para": "USD",
-   "degisim": 5.43
+   "degisim": 4.95
   },
   "XU100.IS": {
    "fiyat": 10891.46,
@@ -244,9 +244,9 @@
    "degisim": 4.14
   },
   "GRAM_ALTIN": {
-   "fiyat": 6132.8,
+   "fiyat": 6155.7,
    "para": "TRY",
-   "degisim": 2.27
+   "degisim": 0.02
   }
  },
  "usdtry_gecmis": {
@@ -1187,95 +1187,104 @@
   "2026-12-15": 51.1574,
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
-  "2026-12-18": 51.4094
+  "2026-12-18": 51.4102
  },
  "haberler": [
   {
-   "baslik": "Reddit hissesi neden saat sonrası düşüyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/reddit-hissesi-neden-saat-sonras-dusuyor-93CH-4199516",
+   "baslik": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+   "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+   "kaynak": "CNBC",
+   "ts": 1797558532000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Guidewire Software başkanı 516.282 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/guidewire-software-baskan-516282-dolarlk-hisse-satt-93CH-4199528",
    "kaynak": "Investing TR",
-   "ts": 1797554941000,
+   "ts": 1797558424000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Guidewire Software CEO’su 722.848 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/guidewire-software-ceosu-722848-dolarlk-hisse-satt-93CH-4199527",
+   "kaynak": "Investing TR",
+   "ts": 1797558423000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Dolar rallisinin durmasıyla altın kazanımlarını korudu",
+   "link": "https://tr.investing.com/news/commodities-news/dolar-rallisinin-durmasyla-altn-kazanmlarn-korudu-4199526",
+   "kaynak": "Investing TR",
+   "ts": 1797557989000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Snowflake yöneticisi Frank Slootman 2,35 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/snowflake-yoneticisi-frank-slootman-235-milyon-dolarlk-hisse-satt-93CH-4199524",
+   "kaynak": "Investing TR",
+   "ts": 1797557563000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "NextNav yöneticisi 17.818 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/nextnav-yoneticisi-17818-dolarlk-hisse-satt-93CH-4199523",
+   "kaynak": "Investing TR",
+   "ts": 1797557549000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Japan Post, Aflac hisselerinden 1,2 milyon dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/japan-post-aflac-hisselerinden-12-milyon-dolar-degerinde-sats-yapt-93CH-4199522",
+   "kaynak": "Investing TR",
+   "ts": 1797556660000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "SoundHound AI’ın CFO’su 105.247 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ain-cfosu-105247-dolarlk-hisse-satt-93CH-4199521",
+   "kaynak": "Investing TR",
+   "ts": 1797556637000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "SoundHound AI’ın baş muhasebe yetkilisi 1.533 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ain-bas-muhasebe-yetkilisi-1533-dolarlk-hisse-satt-93CH-4199520",
+   "kaynak": "Investing TR",
+   "ts": 1797556621000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Cathie Wood’un ARK’ı Archer Aviation hissesi satın aldı",
+   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-archer-aviation-hissesi-satn-ald-93CH-4199519",
+   "kaynak": "Investing TR",
+   "ts": 1797555985000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Pro Medicus hissesi neden bugün yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/pro-medicus-hissesi-neden-bugun-yukseliyor-93CH-4199515",
+   "baslik": "Immunovant yöneticisi şirkete ait 593.332 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/immunovant-yoneticisi-sirkete-ait-593332-dolarlk-hisse-satt-93CH-4199517",
    "kaynak": "Investing TR",
-   "ts": 1797554937000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Saba Capital, BlackRock TCP Capital hisselerinden 880.271 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-blackrock-tcp-capital-hisselerinden-880271-dolar-degerinde-alm-yapt-93CH-4199514",
-   "kaynak": "Investing TR",
-   "ts": 1797554838000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "ABD hisse senedi vadeli işlemleri düştü; Micron kazançlara rağmen geriledi",
-   "link": "https://tr.investing.com/news/stock-market-news/abd-hisse-senedi-vadeli-islemleri-dustu-micron-kazanclara-ragmen-geriledi-4199513",
-   "kaynak": "Investing TR",
-   "ts": 1797554572000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Fairmount Biotech SPAC, Nasdaq’ta 75 milyon dolarlık halka arzını fiyatlandırdı",
-   "link": "https://tr.investing.com/news/company-news/fairmount-biotech-spac-nasdaqta-75-milyon-dolarlk-halka-arzn-fiyatlandrd-93CH-4199511",
-   "kaynak": "Investing TR",
-   "ts": 1797554486000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Demokrat senatörler, 42,5 milyar dolarlık geniş bant fonunda SpaceX’e ayrıcalık yapıldığını iddia ediyor",
-   "link": "https://tr.investing.com/news/stock-market-news/demokrat-senatorler-425-milyar-dolarlk-genis-bant-fonunda-spacexe-ayrcalk-yapldgn-iddia-ediyor-4199509",
-   "kaynak": "Investing TR",
-   "ts": 1797554322000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Snap’in Ticari Direktörü Ronan Harris, 527.190 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/snapin-ticari-direktoru-ronan-harris-527190-dolarlk-hisse-satt-93CH-4199508",
-   "kaynak": "Investing TR",
-   "ts": 1797553934000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ivanhoe Electric CEO’su şirket hisselerinden 150.317 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ivanhoe-electric-ceosu-sirket-hisselerinden-150317-dolar-degerinde-alm-yapt-93CH-4199507",
-   "kaynak": "Investing TR",
-   "ts": 1797553887000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "C3.ai CFO, vergi yükümlülüklerini karşılamak için 95.838 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/c3ai-cfo-vergi-yukumluluklerini-karslamak-icin-95838-dolarlk-hisse-satt-93CH-4199506",
-   "kaynak": "Investing TR",
-   "ts": 1797553051000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Tidewater yöneticisi Robert Robotti 20,9 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/tidewater-yoneticisi-robert-robotti-209-milyon-dolarlk-hisse-satt-93CH-4199505",
-   "kaynak": "Investing TR",
-   "ts": 1797553044000,
+   "ts": 1797555737000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -1765,15 +1774,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
-   "link": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
-   "kaynak": "CNBC",
-   "ts": 1797518782000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
