@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-18T03:58:55+00:00",
+ "guncelleme": "2026-12-18T04:58:54+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4104,
-   "degisim": 0.3
+   "deger": 51.3978,
+   "degisim": 0.28
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1131,
-   "degisim": 0.66
+   "deger": 55.1362,
+   "degisim": 0.7
   },
   {
    "ad": "Gram altın",
-   "deger": 6110.7,
-   "degisim": -0.71
+   "deger": 6096.48,
+   "degisim": -0.94
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 44692.89,
-   "degisim": 1.6
+   "deger": 44579.95,
+   "degisim": 1.34
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.72
   },
   "AVAX-USD": {
-   "fiyat": 5.909,
+   "fiyat": 5.891,
    "para": "USD",
-   "degisim": 4.14
+   "degisim": 3.82
   },
   "BIMAS.IS": {
    "fiyat": 392.25,
@@ -69,9 +69,9 @@
    "degisim": -0.88
   },
   "BTC-USD": {
-   "fiyat": 44692.89,
+   "fiyat": 44579.95,
    "para": "USD",
-   "degisim": 1.6
+   "degisim": 1.34
   },
   "CCOLA.IS": {
    "fiyat": 80.2,
@@ -99,14 +99,14 @@
    "degisim": -0.4
   },
   "ETH-USD": {
-   "fiyat": 1426.52,
+   "fiyat": 1425.1,
    "para": "USD",
-   "degisim": 4.98
+   "degisim": 4.88
   },
   "EURTRY=X": {
-   "fiyat": 55.1131,
+   "fiyat": 55.1362,
    "para": "TRY",
-   "degisim": 0.66
+   "degisim": 0.7
   },
   "GARAN.IS": {
    "fiyat": 138.7,
@@ -114,14 +114,14 @@
    "degisim": 1.02
   },
   "GBPTRY=X": {
-   "fiyat": 65.7554,
+   "fiyat": 65.6935,
    "para": "TRY",
-   "degisim": 0.43
+   "degisim": 0.33
   },
   "GC=F": {
-   "fiyat": 3697.0,
+   "fiyat": 3689.3,
    "para": "USD",
-   "degisim": -1.01
+   "degisim": -1.21
   },
   "GDXW": {
    "fiyat": 28.9545,
@@ -159,9 +159,9 @@
    "degisim": 1.52
   },
   "MINA-USD": {
-   "fiyat": 0.036581,
+   "fiyat": 0.03678,
    "para": "USD",
-   "degisim": 6.85
+   "degisim": 7.43
   },
   "MSFT": {
    "fiyat": 439.2,
@@ -189,9 +189,9 @@
    "degisim": 3.29
   },
   "SOL-USD": {
-   "fiyat": 55.48,
+   "fiyat": 55.42,
    "para": "USD",
-   "degisim": 2.45
+   "degisim": 2.34
   },
   "THYAO.IS": {
    "fiyat": 331.0,
@@ -209,9 +209,9 @@
    "degisim": 2.26
   },
   "USDTRY=X": {
-   "fiyat": 51.4104,
+   "fiyat": 51.3978,
    "para": "TRY",
-   "degisim": 0.3
+   "degisim": 0.28
   },
   "VEYAS.IS": {
    "fiyat": 76.85,
@@ -219,9 +219,9 @@
    "degisim": -1.16
   },
   "XRP-USD": {
-   "fiyat": 0.7659,
+   "fiyat": 0.7613,
    "para": "USD",
-   "degisim": 4.48
+   "degisim": 3.85
   },
   "XU100.IS": {
    "fiyat": 10891.46,
@@ -244,9 +244,9 @@
    "degisim": 4.14
   },
   "GRAM_ALTIN": {
-   "fiyat": 6110.7,
+   "fiyat": 6096.48,
    "para": "TRY",
-   "degisim": -0.71
+   "degisim": -0.94
   }
  },
  "usdtry_gecmis": {
@@ -1187,9 +1187,99 @@
   "2026-12-15": 51.1574,
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
-  "2026-12-18": 51.4062
+  "2026-12-18": 51.3939
  },
  "haberler": [
+  {
+   "baslik": "SoundHound AI’ın COO’su vergi yükümlülükleri için hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ain-coosu-vergi-yukumlulukleri-icin-hisse-satt-93CH-4199577",
+   "kaynak": "Investing TR",
+   "ts": 1797569217000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "SoundHound AI CEO, vergi yükümlülüğü için 392.145 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ai-ceo-vergi-yukumlulugu-icin-392145-dolarlk-hisse-satt-93CH-4199576",
+   "kaynak": "Investing TR",
+   "ts": 1797569213000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "SoundHound AI yöneticisi 44.572 adet A sınıfı hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ai-yoneticisi-44572-adet-a-snf-hisse-satt-93CH-4199573",
+   "kaynak": "Investing TR",
+   "ts": 1797568346000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Palantir yönetim kurulu üyesi Moore, 2,87 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/palantir-yonetim-kurulu-uyesi-moore-287-milyon-dolarlk-hisse-satt-93CH-4199574",
+   "kaynak": "Investing TR",
+   "ts": 1797568346000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "SoundHound AI yöneticisi James Ming Hom, 106.972 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ai-yoneticisi-james-ming-hom-106972-dolarlk-hisse-satt-93CH-4199575",
+   "kaynak": "Investing TR",
+   "ts": 1797568346000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "NextNav CEO Mariam Sorond, şirkete ait 24.120 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/nextnav-ceo-mariam-sorond-sirkete-ait-24120-dolarlk-hisse-satt-93CH-4199572",
+   "kaynak": "Investing TR",
+   "ts": 1797568310000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Vaxcyte’ın finans SVP’si Elvia Cowan, 782.188 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/vaxcyten-finans-svpsi-elvia-cowan-782188-dolarlk-hisse-satt-93CH-4199571",
+   "kaynak": "Investing TR",
+   "ts": 1797567444000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Sembcorp destekli Senoko, Singapur’da 1,92 milyar dolarlık yatırım planlıyor",
+   "link": "https://tr.investing.com/news/stock-market-news/sembcorp-destekli-senoko-singapurda-192-milyar-dolarlk-yatrm-planlyor-4199570",
+   "kaynak": "Investing TR",
+   "ts": 1797567357000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "BOJ faiz artışının ardından yen kazanımlarını koruyor, dolar sekizinci haftalık yükselişe göz kırpıyor",
+   "link": "https://tr.investing.com/news/forex-news/boj-faiz-artsnn-ardndan-yen-kazanmlarn-koruyor-dolar-sekizinci-haftalk-yukselise-goz-krpyor-4199566",
+   "kaynak": "Investing TR",
+   "ts": 1797566785000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Travere Therapeutics yöneticisi Ron Squarer 1,65 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/travere-therapeutics-yoneticisi-ron-squarer-165-milyon-dolarlk-hisse-satt-93CH-4199564",
+   "kaynak": "Investing TR",
+   "ts": 1797566585000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
@@ -1200,24 +1290,6 @@
    "puan": 3
   },
   {
-   "baslik": "Bloom Energy COO, 532.310 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/bloom-energy-coo-532310-dolarlk-hisse-satt-93CH-4199559",
-   "kaynak": "Investing TR",
-   "ts": 1797565658000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Limbach Holdings yöneticisi Jay Sharp, 267.434 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/limbach-holdings-yoneticisi-jay-sharp-267434-dolarlk-hisse-satt-93CH-4199558",
-   "kaynak": "Investing TR",
-   "ts": 1797565631000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Japonya Merkez Bankası faizleri 1995'ten bu yana en yüksek seviyeye çıkardı",
    "link": "https://www.bloomberght.com/japonya-merkez-bankasi-faizleri-1995ten-bu-yana-en-yuksek-seviyeye-cikardi-3798183",
    "kaynak": "Bloomberg HT",
@@ -1225,78 +1297,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 5
-  },
-  {
-   "baslik": "Asya borsaları Wall Street rallisini takip ederek yükseldi; BOJ faizi 31 yılın zirvesine çıkardı",
-   "link": "https://tr.investing.com/news/stock-market-news/asya-borsalar-yukseldi-boj-faizi-31-yln-zirvesine-tasd-4199556",
-   "kaynak": "Investing TR",
-   "ts": 1797565335000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "BOJ faiz oranlarını beklentilere uygun şekilde 25 baz puan artırdı",
-   "link": "https://tr.investing.com/news/economy-news/boj-faiz-oranlarn-beklentilere-uygun-sekilde-25-baz-puan-artrd-4199554",
-   "kaynak": "Investing TR",
-   "ts": 1797565083000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Kongre, Trump’ın Epstein Dosyaları tasarısına koyduğu vetoyu geçersiz kıldı",
-   "link": "https://tr.investing.com/news/economy-news/kongre-trumpn-epstein-dosyalar-tasarsna-koydugu-vetoyu-gecersiz-kld-4199552",
-   "kaynak": "Investing TR",
-   "ts": 1797564297000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Renesas, PLM yazılım şirketi Aras’ı 2,25 milyar dolara satın alıyor",
-   "link": "https://tr.investing.com/news/company-news/renesas-plm-yazlm-sirketi-aras-225-milyar-dolara-satn-alyor-93CH-4199550",
-   "kaynak": "Investing TR",
-   "ts": 1797563134000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Bloom Energy yöneticisi Shawn Soderberg, 532.452 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/bloom-energy-yoneticisi-shawn-soderberg-532452-dolarlk-hisse-satt-93CH-4199549",
-   "kaynak": "Investing TR",
-   "ts": 1797562967000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Tango Therapeutics yöneticisi 35.886 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/tango-therapeutics-yoneticisi-35886-dolarlk-hisse-satt-93CH-4199547",
-   "kaynak": "Investing TR",
-   "ts": 1797562935000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Bloom Energy’nin muhasebe şefi 1,51 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/bloom-energynin-muhasebe-sefi-151-milyon-dolarlk-hisse-satt-93CH-4199546",
-   "kaynak": "Investing TR",
-   "ts": 1797562932000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "2027’yi profesyonelce planlayın: Wall Street’i 2026’da geçen yapay zeka seçimleriyle başlayın",
-   "link": "https://tr.investing.com/news/stock-market-news/2027yi-profesyonelce-planlayn-wall-streeti-geride-brakan-yapay-zeka-tahminleriyle-baslayn-4199545",
-   "kaynak": "Investing TR",
-   "ts": 1797562740000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
@@ -1560,6 +1560,15 @@
    "puan": 1
   },
   {
+   "baslik": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "kaynak": "CNBC",
+   "ts": 1797537498000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "ABD Ticaret Bakanı'ndan Nvidia çipleriyle ilgili iddialara yanıt",
    "link": "https://www.bloomberght.com/abd-ticaret-bakani-ndan-nvidia-cipleriyle-ilgili-iddialara-yanit-3798154",
    "kaynak": "Bloomberg HT",
@@ -1756,15 +1765,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "kaynak": "CNBC",
-   "ts": 1797521443000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 4
   },
   {
    "baslik": "Micron'dan New York'ta 25 milyar dolarlık çip yatırımı",
