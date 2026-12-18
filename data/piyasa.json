@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T22:48:03+00:00",
+ "guncelleme": "2026-12-18T23:44:24+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45877.45,
-   "degisim": 2.47
+   "deger": 45788.79,
+   "degisim": 2.27
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 4.11
   },
   "AVAX-USD": {
-   "fiyat": 6.065,
+   "fiyat": 6.054,
    "para": "USD",
-   "degisim": 2.72
+   "degisim": 2.53
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": 2.02
   },
   "BTC-USD": {
-   "fiyat": 45877.45,
+   "fiyat": 45788.79,
    "para": "USD",
-   "degisim": 2.47
+   "degisim": 2.27
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 2.31
   },
   "ETH-USD": {
-   "fiyat": 1524.69,
+   "fiyat": 1517.21,
    "para": "USD",
-   "degisim": 6.23
+   "degisim": 5.71
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -159,9 +159,9 @@
    "degisim": 1.79
   },
   "MINA-USD": {
-   "fiyat": 0.037211,
+   "fiyat": 0.036979,
    "para": "USD",
-   "degisim": 2.12
+   "degisim": 1.48
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 57.92,
+   "fiyat": 57.82,
    "para": "USD",
-   "degisim": 3.45
+   "degisim": 3.27
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -219,9 +219,9 @@
    "degisim": 4.44
   },
   "XRP-USD": {
-   "fiyat": 0.7721,
+   "fiyat": 0.7693,
    "para": "USD",
-   "degisim": 1.45
+   "degisim": 1.08
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -1191,6 +1191,123 @@
  },
  "haberler": [
   {
+   "baslik": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "kaynak": "CNBC",
+   "ts": 1797636923000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Sterling Real Estate Trust danışmanlık anlaşmasını güncelledi ve hisse fiyatını artırdı",
+   "link": "https://tr.investing.com/news/sec-filings/sterling-real-estate-trust-dansmanlk-anlasmasn-guncelledi-ve-hisse-fiyatn-artrd-93CH-4200577",
+   "kaynak": "Investing TR",
+   "ts": 1797636787000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Rimini Street yöneticisi 635.000 dolardan fazla hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-635000-dolardan-fazla-hisse-satt-93CH-4200576",
+   "kaynak": "Investing TR",
+   "ts": 1797636729000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Revolution Medicines yöneticisi 729.651 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/revolution-medicines-yoneticisi-729651-dolarlk-hisse-satt-93CH-4200575",
+   "kaynak": "Investing TR",
+   "ts": 1797636722000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Revolution Medicines yöneticisi şirkete ait 200 bin dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/revolution-medicines-yoneticisi-sirkete-ait-200-bin-dolarlk-hisse-satt-93CH-4200574",
+   "kaynak": "Investing TR",
+   "ts": 1797636706000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Creative Media & Community Trust yöneticisi 16.378 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/creative-media--community-trust-yoneticisi-16378-dolarlk-hisse-satn-ald-93CH-4200573",
+   "kaynak": "Investing TR",
+   "ts": 1797636702000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Cleveland-Cliffs, 4,325 milyar dolarlık kredi limitini yeniledi ve genişletti",
+   "link": "https://tr.investing.com/news/sec-filings/clevelandcliffs-4325-milyar-dolarlk-kredi-limitini-yeniledi-ve-genisletti-93CH-4200572",
+   "kaynak": "Investing TR",
+   "ts": 1797636513000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Telomir Pharmaceuticals, Nasdaq’tan minimum teklif fiyatı uyarısı aldı",
+   "link": "https://tr.investing.com/news/sec-filings/telomir-pharmaceuticals-nasdaqtan-minimum-teklif-fiyat-uyars-ald-93CH-4200571",
+   "kaynak": "Investing TR",
+   "ts": 1797636275000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "WinVest Acquisition, iş birleşimi süresini uzatmak için 30.000 dolar çekti",
+   "link": "https://tr.investing.com/news/sec-filings/winvest-acquisition-is-birlesimi-suresini-uzatmak-icin-30000-dolar-cekti-93CH-4200570",
+   "kaynak": "Investing TR",
+   "ts": 1797636075000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Cogent Biosciences’ın tıp direktörü 692.900 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/cogent-biosciencesn-tp-direktoru-692900-dolarlk-hisse-satt-93CH-4200569",
+   "kaynak": "Investing TR",
+   "ts": 1797636049000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Angel Studios yöneticisi 2,6 milyon dolardan fazla hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/angel-studios-yoneticisi-26-milyon-dolardan-fazla-hisse-satn-ald-93CH-4200568",
+   "kaynak": "Investing TR",
+   "ts": 1797636016000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+   "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+   "kaynak": "CNBC",
+   "ts": 1797635646000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Anthropic'in piyasa değeri 2 trilyon doları aştı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-/4164316",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797635087000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
    "baslik": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
    "kaynak": "CNBC",
@@ -1198,96 +1315,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Empire Petroleum yöneticisi Phil Mulacek, 73.806 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/empire-petroleum-yoneticisi-phil-mulacek-73806-dolarlk-hisse-satn-ald-93CH-4200544",
-   "kaynak": "Investing TR",
-   "ts": 1797633102000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 4
-  },
-  {
-   "baslik": "Destination XL Group hissedarları ters hisse bölünmesini ve teşvik planını onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/destination-xl-group-hissedarlar-ters-hisse-bolunmesini-ve-tesvik-plann-onaylad-93CH-4200543",
-   "kaynak": "Investing TR",
-   "ts": 1797632844000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Copart, 2,25 milyar dolarlık yeni kredi imkânı sağladı",
-   "link": "https://tr.investing.com/news/company-news/copart-225-milyar-dolarlk-yeni-kredi-imkan-saglad-93CH-4200542",
-   "kaynak": "Investing TR",
-   "ts": 1797632706000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "CB Financial Services yönetim kurulu küçültüldü",
-   "link": "https://tr.investing.com/news/sec-filings/cb-financial-services-yonetim-kurulu-kucultuldu-93CH-4200541",
-   "kaynak": "Investing TR",
-   "ts": 1797632620000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Metalero Mining özel plasmanın ilk dilimini kapattı",
-   "link": "https://tr.investing.com/news/company-news/metalero-mining-ozel-plasmann-ilk-dilimini-kapatt-93CH-4200539",
-   "kaynak": "Investing TR",
-   "ts": 1797632470000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Aterian, üst yönetimde değişiklik yaptı ve Nasdaq uyumunu yeniden sağladı",
-   "link": "https://tr.investing.com/news/sec-filings/aterian-ust-yonetimde-degisiklik-yapt-ve-nasdaq-uyumunu-yeniden-saglad-93CH-4200537",
-   "kaynak": "Investing TR",
-   "ts": 1797632413000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Stellantis, artan çip maliyetleri nedeniyle ocak ayında ABD’de fiyatları artırmayı planlıyor",
-   "link": "https://tr.investing.com/news/stock-market-news/stellantis-artan-cip-maliyetleri-nedeniyle-ocak-aynda-abdde-fiyatlar-artrmay-planlyor-4200536",
-   "kaynak": "Investing TR",
-   "ts": 1797632320000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "International Money Express CFO 192.000 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/international-money-express-cfo-192000-dolarlk-hisse-satt-93CH-4200534",
-   "kaynak": "Investing TR",
-   "ts": 1797632209000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "10x Genomics yöneticisi Sridhar Kosaraju 217.444 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/10x-genomics-yoneticisi-sridhar-kosaraju-217444-dolarlk-hisse-satt-93CH-4200533",
-   "kaynak": "Investing TR",
-   "ts": 1797632208000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ducommun CEO’su şirkete ait 217.420 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ducommun-ceosu-sirkete-ait-217420-dolarlk-hisse-satt-93CH-4200532",
-   "kaynak": "Investing TR",
-   "ts": 1797632202000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
@@ -1812,15 +1839,6 @@
    "puan": 0
   },
   {
-   "baslik": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-   "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-   "kaynak": "CNBC",
-   "ts": 1797600272000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "60 saniyede ekonomide bugün (18 Aralık 2026)",
    "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-18-aralik-2026/4163866",
    "kaynak": "AA Ekonomi",
@@ -2172,15 +2190,6 @@
    "puan": 0
   },
   {
-   "baslik": "İş dünyası 2027'nin \"dengelenme yılı\" olmasını bekliyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/is-dunyasi-2027nin-dengelenme-yili-olmasini-bekliyor/4163467",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797581371000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi açıldı",
    "link": "https://www.bloomberght.com/halkbank-hubrica-girisimcilik-ve-inovasyon-merkezi-acildi-3798223",
    "kaynak": "Bloomberg HT",
@@ -2249,15 +2258,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1797575741000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-   "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-   "kaynak": "CNBC",
-   "ts": 1797550416000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
