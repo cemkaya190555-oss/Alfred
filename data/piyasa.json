@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-18T02:57:52+00:00",
+ "guncelleme": "2026-12-18T03:58:55+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4092,
+   "deger": 51.4104,
    "degisim": 0.3
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1183,
-   "degisim": 0.67
+   "deger": 55.1131,
+   "degisim": 0.66
   },
   {
    "ad": "Gram altın",
-   "deger": 6117.17,
-   "degisim": -0.6
+   "deger": 6110.7,
+   "degisim": -0.71
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 44454.47,
-   "degisim": 1.06
+   "deger": 44692.89,
+   "degisim": 1.6
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.72
   },
   "AVAX-USD": {
-   "fiyat": 5.897,
+   "fiyat": 5.909,
    "para": "USD",
-   "degisim": 3.93
+   "degisim": 4.14
   },
   "BIMAS.IS": {
    "fiyat": 392.25,
@@ -69,9 +69,9 @@
    "degisim": -0.88
   },
   "BTC-USD": {
-   "fiyat": 44454.47,
+   "fiyat": 44692.89,
    "para": "USD",
-   "degisim": 1.06
+   "degisim": 1.6
   },
   "CCOLA.IS": {
    "fiyat": 80.2,
@@ -99,14 +99,14 @@
    "degisim": -0.4
   },
   "ETH-USD": {
-   "fiyat": 1420.31,
+   "fiyat": 1426.52,
    "para": "USD",
-   "degisim": 4.52
+   "degisim": 4.98
   },
   "EURTRY=X": {
-   "fiyat": 55.1183,
+   "fiyat": 55.1131,
    "para": "TRY",
-   "degisim": 0.67
+   "degisim": 0.66
   },
   "GARAN.IS": {
    "fiyat": 138.7,
@@ -114,14 +114,14 @@
    "degisim": 1.02
   },
   "GBPTRY=X": {
-   "fiyat": 65.7302,
+   "fiyat": 65.7554,
    "para": "TRY",
-   "degisim": 0.39
+   "degisim": 0.43
   },
   "GC=F": {
-   "fiyat": 3701.0,
+   "fiyat": 3697.0,
    "para": "USD",
-   "degisim": -0.9
+   "degisim": -1.01
   },
   "GDXW": {
    "fiyat": 28.9545,
@@ -159,9 +159,9 @@
    "degisim": 1.52
   },
   "MINA-USD": {
-   "fiyat": 0.036602,
+   "fiyat": 0.036581,
    "para": "USD",
-   "degisim": 6.91
+   "degisim": 6.85
   },
   "MSFT": {
    "fiyat": 439.2,
@@ -189,9 +189,9 @@
    "degisim": 3.29
   },
   "SOL-USD": {
-   "fiyat": 55.32,
+   "fiyat": 55.48,
    "para": "USD",
-   "degisim": 2.15
+   "degisim": 2.45
   },
   "THYAO.IS": {
    "fiyat": 331.0,
@@ -209,7 +209,7 @@
    "degisim": 2.26
   },
   "USDTRY=X": {
-   "fiyat": 51.4092,
+   "fiyat": 51.4104,
    "para": "TRY",
    "degisim": 0.3
   },
@@ -219,9 +219,9 @@
    "degisim": -1.16
   },
   "XRP-USD": {
-   "fiyat": 0.7612,
+   "fiyat": 0.7659,
    "para": "USD",
-   "degisim": 3.83
+   "degisim": 4.48
   },
   "XU100.IS": {
    "fiyat": 10891.46,
@@ -244,9 +244,9 @@
    "degisim": 4.14
   },
   "GRAM_ALTIN": {
-   "fiyat": 6117.17,
+   "fiyat": 6110.7,
    "para": "TRY",
-   "degisim": -0.6
+   "degisim": -0.71
   }
  },
  "usdtry_gecmis": {
@@ -1187,107 +1187,116 @@
   "2026-12-15": 51.1574,
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
-  "2026-12-18": 51.3726
+  "2026-12-18": 51.4062
  },
  "haberler": [
   {
-   "baslik": "Bitcoin 45.000 doların altında: Haftalık kayıplar sürüyor",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-45000-dolarn-altnda-haftalk-kayplar-suruyor-4199544",
-   "kaynak": "Investing TR",
-   "ts": 1797562432000,
-   "bolge": "kripto",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Cypherpunk Technologies yöneticisi 949.895 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cypherpunk-technologies-yoneticisi-949895-dolarlk-hisse-satt-93CH-4199542",
-   "kaynak": "Investing TR",
-   "ts": 1797562042000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Truist, petrol oynaklığı sürerken 2027 için altı enerji hissesi seçti",
-   "link": "https://tr.investing.com/news/stock-market-news/truist-petrol-oynaklg-surerken-2027-icin-alt-enerji-hissesi-secti-4199541",
-   "kaynak": "Investing TR",
-   "ts": 1797561762000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "baslik": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "kaynak": "CNBC",
-   "ts": 1797560871000,
+   "ts": 1797566283000,
    "bolge": "dunya",
    "onemli": true,
    "puan": 3
   },
   {
-   "baslik": "AUB hissesi bugün neden yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/aub-hissesi-bugun-neden-yukseliyor-93CH-4199537",
+   "baslik": "Bloom Energy COO, 532.310 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/bloom-energy-coo-532310-dolarlk-hisse-satt-93CH-4199559",
    "kaynak": "Investing TR",
-   "ts": 1797560439000,
+   "ts": 1797565658000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Limbach Holdings yöneticisi Jay Sharp, 267.434 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/limbach-holdings-yoneticisi-jay-sharp-267434-dolarlk-hisse-satt-93CH-4199558",
+   "kaynak": "Investing TR",
+   "ts": 1797565631000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Japonya Merkez Bankası faizleri 1995'ten bu yana en yüksek seviyeye çıkardı",
+   "link": "https://www.bloomberght.com/japonya-merkez-bankasi-faizleri-1995ten-bu-yana-en-yuksek-seviyeye-cikardi-3798183",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797565576000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Asya borsaları Wall Street rallisini takip ederek yükseldi; BOJ faizi 31 yılın zirvesine çıkardı",
+   "link": "https://tr.investing.com/news/stock-market-news/asya-borsalar-yukseldi-boj-faizi-31-yln-zirvesine-tasd-4199556",
+   "kaynak": "Investing TR",
+   "ts": 1797565335000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "BOJ faiz oranlarını beklentilere uygun şekilde 25 baz puan artırdı",
+   "link": "https://tr.investing.com/news/economy-news/boj-faiz-oranlarn-beklentilere-uygun-sekilde-25-baz-puan-artrd-4199554",
+   "kaynak": "Investing TR",
+   "ts": 1797565083000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Kongre, Trump’ın Epstein Dosyaları tasarısına koyduğu vetoyu geçersiz kıldı",
+   "link": "https://tr.investing.com/news/economy-news/kongre-trumpn-epstein-dosyalar-tasarsna-koydugu-vetoyu-gecersiz-kld-4199552",
+   "kaynak": "Investing TR",
+   "ts": 1797564297000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Renesas, PLM yazılım şirketi Aras’ı 2,25 milyar dolara satın alıyor",
+   "link": "https://tr.investing.com/news/company-news/renesas-plm-yazlm-sirketi-aras-225-milyar-dolara-satn-alyor-93CH-4199550",
+   "kaynak": "Investing TR",
+   "ts": 1797563134000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "CrowdStrike CEO George Kurtz, şirkete ait 4,66 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sirkete-ait-466-milyon-dolarlk-hisse-satt-93CH-4199536",
+   "baslik": "Bloom Energy yöneticisi Shawn Soderberg, 532.452 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/bloom-energy-yoneticisi-shawn-soderberg-532452-dolarlk-hisse-satt-93CH-4199549",
    "kaynak": "Investing TR",
-   "ts": 1797560260000,
+   "ts": 1797562967000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Mayıs’tan bu yana %503: Bu yapay zeka seçimi Aralık’ta da yükseldi. 2027 listeniz hazır mı?",
-   "link": "https://tr.investing.com/news/stock-market-news/maystan-bu-yana-503-bu-yapay-zeka-secimi-aralkta-da-yukseldi-2027-listeniz-hazr-m-4199538",
+   "baslik": "Tango Therapeutics yöneticisi 35.886 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/tango-therapeutics-yoneticisi-35886-dolarlk-hisse-satt-93CH-4199547",
    "kaynak": "Investing TR",
-   "ts": 1797560258000,
+   "ts": 1797562935000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Affirm yöneticisi Noel Bertram Watson, 229.329 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/affirm-yoneticisi-noel-bertram-watson-229329-dolarlk-hisse-satt-93CH-4199535",
+   "baslik": "Bloom Energy’nin muhasebe şefi 1,51 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/bloom-energynin-muhasebe-sefi-151-milyon-dolarlk-hisse-satt-93CH-4199546",
    "kaynak": "Investing TR",
-   "ts": 1797560219000,
+   "ts": 1797562932000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "İran tanker saldırıları arzı tehdit ederken petrol iki günlük rallinin ardından sakin seyretti",
-   "link": "https://tr.investing.com/news/commodities-news/iran-tanker-saldrlar-arz-tehdit-ederken-petrol-iki-gunluk-rallinin-ardndan-sakin-seyretti-4199532",
+   "baslik": "2027’yi profesyonelce planlayın: Wall Street’i 2026’da geçen yapay zeka seçimleriyle başlayın",
+   "link": "https://tr.investing.com/news/stock-market-news/2027yi-profesyonelce-planlayn-wall-streeti-geride-brakan-yapay-zeka-tahminleriyle-baslayn-4199545",
    "kaynak": "Investing TR",
-   "ts": 1797559481000,
+   "ts": 1797562740000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "RH Başkanı ve CEO’su Gary Friedman 25,6 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rh-baskan-ve-ceosu-gary-friedman-256-milyon-dolarlk-hisse-satt-93CH-4199531",
-   "kaynak": "Investing TR",
-   "ts": 1797559361000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Reddit hisseleri, Google anlaşmasının son 120 günlük dönemine girerken geriledi",
-   "link": "https://tr.investing.com/news/stock-market-news/reddit-hisseleri-google-anlasmasnn-son-120-gunluk-donemine-girerken-geriledi-4199530",
-   "kaynak": "Investing TR",
-   "ts": 1797559141000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
@@ -2251,15 +2260,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Şeker-İş Başkanı Gök: Tatlandırıcı ithalatı kota kapsamında kontrol altına alınmalı",
-   "link": "https://www.bloomberght.com/seker-is-baskani-gok-tatlandirici-ithalati-kota-kapsaminda-kontrol-altina-alinmali-3797982",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797490988000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Small businesses are betting against their own losses. Here’s how it could pay off",
