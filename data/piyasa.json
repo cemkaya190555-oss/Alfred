@@ -1,25 +1,25 @@
 {
- "guncelleme": "2026-12-18T02:05:03+00:00",
+ "guncelleme": "2026-12-18T02:57:52+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4052,
-   "degisim": 0.29
+   "deger": 51.4092,
+   "degisim": 0.3
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1653,
-   "degisim": 0.75
+   "deger": 55.1183,
+   "degisim": 0.67
   },
   {
    "ad": "Gram altın",
-   "deger": 6155.7,
-   "degisim": 0.02
+   "deger": 6117.17,
+   "degisim": -0.6
   },
   {
    "ad": "BIST 100",
    "deger": 10891.46,
-   "degisim": -0.05
+   "degisim": 1.72
   },
   {
    "ad": "S&P 500",
@@ -33,15 +33,15 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45060.16,
-   "degisim": 2.44
+   "deger": 44454.47,
+   "degisim": 1.06
   }
  ],
  "fiyatlar": {
   "AAPL": {
    "fiyat": 328.73,
    "para": "USD",
-   "degisim": 0.32
+   "degisim": 0.66
   },
   "AFYON.IS": {
    "fiyat": 10.07,
@@ -51,7 +51,7 @@
   "AMZN": {
    "fiyat": 259.43,
    "para": "USD",
-   "degisim": 3.41
+   "degisim": 3.65
   },
   "ASELS.IS": {
    "fiyat": 346.5,
@@ -59,9 +59,9 @@
    "degisim": -0.72
   },
   "AVAX-USD": {
-   "fiyat": 5.955,
+   "fiyat": 5.897,
    "para": "USD",
-   "degisim": 4.95
+   "degisim": 3.93
   },
   "BIMAS.IS": {
    "fiyat": 392.25,
@@ -69,9 +69,9 @@
    "degisim": -0.88
   },
   "BTC-USD": {
-   "fiyat": 45060.16,
+   "fiyat": 44454.47,
    "para": "USD",
-   "degisim": 2.44
+   "degisim": 1.06
   },
   "CCOLA.IS": {
    "fiyat": 80.2,
@@ -99,14 +99,14 @@
    "degisim": -0.4
   },
   "ETH-USD": {
-   "fiyat": 1445.42,
+   "fiyat": 1420.31,
    "para": "USD",
-   "degisim": 6.37
+   "degisim": 4.52
   },
   "EURTRY=X": {
-   "fiyat": 55.1653,
+   "fiyat": 55.1183,
    "para": "TRY",
-   "degisim": 0.75
+   "degisim": 0.67
   },
   "GARAN.IS": {
    "fiyat": 138.7,
@@ -114,14 +114,14 @@
    "degisim": 1.02
   },
   "GBPTRY=X": {
-   "fiyat": 65.7392,
+   "fiyat": 65.7302,
    "para": "TRY",
-   "degisim": 0.4
+   "degisim": 0.39
   },
   "GC=F": {
-   "fiyat": 3724.6,
+   "fiyat": 3701.0,
    "para": "USD",
-   "degisim": -0.27
+   "degisim": -0.9
   },
   "GDXW": {
    "fiyat": 28.9545,
@@ -136,7 +136,7 @@
   "GOOGL": {
    "fiyat": 279.92,
    "para": "USD",
-   "degisim": 6.61
+   "degisim": 5.23
   },
   "KCHOL.IS": {
    "fiyat": 179.6,
@@ -159,19 +159,19 @@
    "degisim": 1.52
   },
   "MINA-USD": {
-   "fiyat": 0.03709,
+   "fiyat": 0.036602,
    "para": "USD",
-   "degisim": 8.34
+   "degisim": 6.91
   },
   "MSFT": {
    "fiyat": 439.2,
    "para": "USD",
-   "degisim": 4.01
+   "degisim": 4.0
   },
   "NVDA": {
    "fiyat": 137.77,
    "para": "USD",
-   "degisim": 15.56
+   "degisim": 11.75
   },
   "OKTA": {
    "fiyat": 212.77,
@@ -189,9 +189,9 @@
    "degisim": 3.29
   },
   "SOL-USD": {
-   "fiyat": 56.01,
+   "fiyat": 55.32,
    "para": "USD",
-   "degisim": 3.43
+   "degisim": 2.15
   },
   "THYAO.IS": {
    "fiyat": 331.0,
@@ -201,7 +201,7 @@
   "TSLA": {
    "fiyat": 376.03,
    "para": "USD",
-   "degisim": 2.69
+   "degisim": 3.43
   },
   "TUPRS.IS": {
    "fiyat": 328.25,
@@ -209,9 +209,9 @@
    "degisim": 2.26
   },
   "USDTRY=X": {
-   "fiyat": 51.4052,
+   "fiyat": 51.4092,
    "para": "TRY",
-   "degisim": 0.29
+   "degisim": 0.3
   },
   "VEYAS.IS": {
    "fiyat": 76.85,
@@ -219,14 +219,14 @@
    "degisim": -1.16
   },
   "XRP-USD": {
-   "fiyat": 0.7694,
+   "fiyat": 0.7612,
    "para": "USD",
-   "degisim": 4.95
+   "degisim": 3.83
   },
   "XU100.IS": {
    "fiyat": 10891.46,
    "para": "TRY",
-   "degisim": -0.05
+   "degisim": 1.72
   },
   "YGGYO.IS": {
    "fiyat": 174.9,
@@ -244,9 +244,9 @@
    "degisim": 4.14
   },
   "GRAM_ALTIN": {
-   "fiyat": 6155.7,
+   "fiyat": 6117.17,
    "para": "TRY",
-   "degisim": 0.02
+   "degisim": -0.6
   }
  },
  "usdtry_gecmis": {
@@ -1187,9 +1187,108 @@
   "2026-12-15": 51.1574,
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
-  "2026-12-18": 51.4102
+  "2026-12-18": 51.3726
  },
  "haberler": [
+  {
+   "baslik": "Bitcoin 45.000 doların altında: Haftalık kayıplar sürüyor",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-45000-dolarn-altnda-haftalk-kayplar-suruyor-4199544",
+   "kaynak": "Investing TR",
+   "ts": 1797562432000,
+   "bolge": "kripto",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Cypherpunk Technologies yöneticisi 949.895 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/cypherpunk-technologies-yoneticisi-949895-dolarlk-hisse-satt-93CH-4199542",
+   "kaynak": "Investing TR",
+   "ts": 1797562042000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Truist, petrol oynaklığı sürerken 2027 için altı enerji hissesi seçti",
+   "link": "https://tr.investing.com/news/stock-market-news/truist-petrol-oynaklg-surerken-2027-icin-alt-enerji-hissesi-secti-4199541",
+   "kaynak": "Investing TR",
+   "ts": 1797561762000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "kaynak": "CNBC",
+   "ts": 1797560871000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "AUB hissesi bugün neden yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/aub-hissesi-bugun-neden-yukseliyor-93CH-4199537",
+   "kaynak": "Investing TR",
+   "ts": 1797560439000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "CrowdStrike CEO George Kurtz, şirkete ait 4,66 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sirkete-ait-466-milyon-dolarlk-hisse-satt-93CH-4199536",
+   "kaynak": "Investing TR",
+   "ts": 1797560260000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Mayıs’tan bu yana %503: Bu yapay zeka seçimi Aralık’ta da yükseldi. 2027 listeniz hazır mı?",
+   "link": "https://tr.investing.com/news/stock-market-news/maystan-bu-yana-503-bu-yapay-zeka-secimi-aralkta-da-yukseldi-2027-listeniz-hazr-m-4199538",
+   "kaynak": "Investing TR",
+   "ts": 1797560258000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Affirm yöneticisi Noel Bertram Watson, 229.329 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/affirm-yoneticisi-noel-bertram-watson-229329-dolarlk-hisse-satt-93CH-4199535",
+   "kaynak": "Investing TR",
+   "ts": 1797560219000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "İran tanker saldırıları arzı tehdit ederken petrol iki günlük rallinin ardından sakin seyretti",
+   "link": "https://tr.investing.com/news/commodities-news/iran-tanker-saldrlar-arz-tehdit-ederken-petrol-iki-gunluk-rallinin-ardndan-sakin-seyretti-4199532",
+   "kaynak": "Investing TR",
+   "ts": 1797559481000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "RH Başkanı ve CEO’su Gary Friedman 25,6 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/rh-baskan-ve-ceosu-gary-friedman-256-milyon-dolarlk-hisse-satt-93CH-4199531",
+   "kaynak": "Investing TR",
+   "ts": 1797559361000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Reddit hisseleri, Google anlaşmasının son 120 günlük dönemine girerken geriledi",
+   "link": "https://tr.investing.com/news/stock-market-news/reddit-hisseleri-google-anlasmasnn-son-120-gunluk-donemine-girerken-geriledi-4199530",
+   "kaynak": "Investing TR",
+   "ts": 1797559141000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
   {
    "baslik": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
    "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
@@ -1198,105 +1297,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Guidewire Software başkanı 516.282 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/guidewire-software-baskan-516282-dolarlk-hisse-satt-93CH-4199528",
-   "kaynak": "Investing TR",
-   "ts": 1797558424000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Guidewire Software CEO’su 722.848 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/guidewire-software-ceosu-722848-dolarlk-hisse-satt-93CH-4199527",
-   "kaynak": "Investing TR",
-   "ts": 1797558423000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Dolar rallisinin durmasıyla altın kazanımlarını korudu",
-   "link": "https://tr.investing.com/news/commodities-news/dolar-rallisinin-durmasyla-altn-kazanmlarn-korudu-4199526",
-   "kaynak": "Investing TR",
-   "ts": 1797557989000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Snowflake yöneticisi Frank Slootman 2,35 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/snowflake-yoneticisi-frank-slootman-235-milyon-dolarlk-hisse-satt-93CH-4199524",
-   "kaynak": "Investing TR",
-   "ts": 1797557563000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "NextNav yöneticisi 17.818 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/nextnav-yoneticisi-17818-dolarlk-hisse-satt-93CH-4199523",
-   "kaynak": "Investing TR",
-   "ts": 1797557549000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Japan Post, Aflac hisselerinden 1,2 milyon dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/japan-post-aflac-hisselerinden-12-milyon-dolar-degerinde-sats-yapt-93CH-4199522",
-   "kaynak": "Investing TR",
-   "ts": 1797556660000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "SoundHound AI’ın CFO’su 105.247 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ain-cfosu-105247-dolarlk-hisse-satt-93CH-4199521",
-   "kaynak": "Investing TR",
-   "ts": 1797556637000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "SoundHound AI’ın baş muhasebe yetkilisi 1.533 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/soundhound-ain-bas-muhasebe-yetkilisi-1533-dolarlk-hisse-satt-93CH-4199520",
-   "kaynak": "Investing TR",
-   "ts": 1797556621000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Cathie Wood’un ARK’ı Archer Aviation hissesi satın aldı",
-   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-archer-aviation-hissesi-satn-ald-93CH-4199519",
-   "kaynak": "Investing TR",
-   "ts": 1797555985000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Immunovant yöneticisi şirkete ait 593.332 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/immunovant-yoneticisi-sirkete-ait-593332-dolarlk-hisse-satt-93CH-4199517",
-   "kaynak": "Investing TR",
-   "ts": 1797555737000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "kaynak": "CNBC",
-   "ts": 1797552010000,
-   "bolge": "dunya",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
@@ -2306,11 +2306,11 @@
     "piyasa": "ABD",
     "fiyat": 259.43,
     "para": "USD",
-    "h1": 0.73,
-    "a1": 0.65,
-    "rsi": 52.9,
-    "sma50": 256.58,
-    "sma200": 249.31,
+    "h1": 3.82,
+    "a1": 0.6,
+    "rsi": 53.3,
+    "sma50": 256.39,
+    "sma200": 249.48,
     "zirveUzak": -8.66,
     "skor": 2.0,
     "gorunum": "Olumlu",
@@ -2319,7 +2319,7 @@
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 53: nötr bölge"
     ],
-    "vol": 40.4,
+    "vol": 36.5,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2377,11 +2377,11 @@
     "piyasa": "ABD",
     "fiyat": 376.03,
     "para": "USD",
-    "h1": 7.74,
-    "a1": -0.98,
-    "rsi": 49.1,
-    "sma50": 381.52,
-    "sma200": 379.35,
+    "h1": 8.09,
+    "a1": -1.07,
+    "rsi": 49.4,
+    "sma50": 381.24,
+    "sma200": 379.13,
     "zirveUzak": -23.06,
     "skor": 0.0,
     "gorunum": "Nötr",
@@ -2390,10 +2390,11 @@
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 49: nötr bölge"
     ],
-    "vol": 72.3,
+    "vol": 72.0,
     "risk": "Yüksek",
     "dikkat": [
-     "Yüksek oynaklık (yıllık ~%72); fiyat sert dalgalanabilir"
+     "Yüksek oynaklık (yıllık ~%72); fiyat sert dalgalanabilir",
+     "Son bir haftada +8,1%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
@@ -2471,22 +2472,22 @@
     "piyasa": "ABD",
     "fiyat": 328.73,
     "para": "USD",
-    "h1": -6.68,
-    "a1": -6.82,
-    "rsi": 34.4,
-    "sma50": 345.75,
-    "sma200": 309.94,
+    "h1": -3.72,
+    "a1": -6.59,
+    "rsi": 35.2,
+    "sma50": 345.55,
+    "sma200": 310.26,
     "zirveUzak": -8.31,
     "skor": -1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 34: nötr bölge",
-     "Son bir ayda -6,8% (zayıf momentum)"
+     "RSI 35: nötr bölge",
+     "Son bir ayda -6,6% (zayıf momentum)"
     ],
-    "vol": 25.7,
-    "risk": "Orta",
+    "vol": 20.2,
+    "risk": "Düşük",
     "dikkat": []
    },
    {
@@ -2495,11 +2496,11 @@
     "piyasa": "ABD",
     "fiyat": 439.2,
     "para": "USD",
-    "h1": -4.08,
-    "a1": -15.21,
-    "rsi": 36.5,
-    "sma50": 505.39,
-    "sma200": 449.1,
+    "h1": -0.54,
+    "a1": -13.24,
+    "rsi": 37.1,
+    "sma50": 503.24,
+    "sma200": 449.19,
     "zirveUzak": -20.98,
     "skor": -1.0,
     "gorunum": "Nötr",
@@ -2507,13 +2508,11 @@
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 37: nötr bölge",
-     "Son bir ayda -15,2% (zayıf momentum)"
+     "Son bir ayda -13,2% (zayıf momentum)"
     ],
-    "vol": 40.5,
+    "vol": 34.3,
     "risk": "Orta",
-    "dikkat": [
-     "Son bir ayda -15,2%; düşüş trendi sürüyor olabilir"
-    ]
+    "dikkat": []
    },
    {
     "sembol": "GOOGL",
@@ -2521,25 +2520,23 @@
     "piyasa": "ABD",
     "fiyat": 279.92,
     "para": "USD",
-    "h1": -0.93,
-    "a1": -1.34,
-    "rsi": 47.1,
-    "sma50": 300.5,
-    "sma200": 334.47,
+    "h1": 2.92,
+    "a1": -0.1,
+    "rsi": 47.7,
+    "sma50": 298.81,
+    "sma200": 334.28,
     "zirveUzak": -30.48,
     "skor": -2.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 47: nötr bölge",
+     "RSI 48: nötr bölge",
      "52 haftalık zirvenin -30,5% altında"
     ],
-    "vol": 46.0,
-    "risk": "Yüksek",
-    "dikkat": [
-     "Yüksek oynaklık (yıllık ~%46); fiyat sert dalgalanabilir"
-    ]
+    "vol": 43.6,
+    "risk": "Orta",
+    "dikkat": []
    },
    {
     "sembol": "NVDA",
@@ -2547,25 +2544,26 @@
     "piyasa": "ABD",
     "fiyat": 137.77,
     "para": "USD",
-    "h1": 3.73,
-    "a1": -11.77,
-    "rsi": 43.2,
-    "sma50": 178.21,
-    "sma200": 199.44,
+    "h1": 9.72,
+    "a1": -11.38,
+    "rsi": 43.8,
+    "sma50": 175.92,
+    "sma200": 199.14,
     "zirveUzak": -42.41,
     "skor": -3.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 43: nötr bölge",
-     "Son bir ayda -11,8% (zayıf momentum)",
+     "RSI 44: nötr bölge",
+     "Son bir ayda -11,4% (zayıf momentum)",
      "52 haftalık zirvenin -42,4% altında"
     ],
-    "vol": 126.4,
+    "vol": 123.0,
     "risk": "Yüksek",
     "dikkat": [
-     "Yüksek oynaklık (yıllık ~%126); fiyat sert dalgalanabilir"
+     "Yüksek oynaklık (yıllık ~%123); fiyat sert dalgalanabilir",
+     "Son bir haftada +9,7%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
