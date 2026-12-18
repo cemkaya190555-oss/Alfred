@@ -1,25 +1,25 @@
 {
- "guncelleme": "2026-12-18T07:21:20+00:00",
+ "guncelleme": "2026-12-18T09:01:23+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4129,
+   "deger": 51.4128,
    "degisim": 0.31
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1991,
-   "degisim": 0.81
+   "deger": 55.1386,
+   "degisim": 0.7
   },
   {
    "ad": "Gram altın",
-   "deger": 6101.08,
-   "degisim": -0.86
+   "deger": 6092.97,
+   "degisim": -1.0
   },
   {
    "ad": "BIST 100",
-   "deger": 10910.55,
-   "degisim": 0.17
+   "deger": 10936.24,
+   "degisim": 0.41
   },
   {
    "ad": "S&P 500",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 44799.42,
-   "degisim": 0.06
+   "deger": 44631.4,
+   "degisim": -0.32
   }
  ],
  "fiyatlar": {
@@ -44,9 +44,9 @@
    "degisim": 0.66
   },
   "AFYON.IS": {
-   "fiyat": 10.07,
+   "fiyat": 10.1,
    "para": "TRY",
-   "degisim": 0.7
+   "degisim": 0.3
   },
   "AMZN": {
    "fiyat": 259.43,
@@ -54,74 +54,74 @@
    "degisim": 3.65
   },
   "ASELS.IS": {
-   "fiyat": 345.0,
+   "fiyat": 346.75,
    "para": "TRY",
-   "degisim": 1.4
+   "degisim": 0.07
   },
   "AVAX-USD": {
-   "fiyat": 5.904,
+   "fiyat": 5.895,
    "para": "USD",
-   "degisim": -0.01
+   "degisim": -0.16
   },
   "BIMAS.IS": {
-   "fiyat": 391.75,
+   "fiyat": 393.5,
    "para": "TRY",
-   "degisim": 2.35
+   "degisim": 0.32
   },
   "BTC-USD": {
-   "fiyat": 44799.42,
+   "fiyat": 44631.4,
    "para": "USD",
-   "degisim": 0.06
+   "degisim": -0.32
   },
   "CCOLA.IS": {
-   "fiyat": 80.75,
+   "fiyat": 79.8,
    "para": "TRY",
-   "degisim": 1.64
+   "degisim": -0.5
   },
   "CVKMD.IS": {
    "fiyat": 10.33,
    "para": "TRY",
-   "degisim": 0.29
+   "degisim": -1.34
   },
   "ENJSA.IS": {
-   "fiyat": 105.4,
+   "fiyat": 104.7,
    "para": "TRY",
-   "degisim": 5.29
+   "degisim": -1.23
   },
   "ENPRA.IS": {
    "fiyat": 37.1,
    "para": "TRY",
-   "degisim": 1.2
+   "degisim": 0.82
   },
   "EREGL.IS": {
-   "fiyat": 29.94,
+   "fiyat": 30.24,
    "para": "TRY",
-   "degisim": 1.49
+   "degisim": 1.14
   },
   "ETH-USD": {
-   "fiyat": 1428.35,
+   "fiyat": 1431.79,
    "para": "USD",
-   "degisim": -0.48
+   "degisim": -0.24
   },
   "EURTRY=X": {
-   "fiyat": 55.1991,
+   "fiyat": 55.1386,
    "para": "TRY",
-   "degisim": 0.81
+   "degisim": 0.7
   },
   "GARAN.IS": {
-   "fiyat": 139.5,
+   "fiyat": 139.2,
    "para": "TRY",
-   "degisim": 2.5
+   "degisim": 0.36
   },
   "GBPTRY=X": {
-   "fiyat": 65.8315,
+   "fiyat": 65.7006,
    "para": "TRY",
-   "degisim": 0.54
+   "degisim": 0.34
   },
   "GC=F": {
-   "fiyat": 3691.0,
+   "fiyat": 3686.1,
    "para": "USD",
-   "degisim": -1.17
+   "degisim": -1.3
   },
   "GDXW": {
    "fiyat": 28.9545,
@@ -139,14 +139,14 @@
    "degisim": 5.23
   },
   "KCHOL.IS": {
-   "fiyat": 180.8,
+   "fiyat": 181.2,
    "para": "TRY",
-   "degisim": 1.52
+   "degisim": 0.89
   },
   "MASFN.IS": {
-   "fiyat": 28.6,
+   "fiyat": 28.42,
    "para": "TRY",
-   "degisim": 2.22
+   "degisim": -0.28
   },
   "META": {
    "fiyat": 703.8,
@@ -154,14 +154,14 @@
    "degisim": 3.82
   },
   "METEN.IS": {
-   "fiyat": 19.98,
+   "fiyat": 19.93,
    "para": "TRY",
-   "degisim": 1.94
+   "degisim": -0.35
   },
   "MINA-USD": {
-   "fiyat": 0.036478,
+   "fiyat": 0.036362,
    "para": "USD",
-   "degisim": 0.11
+   "degisim": -0.21
   },
   "MSFT": {
    "fiyat": 439.2,
@@ -179,9 +179,9 @@
    "degisim": 1.54
   },
   "SDTTR.IS": {
-   "fiyat": 9.97,
+   "fiyat": 9.73,
    "para": "TRY",
-   "degisim": -4.04
+   "degisim": -2.51
   },
   "SECZ": {
    "fiyat": 5.02,
@@ -189,14 +189,14 @@
    "degisim": 9.61
   },
   "SOL-USD": {
-   "fiyat": 55.6,
+   "fiyat": 55.3,
    "para": "USD",
-   "degisim": -0.69
+   "degisim": -1.23
   },
   "THYAO.IS": {
-   "fiyat": 332.0,
+   "fiyat": 332.25,
    "para": "TRY",
-   "degisim": 1.3
+   "degisim": 0.38
   },
   "TSLA": {
    "fiyat": 376.03,
@@ -204,34 +204,34 @@
    "degisim": 3.43
   },
   "TUPRS.IS": {
-   "fiyat": 332.0,
+   "fiyat": 333.25,
    "para": "TRY",
-   "degisim": 2.23
+   "degisim": 1.52
   },
   "USDTRY=X": {
-   "fiyat": 51.4129,
+   "fiyat": 51.4128,
    "para": "TRY",
    "degisim": 0.31
   },
   "VEYAS.IS": {
-   "fiyat": 76.15,
+   "fiyat": 76.7,
    "para": "TRY",
-   "degisim": 5.76
+   "degisim": -0.2
   },
   "XRP-USD": {
-   "fiyat": 0.7618,
+   "fiyat": 0.7571,
    "para": "USD",
-   "degisim": 0.1
+   "degisim": -0.52
   },
   "XU100.IS": {
-   "fiyat": 10910.55,
+   "fiyat": 10936.24,
    "para": "TRY",
-   "degisim": 0.17
+   "degisim": 0.41
   },
   "YGGYO.IS": {
-   "fiyat": 175.4,
+   "fiyat": 174.9,
    "para": "TRY",
-   "degisim": -0.06
+   "degisim": 0.0
   },
   "^GSPC": {
    "fiyat": 7196.6,
@@ -244,9 +244,9 @@
    "degisim": 4.14
   },
   "GRAM_ALTIN": {
-   "fiyat": 6101.08,
+   "fiyat": 6092.97,
    "para": "TRY",
-   "degisim": -0.86
+   "degisim": -1.0
   }
  },
  "usdtry_gecmis": {
@@ -1187,98 +1187,314 @@
   "2026-12-15": 51.1574,
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
-  "2026-12-18": 51.4128
+  "2026-12-18": 51.4127
  },
  "haberler": [
   {
-   "baslik": "İz Yatırım Holding, Yönetim Kurulu üyesi Ömer Uyan’ın istifasını kabul etti",
-   "link": "https://tr.investing.com/news/global-filings/iz-yatrm-holding-yonetim-kurulu-uyesi-omer-uyann-istifasn-kabul-etti-93CH-4199648",
+   "baslik": "Nexans hissesi bugün neden yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/nexans-hissesi-bugun-neden-yukseliyor-93CH-4199709",
    "kaynak": "Investing TR",
-   "ts": 1797578033000,
+   "ts": 1797583597000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 0
+   "puan": 1
   },
   {
-   "baslik": "Almanya’da üretici fiyatları kasımda yüzde 8,5 arttı",
-   "link": "https://tr.investing.com/news/economic-indicators/almanyada-uretici-fiyatlar-kasmda-yuzde-85-artt-93CH-4199647",
+   "baslik": "Euroapi hisseleri neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/euroapi-hisseleri-neden-bugun-yukseliyor-93CH-4199708",
    "kaynak": "Investing TR",
-   "ts": 1797578030000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "İz Yatırım Holding, komite üyeliklerine Alperen Erkan’ı atadı",
-   "link": "https://tr.investing.com/news/global-filings/iz-yatrm-holding-komite-uyeliklerine-alperen-erkan-atad-93CH-4199646",
-   "kaynak": "Investing TR",
-   "ts": 1797577970000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Merko Gıda, pay geri alımı: toplam nominal değer 7,3 milyon TL’ye ulaştı",
-   "link": "https://tr.investing.com/news/global-filings/merko-gda-pay-geri-alm-toplam-nominal-deger-73-milyon-tlye-ulast-93CH-4199645",
-   "kaynak": "Investing TR",
-   "ts": 1797577910000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "İsveç’te işsizlik oranı kasımda yüzde 7,9’a yükseldi",
-   "link": "https://tr.investing.com/news/economic-indicators/isvecte-issizlik-oran-kasmda-yuzde-79a-yukseldi-93CH-4199644",
-   "kaynak": "Investing TR",
-   "ts": 1797577899000,
+   "ts": 1797583578000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Kartonsan, Selüloz İş ile TİS arabuluculuğu uyuşmazlıkla sonuçlandı",
-   "link": "https://tr.investing.com/news/global-filings/kartonsan-seluloz-is-ile-tis-arabuluculugu-uyusmazlkla-sonucland-93CH-4199643",
-   "kaynak": "Investing TR",
-   "ts": 1797577770000,
+   "baslik": "Yemeksepeti'nin 25 yıldaki toplam sipariş sayısı 1,7 milyara ulaştı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yemeksepetinin-25-yildaki-toplam-siparis-sayisi-1-7-milyara-ulasti/4163521",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797583448000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Özderici GYO, geri alımda 15.260.605 TL nominal değere ulaştı",
-   "link": "https://tr.investing.com/news/global-filings/ozderici-gyo-geri-almda-15260605-tl-nominal-degere-ulast-93CH-4199642",
+   "baslik": "XP Power hisseleri, 59 milyon dolarlık Comet davası uzlaşmasının ardından %7 düştü",
+   "link": "https://tr.investing.com/news/stock-market-news/xp-power-hisseleri-59-milyon-dolarlk-comet-davas-uzlasmasnn-ardndan-7-dustu-93CH-4199707",
    "kaynak": "Investing TR",
-   "ts": 1797577693000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Gate Group, Genel Müdürlüğe Ayhan Salih Kuşakçı’yı atadı",
-   "link": "https://tr.investing.com/news/global-filings/gate-group-genel-mudurluge-ayhan-salih-kusakcy-atad-93CH-4199641",
-   "kaynak": "Investing TR",
-   "ts": 1797577601000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Corcept Therapeutics yöneticisi 762.003 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/corcept-therapeutics-yoneticisi-762003-dolarlk-hisse-satt-93CH-4199640",
-   "kaynak": "Investing TR",
-   "ts": 1797577598000,
+   "ts": 1797583380000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Relay Therapeutics CFO, 967.914 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/relay-therapeutics-cfo-967914-dolarlk-hisse-satt-93CH-4199639",
+   "baslik": "Bayrak EBT, 700 milyon TL’lik borçlanma aracı ihracına karar verdi",
+   "link": "https://tr.investing.com/news/global-filings/bayrak-ebt-700-milyon-tllik-borclanma-arac-ihracna-karar-verdi-93CH-4199705",
    "kaynak": "Investing TR",
-   "ts": 1797577583000,
+   "ts": 1797583011000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "FTSE 100 bugün: BOE faiz sabit tuttu, perakende satışlar beklentiyi aştı",
+   "link": "https://tr.investing.com/news/stock-market-news/ftse-100-bugun-boe-faiz-sabit-tuttu-perakende-satslar-beklentiyi-ast-4199706",
+   "kaynak": "Investing TR",
+   "ts": 1797582970000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "Forte Bilgi iştiraki MilSOFT, 3,5 milyon USD’lik sözleşme imzaladı",
+   "link": "https://tr.investing.com/news/global-filings/forte-bilgi-istiraki-milsoft-35-milyon-usdlik-sozlesme-imzalad-93CH-4199703",
+   "kaynak": "Investing TR",
+   "ts": 1797582924000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Bereket Varlık Kiralama, 5 milyar TL’lik kira sertifikası ihracını tamamladı",
+   "link": "https://tr.investing.com/news/global-filings/bereket-varlk-kiralama-5-milyar-tllik-kira-sertifikas-ihracn-tamamlad-93CH-4199702",
+   "kaynak": "Investing TR",
+   "ts": 1797582841000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Emekli düzenlemesi için tarih belli oldu",
+   "link": "https://www.bloomberght.com/emekli-duzenlemesi-ocak-ta-meclis-e-gelecek-3798232",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797582827000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Kodiak Sciences CFO, işlem planı kapsamında 3,79 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/kodiak-sciences-cfo-islem-plan-kapsamnda-379-milyon-dolarlk-hisse-satt-93CH-4199701",
+   "kaynak": "Investing TR",
+   "ts": 1797582755000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "BIST 100 aralıkta düşerken yapay zekânın 5 seçimi yükseldi: Birinde potansiyel %43",
+   "link": "https://tr.investing.com/news/stock-market-news/bist-100-aralkta-duserken-yapay-zekann-5-secimi-yukseldi-birinde-potansiyel-43-4199700",
+   "kaynak": "Investing TR",
+   "ts": 1797582749000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Definium Therapeutics CEO’su 321.514 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/definium-therapeutics-ceosu-321514-dolarlk-hisse-satt-93CH-4199699",
+   "kaynak": "Investing TR",
+   "ts": 1797582718000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "MÜSİAD'dan 2027'de üretim ve yatırım odaklı ekonomi politikası vurgusu",
+   "link": "https://www.aa.com.tr/tr/ekonomi/musiaddan-2027de-uretim-ve-yatirim-odakli-ekonomi-politikasi-vurgusu-/4163487",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797582169000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Ticaret Bakanlığı, \"Avrupa Birliği'nin Made in EU düzenlemesinin henüz yasalaşmadığını\" bildirdi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-avrupa-birliginin-made-in-eu-duzenlemesinin-henuz-yasalasmadigini-bildirdi/4163483",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797582004000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Kasko poliçesi kapsamındaki manevi tazminat teminatını ödemeyen sigorta şirketi haksız bulundu",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kasko-policesi-kapsamindaki-manevi-tazminat-teminatini-odemeyen-sigorta-sirketi-haksiz-bulundu/4163480",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797581859000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Japonya'da 2. Dünya Savaşı sonrası en büyük askeri yapılanma",
+   "link": "https://www.bloomberght.com/japonya-da-2-dunya-savasi-sonrasi-en-buyuk-askeri-yapilanma-3798230",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797581626000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Almanya'da sanayi ürünleri üretici enflasyonu kasımda 45 ayın zirvesine çıktı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/almanyada-sanayi-urunleri-uretici-enflasyonu-kasimda-45-ayin-zirvesine-cikti/4163472",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797581537000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Garanti BBVA Genel Müdürü Akten'den mevduatta TL ağırlığı mesajı",
+   "link": "https://www.bloomberght.com/garanti-bbva-genel-muduru-akten-den-mevduatta-tl-agirligi-mesaji-3798226",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797581428000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İş dünyası 2027'nin \"dengelenme yılı\" olmasını bekliyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/is-dunyasi-2027nin-dengelenme-yili-olmasini-bekliyor/4163467",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797581371000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "OYAK Çimento'nun 2027 gündeminde enerji dönüşümü ve düşük karbonlu üretim var",
+   "link": "https://www.aa.com.tr/tr/ekonomi/oyak-cimentonun-2027-gundeminde-enerji-donusumu-ve-dusuk-karbonlu-uretim-var/4163465",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797581252000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ECB'nin 2027 rotasını enflasyon ve durgunluk endişeleri şekillendiriyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ecbnin-2027-rotasini-enflasyon-ve-durgunluk-endiseleri-sekillendiriyor/4163464",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797581245000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 6
+  },
+  {
+   "baslik": "Doğal gaz kullanımında tasarruf tedbirleri yüzde 30'a varan verimlilik sağlıyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/dogal-gaz-kullaniminda-tasarruf-tedbirleri-yuzde-30a-varan-verimlilik-sagliyor/4163462",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797581220000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Gayrimenkul sektöründe istihdam 10 yılda yüzde 108 artarak rekor kırdı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/gayrimenkul-sektorunde-istihdam-10-yilda-yuzde-108-artarak-rekor-kirdi/4163455",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797581068000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Garanti BBVA Genel Müdürü Akten, mevduatta Türk lirası ağırlığının devam etmesini bekliyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/garanti-bbva-genel-muduru-akten-mevduatta-turk-lirasi-agirliginin-devam-etmesini-bekliyor/4163448",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797581002000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "SGK'nin e-Devlet hizmetlerini kullanım sayısı 1,4 milyarı aştı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sgknin-e-devlet-hizmetlerini-kullanim-sayisi-1-4-milyari-asti/4163422",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797580033000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi açıldı",
+   "link": "https://www.bloomberght.com/halkbank-hubrica-girisimcilik-ve-inovasyon-merkezi-acildi-3798223",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797579875000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Karpowership'ten Venezuela'ya yüzer elektrik",
+   "link": "https://www.bloomberght.com/karpowership-ten-venezuela-ya-yuzer-elektrik-3798222",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797579252000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Sosyal korumaya 2025'te yaklaşık 6 trilyon 826 milyar lira harcandı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sosyal-korumaya-2025te-yaklasik-6-trilyon-826-milyar-lira-harcandi/4163402",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797579136000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İTO Başkanı Avdagiç, Avrupa Parlamentosunun \"Made in EU\" kararını değerlendirdi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ito-baskani-avdagic-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi/4163399",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797578939000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Türkiye'nin ekim ayı uluslararası yatırım pozisyonu verileri açıklandı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-ekim-ayi-uluslararasi-yatirim-pozisyonu-verileri-aciklandi/4163397",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797578872000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İstanbul Havalimanı uçuş yoğunluğunda Avrupa'nın zirvesinde yer aldı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-ucus-yogunlugunda-avrupanin-zirvesinde-yer-aldi/4163396",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797578722000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+   "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+   "kaynak": "CNBC",
+   "ts": 1797578666000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Altında merkez bankaları baskısına yenisi eklendi",
+   "link": "https://www.bloomberght.com/altinda-merkez-bankalari-baskisina-yenisi-eklendi-3798219",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797578534000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Net uluslararası yatırım pozisyonu açığı Ekim'de geriledi",
+   "link": "https://www.bloomberght.com/net-uluslararasi-yatirim-pozisyonu-acigi-ekim-de-geriledi-3798218",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797577816000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "AB, çiftçiye tarımsal girdilerde ek destek planlıyor",
@@ -1425,15 +1641,6 @@
    "puan": 0
   },
   {
-   "baslik": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-   "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-   "kaynak": "CNBC",
-   "ts": 1797573602000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
    "link": "https://www.aa.com.tr/tr/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi/4163327",
    "kaynak": "AA Ekonomi",
@@ -1531,15 +1738,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-   "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-   "kaynak": "CNBC",
-   "ts": 1797549666000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
@@ -1920,24 +2118,6 @@
    "puan": 0
   },
   {
-   "baslik": "ECB Başkanı Lagarde'dan 'kalıcı enerji şoku' ve 'belirsizlik' vurgusu",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ecb-baskani-lagardedan-kalici-enerji-soku-ve-belirsizlik-vurgusu/4162982",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797522230000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4162972",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797521639000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Micron'dan New York'ta 25 milyar dolarlık çip yatırımı",
    "link": "https://www.bloomberght.com/micron-dan-new-york-ta-25-milyar-dolarlik-cip-yatirimi-3798128",
    "kaynak": "Bloomberg HT",
@@ -2010,15 +2190,6 @@
    "puan": 1
   },
   {
-   "baslik": "ECB, enflasyon baskılarına karşı üç temel politika faizini 25'er baz puan artırdı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ecb-enflasyon-baskilarina-karsi-uc-temel-politika-faizini-25er-baz-puan-artirdi/4162807",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797513701000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 8
-  },
-  {
    "baslik": "Fed/Hammack: 2027'de birkaç faiz artışı daha gerekecek",
    "link": "https://www.bloomberght.com/fedhammack-2027de-birkac-faiz-artisi-daha-gerekecek-3798060",
    "kaynak": "Bloomberg HT",
@@ -2026,15 +2197,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 5
-  },
-  {
-   "baslik": "60 saniyede ekonomide bugün (17 Aralık 2026)",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-17-aralik-2026/4162794",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797513006000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Avrupa Merkez Bankası'ndan yılın son toplantısında faiz artışı kararı",
@@ -2046,19 +2208,19 @@
    "puan": 5
   },
   {
-   "baslik": "Restoranlarda dijital bahşiş dönemi için kritik adım: \"Bu yıl sonuç alabiliriz\"",
-   "link": "https://www.bloomberght.com/restoranlarda-dijital-bahsis-donemi-icin-kritik-adim-bu-yil-sonuc-alabiliriz-3798058",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797512404000,
-   "bolge": "tr",
+   "baslik": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "kaynak": "CNBC",
+   "ts": 1797512762000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Avrupa Parlamentosu \"Made in EU\" kuralları için müzakerelere başlama kararı aldı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-parlamentosu-made-in-eu-kurallari-icin-muzakerelere-baslama-karari-aldi/4162760",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797511410000,
+   "baslik": "Restoranlarda dijital bahşiş dönemi için kritik adım: \"Bu yıl sonuç alabiliriz\"",
+   "link": "https://www.bloomberght.com/restoranlarda-dijital-bahsis-donemi-icin-kritik-adim-bu-yil-sonuc-alabiliriz-3798058",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797512404000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2073,24 +2235,6 @@
    "puan": 1
   },
   {
-   "baslik": "Tiran'da Türkiye-Arnavutluk İş Forumu düzenlendi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tiranda-turkiye-arnavutluk-is-forumu-duzenlendi/4162710",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797509517000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "İngiltere Merkez Bankası politika faizini yüzde 4'te sabit bıraktı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ingiltere-merkez-bankasi-politika-faizini-yuzde-4te-sabit-birakti/4162698",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797508998000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
-  },
-  {
    "baslik": "Faizi değiştirmeyen İngiltere'den Şubat sinyali",
    "link": "https://www.bloomberght.com/faizi-degistirmeyen-ingiltere-den-subat-sinyali-3798044",
    "kaynak": "Bloomberg HT",
@@ -2098,15 +2242,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Bankacılık sektörünün kredi hacmi 29 trilyon 803 milyar lira oldu",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-803-milyar-lira-oldu/4162689",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797508409000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "TCMB rezervlerinde toparlanma",
@@ -2118,146 +2253,11 @@
    "puan": 3
   },
   {
-   "baslik": "Merkez Bankası Para Politikası Kurulu Toplantı Özeti yayımlandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-para-politikasi-kurulu-toplanti-ozeti-yayimlandi/4162659",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797507391000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Döviz mevduatlarında ılımlı artış",
-   "link": "https://www.bloomberght.com/doviz-mevduatlarinda-ilimli-artis-3798040",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797507368000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Avrupa Parlamentosu'ndan Tiktok'a rekor 'bağımlılık' cezası",
-   "link": "https://www.bloomberght.com/avrupa-parlamentosu-ndan-tiktok-a-rekor-bagimlilik-cezasi-3798037",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797507189000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "AP 'Made in Europe' için müzakere yetkisini onayladı",
-   "link": "https://www.bloomberght.com/ap-made-in-europe-duzenlemesine-onay-verdi-3798032",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797506868000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Yabancı yatırımcı hissede alıma döndü",
-   "link": "https://www.bloomberght.com/yabanci-yatirimci-hissede-alima-dondu-3798028",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797506530000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Avro Bölgesi'nde enflasyon enerji fiyatlarındaki yavaşlamayla kasımda yüzde 3,7'ye geriledi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-enflasyon-enerji-fiyatlarindaki-yavaslamayla-kasimda-yuzde-3-7ye-geriledi/4162635",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797505817000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "TCMB: Enflasyonda gıda dışı gruplarda olumlu görünüm izlendi",
-   "link": "https://www.bloomberght.com/tcmb-enflasyonda-gida-disi-gruplarda-olumlu-gorunum-izlendi-3798021",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797505571000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 6
-  },
-  {
-   "baslik": "Türkiye ile Arnavutluk arasında ticaret komitesi",
-   "link": "https://www.bloomberght.com/turkiye-ile-arnavutluk-arasinda-ticaret-komitesi-3798018",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797505489000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Satın alma gücü paritesine göre milli gelir AB'nin yüzde 33 altında",
-   "link": "https://www.bloomberght.com/satin-alma-gucu-paritesine-gore-milli-gelir-ab-nin-yuzde-33-altinda-3798011",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797505196000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "AB'de 100 avroluk sepet Türkiye'de 53 avroya doluyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abde-100-avroluk-sepet-turkiyede-53-avroya-doluyor/4162599",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797504634000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Türkiye-Arnavutluk Ekonomi ve Ticaret Ortak Komitesinin kurulmasına ilişkin protokol imzalandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-arnavutluk-ekonomi-ve-ticaret-ortak-komitesinin-kurulmasina-iliskin-protokol-imzalandi/4162583",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797504090000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "İstanbul Havalimanı günlük ortalama 1318 uçuşla Avrupa'nın en yoğun havalimanı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/istanbul-havalimani-gunluk-ortalama-1318-ucusla-avrupanin-en-yogun-havalimani/4162569",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797503685000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "AJet'ten KKTC uçuşlarında indirimli bilet kampanyası",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ajetten-kktc-ucuslarinda-indirimli-bilet-kampanyasi-/4162466",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797500566000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çin ve ABD, geçici tarife uzlaşmasının süresini uzatmak için çalışacak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/cin-ve-abd-gecici-tarife-uzlasmasinin-suresini-uzatmak-icin-calisacak/4162460",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797500175000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
    "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "kaynak": "CNBC",
    "ts": 1797497783000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Birleşik Krallık İstanbul Başkonsolosu Reed'den Türkiye ile enerjide uzun vadeli ortaklık mesajı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/birlesik-krallik-istanbul-baskonsolosu-reedden-turkiye-ile-enerjide-uzun-vadeli-ortaklik-mesaji/4162271",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797494798000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -2327,22 +2327,22 @@
     "sembol": "GARAN",
     "ad": "Garanti BBVA",
     "piyasa": "BIST",
-    "fiyat": 139.5,
+    "fiyat": 139.2,
     "para": "TRY",
-    "h1": 1.6,
-    "a1": -4.26,
-    "rsi": 50.6,
-    "sma50": 138.13,
-    "sma200": 133.79,
-    "zirveUzak": -15.45,
+    "h1": 0.29,
+    "a1": -4.92,
+    "rsi": 50.0,
+    "sma50": 138.33,
+    "sma200": 133.76,
+    "zirveUzak": -15.64,
     "skor": 2.0,
     "gorunum": "Olumlu",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 51: nötr bölge"
+     "RSI 50: nötr bölge"
     ],
-    "vol": 29.3,
+    "vol": 28.5,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2350,23 +2350,23 @@
     "sembol": "THYAO",
     "ad": "Türk Hava Yolları",
     "piyasa": "BIST",
-    "fiyat": 332.0,
+    "fiyat": 332.25,
     "para": "TRY",
-    "h1": 5.73,
-    "a1": 2.55,
-    "rsi": 62.2,
-    "sma50": 299.83,
-    "sma200": 304.56,
-    "zirveUzak": -4.67,
+    "h1": -0.52,
+    "a1": 1.22,
+    "rsi": 62.4,
+    "sma50": 300.77,
+    "sma200": 304.77,
+    "zirveUzak": -4.59,
     "skor": 0.5,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
      "RSI 62: nötr bölge",
-     "52 haftalık zirveye yakın (-4,7%)"
+     "52 haftalık zirveye yakın (-4,6%)"
     ],
-    "vol": 28.6,
+    "vol": 28.5,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2400,22 +2400,22 @@
     "sembol": "ASELS",
     "ad": "Aselsan",
     "piyasa": "BIST",
-    "fiyat": 345.0,
+    "fiyat": 346.75,
     "para": "TRY",
-    "h1": -1.43,
-    "a1": 0.36,
-    "rsi": 52.9,
-    "sma50": 339.77,
-    "sma200": 366.19,
-    "zirveUzak": -20.51,
+    "h1": -0.64,
+    "a1": 2.89,
+    "rsi": 53.9,
+    "sma50": 339.76,
+    "sma200": 366.24,
+    "zirveUzak": -20.1,
     "skor": 0.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 53: nötr bölge"
+     "RSI 54: nötr bölge"
     ],
-    "vol": 33.4,
+    "vol": 33.5,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2423,20 +2423,20 @@
     "sembol": "BIMAS",
     "ad": "BİM",
     "piyasa": "BIST",
-    "fiyat": 391.75,
+    "fiyat": 393.5,
     "para": "TRY",
-    "h1": 4.19,
-    "a1": 0.51,
-    "rsi": 58.0,
-    "sma50": 378.58,
-    "sma200": 381.54,
-    "zirveUzak": -9.89,
+    "h1": 4.72,
+    "a1": 2.47,
+    "rsi": 58.9,
+    "sma50": 378.44,
+    "sma200": 381.83,
+    "zirveUzak": -9.49,
     "skor": 0.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 58: nötr bölge"
+     "RSI 59: nötr bölge"
     ],
     "vol": 27.8,
     "risk": "Orta",
@@ -2446,14 +2446,14 @@
     "sembol": "TUPRS",
     "ad": "Tüpraş",
     "piyasa": "BIST",
-    "fiyat": 332.0,
+    "fiyat": 333.25,
     "para": "TRY",
-    "h1": -0.08,
-    "a1": -3.98,
-    "rsi": 48.5,
-    "sma50": 345.89,
-    "sma200": 308.02,
-    "zirveUzak": -20.43,
+    "h1": 4.96,
+    "a1": -0.45,
+    "rsi": 49.4,
+    "sma50": 344.64,
+    "sma200": 308.54,
+    "zirveUzak": -20.13,
     "skor": 0.0,
     "gorunum": "Nötr",
     "nedenler": [
@@ -2461,7 +2461,7 @@
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 49: nötr bölge"
     ],
-    "vol": 42.1,
+    "vol": 41.6,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2541,23 +2541,23 @@
     "sembol": "EREGL",
     "ad": "Ereğli Demir Çelik",
     "piyasa": "BIST",
-    "fiyat": 29.94,
+    "fiyat": 30.24,
     "para": "TRY",
-    "h1": -3.04,
-    "a1": -4.04,
-    "rsi": 44.2,
-    "sma50": 32.12,
+    "h1": 0.07,
+    "a1": -3.32,
+    "rsi": 46.3,
+    "sma50": 31.99,
     "sma200": 35.58,
-    "zirveUzak": -32.26,
+    "zirveUzak": -31.58,
     "skor": -2.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 44: nötr bölge",
-     "52 haftalık zirvenin -32,3% altında"
+     "RSI 46: nötr bölge",
+     "52 haftalık zirvenin -31,6% altında"
     ],
-    "vol": 43.4,
+    "vol": 43.5,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2593,23 +2593,23 @@
     "sembol": "KCHOL",
     "ad": "Koç Holding",
     "piyasa": "BIST",
-    "fiyat": 180.8,
+    "fiyat": 181.2,
     "para": "TRY",
-    "h1": -1.31,
-    "a1": -7.47,
-    "rsi": 39.7,
-    "sma50": 196.13,
-    "sma200": 200.07,
-    "zirveUzak": -19.82,
+    "h1": 1.46,
+    "a1": -6.45,
+    "rsi": 40.5,
+    "sma50": 195.48,
+    "sma200": 199.99,
+    "zirveUzak": -19.65,
     "skor": -3.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 40: nötr bölge",
-     "Son bir ayda -7,5% (zayıf momentum)"
+     "RSI 41: nötr bölge",
+     "Son bir ayda -6,5% (zayıf momentum)"
     ],
-    "vol": 29.3,
+    "vol": 28.4,
     "risk": "Orta",
     "dikkat": []
    }
