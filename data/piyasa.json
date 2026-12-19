@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T01:15:40+00:00",
+ "guncelleme": "2026-12-19T02:03:18+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46271.98,
-   "degisim": 3.35
+   "deger": 46926.34,
+   "degisim": 4.81
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 4.11
   },
   "AVAX-USD": {
-   "fiyat": 6.115,
+   "fiyat": 6.168,
    "para": "USD",
-   "degisim": 3.57
+   "degisim": 4.46
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": 2.02
   },
   "BTC-USD": {
-   "fiyat": 46271.98,
+   "fiyat": 46926.34,
    "para": "USD",
-   "degisim": 3.35
+   "degisim": 4.81
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 2.31
   },
   "ETH-USD": {
-   "fiyat": 1544.72,
+   "fiyat": 1563.57,
    "para": "USD",
-   "degisim": 7.63
+   "degisim": 8.94
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -159,9 +159,9 @@
    "degisim": 1.79
   },
   "MINA-USD": {
-   "fiyat": 0.037303,
+   "fiyat": 0.037964,
    "para": "USD",
-   "degisim": 2.37
+   "degisim": 4.19
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 18.34
   },
   "SOL-USD": {
-   "fiyat": 58.97,
+   "fiyat": 59.55,
    "para": "USD",
-   "degisim": 5.33
+   "degisim": 6.36
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -219,9 +219,9 @@
    "degisim": 4.44
   },
   "XRP-USD": {
-   "fiyat": 0.7792,
+   "fiyat": 0.7918,
    "para": "USD",
-   "degisim": 2.38
+   "degisim": 4.04
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -1192,6 +1192,42 @@
  },
  "haberler": [
   {
+   "baslik": "Arcus Biosciences’ın tıp direktörü 203.210 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/arcus-biosciencesn-tp-direktoru-203210-dolarlk-hisse-satt-93CH-4200618",
+   "kaynak": "Investing TR",
+   "ts": 1797643956000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Lightspeed fonları Navan hisselerinden 11,82 milyon dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-fonlar-navan-hisselerinden-1182-milyon-dolar-degerinde-sats-yapt-93CH-4200616",
+   "kaynak": "Investing TR",
+   "ts": 1797643048000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Lightspeed, Navan hisselerinden 11,82 milyon dolarlık satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-navan-hisselerinden-1182-milyon-dolarlk-sats-yapt-93CH-4200615",
+   "kaynak": "Investing TR",
+   "ts": 1797643046000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "TotalEnergies ve NextDecade, Rio Grande LNG kapasitesini genişletmek için anlaşma imzaladı",
+   "link": "https://tr.investing.com/news/company-news/totalenergies-ve-nextdecade-rio-grande-lng-kapasitesini-genisletmek-icin-anlasma-imzalad-93CH-4200614",
+   "kaynak": "Investing TR",
+   "ts": 1797642563000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "GitLab CTO, 10b5-1 planı kapsamında 1,26 milyon dolarlık hisse sattı",
    "link": "https://tr.investing.com/news/insider-trading-news/gitlab-cto-10b51-plan-kapsamnda-126-milyon-dolarlk-hisse-satt-93CH-4200612",
    "kaynak": "Investing TR",
@@ -1241,42 +1277,6 @@
    "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-bny-mellon-strategic-municipalstan-801220-dolarlk-hisse-ald-93CH-4200606",
    "kaynak": "Investing TR",
    "ts": 1797641190000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Butterfly Network yöneticisi 9,83 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/butterfly-network-yoneticisi-983-milyon-dolarlk-hisse-satt-93CH-4200605",
-   "kaynak": "Investing TR",
-   "ts": 1797640348000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Arista Networks yöneticisi Giancarlo 1 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/arista-networks-yoneticisi-giancarlo-1-milyon-dolarlk-hisse-satt-93CH-4200604",
-   "kaynak": "Investing TR",
-   "ts": 1797640345000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Okta CFO Brett Tighe, şirkete ait 11,8 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/okta-cfo-brett-tighe-sirkete-ait-118-milyon-dolarlk-hisse-satt-93CH-4200603",
-   "kaynak": "Investing TR",
-   "ts": 1797639444000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Via Transportation CEO, vergi yükümlülükleri için 2,2 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/via-transportation-ceo-vergi-yukumlulukleri-icin-22-milyon-dolarlk-hisse-satt-93CH-4200602",
-   "kaynak": "Investing TR",
-   "ts": 1797639429000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
