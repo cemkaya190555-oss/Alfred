@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T11:45:11+00:00",
+ "guncelleme": "2026-12-19T12:59:38+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47175.19,
-   "degisim": 3.22
+   "deger": 47155.78,
+   "degisim": 3.18
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 6.163,
+   "fiyat": 6.152,
    "para": "USD",
-   "degisim": 1.76
+   "degisim": 1.58
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 47175.19,
+   "fiyat": 47155.78,
    "para": "USD",
-   "degisim": 3.22
+   "degisim": 3.18
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1565.99,
+   "fiyat": 1561.82,
    "para": "USD",
-   "degisim": 3.38
+   "degisim": 3.1
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.038586,
+   "fiyat": 0.038348,
    "para": "USD",
-   "degisim": 4.59
+   "degisim": 3.94
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7986,
+   "fiyat": 0.796,
    "para": "USD",
-   "degisim": 3.72
+   "degisim": 3.38
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -1192,6 +1192,87 @@
  },
  "haberler": [
   {
+   "baslik": "TÜSİAD Başkanı Diren'den 'Made in Europe' çağrısı",
+   "link": "https://www.bloomberght.com/tusiad-baskani-diren-den-made-in-europe-cagrisi-3798317",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797684480000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "L.B. Foster CEO John F. Kasel, şirkete ait 187.828 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lb-foster-ceo-john-f-kasel-sirkete-ait-187828-dolarlk-hisse-satt-93CH-4200741",
+   "kaynak": "Investing TR",
+   "ts": 1797684431000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "2027 görünümü: Ekonomik dayanıklılık yatırımcıları yeniden şaşırtabilir",
+   "link": "https://tr.investing.com/news/economy-news/2027-gorunumu-ekonomik-dayankllk-yatrmclar-yeniden-sasrtabilir-4200739",
+   "kaynak": "Investing TR",
+   "ts": 1797683695000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "TÜSİAD Başkanı Diren'den AB'ye Türkiye'yi Made in EU yaklaşımına dahil etme çağrısı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tusiad-baskani-direnden-abye-turkiyeyi-made-in-eu-yaklasimina-dahil-etme-cagrisi/4164591",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797682402000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Clean Harbors’ın eş CEO’su şirket hisselerinden 245.748 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/clean-harborsn-es-ceosu-sirket-hisselerinden-245748-dolar-degerinde-sats-yapt-93CH-4200738",
+   "kaynak": "Investing TR",
+   "ts": 1797681733000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+   "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+   "kaynak": "CNBC",
+   "ts": 1797681601000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "InvestingPro Adil Değer modeli, Enerjisa’da yüzde 48 kazancı öngördü",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-adil-deger-modeli-enerjisada-yuzde-48-kazanc-ongordu-93CH-4200737",
+   "kaynak": "Investing TR",
+   "ts": 1797680659000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Bouygues, Free ve Orange, SFR’yi 20,35 milyar euroya satın almak için anlaşma imzaladı",
+   "link": "https://tr.investing.com/news/stock-market-news/bouygues-free-ve-orange-sfryi-2035-milyar-euroya-satn-almak-icin-anlasma-imzalad-4200735",
+   "kaynak": "Investing TR",
+   "ts": 1797680373000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "InvestingPro Adil Değer modeli, ECOGR’nin %43’lük düşüşünü önceden tespit etti",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-adil-deger-modeli-ecogrnin-43luk-dususunu-onceden-tespit-etti-93CH-4200734",
+   "kaynak": "Investing TR",
+   "ts": 1797680357000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Hansa Biopharma, Idefirix için AB’nin tam onayına adım attı",
    "link": "https://tr.investing.com/news/stock-market-news/hansa-biopharma-idefirix-icin-abnin-tam-onayna-adm-att-93CH-4200733",
    "kaynak": "Investing TR",
@@ -1228,24 +1309,6 @@
    "puan": 0
   },
   {
-   "baslik": "Robinhood hissesi yüzde 54 düştü — InvestingPro Adil Değer bunu öngörmüştü",
-   "link": "https://tr.investing.com/news/investment-ideas/robinhood-hissesi-yuzde-54-dustu--investingpro-adil-deger-bunu-ongormustu-93CH-4200727",
-   "kaynak": "Investing TR",
-   "ts": 1797678275000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Tayvan, yapay zeka çipi kaçakçılığı iddiasıyla ABD kara listesine alınan firmaları soruşturacak",
-   "link": "https://tr.investing.com/news/economy-news/tayvan-yapay-zeka-cipi-kacakclg-iddiasyla-abd-kara-listesine-alnan-firmalar-sorusturacak-4200725",
-   "kaynak": "Investing TR",
-   "ts": 1797677973000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Gümüşte 2027 için 10 tahmin",
    "link": "https://www.bloomberght.com/gumuste-2027-icin-10-tahmin-3798316",
    "kaynak": "Bloomberg HT",
@@ -1253,42 +1316,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Kewaunee Scientific CEO’su şirket hisselerinden 69.084 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/kewaunee-scientific-ceosu-sirket-hisselerinden-69084-dolar-degerinde-sats-yapt-93CH-4200724",
-   "kaynak": "Investing TR",
-   "ts": 1797677215000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "GeneDx Holdings CFO, 186.214 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/genedx-holdings-cfo-186214-dolarlk-hisse-satt-93CH-4200723",
-   "kaynak": "Investing TR",
-   "ts": 1797676354000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Prospect Capital yöneticisi 26.750 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/prospect-capital-yoneticisi-26750-dolarlk-hisse-satn-ald-93CH-4200722",
-   "kaynak": "Investing TR",
-   "ts": 1797676316000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Cosnova, Walmart iş birliğiyle 108 milyar dolarlık ABD güzellik pazarına göz dikti",
-   "link": "https://tr.investing.com/news/company-news/cosnova-walmart-is-birligini-genisleterek-108-milyar-dolarlk-abd-guzellik-pazarna-goz-dikti-4200720",
-   "kaynak": "Investing TR",
-   "ts": 1797675971000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Altında tarihi düşüşün ardından yeni bir yükseliş mümkün mü?",
@@ -1939,15 +1966,6 @@
    "puan": 0
   },
   {
-   "baslik": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-   "link": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-   "kaynak": "CNBC",
-   "ts": 1797604366000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Rusya Merkez Bankası Başkanı'ndan enflasyon riski uyarısı",
    "link": "https://www.bloomberght.com/rusya-merkez-bankasi-baskani-ndan-2027-de-faiz-artisi-sinyali-3798264",
    "kaynak": "Bloomberg HT",
@@ -2060,15 +2078,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-yaklasik-3-1-milyar-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4163798",
    "kaynak": "AA Ekonomi",
    "ts": 1797597200000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Antalya'daki Uncalı, Duraliler ve Kocayatak kavşakları 22 Aralık'ta trafiğe açılacak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/antalyadaki-uncali-duraliler-ve-kocayatak-kavsaklari-22-aralikta-trafige-acilacak/4163786",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797596984000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2243,15 +2252,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 5
-  },
-  {
-   "baslik": "Emekli düzenlemesi için tarih belli oldu",
-   "link": "https://www.bloomberght.com/emekli-duzenlemesi-ocak-ta-meclis-e-gelecek-3798232",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797582827000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Nike misses earnings and revenue estimates as sales drop in all key markets",
