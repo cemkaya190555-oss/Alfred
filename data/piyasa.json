@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-18T23:44:24+00:00",
+ "guncelleme": "2026-12-19T01:15:40+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
    "deger": 51.365,
-   "degisim": 0.21
+   "degisim": -0.08
   },
   {
    "ad": "EUR/TRY",
@@ -14,7 +14,7 @@
   {
    "ad": "Gram altın",
    "deger": 6069.14,
-   "degisim": -1.38
+   "degisim": -1.67
   },
   {
    "ad": "BIST 100",
@@ -33,15 +33,15 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45788.79,
-   "degisim": 2.27
+   "deger": 46271.98,
+   "degisim": 3.35
   }
  ],
  "fiyatlar": {
   "AAPL": {
    "fiyat": 337.76,
    "para": "USD",
-   "degisim": 2.75
+   "degisim": 3.43
   },
   "AFYON.IS": {
    "fiyat": 10.02,
@@ -51,7 +51,7 @@
   "AMZN": {
    "fiyat": 264.38,
    "para": "USD",
-   "degisim": 1.91
+   "degisim": 5.63
   },
   "ASELS.IS": {
    "fiyat": 354.25,
@@ -59,9 +59,9 @@
    "degisim": 4.11
   },
   "AVAX-USD": {
-   "fiyat": 6.054,
+   "fiyat": 6.115,
    "para": "USD",
-   "degisim": 2.53
+   "degisim": 3.57
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": 2.02
   },
   "BTC-USD": {
-   "fiyat": 45788.79,
+   "fiyat": 46271.98,
    "para": "USD",
-   "degisim": 2.27
+   "degisim": 3.35
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 2.31
   },
   "ETH-USD": {
-   "fiyat": 1517.21,
+   "fiyat": 1544.72,
    "para": "USD",
-   "degisim": 5.71
+   "degisim": 7.63
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -116,7 +116,7 @@
   "GBPTRY=X": {
    "fiyat": 65.6036,
    "para": "TRY",
-   "degisim": 0.2
+   "degisim": -0.29
   },
   "GC=F": {
    "fiyat": 3675.1,
@@ -126,17 +126,17 @@
   "GDXW": {
    "fiyat": 28.87,
    "para": "USD",
-   "degisim": -0.29
+   "degisim": 1.85
   },
   "GOOG": {
    "fiyat": 278.61,
    "para": "USD",
-   "degisim": 1.21
+   "degisim": 6.36
   },
   "GOOGL": {
    "fiyat": 282.49,
    "para": "USD",
-   "degisim": 0.92
+   "degisim": 6.2
   },
   "KCHOL.IS": {
    "fiyat": 181.1,
@@ -151,7 +151,7 @@
   "META": {
    "fiyat": 712.46,
    "para": "USD",
-   "degisim": 1.23
+   "degisim": 5.1
   },
   "METEN.IS": {
    "fiyat": 19.95,
@@ -159,24 +159,24 @@
    "degisim": 1.79
   },
   "MINA-USD": {
-   "fiyat": 0.036979,
+   "fiyat": 0.037303,
    "para": "USD",
-   "degisim": 1.48
+   "degisim": 2.37
   },
   "MSFT": {
    "fiyat": 452.15,
    "para": "USD",
-   "degisim": 2.95
+   "degisim": 7.07
   },
   "NVDA": {
    "fiyat": 141.22,
    "para": "USD",
-   "degisim": 2.5
+   "degisim": 14.55
   },
   "OKTA": {
    "fiyat": 223.88,
    "para": "USD",
-   "degisim": 5.22
+   "degisim": 6.84
   },
   "SDTTR.IS": {
    "fiyat": 9.76,
@@ -186,12 +186,12 @@
   "SECZ": {
    "fiyat": 5.42,
    "para": "USD",
-   "degisim": 7.97
+   "degisim": 18.34
   },
   "SOL-USD": {
-   "fiyat": 57.82,
+   "fiyat": 58.97,
    "para": "USD",
-   "degisim": 3.27
+   "degisim": 5.33
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -201,7 +201,7 @@
   "TSLA": {
    "fiyat": 393.33,
    "para": "USD",
-   "degisim": 4.6
+   "degisim": 8.19
   },
   "TUPRS.IS": {
    "fiyat": 347.5,
@@ -211,7 +211,7 @@
   "USDTRY=X": {
    "fiyat": 51.365,
    "para": "TRY",
-   "degisim": 0.21
+   "degisim": -0.08
   },
   "VEYAS.IS": {
    "fiyat": 75.2,
@@ -219,9 +219,9 @@
    "degisim": 4.44
   },
   "XRP-USD": {
-   "fiyat": 0.7693,
+   "fiyat": 0.7792,
    "para": "USD",
-   "degisim": 1.08
+   "degisim": 2.38
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -246,7 +246,7 @@
   "GRAM_ALTIN": {
    "fiyat": 6069.14,
    "para": "TRY",
-   "degisim": -1.38
+   "degisim": -1.67
   }
  },
  "usdtry_gecmis": {
@@ -1187,9 +1187,100 @@
   "2026-12-15": 51.1574,
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
-  "2026-12-18": 51.365
+  "2026-12-18": 51.4065,
+  "2026-12-19": 51.365
  },
  "haberler": [
+  {
+   "baslik": "GitLab CTO, 10b5-1 planı kapsamında 1,26 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/gitlab-cto-10b51-plan-kapsamnda-126-milyon-dolarlk-hisse-satt-93CH-4200612",
+   "kaynak": "Investing TR",
+   "ts": 1797642128000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Dollar Tree’nin baş muhasebe sorumlusu 284.700 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/dollar-treenin-bas-muhasebe-sorumlusu-284700-dolarlk-hisse-satt-93CH-4200611",
+   "kaynak": "Investing TR",
+   "ts": 1797642100000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Oracle-OpenAI veri merkezi için doğal gaz boru hattında yeni gecikme",
+   "link": "https://tr.investing.com/news/company-news/oracleopenai-veri-merkezi-icin-dogal-gaz-boru-hattnda-yeni-gecikme-4200609",
+   "kaynak": "Investing TR",
+   "ts": 1797641316000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "PC Connection başkanı Patricia Gallup, 1,09 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/pc-connection-baskan-patricia-gallup-109-milyon-dolarlk-hisse-satt-93CH-4200608",
+   "kaynak": "Investing TR",
+   "ts": 1797641253000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Via Transportation CFO Clara Fain, 1,85 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/via-transportation-cfo-clara-fain-185-milyon-dolarlk-hisse-satt-93CH-4200607",
+   "kaynak": "Investing TR",
+   "ts": 1797641237000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Saba Capital, BNY Mellon Strategic Municipals’tan 801.220 dolarlık hisse aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-bny-mellon-strategic-municipalstan-801220-dolarlk-hisse-ald-93CH-4200606",
+   "kaynak": "Investing TR",
+   "ts": 1797641190000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Butterfly Network yöneticisi 9,83 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/butterfly-network-yoneticisi-983-milyon-dolarlk-hisse-satt-93CH-4200605",
+   "kaynak": "Investing TR",
+   "ts": 1797640348000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Arista Networks yöneticisi Giancarlo 1 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/arista-networks-yoneticisi-giancarlo-1-milyon-dolarlk-hisse-satt-93CH-4200604",
+   "kaynak": "Investing TR",
+   "ts": 1797640345000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Okta CFO Brett Tighe, şirkete ait 11,8 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/okta-cfo-brett-tighe-sirkete-ait-118-milyon-dolarlk-hisse-satt-93CH-4200603",
+   "kaynak": "Investing TR",
+   "ts": 1797639444000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Via Transportation CEO, vergi yükümlülükleri için 2,2 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/via-transportation-ceo-vergi-yukumlulukleri-icin-22-milyon-dolarlk-hisse-satt-93CH-4200602",
+   "kaynak": "Investing TR",
+   "ts": 1797639429000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
@@ -1198,96 +1289,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Sterling Real Estate Trust danışmanlık anlaşmasını güncelledi ve hisse fiyatını artırdı",
-   "link": "https://tr.investing.com/news/sec-filings/sterling-real-estate-trust-dansmanlk-anlasmasn-guncelledi-ve-hisse-fiyatn-artrd-93CH-4200577",
-   "kaynak": "Investing TR",
-   "ts": 1797636787000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Rimini Street yöneticisi 635.000 dolardan fazla hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-635000-dolardan-fazla-hisse-satt-93CH-4200576",
-   "kaynak": "Investing TR",
-   "ts": 1797636729000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Revolution Medicines yöneticisi 729.651 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/revolution-medicines-yoneticisi-729651-dolarlk-hisse-satt-93CH-4200575",
-   "kaynak": "Investing TR",
-   "ts": 1797636722000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Revolution Medicines yöneticisi şirkete ait 200 bin dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/revolution-medicines-yoneticisi-sirkete-ait-200-bin-dolarlk-hisse-satt-93CH-4200574",
-   "kaynak": "Investing TR",
-   "ts": 1797636706000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Creative Media & Community Trust yöneticisi 16.378 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/creative-media--community-trust-yoneticisi-16378-dolarlk-hisse-satn-ald-93CH-4200573",
-   "kaynak": "Investing TR",
-   "ts": 1797636702000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Cleveland-Cliffs, 4,325 milyar dolarlık kredi limitini yeniledi ve genişletti",
-   "link": "https://tr.investing.com/news/sec-filings/clevelandcliffs-4325-milyar-dolarlk-kredi-limitini-yeniledi-ve-genisletti-93CH-4200572",
-   "kaynak": "Investing TR",
-   "ts": 1797636513000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Telomir Pharmaceuticals, Nasdaq’tan minimum teklif fiyatı uyarısı aldı",
-   "link": "https://tr.investing.com/news/sec-filings/telomir-pharmaceuticals-nasdaqtan-minimum-teklif-fiyat-uyars-ald-93CH-4200571",
-   "kaynak": "Investing TR",
-   "ts": 1797636275000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "WinVest Acquisition, iş birleşimi süresini uzatmak için 30.000 dolar çekti",
-   "link": "https://tr.investing.com/news/sec-filings/winvest-acquisition-is-birlesimi-suresini-uzatmak-icin-30000-dolar-cekti-93CH-4200570",
-   "kaynak": "Investing TR",
-   "ts": 1797636075000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Cogent Biosciences’ın tıp direktörü 692.900 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cogent-biosciencesn-tp-direktoru-692900-dolarlk-hisse-satt-93CH-4200569",
-   "kaynak": "Investing TR",
-   "ts": 1797636049000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Angel Studios yöneticisi 2,6 milyon dolardan fazla hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/angel-studios-yoneticisi-26-milyon-dolardan-fazla-hisse-satn-ald-93CH-4200568",
-   "kaynak": "Investing TR",
-   "ts": 1797636016000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Jim Cramer’s guide to investing: two lessons every investor should learn",
@@ -2279,11 +2280,11 @@
     "piyasa": "ABD",
     "fiyat": 712.46,
     "para": "USD",
-    "h1": 3.65,
-    "a1": 15.59,
-    "rsi": 64.8,
-    "sma50": 649.7,
-    "sma200": 628.06,
+    "h1": 9.72,
+    "a1": 15.12,
+    "rsi": 64.7,
+    "sma50": 650.04,
+    "sma200": 627.85,
     "zirveUzak": -8.38,
     "skor": 3.0,
     "gorunum": "Olumlu",
@@ -2291,12 +2292,13 @@
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 65: nötr bölge",
-     "Son bir ayda +15,6% (güçlü momentum)"
+     "Son bir ayda +15,1% (güçlü momentum)"
     ],
-    "vol": 47.5,
+    "vol": 50.2,
     "risk": "Yüksek",
     "dikkat": [
-     "Yüksek oynaklık (yıllık ~%48); fiyat sert dalgalanabilir"
+     "Yüksek oynaklık (yıllık ~%50); fiyat sert dalgalanabilir",
+     "Son bir haftada +9,7%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
@@ -2305,11 +2307,11 @@
     "piyasa": "ABD",
     "fiyat": 264.38,
     "para": "USD",
-    "h1": 4.75,
-    "a1": -1.25,
-    "rsi": 57.1,
-    "sma50": 256.59,
-    "sma200": 249.71,
+    "h1": 5.8,
+    "a1": 2.52,
+    "rsi": 56.8,
+    "sma50": 256.49,
+    "sma200": 249.5,
     "zirveUzak": -6.92,
     "skor": 2.0,
     "gorunum": "Olumlu",
@@ -2318,7 +2320,7 @@
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 57: nötr bölge"
     ],
-    "vol": 36.3,
+    "vol": 38.6,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2328,11 +2330,11 @@
     "piyasa": "ABD",
     "fiyat": 393.33,
     "para": "USD",
-    "h1": 12.65,
-    "a1": 2.5,
-    "rsi": 55.3,
-    "sma50": 381.61,
-    "sma200": 379.07,
+    "h1": 13.07,
+    "a1": 3.48,
+    "rsi": 54.9,
+    "sma50": 381.59,
+    "sma200": 379.22,
     "zirveUzak": -19.52,
     "skor": 2.0,
     "gorunum": "Olumlu",
@@ -2341,11 +2343,11 @@
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 55: nötr bölge"
     ],
-    "vol": 65.4,
+    "vol": 75.2,
     "risk": "Yüksek",
     "dikkat": [
-     "Yüksek oynaklık (yıllık ~%65); fiyat sert dalgalanabilir",
-     "Son bir haftada +12,6%; sert yükselişlerden sonra düzeltme sık görülür"
+     "Yüksek oynaklık (yıllık ~%75); fiyat sert dalgalanabilir",
+     "Son bir haftada +13,1%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
@@ -2426,11 +2428,11 @@
     "piyasa": "ABD",
     "fiyat": 337.76,
     "para": "USD",
-    "h1": -0.26,
-    "a1": -4.17,
-    "rsi": 45.4,
-    "sma50": 345.49,
-    "sma200": 310.65,
+    "h1": -1.07,
+    "a1": -4.02,
+    "rsi": 44.7,
+    "sma50": 345.73,
+    "sma200": 310.31,
     "zirveUzak": -5.8,
     "skor": 0.0,
     "gorunum": "Nötr",
@@ -2439,7 +2441,7 @@
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 45: nötr bölge"
     ],
-    "vol": 21.5,
+    "vol": 22.7,
     "risk": "Düşük",
     "dikkat": []
    },
@@ -2495,11 +2497,11 @@
     "piyasa": "ABD",
     "fiyat": 452.15,
     "para": "USD",
-    "h1": 2.78,
-    "a1": -11.04,
-    "rsi": 43.2,
-    "sma50": 501.83,
-    "sma200": 449.39,
+    "h1": 2.39,
+    "a1": -10.68,
+    "rsi": 42.8,
+    "sma50": 503.5,
+    "sma200": 449.25,
     "zirveUzak": -18.65,
     "skor": -1.0,
     "gorunum": "Nötr",
@@ -2507,9 +2509,9 @@
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 43: nötr bölge",
-     "Son bir ayda -11,0% (zayıf momentum)"
+     "Son bir ayda -10,7% (zayıf momentum)"
     ],
-    "vol": 34.8,
+    "vol": 38.8,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2519,11 +2521,11 @@
     "piyasa": "ABD",
     "fiyat": 282.49,
     "para": "USD",
-    "h1": 5.07,
-    "a1": 0.02,
-    "rsi": 49.4,
-    "sma50": 297.49,
-    "sma200": 334.19,
+    "h1": 3.86,
+    "a1": 0.82,
+    "rsi": 49.3,
+    "sma50": 298.86,
+    "sma200": 334.29,
     "zirveUzak": -29.84,
     "skor": -2.0,
     "gorunum": "Zayıf",
@@ -2532,7 +2534,7 @@
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
      "RSI 49: nötr bölge"
     ],
-    "vol": 43.2,
+    "vol": 44.7,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2566,11 +2568,11 @@
     "piyasa": "ABD",
     "fiyat": 141.22,
     "para": "USD",
-    "h1": 10.73,
-    "a1": -6.45,
-    "rsi": 46.1,
-    "sma50": 174.14,
-    "sma200": 198.93,
+    "h1": 12.46,
+    "a1": -9.16,
+    "rsi": 45.9,
+    "sma50": 175.99,
+    "sma200": 199.16,
     "zirveUzak": -40.97,
     "skor": -3.0,
     "gorunum": "Zayıf",
@@ -2578,14 +2580,14 @@
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
      "RSI 46: nötr bölge",
-     "Son bir ayda -6,5% (zayıf momentum)",
+     "Son bir ayda -9,2% (zayıf momentum)",
      "52 haftalık zirvenin -41,0% altında"
     ],
-    "vol": 120.8,
+    "vol": 125.8,
     "risk": "Yüksek",
     "dikkat": [
-     "Yüksek oynaklık (yıllık ~%121); fiyat sert dalgalanabilir",
-     "Son bir haftada +10,7%; sert yükselişlerden sonra düzeltme sık görülür"
+     "Yüksek oynaklık (yıllık ~%126); fiyat sert dalgalanabilir",
+     "Son bir haftada +12,5%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
