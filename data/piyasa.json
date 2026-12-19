@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T12:59:38+00:00",
+ "guncelleme": "2026-12-19T13:50:44+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47155.78,
-   "degisim": 3.18
+   "deger": 47256.77,
+   "degisim": 3.4
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 6.152,
+   "fiyat": 6.146,
    "para": "USD",
-   "degisim": 1.58
+   "degisim": 1.48
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 47155.78,
+   "fiyat": 47256.77,
    "para": "USD",
-   "degisim": 3.18
+   "degisim": 3.4
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1561.82,
+   "fiyat": 1560.67,
    "para": "USD",
-   "degisim": 3.1
+   "degisim": 3.03
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 60.22,
+   "fiyat": 60.21,
    "para": "USD",
-   "degisim": 4.38
+   "degisim": 4.36
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.796,
+   "fiyat": 0.794,
    "para": "USD",
-   "degisim": 3.38
+   "degisim": 3.12
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -1192,6 +1192,78 @@
  },
  "haberler": [
   {
+   "baslik": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
+   "link": "https://www.bloomberght.com/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-3798318",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797687136000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Destination XL yöneticisi Elaine Rubin, 220 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/destination-xl-yoneticisi-elaine-rubin-220-dolarlk-hisse-satt-93CH-4200745",
+   "kaynak": "Investing TR",
+   "ts": 1797686251000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Crescent Biopharma CEO, vergi yükümlülüğü için 219.207 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/crescent-biopharma-ceo-vergi-yukumlulugu-icin-219207-dolarlk-hisse-satt-93CH-4200744",
+   "kaynak": "Investing TR",
+   "ts": 1797686250000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Crescent Biopharma COO, şirkete ait 106.053 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/crescent-biopharma-coo-sirkete-ait-106053-dolarlk-hisse-satt-93CH-4200743",
+   "kaynak": "Investing TR",
+   "ts": 1797686239000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Travel & Leisure yöneticisi Herrera 107.401 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/travel--leisure-yoneticisi-herrera-107401-dolarlk-hisse-satt-93CH-4200742",
+   "kaynak": "Investing TR",
+   "ts": 1797686210000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Tarım ve Orman Bakanı Yumaklı: (Lisanslı depolardaki ürün eksikliği) Şüpheliler tutuklanmıştır",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakani-yumakli-lisansli-depolardaki-urun-eksikligi-supheliler-tutuklanmistir/4164620",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797685808000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+   "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+   "kaynak": "CNBC",
+   "ts": 1797685201000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+   "link": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+   "kaynak": "CNBC",
+   "ts": 1797685201000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "TÜSİAD Başkanı Diren'den 'Made in Europe' çağrısı",
    "link": "https://www.bloomberght.com/tusiad-baskani-diren-den-made-in-europe-cagrisi-3798317",
    "kaynak": "Bloomberg HT",
@@ -1268,42 +1340,6 @@
    "link": "https://tr.investing.com/news/investment-ideas/investingpro-adil-deger-modeli-ecogrnin-43luk-dususunu-onceden-tespit-etti-93CH-4200734",
    "kaynak": "Investing TR",
    "ts": 1797680357000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Hansa Biopharma, Idefirix için AB’nin tam onayına adım attı",
-   "link": "https://tr.investing.com/news/stock-market-news/hansa-biopharma-idefirix-icin-abnin-tam-onayna-adm-att-93CH-4200733",
-   "kaynak": "Investing TR",
-   "ts": 1797679312000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Orange County Bancorp yöneticisi 81.600 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/orange-county-bancorp-yoneticisi-81600-dolarlk-hisse-satt-93CH-4200732",
-   "kaynak": "Investing TR",
-   "ts": 1797679012000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "InvestingPro’nun adil değer tahmini Bumble hissesinde yüzde 68 kazandırdı",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-tahmini-bumble-hissesinde-yuzde-68-kazandrd-93CH-4200731",
-   "kaynak": "Investing TR",
-   "ts": 1797678725000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Kaunas havalimanında balonlar Ryanair uçağına çarptı",
-   "link": "https://tr.investing.com/news/stock-market-news/kaunas-havalimannda-balonlar-ryanair-ucagna-carpt-4200729",
-   "kaynak": "Investing TR",
-   "ts": 1797678488000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1804,15 +1840,6 @@
    "puan": 6
   },
   {
-   "baslik": "We're buying again in a market still oversold even after Thursday's incredible rally",
-   "link": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
-   "kaynak": "CNBC",
-   "ts": 1797613155000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "TCMB, 2027 Para Politikası Metni'ni yayımladı",
    "link": "https://www.bloomberght.com/tcmb-2027-para-politikasi-metni-ni-yayimladi-3798289",
    "kaynak": "Bloomberg HT",
@@ -1836,15 +1863,6 @@
    "kaynak": "AA Ekonomi",
    "ts": 1797609658000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-   "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-   "kaynak": "CNBC",
-   "ts": 1797609464000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -2110,15 +2128,6 @@
    "puan": 0
   },
   {
-   "baslik": "\"Tansaş\" 11 yıl sonra İzmir'e gross mağazayla geri döndü",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tansas-11-yil-sonra-izmire-gross-magazayla-geri-dondu/4163758",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797595544000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Fitch'in Türkiye kredi derecelendirme takvimi açıklandı",
    "link": "https://www.bloomberght.com/fitch-in-turkiye-kredi-derecelendirme-takvimi-aciklandi-3798252",
    "kaynak": "Bloomberg HT",
@@ -2243,15 +2252,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Fransa Merkez Bankası büyüme tahminlerini düşürdü",
-   "link": "https://www.bloomberght.com/fransa-merkez-bankasi-buyume-tahminlerini-dusurdu-3798233",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797583893000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
   },
   {
    "baslik": "Nike misses earnings and revenue estimates as sales drop in all key markets",
