@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T04:52:40+00:00",
+ "guncelleme": "2026-12-19T05:49:34+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -13,8 +13,8 @@
   },
   {
    "ad": "Gram altın",
-   "deger": 6069.14,
-   "degisim": -1.67
+   "deger": 6073.76,
+   "degisim": -1.6
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46858.53,
-   "degisim": 4.66
+   "deger": 47060.29,
+   "degisim": 5.11
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 4.11
   },
   "AVAX-USD": {
-   "fiyat": 6.132,
+   "fiyat": 6.148,
    "para": "USD",
-   "degisim": 3.85
+   "degisim": 4.12
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": 2.02
   },
   "BTC-USD": {
-   "fiyat": 46858.53,
+   "fiyat": 47060.29,
    "para": "USD",
-   "degisim": 4.66
+   "degisim": 5.11
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 2.31
   },
   "ETH-USD": {
-   "fiyat": 1555.31,
+   "fiyat": 1566.02,
    "para": "USD",
-   "degisim": 8.37
+   "degisim": 9.11
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -119,9 +119,9 @@
    "degisim": -0.29
   },
   "GC=F": {
-   "fiyat": 3675.1,
+   "fiyat": 3677.9,
    "para": "USD",
-   "degisim": -1.59
+   "degisim": -1.52
   },
   "GDXW": {
    "fiyat": 28.87,
@@ -159,9 +159,9 @@
    "degisim": 1.79
   },
   "MINA-USD": {
-   "fiyat": 0.038647,
+   "fiyat": 0.038705,
    "para": "USD",
-   "degisim": 6.06
+   "degisim": 6.22
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 59.62,
+   "fiyat": 60.25,
    "para": "USD",
-   "degisim": 6.49
+   "degisim": 7.61
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -219,9 +219,9 @@
    "degisim": 4.44
   },
   "XRP-USD": {
-   "fiyat": 0.7905,
+   "fiyat": 0.7935,
    "para": "USD",
-   "degisim": 3.87
+   "degisim": 4.26
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -244,9 +244,9 @@
    "degisim": 1.92
   },
   "GRAM_ALTIN": {
-   "fiyat": 6069.14,
+   "fiyat": 6073.76,
    "para": "TRY",
-   "degisim": -1.67
+   "degisim": -1.6
   }
  },
  "usdtry_gecmis": {
@@ -1192,6 +1192,51 @@
  },
  "haberler": [
   {
+   "baslik": "eBay yöneticisi Cornelius Boone, 553.583 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ebay-yoneticisi-cornelius-boone-553583-dolarlk-hisse-satt-93CH-4200676",
+   "kaynak": "Investing TR",
+   "ts": 1797658321000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Topline Capital, Zevia PBC hisselerinden 1,16 milyon dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/topline-capital-zevia-pbc-hisselerinden-116-milyon-dolar-degerinde-alm-yapt-93CH-4200675",
+   "kaynak": "Investing TR",
+   "ts": 1797658317000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Guidewire Software yöneticisi 276.000 dolardan fazla hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/guidewire-software-yoneticisi-276000-dolardan-fazla-hisse-satt-93CH-4200673",
+   "kaynak": "Investing TR",
+   "ts": 1797656546000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Farmers & Merchants Bancorp yöneticisi 30.830 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/farmers--merchants-bancorp-yoneticisi-30830-dolarlk-hisse-satn-ald-93CH-4200672",
+   "kaynak": "Investing TR",
+   "ts": 1797656529000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Kroger, eski Walmart yöneticisini baş ticaret sorumlusu olarak işe alıyor",
+   "link": "https://tr.investing.com/news/company-news/kroger-eski-walmart-yoneticisini-bas-ticaret-sorumlusu-olarak-ise-alyor-4200670",
+   "kaynak": "Investing TR",
+   "ts": 1797656263000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "authID yönetim kurulu üyesi Michael Koehneman 7.592 dolarlık hisse satın aldı",
    "link": "https://tr.investing.com/news/insider-trading-news/authid-yonetim-kurulu-uyesi-michael-koehneman-7592-dolarlk-hisse-satn-ald-93CH-4200669",
    "kaynak": "Investing TR",
@@ -1241,51 +1286,6 @@
    "link": "https://tr.investing.com/news/insider-trading-news/walmart-yoneticisi-sirket-hisselerinden-343853-dolar-gelir-elde-etti-93CH-4200664",
    "kaynak": "Investing TR",
    "ts": 1797653807000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Regional Health Properties CEO’su hisse senedi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/regional-health-properties-ceosu-hisse-senedi-satn-ald-93CH-4200663",
-   "kaynak": "Investing TR",
-   "ts": 1797653804000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Walmart CEO John Furner, şirkete ait 1,56 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/walmart-ceo-john-furner-sirkete-ait-156-milyon-dolarlk-hisse-satt-93CH-4200662",
-   "kaynak": "Investing TR",
-   "ts": 1797652974000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Marc Andreessen, Samsara hisselerinden 24,69 milyon dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/marc-andreessen-samsara-hisselerinden-2469-milyon-dolar-degerinde-sats-yapt-93CH-4200661",
-   "kaynak": "Investing TR",
-   "ts": 1797652958000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Fastly yöneticisi 1,4 milyon dolardan fazla hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/fastly-yoneticisi-14-milyon-dolardan-fazla-hisse-satt-93CH-4200660",
-   "kaynak": "Investing TR",
-   "ts": 1797652947000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Progyny yöneticisi 21.492 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/progyny-yoneticisi-21492-dolarlk-hisse-satt-93CH-4200659",
-   "kaynak": "Investing TR",
-   "ts": 1797652921000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
