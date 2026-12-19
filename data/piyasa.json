@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T21:44:42+00:00",
+ "guncelleme": "2026-12-19T22:45:07+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47196.25,
-   "degisim": 3.27
+   "deger": 47186.56,
+   "degisim": 3.25
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 6.138,
+   "fiyat": 6.148,
    "para": "USD",
-   "degisim": 1.35
+   "degisim": 1.52
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 47196.25,
+   "fiyat": 47186.56,
    "para": "USD",
-   "degisim": 3.27
+   "degisim": 3.25
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1561.28,
+   "fiyat": 1562.22,
    "para": "USD",
-   "degisim": 3.07
+   "degisim": 3.13
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.038164,
+   "fiyat": 0.038398,
    "para": "USD",
-   "degisim": 3.44
+   "degisim": 4.08
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 60.3,
+   "fiyat": 60.23,
    "para": "USD",
-   "degisim": 4.52
+   "degisim": 4.4
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7942,
+   "fiyat": 0.7947,
    "para": "USD",
-   "degisim": 3.14
+   "degisim": 3.21
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -1192,6 +1192,33 @@
  },
  "haberler": [
   {
+   "baslik": "ANI Pharmaceuticals CEO’su Nikhil Lalwani 385.230 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ani-pharmaceuticals-ceosu-nikhil-lalwani-385230-dolarlk-hisse-satt-93CH-4200776",
+   "kaynak": "Investing TR",
+   "ts": 1797718622000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "General American Investors CEO, şirket hissesi satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/general-american-investors-ceo-sirket-hissesi-satn-ald-93CH-4200775",
+   "kaynak": "Investing TR",
+   "ts": 1797718610000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Eisenkot’un göreve gelmesinden bu yana İsrail’deki en büyük protesto patlak verdi",
+   "link": "https://tr.investing.com/news/economy-news/eisenkotun-goreve-gelmesinden-bu-yana-israildeki-en-buyuk-protesto-patlak-verdi-4200773",
+   "kaynak": "Investing TR",
+   "ts": 1797717289000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Trump: Belgeler önümüzdeki haftalarda yayımlanacak, görev süresi 28 Ocak’a uzatıldı",
    "link": "https://tr.investing.com/news/economy-news/trump-belgeler-onumuzdeki-haftalarda-yaymlanacak-gorev-suresi-28-ocaka-uzatld-4200771",
    "kaynak": "Investing TR",
@@ -1264,15 +1291,6 @@
    "puan": 1
   },
   {
-   "baslik": "BCA Research: Reel varlık boğa piyasası sona yaklaşıyor",
-   "link": "https://tr.investing.com/news/economy-news/bca-research-reel-varlk-boga-piyasas-sona-yaklasyor-4200758",
-   "kaynak": "Investing TR",
-   "ts": 1797700880000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Yapay zeka şirketi ajanlarını anlamakta zorlanıyor",
    "link": "https://www.bloomberght.com/yapay-zeka-sirketi-ajanlarini-anlamakta-zorlaniyor-3798322",
    "kaynak": "Bloomberg HT",
@@ -1280,24 +1298,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Westinghouse Air Brake yöneticisi 1,67 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/westinghouse-air-brake-yoneticisi-167-milyon-dolarlk-hisse-satt-93CH-4200757",
-   "kaynak": "Investing TR",
-   "ts": 1797697911000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Viavi Solutions EVP, şirket hisselerinden 104.061 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/viavi-solutions-evp-sirket-hisselerinden-104061-dolar-degerinde-sats-yapt-93CH-4200756",
-   "kaynak": "Investing TR",
-   "ts": 1797697024000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
