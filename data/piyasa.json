@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-20T19:00:07+00:00",
+ "guncelleme": "2026-12-20T19:50:12+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4023,
+   "deger": 51.4024,
    "degisim": -0.01
   },
   {
@@ -13,7 +13,7 @@
   },
   {
    "ad": "Gram altın",
-   "deger": 6078.18,
+   "deger": 6078.19,
    "degisim": -1.53
   },
   {
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46849.49,
-   "degisim": -0.42
+   "deger": 46830.5,
+   "degisim": -0.46
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 6.039,
+   "fiyat": 6.041,
    "para": "USD",
-   "degisim": -1.66
+   "degisim": -1.63
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 46849.49,
+   "fiyat": 46830.5,
    "para": "USD",
-   "degisim": -0.42
+   "degisim": -0.46
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1551.89,
+   "fiyat": 1552.51,
    "para": "USD",
-   "degisim": -0.73
+   "degisim": -0.69
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.037355,
+   "fiyat": 0.037583,
    "para": "USD",
-   "degisim": -2.52
+   "degisim": -1.92
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 60.42,
+   "fiyat": 60.35,
    "para": "USD",
-   "degisim": 0.23
+   "degisim": 0.11
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -209,7 +209,7 @@
    "degisim": 5.86
   },
   "USDTRY=X": {
-   "fiyat": 51.4023,
+   "fiyat": 51.4024,
    "para": "TRY",
    "degisim": -0.01
   },
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7899,
+   "fiyat": 0.7885,
    "para": "USD",
-   "degisim": -0.46
+   "degisim": -0.64
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -244,7 +244,7 @@
    "degisim": 1.92
   },
   "GRAM_ALTIN": {
-   "fiyat": 6078.18,
+   "fiyat": 6078.19,
    "para": "TRY",
    "degisim": -1.53
   }
@@ -1188,9 +1188,27 @@
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
-  "2026-12-20": 51.4023
+  "2026-12-20": 51.4004
  },
  "haberler": [
+  {
+   "baslik": "Anthropic to block Claude from being used to pretrain new AI models",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "kaynak": "CNBC",
+   "ts": 1797795058000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "kaynak": "CNBC",
+   "ts": 1797793603000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "USCB Financial yöneticisi Howard Feinglass 8.540 dolarlık hisse satın aldı",
    "link": "https://tr.investing.com/news/insider-trading-news/uscb-financial-yoneticisi-howard-feinglass-8540-dolarlk-hisse-satn-ald-93CH-4200911",
@@ -1237,15 +1255,6 @@
    "puan": 2
   },
   {
-   "baslik": "Anthropic to block Claude from being used to pretrain new AI models",
-   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "kaynak": "CNBC",
-   "ts": 1797790742000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "3 big things we're watching in the holiday-shortened trading week ahead",
    "link": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
    "kaynak": "CNBC",
@@ -1287,15 +1296,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1797788399000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "kaynak": "CNBC",
-   "ts": 1797788394000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
