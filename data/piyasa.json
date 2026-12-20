@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T13:03:23+00:00",
+ "guncelleme": "2026-12-20T14:02:22+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46516.62,
-   "degisim": -1.13
+   "deger": 46595.07,
+   "degisim": -0.96
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 6.035,
+   "fiyat": 6.026,
    "para": "USD",
-   "degisim": -1.73
+   "degisim": -1.87
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 46516.62,
+   "fiyat": 46595.07,
    "para": "USD",
-   "degisim": -1.13
+   "degisim": -0.96
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1556.42,
+   "fiyat": 1541.23,
    "para": "USD",
-   "degisim": -0.44
+   "degisim": -1.42
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.037726,
+   "fiyat": 0.037438,
    "para": "USD",
-   "degisim": -1.55
+   "degisim": -2.3
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 60.07,
+   "fiyat": 60.36,
    "para": "USD",
-   "degisim": -0.35
+   "degisim": 0.13
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.785,
+   "fiyat": 0.7851,
    "para": "USD",
-   "degisim": -1.08
+   "degisim": -1.07
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -1192,6 +1192,114 @@
  },
  "haberler": [
   {
+   "baslik": "Magnite CEO’su 18,2 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/magnite-ceosu-182-milyon-dolarlk-hisse-satt-93CH-4200874",
+   "kaynak": "Investing TR",
+   "ts": 1797774434000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Axogen’in bilim direktörü 2,48 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/axogenin-bilim-direktoru-248-milyon-dolarlk-hisse-satt-93CH-4200873",
+   "kaynak": "Investing TR",
+   "ts": 1797773538000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Core Scientific yöneticisi şirket hisselerinden 106.235 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/core-scientific-yoneticisi-sirket-hisselerinden-106235-dolar-degerinde-sats-yapt-93CH-4200872",
+   "kaynak": "Investing TR",
+   "ts": 1797773534000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Axogen yöneticisi 1,17 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/axogen-yoneticisi-117-milyon-dolarlk-hisse-satt-93CH-4200871",
+   "kaynak": "Investing TR",
+   "ts": 1797773517000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+   "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+   "kaynak": "CNBC",
+   "ts": 1797773194000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Axogen’in Baş Gelir Sorumlusu 1,05 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/axogenin-bas-gelir-sorumlusu-105-milyon-dolarlk-hisse-satt-93CH-4200870",
+   "kaynak": "Investing TR",
+   "ts": 1797772655000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+   "kaynak": "CNBC",
+   "ts": 1797772118000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
+   "link": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
+   "kaynak": "CNBC",
+   "ts": 1797771842000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Paylocity yetkilisi Melissa Ann King, 416.652 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/paylocity-yetkilisi-melissa-ann-king-416652-dolarlk-hisse-satt-93CH-4200868",
+   "kaynak": "Investing TR",
+   "ts": 1797771719000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Mitek Systems yöneticisi 306.510 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/mitek-systems-yoneticisi-306510-dolarlk-hisse-satt-93CH-4200869",
+   "kaynak": "Investing TR",
+   "ts": 1797771719000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Running shoes are booming. Wall Street isn't sold",
+   "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+   "kaynak": "CNBC",
+   "ts": 1797771601000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+   "link": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+   "kaynak": "CNBC",
+   "ts": 1797771601000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Universal Electronics yöneticisi 172.375 dolarlık hisse sattı",
    "link": "https://tr.investing.com/news/insider-trading-news/universal-electronics-yoneticisi-172375-dolarlk-hisse-satt-93CH-4200867",
    "kaynak": "Investing TR",
@@ -1199,6 +1307,15 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+   "kaynak": "CNBC",
+   "ts": 1797770745000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "Live Oak Bancshares CEO’su 562.356 dolarlık hisse sattı",
@@ -1219,15 +1336,6 @@
    "puan": 2
   },
   {
-   "baslik": "Hims & Hers’ün COO’su şirkete ait hisseleri sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/hims--hersun-coosu-sirkete-ait-hisseleri-satt-93CH-4200863",
-   "kaynak": "Investing TR",
-   "ts": 1797769918000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "New Berkshire buys push its Delta stake above 10%",
    "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
    "kaynak": "CNBC",
@@ -1237,28 +1345,10 @@
    "puan": 0
   },
   {
-   "baslik": "CarGurus başkanı şirket hisselerinden 326.100 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cargurus-baskan-sirket-hisselerinden-326100-dolar-degerinde-sats-yapt-93CH-4200862",
-   "kaynak": "Investing TR",
-   "ts": 1797769008000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Çiftçiden borçlara faizsiz 1 yıl erteleme talebi",
    "link": "https://www.bloomberght.com/ciftciden-borclara-faizsiz-1-yil-erteleme-talebi-3798327",
    "kaynak": "Bloomberg HT",
    "ts": 1797768487000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Alexandria Real Estate’in ortak COO’su 509.727 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/alexandria-real-estatein-ortak-coosu-509727-dolarlk-hisse-satt-93CH-4200861",
-   "kaynak": "Investing TR",
-   "ts": 1797768133000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -1271,42 +1361,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Cohen & Co’nun CFO’su 24.772 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cohen--conun-cfosu-24772-dolarlk-hisse-satt-93CH-4200860",
-   "kaynak": "Investing TR",
-   "ts": 1797767219000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ege Profil, InvestingPro’nun adil değer sinyalinin ardından %46 yükseldi",
-   "link": "https://tr.investing.com/news/investment-ideas/ege-profil-investingpronun-adil-deger-sinyalinin-ardndan-46-yukseldi-93CH-4200859",
-   "kaynak": "Investing TR",
-   "ts": 1797766811000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Lakeland Financial yöneticisi 519.600 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lakeland-financial-yoneticisi-519600-dolarlk-hisse-satn-ald-93CH-4200858",
-   "kaynak": "Investing TR",
-   "ts": 1797766328000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Beam Therapeutics, InvestingPro’nun değer altında tespitinin ardından yüzde 63 yükseldi",
-   "link": "https://tr.investing.com/news/investment-ideas/beam-therapeutics-investingpronun-deger-altnda-tespitinin-ardndan-yuzde-63-yukseldi-93CH-4200857",
-   "kaynak": "Investing TR",
-   "ts": 1797765165000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Wall Street'in büyük hayal kırıklığı: Çin hisseleri",
@@ -1948,15 +2002,6 @@
    "puan": 0
   },
   {
-   "baslik": "Google launches Gemini Helium AI model that can cut coding costs",
-   "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-   "kaynak": "CNBC",
-   "ts": 1797621657000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Turkcell'den Çinli bankayla 1,62 milyar yuanlık kredi anlaşması",
    "link": "https://www.bloomberght.com/turkcell-den-cinli-bankayla-1-62-milyar-yuanlik-kredi-anlasmasi-3798301",
    "kaynak": "Bloomberg HT",
@@ -2083,15 +2128,6 @@
    "puan": 0
   },
   {
-   "baslik": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "kaynak": "CNBC",
-   "ts": 1797607281000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
    "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
    "kaynak": "CNBC",
@@ -2108,15 +2144,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-   "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-   "kaynak": "CNBC",
-   "ts": 1797606534000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Rusya Merkez Bankası Başkanı'ndan enflasyon riski uyarısı",
@@ -2153,15 +2180,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-   "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-   "kaynak": "CNBC",
-   "ts": 1797601753000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Made in Europe için kritik toplantı iptal edildi",
@@ -2234,24 +2252,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-   "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-   "kaynak": "CNBC",
-   "ts": 1797590041000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-   "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-   "kaynak": "CNBC",
-   "ts": 1797545731000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
