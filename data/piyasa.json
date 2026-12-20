@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T02:54:40+00:00",
+ "guncelleme": "2026-12-20T03:54:35+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46580.85,
-   "degisim": 1.92
+   "deger": 46391.16,
+   "degisim": 1.51
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 6.032,
+   "fiyat": 6.016,
    "para": "USD",
-   "degisim": -0.4
+   "degisim": -0.66
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 46580.85,
+   "fiyat": 46391.16,
    "para": "USD",
-   "degisim": 1.92
+   "degisim": 1.51
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1547.49,
+   "fiyat": 1545.27,
    "para": "USD",
-   "degisim": 2.16
+   "degisim": 2.01
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.037742,
+   "fiyat": 0.037798,
    "para": "USD",
-   "degisim": 2.3
+   "degisim": 2.45
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 59.49,
+   "fiyat": 59.31,
    "para": "USD",
-   "degisim": 3.11
+   "degisim": 2.8
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7816,
+   "fiyat": 0.7815,
    "para": "USD",
-   "degisim": 1.51
+   "degisim": 1.49
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -1191,6 +1191,96 @@
   "2026-12-19": 51.365
  },
  "haberler": [
+  {
+   "baslik": "DexCom yöneticisi Michael Jon Brown, 132.294 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/dexcom-yoneticisi-michael-jon-brown-132294-dolarlk-hisse-satt-93CH-4200811",
+   "kaynak": "Investing TR",
+   "ts": 1797737544000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Dorman Products yöneticisi Steven Berman 365.707 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/dorman-products-yoneticisi-steven-berman-365707-dolarlk-hisse-satt-93CH-4200809",
+   "kaynak": "Investing TR",
+   "ts": 1797736645000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Cogent Communications yöneticisi 28.361 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/cogent-communications-yoneticisi-28361-dolarlk-hisse-satt-93CH-4200808",
+   "kaynak": "Investing TR",
+   "ts": 1797736632000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Blend Labs yöneticisi A sınıfı hisselerden 3.600 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/blend-labs-yoneticisi-a-snf-hisselerden-3600-dolar-degerinde-sats-yapt-93CH-4200807",
+   "kaynak": "Investing TR",
+   "ts": 1797736613000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Blackstone Mortgage Trust CFO hisselerinden 8.858 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/blackstone-mortgage-trust-cfo-hisselerinden-8858-dolar-degerinde-sats-yapt-93CH-4200804",
+   "kaynak": "Investing TR",
+   "ts": 1797735723000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Blackstone Mortgage Trust başkanı 11.558 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/blackstone-mortgage-trust-baskan-11558-dolarlk-hisse-satt-93CH-4200803",
+   "kaynak": "Investing TR",
+   "ts": 1797735715000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "ServiceTitan CFO David Sherry, şirkete ait 81.368 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sirkete-ait-81368-dolarlk-hisse-satt-93CH-4200802",
+   "kaynak": "Investing TR",
+   "ts": 1797734813000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "AMD Başkanı ve CEO’su Lisa Su, 16,4 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/amd-baskan-ve-ceosu-lisa-su-164-milyon-dolarlk-hisse-satt-93CH-4200798",
+   "kaynak": "Investing TR",
+   "ts": 1797732166000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "IBEX yöneticisi şirket hisselerinden 170.400 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ibex-yoneticisi-sirket-hisselerinden-170400-dolar-degerinde-sats-yapt-93CH-4200797",
+   "kaynak": "Investing TR",
+   "ts": 1797732112000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ceribell CTO’su Raymond Woo, 94.264 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ceribell-ctosu-raymond-woo-94264-dolarlk-hisse-satt-93CH-4200794",
+   "kaynak": "Investing TR",
+   "ts": 1797731217000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
    "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
@@ -2180,24 +2270,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1797515483000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Small businesses are betting against their own losses. Here’s how it could pay off",
-   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1797484060000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
@@ -2557,8 +2629,8 @@
   },
   {
    "ad": "Investing TR",
-   "ok": false,
-   "hata": "not well-formed (invalid token): line 78, column 0"
+   "ok": true,
+   "sayi": 10
   },
   {
    "ad": "CNBC",
