@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T11:46:07+00:00",
+ "guncelleme": "2026-12-20T13:03:23+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46501.45,
-   "degisim": -1.16
+   "deger": 46516.62,
+   "degisim": -1.13
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 6.04,
+   "fiyat": 6.035,
    "para": "USD",
-   "degisim": -1.64
+   "degisim": -1.73
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 46501.45,
+   "fiyat": 46516.62,
    "para": "USD",
-   "degisim": -1.16
+   "degisim": -1.13
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1551.41,
+   "fiyat": 1556.42,
    "para": "USD",
-   "degisim": -0.76
+   "degisim": -0.44
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.037751,
+   "fiyat": 0.037726,
    "para": "USD",
-   "degisim": -1.48
+   "degisim": -1.55
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 59.86,
+   "fiyat": 60.07,
    "para": "USD",
-   "degisim": -0.7
+   "degisim": -0.35
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7837,
+   "fiyat": 0.785,
    "para": "USD",
-   "degisim": -1.25
+   "degisim": -1.08
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -1192,6 +1192,105 @@
  },
  "haberler": [
   {
+   "baslik": "Universal Electronics yöneticisi 172.375 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/universal-electronics-yoneticisi-172375-dolarlk-hisse-satt-93CH-4200867",
+   "kaynak": "Investing TR",
+   "ts": 1797770809000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Live Oak Bancshares CEO’su 562.356 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/live-oak-bancshares-ceosu-562356-dolarlk-hisse-satt-93CH-4200865",
+   "kaynak": "Investing TR",
+   "ts": 1797769951000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "DocGo yönetim kurulu üyesi James Travers, 28.500 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/docgo-yonetim-kurulu-uyesi-james-travers-28500-dolarlk-hisse-satn-ald-93CH-4200864",
+   "kaynak": "Investing TR",
+   "ts": 1797769943000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Hims & Hers’ün COO’su şirkete ait hisseleri sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/hims--hersun-coosu-sirkete-ait-hisseleri-satt-93CH-4200863",
+   "kaynak": "Investing TR",
+   "ts": 1797769918000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "New Berkshire buys push its Delta stake above 10%",
+   "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+   "kaynak": "CNBC",
+   "ts": 1797769821000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "CarGurus başkanı şirket hisselerinden 326.100 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/cargurus-baskan-sirket-hisselerinden-326100-dolar-degerinde-sats-yapt-93CH-4200862",
+   "kaynak": "Investing TR",
+   "ts": 1797769008000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Çiftçiden borçlara faizsiz 1 yıl erteleme talebi",
+   "link": "https://www.bloomberght.com/ciftciden-borclara-faizsiz-1-yil-erteleme-talebi-3798327",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797768487000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Alexandria Real Estate’in ortak COO’su 509.727 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/alexandria-real-estatein-ortak-coosu-509727-dolarlk-hisse-satt-93CH-4200861",
+   "kaynak": "Investing TR",
+   "ts": 1797768133000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ankara-Eskişehir YHT Hattı'na ekolojik köprü kuruldu",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ankara-eskisehir-yht-hattina-ekolojik-kopru-kuruldu/4165115",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797767334000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Cohen & Co’nun CFO’su 24.772 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/cohen--conun-cfosu-24772-dolarlk-hisse-satt-93CH-4200860",
+   "kaynak": "Investing TR",
+   "ts": 1797767219000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ege Profil, InvestingPro’nun adil değer sinyalinin ardından %46 yükseldi",
+   "link": "https://tr.investing.com/news/investment-ideas/ege-profil-investingpronun-adil-deger-sinyalinin-ardndan-46-yukseldi-93CH-4200859",
+   "kaynak": "Investing TR",
+   "ts": 1797766811000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Lakeland Financial yöneticisi 519.600 dolarlık hisse satın aldı",
    "link": "https://tr.investing.com/news/insider-trading-news/lakeland-financial-yoneticisi-519600-dolarlk-hisse-satn-ald-93CH-4200858",
    "kaynak": "Investing TR",
@@ -1210,42 +1309,6 @@
    "puan": 1
   },
   {
-   "baslik": "InvestingPro’nun Adil Değer modeli, Celcuity’nin %46’lık düşüşünü 11 ay önce öngördü",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-celcuitynin-46lk-dususunu-11-ay-once-ongordu-93CH-4200856",
-   "kaynak": "Investing TR",
-   "ts": 1797764669000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çinli yapay zeka destekli hackleme aracı küresel bankalara yönelik saldırıları artırdı",
-   "link": "https://tr.investing.com/news/stock-market-news/cinli-yapay-zeka-hacking-arac-kuresel-bankalara-yonelik-saldrlar-artryor-4200854",
-   "kaynak": "Investing TR",
-   "ts": 1797764489000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "QuickLogic yönetim kurulu üyesi Gary H. Tauss, 14.120 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/quicklogic-yonetim-kurulu-uyesi-gary-h-tauss-14120-dolarlk-hisse-satt-93CH-4200852",
-   "kaynak": "Investing TR",
-   "ts": 1797762719000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "ABD Senatosu 1,15 trilyon dolarlık savunma tasarısını reddetti, gözetleme yasasını onayladı",
-   "link": "https://tr.investing.com/news/economy-news/abd-senatosu-115-trilyon-dolarlk-savunma-tasarsn-reddetti-gozetleme-yasasn-onaylad-4200851",
-   "kaynak": "Investing TR",
-   "ts": 1797762323000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Wall Street'in büyük hayal kırıklığı: Çin hisseleri",
    "link": "https://www.bloomberght.com/wall-street-in-buyuk-hayal-kirikligi-cin-hisseleri-3798326",
    "kaynak": "Bloomberg HT",
@@ -1255,24 +1318,6 @@
    "puan": 1
   },
   {
-   "baslik": "Tesla’nın robotaksi hamlesi Uber’in iş modelini tehdit ediyor",
-   "link": "https://tr.investing.com/news/economy-news/teslann-robotaksi-hamlesi-uberin-is-modelini-tehdit-ediyor-4200850",
-   "kaynak": "Investing TR",
-   "ts": 1797761783000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "BlackRock MuniYield Quality Fund yöneticisi 8.210 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/blackrock-muniyield-quality-fund-yoneticisi-8210-dolarlk-hisse-satt-93CH-4200849",
-   "kaynak": "Investing TR",
-   "ts": 1797761776000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
    "baslik": "Güneydoğu Anadolu'nun hububat ihracatı 11 ayda 3,3 milyar dolara ulaştı",
    "link": "https://www.aa.com.tr/tr/ekonomi/guneydogu-anadolunun-hububat-ihracati-11-ayda-3-3-milyar-dolara-ulasti/4165033",
    "kaynak": "AA Ekonomi",
@@ -1280,24 +1325,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Amtech Systems CEO’su şirket hisselerinden 30.000 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/amtech-systems-ceosu-sirket-hisselerinden-30000-dolar-degerinde-alm-yapt-93CH-4200847",
-   "kaynak": "Investing TR",
-   "ts": 1797760002000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Amtech Systems CFO, şirketten 32 bin dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/amtech-systems-cfo-sirketten-32-bin-dolarlk-hisse-satn-ald-93CH-4200846",
-   "kaynak": "Investing TR",
-   "ts": 1797759991000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Zeytinyağı sektörü tarihi rekolte öncesi ihracat ve depolamaya odaklandı",
@@ -1975,15 +2002,6 @@
    "puan": 4
   },
   {
-   "baslik": "Moody's, Volkswagen'in kredi notu görünümünü \"negatif\"e düşürdü",
-   "link": "https://www.aa.com.tr/tr/ekonomi/moodys-volkswagenin-kredi-notu-gorunumunu-negatife-dusurdu/4164168",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797617478000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Fransa'nın kamu borcu rekor kırdı",
    "link": "https://www.bloomberght.com/fransa-nin-kamu-borcu-rekor-kirdi-3798296",
    "kaynak": "Bloomberg HT",
@@ -2036,15 +2054,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "Family offices butt heads as they try to boost headcount",
-   "link": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-   "kaynak": "CNBC",
-   "ts": 1797609268000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Alüminyum sektöründen Londra Metal Borsası'na soruşturma çağrısı",
@@ -2222,15 +2231,6 @@
    "link": "https://www.bloomberght.com/turizme-ve-sinema-filmlerine-iliskin-kanun-teklifi-tbmm-de-3798250",
    "kaynak": "Bloomberg HT",
    "ts": 1797593825000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çin, hedefi tutturma umuduyla kemer sıkma politikasına geri döndü",
-   "link": "https://www.bloomberght.com/cin-hedefi-tutturmasiyla-kemer-sikma-politikasina-geri-dondu-3798249",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797593239000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
