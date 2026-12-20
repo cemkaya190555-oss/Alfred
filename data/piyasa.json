@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T04:53:32+00:00",
+ "guncelleme": "2026-12-20T05:48:35+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46403.56,
-   "degisim": 1.53
+   "deger": 46393.25,
+   "degisim": 1.51
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 6.024,
+   "fiyat": 5.996,
    "para": "USD",
-   "degisim": -0.53
+   "degisim": -0.99
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 46403.56,
+   "fiyat": 46393.25,
    "para": "USD",
-   "degisim": 1.53
+   "degisim": 1.51
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1544.51,
+   "fiyat": 1543.39,
    "para": "USD",
-   "degisim": 1.96
+   "degisim": 1.89
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.037812,
+   "fiyat": 0.037602,
    "para": "USD",
-   "degisim": 2.49
+   "degisim": 1.92
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 59.31,
+   "fiyat": 59.21,
    "para": "USD",
-   "degisim": 2.8
+   "degisim": 2.63
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7816,
+   "fiyat": 0.7804,
    "para": "USD",
-   "degisim": 1.51
+   "degisim": 1.35
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -1192,6 +1192,33 @@
  },
  "haberler": [
   {
+   "baslik": "Dropbox’ın baş muhasebe yetkilisi 46.778 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/dropboxn-bas-muhasebe-yetkilisi-46778-dolarlk-hisse-satt-93CH-4200823",
+   "kaynak": "Investing TR",
+   "ts": 1797744709000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Sempreon’un büyük hissedarı Catherine N. Lux, 688.602 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/sempreonun-buyuk-hissedar-catherine-n-lux-688602-dolarlk-hisse-satt-93CH-4200822",
+   "kaynak": "Investing TR",
+   "ts": 1797742942000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "UniUni teslimat krizi: 100.000’den fazla paket mahsur kaldı",
+   "link": "https://tr.investing.com/news/company-news/uniuni-teslimat-krizi-100000den-fazla-paket-mahsur-kald-4200820",
+   "kaynak": "Investing TR",
+   "ts": 1797741901000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "Eastern Company yöneticisi Mitarotonda, 35.956 dolarlık hisse satın aldı",
    "link": "https://tr.investing.com/news/insider-trading-news/eastern-company-yoneticisi-mitarotonda-35956-dolarlk-hisse-satn-ald-93CH-4200819",
    "kaynak": "Investing TR",
@@ -1250,33 +1277,6 @@
    "link": "https://tr.investing.com/news/insider-trading-news/maplebearn-bas-muhasebe-yetkilisi-169826-dolarlk-hisse-satt-93CH-4200812",
    "kaynak": "Investing TR",
    "ts": 1797738426000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "DexCom yöneticisi Michael Jon Brown, 132.294 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dexcom-yoneticisi-michael-jon-brown-132294-dolarlk-hisse-satt-93CH-4200811",
-   "kaynak": "Investing TR",
-   "ts": 1797737544000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Dorman Products yöneticisi Steven Berman 365.707 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dorman-products-yoneticisi-steven-berman-365707-dolarlk-hisse-satt-93CH-4200809",
-   "kaynak": "Investing TR",
-   "ts": 1797736645000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Cogent Communications yöneticisi 28.361 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cogent-communications-yoneticisi-28361-dolarlk-hisse-satt-93CH-4200808",
-   "kaynak": "Investing TR",
-   "ts": 1797736632000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -1345,6 +1345,15 @@
    "puan": 0
   },
   {
+   "baslik": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
+   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797688821000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Trump'ın Fed yetkilisi Cook'a baskısı bitmiyor",
    "link": "https://www.bloomberght.com/trump-in-fed-yetkilisi-cook-a-baskisi-bitmiyor-3798319",
    "kaynak": "Bloomberg HT",
@@ -1354,10 +1363,10 @@
    "puan": 3
   },
   {
-   "baslik": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
-   "link": "https://www.bloomberght.com/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-3798318",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797687136000,
+   "baslik": "Tarım ve Orman Bakanı Yumaklı: (Lisanslı depolardaki ürün eksikliği) Şüpheliler tutuklanmıştır",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakani-yumakli-lisansli-depolardaki-urun-eksikligi-supheliler-tutuklanmistir/4164620",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797685808000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1397,6 +1406,15 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "TÜSİAD Başkanı Diren'den AB'ye Türkiye'yi Made in EU yaklaşımına dahil etme çağrısı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tusiad-baskani-direnden-abye-turkiyeyi-made-in-eu-yaklasimina-dahil-etme-cagrisi/4164591",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797682402000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
@@ -1462,10 +1480,118 @@
    "puan": 0
   },
   {
+   "baslik": "Posta ağlarının küresel e-ticarette güçlendirilmesi için Astana Mutabakatı'na imza atıldı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/posta-aglarinin-kuresel-e-ticarette-guclendirilmesi-icin-astana-mutabakatina-imza-atildi-/4164493",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797672210000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "7 başlıkla geçen hafta",
    "link": "https://www.bloomberght.com/7-baslikla-gecen-hafta-3798310",
    "kaynak": "Bloomberg HT",
    "ts": 1797669171000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Türkiye'de çevre koruma harcamaları 5 yılda 9 katına çıktı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-cevre-koruma-harcamalari-5-yilda-9-katina-cikti/4164454",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797668586000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Enerji verimliliğinde 2027'de dijitalleşme ve atık ısı yatırımları öne çıkacak",
+   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-verimliliginde-2027de-dijitallesme-ve-atik-isi-yatirimlari-one-cikacak/4164448",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797668476000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yaklaşık iki katına çıktı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yaklasik-iki-katina-cikti/4164446",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797668379000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Bakan Kacır: İslam Kalkınma Bankası ile yeşil sanayileşme alanında 250 milyon dolarlık finansman anlaşması imzaladık",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-islam-kalkinma-bankasi-ile-yesil-sanayilesme-alaninda-250-milyon-dolarlik-finansman-anlasmasi-imzaladik/4164445",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797668323000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Kuveyt Türk çalışanlarının fikirleri Yapay Zeka Laboratuvarı ile değere dönüşüyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuveyt-turk-calisanlarinin-fikirleri-yapay-zeka-laboratuvari-ile-degere-donusuyor/4164444",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797668300000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Türkiye'nin üretim gücünün küresel marka değerine dönüşmesinde \"Made in Türkiye\" etkisi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-uretim-gucunun-kuresel-marka-degerine-donusmesinde-made-in-turkiye-etkisi/4164440",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797668140000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çalışanlara yönelik yan hak çözümlerinin 2027 yatırım gündemi yapay zeka olacak",
+   "link": "https://www.aa.com.tr/tr/ekonomi/calisanlara-yonelik-yan-hak-cozumlerinin-2027-yatirim-gundemi-yapay-zeka-olacak/4164439",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797668047000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Küresel piyasalar Noel haftasına giriyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-noel-haftasina-giriyor/4164433",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797667871000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Sigorta sektörü 2027'de 2,2 trilyon liralık prim üretimi hedefliyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sigorta-sektoru-2027de-2-2-trilyon-liralik-prim-uretimi-hedefliyor/4164430",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797667489000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "IPARD III Programı 13. Başvuru Çağrı İlanı yayımlandı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ipard-iii-programi-13-basvuru-cagri-ilani-yayimlandi/4164406",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797665580000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi/4164391",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797664091000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1597,6 +1723,15 @@
    "puan": 0
   },
   {
+   "baslik": "Bakan Bolat: (AB'nin sanayi düzenlemeleri) Avrupalı firmalara büyük zarar vereceğini kendilerine anlattık",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-abnin-sanayi-duzenlemeleri-avrupali-firmalara-buyuk-zarar-verecegini-kendilerine-anlattik/4164276",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797626753000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "AB'de şeker üretimi 40 yılın en düşük seviyesine düşebilir",
    "link": "https://www.bloomberght.com/ab-de-seker-uretimi-40-yilin-en-dusuk-seviyesine-dusebilir-3798303",
    "kaynak": "Bloomberg HT",
@@ -1687,6 +1822,24 @@
    "puan": 0
   },
   {
+   "baslik": "Fitch'e göre Orta Doğu'da gerilimin azalması 2027'de ekonomik büyümeyi destekleyebilir",
+   "link": "https://www.aa.com.tr/tr/ekonomi/fitche-gore-orta-doguda-gerilimin-azalmasi-2027de-ekonomik-buyumeyi-destekleyebilir/4164172",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797617940000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "Moody's, Volkswagen'in kredi notu görünümünü \"negatif\"e düşürdü",
+   "link": "https://www.aa.com.tr/tr/ekonomi/moodys-volkswagenin-kredi-notu-gorunumunu-negatife-dusurdu/4164168",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797617478000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "Fransa'nın kamu borcu rekor kırdı",
    "link": "https://www.bloomberght.com/fransa-nin-kamu-borcu-rekor-kirdi-3798296",
    "kaynak": "Bloomberg HT",
@@ -1712,6 +1865,15 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "TCMB: Para Politikası Kurulu, 2027 yılında 8 toplantı yapacak",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tcmb-para-politikasi-kurulu-2027-yilinda-8-toplanti-yapacak/4164133",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797614890000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
   },
   {
    "baslik": "Bundesbank, Almanya için büyüme ve enflasyon tahminlerini yükseltti",
@@ -1741,6 +1903,24 @@
    "puan": 3
   },
   {
+   "baslik": "Bakan Uraloğlu, Sivas'taki Geminbeli Tüneli'nin trafiğe açıldığını bildirdi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-uraloglu-sivastaki-geminbeli-tunelinin-trafige-acildigini-bildirdi/4164100",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797612393000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Bu hafta yatırım araçlarının performansı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4164065",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797609658000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Family offices butt heads as they try to boost headcount",
    "link": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
    "kaynak": "CNBC",
@@ -1748,6 +1928,15 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4164059",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797608919000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "Alüminyum sektöründen Londra Metal Borsası'na soruşturma çağrısı",
@@ -1786,6 +1975,15 @@
    "puan": 0
   },
   {
+   "baslik": "HASAT 2026 Büyük Final ve Gala Programı düzenlendi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/hasat-2026-buyuk-final-ve-gala-programi-duzenlendi/4164026",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797606974000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
    "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
    "kaynak": "CNBC",
@@ -1802,6 +2000,15 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "Savunma Sanayii Başkanı Görgün: Sanayimiz, yeni teknolojiler için büyük bir pazar",
+   "link": "https://www.aa.com.tr/tr/ekonomi/savunma-sanayii-baskani-gorgun-sanayimiz-yeni-teknolojiler-icin-buyuk-bir-pazar/4164020",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797606604000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
@@ -1822,6 +2029,15 @@
    "puan": 1
   },
   {
+   "baslik": "Bakan Kacır, AB'nin Sanayi Hızlandırma Yasası'nın Avrupa'nın rekabet gücünü kaybettiği için gündeme geldiğini söyledi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-abnin-sanayi-hizlandirma-yasasinin-avrupanin-rekabet-gucunu-kaybettigi-icin-gundeme-geldigini-soyledi/4163988",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797605558000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Rusya Merkez Bankası Başkanı'ndan enflasyon riski uyarısı",
    "link": "https://www.bloomberght.com/rusya-merkez-bankasi-baskani-ndan-2027-de-faiz-artisi-sinyali-3798264",
    "kaynak": "Bloomberg HT",
@@ -1835,6 +2051,24 @@
    "link": "https://www.bloomberght.com/abd-nin-cari-aciginda-sert-artis-3798263",
    "kaynak": "Bloomberg HT",
    "ts": 1797603243000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "AB ülkeleri \"Made in EU\" ve otomotiv düzenlemelerinde uzlaşamadı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ab-ulkeleri-made-in-eu-ve-otomotiv-duzenlemelerinde-uzlasamadi/4163935",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797602864000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "TUSAF'tan lisanslı depoculuk faaliyetlerinde tespit edilen ürün eksikliğine ilişkin açıklama",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tusaftan-lisansli-depoculuk-faaliyetlerinde-tespit-edilen-urun-eksikligine-iliskin-aciklama/4163934",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797602848000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1856,6 +2090,15 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "Yeni ve klasik otomobiller Doğu Anadolu Otoshow Fuarı'nda görücüye çıktı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yeni-ve-klasik-otomobiller-dogu-anadolu-otoshow-fuarinda-gorucuye-cikti/4163911",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797601929000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
@@ -1880,6 +2123,15 @@
    "link": "https://www.bloomberght.com/putin-den-yapay-zeka-mesaji-3798257",
    "kaynak": "Bloomberg HT",
    "ts": 1797600435000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "60 saniyede ekonomide bugün (18 Aralık 2026)",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-18-aralik-2026/4163866",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797600267000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2015,24 +2267,6 @@
    "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
    "kaynak": "CNBC Finance",
    "ts": 1797517801000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1797515483000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Small businesses are betting against their own losses. Here’s how it could pay off",
-   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1797484060000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -2390,8 +2624,8 @@
   },
   {
    "ad": "AA Ekonomi",
-   "ok": false,
-   "hata": "The read operation timed out"
+   "ok": true,
+   "sayi": 30
   },
   {
    "ad": "Investing TR",
