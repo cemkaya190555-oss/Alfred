@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T05:48:35+00:00",
+ "guncelleme": "2026-12-20T07:09:24+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46393.25,
-   "degisim": 1.51
+   "deger": 46422.24,
+   "degisim": -1.33
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 5.996,
+   "fiyat": 6.021,
    "para": "USD",
-   "degisim": -0.99
+   "degisim": -1.95
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 46393.25,
+   "fiyat": 46422.24,
    "para": "USD",
-   "degisim": 1.51
+   "degisim": -1.33
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1543.39,
+   "fiyat": 1543.16,
    "para": "USD",
-   "degisim": 1.89
+   "degisim": -1.29
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.037602,
+   "fiyat": 0.037993,
    "para": "USD",
-   "degisim": 1.92
+   "degisim": -0.85
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 59.21,
+   "fiyat": 59.44,
    "para": "USD",
-   "degisim": 2.63
+   "degisim": -1.4
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7804,
+   "fiyat": 0.7808,
    "para": "USD",
-   "degisim": 1.35
+   "degisim": -1.61
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -1192,6 +1192,69 @@
  },
  "haberler": [
   {
+   "baslik": "Çin 2027'de daha proaktif maliye politikası uygulayacak",
+   "link": "https://www.bloomberght.com/cin-2027de-daha-proaktif-maliye-politikasi-uygulayacak-3798323",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797749636000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çin'de elektrikli araç şarj istasyonları ve veri merkezlerinin elektrik tüketimi artıyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/cinde-elektrikli-arac-sarj-istasyonlari-ve-veri-merkezlerinin-elektrik-tuketimi-artiyor/4164910",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797749262000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Texas Pacific Land yöneticisi 1.822 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/texas-pacific-land-yoneticisi-1822-dolarlk-hisse-satn-ald-93CH-4200828",
+   "kaynak": "Investing TR",
+   "ts": 1797748316000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Zumiez CFO’su şirkete ait 81.002 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/zumiez-cfosu-sirkete-ait-81002-dolarlk-hisse-satt-93CH-4200827",
+   "kaynak": "Investing TR",
+   "ts": 1797748303000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "İran’ın demiryolu ithalatı yüzde 332 arttı: Körfez enerji ticaretine yeni tehditler",
+   "link": "https://tr.investing.com/news/economy-news/irann-demiryolu-ithalat-yuzde-332-artt-korfez-enerji-ticaretine-yeni-tehditler-4200829",
+   "kaynak": "Investing TR",
+   "ts": 1797747557000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Old Republic yöneticisi 277.827 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/old-republic-yoneticisi-277827-dolarlk-hisse-satt-93CH-4200826",
+   "kaynak": "Investing TR",
+   "ts": 1797747408000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Bitcoin, ETF çıkışları ve 2027 için düşüş tahminleri arasında 46.000 doların üzerinde seyrediyor",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-etf-ckslar-ve-2027-icin-dusus-tahminleri-arasnda-46000-dolarn-uzerinde-seyrediyor-4200824",
+   "kaynak": "Investing TR",
+   "ts": 1797745681000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 2
+  },
+  {
    "baslik": "Dropbox’ın baş muhasebe yetkilisi 46.778 dolarlık hisse sattı",
    "link": "https://tr.investing.com/news/insider-trading-news/dropboxn-bas-muhasebe-yetkilisi-46778-dolarlk-hisse-satt-93CH-4200823",
    "kaynak": "Investing TR",
@@ -1232,51 +1295,6 @@
    "link": "https://tr.investing.com/news/insider-trading-news/big-digital-energy-yoneticileri-137009-dolar-degerinde-hisse-satn-ald-93CH-4200818",
    "kaynak": "Investing TR",
    "ts": 1797740253000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Eastern Co yönetim kurulu üyesi Peggy Scott, 25.162 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/eastern-co-yonetim-kurulu-uyesi-peggy-scott-25162-dolarlk-hisse-satn-ald-93CH-4200817",
-   "kaynak": "Investing TR",
-   "ts": 1797740202000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Marvell Technology CEO’su Murphy 1,14 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/marvell-technology-ceosu-murphy-114-milyon-dolarlk-hisse-satt-93CH-4200816",
-   "kaynak": "Investing TR",
-   "ts": 1797739344000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "RBC Bearings yönetim kurulu üyesi Edward Stewart, 2,08 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rbc-bearings-yonetim-kurulu-uyesi-edward-stewart-208-milyon-dolarlk-hisse-satt-93CH-4200815",
-   "kaynak": "Investing TR",
-   "ts": 1797739332000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Avustralya İçişleri Bakanlığı siber saldırıya uğradı",
-   "link": "https://tr.investing.com/news/economy-news/avustralya-icisleri-bakanlg-siber-saldrya-ugrad-4200813",
-   "kaynak": "Investing TR",
-   "ts": 1797738977000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Maplebear’ın baş muhasebe yetkilisi 169.826 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/maplebearn-bas-muhasebe-yetkilisi-169826-dolarlk-hisse-satt-93CH-4200812",
-   "kaynak": "Investing TR",
-   "ts": 1797738426000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -2128,15 +2146,6 @@
    "puan": 0
   },
   {
-   "baslik": "60 saniyede ekonomide bugün (18 Aralık 2026)",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-18-aralik-2026/4163866",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797600267000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Bakan Bolat'tan zincir marketlere asgari ücret uyarısı",
    "link": "https://www.bloomberght.com/bakan-bolat-tan-zincir-marketlere-asgari-ucret-uyarisi-3798256",
    "kaynak": "Bloomberg HT",
@@ -2225,15 +2234,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 5
-  },
-  {
-   "baslik": "Sabiha Gökçen'in üçüncü terminal ihalesinde tarih değişti",
-   "link": "https://www.bloomberght.com/sabiha-gokcen-in-ucuncu-terminal-ihalesinde-tarih-degisti-3798245",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797590104000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
