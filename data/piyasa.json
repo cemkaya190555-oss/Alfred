@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T14:02:22+00:00",
+ "guncelleme": "2026-12-20T14:57:56+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46595.07,
-   "degisim": -0.96
+   "deger": 46087.61,
+   "degisim": -2.04
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 6.026,
+   "fiyat": 5.978,
    "para": "USD",
-   "degisim": -1.87
+   "degisim": -2.65
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 46595.07,
+   "fiyat": 46087.61,
    "para": "USD",
-   "degisim": -0.96
+   "degisim": -2.04
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,9 +99,9 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1541.23,
+   "fiyat": 1522.2,
    "para": "USD",
-   "degisim": -1.42
+   "degisim": -2.63
   },
   "EURTRY=X": {
    "fiyat": 54.7906,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.037438,
+   "fiyat": 0.037938,
    "para": "USD",
-   "degisim": -2.3
+   "degisim": -0.99
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 60.36,
+   "fiyat": 59.8,
    "para": "USD",
-   "degisim": 0.13
+   "degisim": -0.8
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7851,
+   "fiyat": 0.7787,
    "para": "USD",
-   "degisim": -1.07
+   "degisim": -1.88
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -1192,40 +1192,112 @@
  },
  "haberler": [
   {
-   "baslik": "Magnite CEO’su 18,2 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/magnite-ceosu-182-milyon-dolarlk-hisse-satt-93CH-4200874",
+   "baslik": "Biocryst’in ticari direktörü şirkete ait hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/biocrystin-ticari-direktoru-sirkete-ait-hisse-satt-93CH-4200889",
    "kaynak": "Investing TR",
-   "ts": 1797774434000,
+   "ts": 1797778021000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Gartner yöneticisi Claire Herkes, 300.292 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/gartner-yoneticisi-claire-herkes-300292-dolarlk-hisse-satt-93CH-4200888",
+   "kaynak": "Investing TR",
+   "ts": 1797778001000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Axogen’in bilim direktörü 2,48 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/axogenin-bilim-direktoru-248-milyon-dolarlk-hisse-satt-93CH-4200873",
+   "baslik": "Commercial Bancgroup yönetim kurulu başkanı yaklaşık 5.000 dolar değerinde hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/commercial-bancgroup-yonetim-kurulu-baskan-yaklask-5000-dolar-degerinde-hisse-satn-ald-93CH-4200887",
    "kaynak": "Investing TR",
-   "ts": 1797773538000,
+   "ts": 1797777335000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Core Scientific yöneticisi şirket hisselerinden 106.235 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/core-scientific-yoneticisi-sirket-hisselerinden-106235-dolar-degerinde-sats-yapt-93CH-4200872",
+   "baslik": "Booz Allen Hamilton yöneticisi 49.559 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/booz-allen-hamilton-yoneticisi-49559-dolarlk-hisse-satt-93CH-4200886",
    "kaynak": "Investing TR",
-   "ts": 1797773534000,
+   "ts": 1797777139000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Axogen yöneticisi 1,17 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/axogen-yoneticisi-117-milyon-dolarlk-hisse-satt-93CH-4200871",
+   "baslik": "Grindr’ın hukuk direktörü Zachary Katz 234.076 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/grindrn-hukuk-direktoru-zachary-katz-234076-dolarlk-hisse-satt-93CH-4200885",
    "kaynak": "Investing TR",
-   "ts": 1797773517000,
+   "ts": 1797777122000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "Colony Bankcorp CFO şirket hisselerinden 8.350 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/colony-bankcorp-cfo-sirket-hisselerinden-8350-dolar-degerinde-alm-yapt-93CH-4200884",
+   "kaynak": "Investing TR",
+   "ts": 1797777118000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Blend Labs yöneticisi Nima Ghamsari, şirket hisselerinden 24.635 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/blend-labs-yoneticisi-nima-ghamsari-sirket-hisselerinden-24635-dolar-degerinde-sats-yapt-93CH-4200883",
+   "kaynak": "Investing TR",
+   "ts": 1797777100000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+   "link": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+   "kaynak": "CNBC",
+   "ts": 1797777001000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Nexgel’in geçici CEO’su 1,11 milyon dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/nexgelin-gecici-ceosu-111-milyon-dolarlk-hisse-satn-ald-93CH-4200882",
+   "kaynak": "Investing TR",
+   "ts": 1797776253000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "PAR Technology CFO Bryan Menar, şirkete ait 304.196 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/par-technology-cfo-bryan-menar-sirkete-ait-304196-dolarlk-hisse-satt-93CH-4200881",
+   "kaynak": "Investing TR",
+   "ts": 1797776245000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Paycom Software yöneticisi şirket hisselerinden 213.793 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/paycom-software-yoneticisi-sirket-hisselerinden-213793-dolar-degerinde-sats-yapt-93CH-4200880",
+   "kaynak": "Investing TR",
+   "ts": 1797776216000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
+   "link": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+   "kaynak": "CNBC",
+   "ts": 1797775201000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
@@ -1235,15 +1307,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Axogen’in Baş Gelir Sorumlusu 1,05 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/axogenin-bas-gelir-sorumlusu-105-milyon-dolarlk-hisse-satt-93CH-4200870",
-   "kaynak": "Investing TR",
-   "ts": 1797772655000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Airlines bet on the rich like never before to fuel profits for years to come",
@@ -1264,24 +1327,6 @@
    "puan": 0
   },
   {
-   "baslik": "Paylocity yetkilisi Melissa Ann King, 416.652 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/paylocity-yetkilisi-melissa-ann-king-416652-dolarlk-hisse-satt-93CH-4200868",
-   "kaynak": "Investing TR",
-   "ts": 1797771719000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Mitek Systems yöneticisi 306.510 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/mitek-systems-yoneticisi-306510-dolarlk-hisse-satt-93CH-4200869",
-   "kaynak": "Investing TR",
-   "ts": 1797771719000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Running shoes are booming. Wall Street isn't sold",
    "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
    "kaynak": "CNBC",
@@ -1300,15 +1345,6 @@
    "puan": 0
   },
   {
-   "baslik": "Universal Electronics yöneticisi 172.375 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/universal-electronics-yoneticisi-172375-dolarlk-hisse-satt-93CH-4200867",
-   "kaynak": "Investing TR",
-   "ts": 1797770809000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
    "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
    "kaynak": "CNBC",
@@ -1316,24 +1352,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Live Oak Bancshares CEO’su 562.356 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/live-oak-bancshares-ceosu-562356-dolarlk-hisse-satt-93CH-4200865",
-   "kaynak": "Investing TR",
-   "ts": 1797769951000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "DocGo yönetim kurulu üyesi James Travers, 28.500 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/docgo-yonetim-kurulu-uyesi-james-travers-28500-dolarlk-hisse-satn-ald-93CH-4200864",
-   "kaynak": "Investing TR",
-   "ts": 1797769943000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "New Berkshire buys push its Delta stake above 10%",
@@ -1894,15 +1912,6 @@
    "puan": 0
   },
   {
-   "baslik": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-   "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-   "kaynak": "CNBC",
-   "ts": 1797630447000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
    "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
    "kaynak": "CNBC",
@@ -1977,7 +1986,7 @@
   {
    "baslik": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "kaynak": "CNBC",
+   "kaynak": "CNBC Finance",
    "ts": 1797623660000,
    "bolge": "dunya",
    "onemli": true,
@@ -2261,15 +2270,6 @@
    "bolge": "dunya",
    "onemli": true,
    "puan": 6
-  },
-  {
-   "baslik": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1797517801000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
