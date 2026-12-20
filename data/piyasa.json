@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-20T22:56:58+00:00",
+ "guncelleme": "2026-12-20T23:50:40+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.3936,
-   "degisim": -0.03
+   "deger": 51.377,
+   "degisim": -0.06
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.8468,
-   "degisim": -0.62
+   "deger": 54.8839,
+   "degisim": -0.55
   },
   {
    "ad": "Gram altın",
-   "deger": 6077.15,
-   "degisim": -1.54
+   "deger": 6086.75,
+   "degisim": 0.13
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45932.66,
-   "degisim": -2.37
+   "deger": 46348.17,
+   "degisim": -1.49
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 5.929,
+   "fiyat": 5.972,
    "para": "USD",
-   "degisim": -3.45
+   "degisim": -2.75
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 45932.66,
+   "fiyat": 46348.17,
    "para": "USD",
-   "degisim": -2.37
+   "degisim": -1.49
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,14 +99,14 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1524.27,
+   "fiyat": 1538.88,
    "para": "USD",
-   "degisim": -2.5
+   "degisim": -1.57
   },
   "EURTRY=X": {
-   "fiyat": 54.8468,
+   "fiyat": 54.8839,
    "para": "TRY",
-   "degisim": -0.62
+   "degisim": -0.55
   },
   "GARAN.IS": {
    "fiyat": 139.8,
@@ -114,14 +114,14 @@
    "degisim": 0.79
   },
   "GBPTRY=X": {
-   "fiyat": 65.6648,
+   "fiyat": 65.6978,
    "para": "TRY",
-   "degisim": -0.19
+   "degisim": -0.14
   },
   "GC=F": {
-   "fiyat": 3677.9,
+   "fiyat": 3684.9,
    "para": "USD",
-   "degisim": -1.52
+   "degisim": 0.19
   },
   "GDXW": {
    "fiyat": 28.87,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.036677,
+   "fiyat": 0.036839,
    "para": "USD",
-   "degisim": -4.29
+   "degisim": -3.86
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 58.63,
+   "fiyat": 59.4,
    "para": "USD",
-   "degisim": -2.74
+   "degisim": -1.46
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -209,9 +209,9 @@
    "degisim": 5.86
   },
   "USDTRY=X": {
-   "fiyat": 51.3936,
+   "fiyat": 51.377,
    "para": "TRY",
-   "degisim": -0.03
+   "degisim": -0.06
   },
   "VEYAS.IS": {
    "fiyat": 75.2,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7704,
+   "fiyat": 0.7772,
    "para": "USD",
-   "degisim": -2.92
+   "degisim": -2.07
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -244,9 +244,9 @@
    "degisim": 1.92
   },
   "GRAM_ALTIN": {
-   "fiyat": 6077.15,
+   "fiyat": 6086.75,
    "para": "TRY",
-   "degisim": -1.54
+   "degisim": 0.13
   }
  },
  "usdtry_gecmis": {
@@ -1188,9 +1188,63 @@
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
-  "2026-12-20": 51.2435
+  "2026-12-20": 51.377
  },
  "haberler": [
+  {
+   "baslik": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "kaynak": "CNBC",
+   "ts": 1797810353000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Ollie’s Bargain Outlet CFO, 524.800 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ollies-bargain-outlet-cfo-524800-dolarlk-hisse-satt-93CH-4200931",
+   "kaynak": "Investing TR",
+   "ts": 1797809545000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Triumph Financial yöneticisi 1,5 milyon dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/triumph-financial-yoneticisi-15-milyon-dolarlk-hisse-satn-ald-93CH-4200930",
+   "kaynak": "Investing TR",
+   "ts": 1797809518000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Atlanta Braves Holdings yöneticisi 253.676 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/atlanta-braves-holdings-yoneticisi-253676-dolarlk-hisse-satt-93CH-4200929",
+   "kaynak": "Investing TR",
+   "ts": 1797808621000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Atlanta Braves Holdings CEO 331.486 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/atlanta-braves-holdings-ceo-331486-dolarlk-hisse-satt-93CH-4200928",
+   "kaynak": "Investing TR",
+   "ts": 1797807762000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Atlanta Braves Holdings yöneticisi 47.602 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/atlanta-braves-holdings-yoneticisi-47602-dolarlk-hisse-satt-93CH-4200927",
+   "kaynak": "Investing TR",
+   "ts": 1797807760000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "Robinhood yöneticisi Malka, 14,9 milyon dolarlık hisse satın aldı",
    "link": "https://tr.investing.com/news/insider-trading-news/robinhood-yoneticisi-malka-149-milyon-dolarlk-hisse-satn-ald-93CH-4200926",
@@ -1246,33 +1300,6 @@
    "puan": 2
   },
   {
-   "baslik": "Pagaya CFO, vergi yükümlülüğü için 8.904 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/pagaya-cfo-vergi-yukumlulugu-icin-8904-dolarlk-hisse-satt-93CH-4200921",
-   "kaynak": "Investing TR",
-   "ts": 1797805015000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "’Dunesday’ Kuzey Amerika gişe tarihinin en büyük hafta sonunu kırdı",
-   "link": "https://tr.investing.com/news/general-news/dunesday-kuzey-amerika-gise-tarihinin-en-buyuk-hafta-sonunu-ezdi-gecti-4200920",
-   "kaynak": "Investing TR",
-   "ts": 1797802075000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Apollo’nun Slok’u: ABD emeklilik tasarruflarında çeşitlendirme sorunu var",
-   "link": "https://tr.investing.com/news/economy-news/apollonun-sloku-abd-emeklilik-tasarruflarnda-cesitlendirme-sorunu-var-4200915",
-   "kaynak": "Investing TR",
-   "ts": 1797799695000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "ABD Senatosu, çiplerle ilgili yasa tasarılarını kabul etti",
    "link": "https://www.aa.com.tr/tr/ekonomi/abd-senatosu-ciplerle-ilgili-yasa-tasarilarini-kabul-etti/4165411",
    "kaynak": "AA Ekonomi",
@@ -1280,15 +1307,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "2027 internet görünümü: Öne çıkan temalar ve takip edilecek hisseler",
-   "link": "https://tr.investing.com/news/analyst-ratings/2027-internet-gorunumu-one-ckan-temalar-ve-takip-edilecek-hisseler-4200914",
-   "kaynak": "Investing TR",
-   "ts": 1797797981000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
@@ -1307,15 +1325,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Republic Bancorp CEO, 46,3 milyon dolarlık A sınıfı hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/republic-bancorp-ceo-463-milyon-dolarlk-a-snf-hisse-satn-ald-93CH-4200912",
-   "kaynak": "Investing TR",
-   "ts": 1797796032000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -1977,7 +1986,7 @@
   {
    "baslik": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "kaynak": "CNBC",
+   "kaynak": "CNBC Finance",
    "ts": 1797633783000,
    "bolge": "dunya",
    "onemli": false,
@@ -2258,15 +2267,6 @@
    "link": "https://www.bloomberght.com/volvo-fabrikalarini-geelyye-satarak-yeniden-yapilandirmayi-hizlandirdi-3798255",
    "kaynak": "Bloomberg HT",
    "ts": 1797596404000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Hazine 2027 piyasa yapıcılığı kriterlerini açıkladı",
-   "link": "https://www.bloomberght.com/hazine-2027-piyasa-yapiciligi-kriterlerini-acikladi-3798253",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797595658000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
