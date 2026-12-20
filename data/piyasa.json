@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-20T19:50:12+00:00",
+ "guncelleme": "2026-12-20T21:04:58+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4024,
-   "degisim": -0.01
+   "deger": 51.3955,
+   "degisim": -0.02
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.7906,
-   "degisim": 0.07
+   "deger": 54.8635,
+   "degisim": -0.59
   },
   {
    "ad": "Gram altın",
-   "deger": 6078.19,
-   "degisim": -1.53
+   "deger": 6077.37,
+   "degisim": -1.54
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46830.5,
-   "degisim": -0.46
+   "deger": 46608.7,
+   "degisim": -0.93
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 6.041,
+   "fiyat": 6.007,
    "para": "USD",
-   "degisim": -1.63
+   "degisim": -2.18
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 46830.5,
+   "fiyat": 46608.7,
    "para": "USD",
-   "degisim": -0.46
+   "degisim": -0.93
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,14 +99,14 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1552.51,
+   "fiyat": 1546.47,
    "para": "USD",
-   "degisim": -0.69
+   "degisim": -1.08
   },
   "EURTRY=X": {
-   "fiyat": 54.7906,
+   "fiyat": 54.8635,
    "para": "TRY",
-   "degisim": 0.07
+   "degisim": -0.59
   },
   "GARAN.IS": {
    "fiyat": 139.8,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.037583,
+   "fiyat": 0.03774,
    "para": "USD",
-   "degisim": -1.92
+   "degisim": -1.51
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 60.35,
+   "fiyat": 60.05,
    "para": "USD",
-   "degisim": 0.11
+   "degisim": -0.38
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -209,9 +209,9 @@
    "degisim": 5.86
   },
   "USDTRY=X": {
-   "fiyat": 51.4024,
+   "fiyat": 51.3955,
    "para": "TRY",
-   "degisim": -0.01
+   "degisim": -0.02
   },
   "VEYAS.IS": {
    "fiyat": 75.2,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7885,
+   "fiyat": 0.7832,
    "para": "USD",
-   "degisim": -0.64
+   "degisim": -1.31
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -244,9 +244,9 @@
    "degisim": 1.92
   },
   "GRAM_ALTIN": {
-   "fiyat": 6078.19,
+   "fiyat": 6077.37,
    "para": "TRY",
-   "degisim": -1.53
+   "degisim": -1.54
   }
  },
  "usdtry_gecmis": {
@@ -1188,23 +1188,77 @@
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
-  "2026-12-20": 51.4004
+  "2026-12-20": 51.3955
  },
  "haberler": [
   {
-   "baslik": "Anthropic to block Claude from being used to pretrain new AI models",
-   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "baslik": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
    "kaynak": "CNBC",
-   "ts": 1797795058000,
+   "ts": 1797800621000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
+   "baslik": "Apollo’nun Slok’u: ABD emeklilik tasarruflarında çeşitlendirme sorunu var",
+   "link": "https://tr.investing.com/news/economy-news/apollonun-sloku-abd-emeklilik-tasarruflarnda-cesitlendirme-sorunu-var-4200915",
+   "kaynak": "Investing TR",
+   "ts": 1797799695000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ABD Senatosu, çiplerle ilgili yasa tasarılarını kabul etti",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-senatosu-ciplerle-ilgili-yasa-tasarilarini-kabul-etti/4165411",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797798509000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "2027 internet görünümü: Öne çıkan temalar ve takip edilecek hisseler",
+   "link": "https://tr.investing.com/news/analyst-ratings/2027-internet-gorunumu-one-ckan-temalar-ve-takip-edilecek-hisseler-4200914",
+   "kaynak": "Investing TR",
+   "ts": 1797797981000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
    "baslik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
    "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
    "kaynak": "CNBC",
-   "ts": 1797793603000,
+   "ts": 1797797174000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ABD Senatosu yapay zeka çiplerinde Çin'e ihracat kontrolünü onayladı",
+   "link": "https://www.bloomberght.com/abd-senatosu-ndan-yapay-zeka-ciplerinde-cine-ihracat-kontrolu-3798330",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797796488000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Republic Bancorp CEO, 46,3 milyon dolarlık A sınıfı hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/republic-bancorp-ceo-463-milyon-dolarlk-a-snf-hisse-satn-ald-93CH-4200912",
+   "kaynak": "Investing TR",
+   "ts": 1797796032000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Anthropic to block Claude from being used to pretrain new AI models",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "kaynak": "CNBC",
+   "ts": 1797795058000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1300,24 +1354,6 @@
    "puan": 0
   },
   {
-   "baslik": "Old Republic CEO Craig Smiddy 300.925 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/old-republic-ceo-craig-smiddy-300925-dolarlk-hisse-satt-93CH-4200904",
-   "kaynak": "Investing TR",
-   "ts": 1797786164000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Atmos Energy yönetim kurulu üyesi 74.023 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/atmos-energy-yonetim-kurulu-uyesi-74023-dolarlk-hisse-satt-93CH-4200903",
-   "kaynak": "Investing TR",
-   "ts": 1797786114000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
    "link": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
    "kaynak": "CNBC",
@@ -1334,15 +1370,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Haftanın öne çıkan hisseleri: 21-25 Aralık 2026",
-   "link": "https://tr.investing.com/news/stock-market-news/haftann-one-ckan-hisseleri-2125-aralk-2026-4200901",
-   "kaynak": "Investing TR",
-   "ts": 1797781688000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
@@ -1966,15 +1993,6 @@
    "puan": 0
   },
   {
-   "baslik": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-   "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-   "kaynak": "CNBC",
-   "ts": 1797629885000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Burnham, saraya rağmen Lordlar Kamarası planını savunuyor",
    "link": "https://www.bloomberght.com/burnham-saraya-ragmen-lordlar-kamarasi-planini-savunuyor-3798305",
    "kaynak": "Bloomberg HT",
@@ -2081,15 +2099,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Fitch'e göre Orta Doğu'da gerilimin azalması 2027'de ekonomik büyümeyi destekleyebilir",
-   "link": "https://www.aa.com.tr/tr/ekonomi/fitche-gore-orta-doguda-gerilimin-azalmasi-2027de-ekonomik-buyumeyi-destekleyebilir/4164172",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797617940000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 4
   },
   {
    "baslik": "Fransa'nın kamu borcu rekor kırdı",
@@ -2261,15 +2270,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Fitch'in Türkiye kredi derecelendirme takvimi açıklandı",
-   "link": "https://www.bloomberght.com/fitch-in-turkiye-kredi-derecelendirme-takvimi-aciklandi-3798252",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797594899000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   }
  ],
  "analiz": {
