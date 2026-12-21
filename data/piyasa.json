@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-20T23:50:40+00:00",
+ "guncelleme": "2026-12-21T01:43:50+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.377,
-   "degisim": -0.06
+   "deger": 51.4289,
+   "degisim": 0.04
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.8839,
-   "degisim": -0.55
+   "deger": 55.01,
+   "degisim": -0.33
   },
   {
    "ad": "Gram altın",
-   "deger": 6086.75,
-   "degisim": 0.13
+   "deger": 6107.45,
+   "degisim": 0.47
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46348.17,
-   "degisim": -1.49
+   "deger": 45904.05,
+   "degisim": -2.43
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 5.972,
+   "fiyat": 5.912,
    "para": "USD",
-   "degisim": -2.75
+   "degisim": -3.73
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 46348.17,
+   "fiyat": 45904.05,
    "para": "USD",
-   "degisim": -1.49
+   "degisim": -2.43
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,14 +99,14 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1538.88,
+   "fiyat": 1515.0,
    "para": "USD",
-   "degisim": -1.57
+   "degisim": -3.09
   },
   "EURTRY=X": {
-   "fiyat": 54.8839,
+   "fiyat": 55.01,
    "para": "TRY",
-   "degisim": -0.55
+   "degisim": -0.33
   },
   "GARAN.IS": {
    "fiyat": 139.8,
@@ -114,14 +114,14 @@
    "degisim": 0.79
   },
   "GBPTRY=X": {
-   "fiyat": 65.6978,
+   "fiyat": 65.7809,
    "para": "TRY",
-   "degisim": -0.14
+   "degisim": -0.02
   },
   "GC=F": {
-   "fiyat": 3684.9,
+   "fiyat": 3693.7,
    "para": "USD",
-   "degisim": 0.19
+   "degisim": 0.43
   },
   "GDXW": {
    "fiyat": 28.87,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.036839,
+   "fiyat": 0.036134,
    "para": "USD",
-   "degisim": -3.86
+   "degisim": -5.7
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 59.4,
+   "fiyat": 58.79,
    "para": "USD",
-   "degisim": -1.46
+   "degisim": -2.47
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -209,9 +209,9 @@
    "degisim": 5.86
   },
   "USDTRY=X": {
-   "fiyat": 51.377,
+   "fiyat": 51.4289,
    "para": "TRY",
-   "degisim": -0.06
+   "degisim": 0.04
   },
   "VEYAS.IS": {
    "fiyat": 75.2,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7772,
+   "fiyat": 0.7682,
    "para": "USD",
-   "degisim": -2.07
+   "degisim": -3.2
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -244,13 +244,12 @@
    "degisim": 1.92
   },
   "GRAM_ALTIN": {
-   "fiyat": 6086.75,
+   "fiyat": 6107.45,
    "para": "TRY",
-   "degisim": 0.13
+   "degisim": 0.47
   }
  },
  "usdtry_gecmis": {
-  "2016-12-12": 3.4907,
   "2016-12-19": 3.509,
   "2016-12-26": 3.5349,
   "2017-01-02": 3.6398,
@@ -669,9 +668,6 @@
   "2024-12-02": 34.738,
   "2024-12-09": 34.943,
   "2024-12-16": 35.0698,
-  "2024-12-18": 35.0093,
-  "2024-12-19": 35.049,
-  "2024-12-20": 35.1396,
   "2024-12-23": 35.1311,
   "2024-12-24": 35.2316,
   "2024-12-25": 34.8839,
@@ -1188,9 +1184,108 @@
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
-  "2026-12-20": 51.377
+  "2026-12-21": 51.4347
  },
  "haberler": [
+  {
+   "baslik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "kaynak": "CNBC",
+   "ts": 1797816958000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "SpaceX, yakıt sızıntısı nedeniyle Starship test uçuşunu erteledi",
+   "link": "https://tr.investing.com/news/stock-market-news/spacex-yakt-sznts-nedeniyle-starship-test-ucusunu-erteledi-4200952",
+   "kaynak": "Investing TR",
+   "ts": 1797816179000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çin, kredi faiz oranlarını 19. ay üst üste değiştirmedi",
+   "link": "https://tr.investing.com/news/economic-indicators/cin-kredi-faiz-oranlarn-19-ay-ust-uste-degistirmedi-4200950",
+   "kaynak": "Investing TR",
+   "ts": 1797816021000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Fluent yöneticisi Matthew Conlin şirketten 10.485 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/fluent-yoneticisi-matthew-conlin-sirketten-10485-dolarlk-hisse-satn-ald-93CH-4200949",
+   "kaynak": "Investing TR",
+   "ts": 1797815814000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "OrthoPediatrics yöneticisi 163.900 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/orthopediatrics-yoneticisi-163900-dolarlk-hisse-satt-93CH-4200948",
+   "kaynak": "Investing TR",
+   "ts": 1797815809000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Odyssey Marine CEO Mark Justh, şirketten 124.773 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/odyssey-marine-ceo-mark-justh-sirketten-124773-dolarlk-hisse-satn-ald-93CH-4200946",
+   "kaynak": "Investing TR",
+   "ts": 1797814898000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Dolar güçlenirken altın yükseldi; enflasyon verisi bekleniyor",
+   "link": "https://tr.investing.com/news/commodities-news/dolar-guclenirken-altn-yukseldi-enflasyon-verisi-bekleniyor-4200944",
+   "kaynak": "Investing TR",
+   "ts": 1797814706000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Roblox CEO David Baszucki, 4,89 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/roblox-ceo-david-baszucki-489-milyon-dolarlk-hisse-satt-93CH-4200943",
+   "kaynak": "Investing TR",
+   "ts": 1797814045000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "LiveWire Group yöneticisi Erica Case, 5.544 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/livewire-group-yoneticisi-erica-case-5544-dolarlk-hisse-satt-93CH-4200942",
+   "kaynak": "Investing TR",
+   "ts": 1797813125000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "CrossAmerica Partners yöneticisi 95.250 dolarlık birim satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/crossamerica-partners-yoneticisi-95250-dolarlk-birim-satn-ald-93CH-4200941",
+   "kaynak": "Investing TR",
+   "ts": 1797813105000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Wall St vadeli işlemleri yatay seyrediyor: Yapay zeka ve Fed endişeleri",
+   "link": "https://tr.investing.com/news/stock-market-news/wall-st-vadeli-islemleri-yatay-seyrediyor-yapay-zeka-ve-fed-endiseleri-4200940",
+   "kaynak": "Investing TR",
+   "ts": 1797812892000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
   {
    "baslik": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
    "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
@@ -1201,78 +1296,6 @@
    "puan": 0
   },
   {
-   "baslik": "Ollie’s Bargain Outlet CFO, 524.800 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ollies-bargain-outlet-cfo-524800-dolarlk-hisse-satt-93CH-4200931",
-   "kaynak": "Investing TR",
-   "ts": 1797809545000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Triumph Financial yöneticisi 1,5 milyon dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/triumph-financial-yoneticisi-15-milyon-dolarlk-hisse-satn-ald-93CH-4200930",
-   "kaynak": "Investing TR",
-   "ts": 1797809518000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Atlanta Braves Holdings yöneticisi 253.676 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/atlanta-braves-holdings-yoneticisi-253676-dolarlk-hisse-satt-93CH-4200929",
-   "kaynak": "Investing TR",
-   "ts": 1797808621000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Atlanta Braves Holdings CEO 331.486 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/atlanta-braves-holdings-ceo-331486-dolarlk-hisse-satt-93CH-4200928",
-   "kaynak": "Investing TR",
-   "ts": 1797807762000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Atlanta Braves Holdings yöneticisi 47.602 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/atlanta-braves-holdings-yoneticisi-47602-dolarlk-hisse-satt-93CH-4200927",
-   "kaynak": "Investing TR",
-   "ts": 1797807760000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Robinhood yöneticisi Malka, 14,9 milyon dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/robinhood-yoneticisi-malka-149-milyon-dolarlk-hisse-satn-ald-93CH-4200926",
-   "kaynak": "Investing TR",
-   "ts": 1797806850000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Dollar General yöneticisi 628.952 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dollar-general-yoneticisi-628952-dolarlk-hisse-satt-93CH-4200925",
-   "kaynak": "Investing TR",
-   "ts": 1797806849000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Atlanta Braves Holdings’ın CFO’su 194.030 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/atlanta-braves-holdingsn-cfosu-194030-dolarlk-hisse-satt-93CH-4200924",
-   "kaynak": "Investing TR",
-   "ts": 1797806822000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "SpaceX aborts Starship test flight due to fuel leak",
    "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
    "kaynak": "CNBC",
@@ -1280,24 +1303,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Vivmark Residential yöneticisi Neithercut, 6,67 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/vivmark-residential-yoneticisi-neithercut-667-milyon-dolarlk-hisse-satt-93CH-4200923",
-   "kaynak": "Investing TR",
-   "ts": 1797805950000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Pagaya yöneticisi Tami Rosen, şirkete ait 108.025 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/pagaya-yoneticisi-tami-rosen-sirkete-ait-108025-dolarlk-hisse-satt-93CH-4200922",
-   "kaynak": "Investing TR",
-   "ts": 1797805912000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "ABD Senatosu, çiplerle ilgili yasa tasarılarını kabul etti",
@@ -1707,15 +1712,6 @@
   {
    "baslik": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
    "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-   "kaynak": "CNBC",
-   "ts": 1797685201000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
-   "link": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
    "kaynak": "CNBC",
    "ts": 1797685201000,
    "bolge": "dunya",
