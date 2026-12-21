@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-21T03:03:55+00:00",
+ "guncelleme": "2026-12-21T04:08:23+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4285,
-   "degisim": 0.04
+   "deger": 51.4386,
+   "degisim": 0.06
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.9697,
-   "degisim": -0.4
+   "deger": 54.9586,
+   "degisim": -0.42
   },
   {
    "ad": "Gram altın",
-   "deger": 6061.93,
-   "degisim": -0.28
+   "deger": 6075.36,
+   "degisim": -0.05
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45713.64,
-   "degisim": -2.83
+   "deger": 45552.81,
+   "degisim": -3.18
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 5.903,
+   "fiyat": 5.923,
    "para": "USD",
-   "degisim": -3.87
+   "degisim": -3.55
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 45713.64,
+   "fiyat": 45552.81,
    "para": "USD",
-   "degisim": -2.83
+   "degisim": -3.18
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,14 +99,14 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1502.0,
+   "fiyat": 1504.03,
    "para": "USD",
-   "degisim": -3.92
+   "degisim": -3.79
   },
   "EURTRY=X": {
-   "fiyat": 54.9697,
+   "fiyat": 54.9586,
    "para": "TRY",
-   "degisim": -0.4
+   "degisim": -0.42
   },
   "GARAN.IS": {
    "fiyat": 139.8,
@@ -114,14 +114,14 @@
    "degisim": 0.79
   },
   "GBPTRY=X": {
-   "fiyat": 65.7268,
+   "fiyat": 65.7095,
    "para": "TRY",
-   "degisim": -0.1
+   "degisim": -0.12
   },
   "GC=F": {
-   "fiyat": 3666.2,
+   "fiyat": 3673.6,
    "para": "USD",
-   "degisim": -0.32
+   "degisim": -0.12
   },
   "GDXW": {
    "fiyat": 28.87,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 58.92,
+   "fiyat": 58.98,
    "para": "USD",
-   "degisim": -2.26
+   "degisim": -2.16
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -209,9 +209,9 @@
    "degisim": 5.86
   },
   "USDTRY=X": {
-   "fiyat": 51.4285,
+   "fiyat": 51.4386,
    "para": "TRY",
-   "degisim": 0.04
+   "degisim": 0.06
   },
   "VEYAS.IS": {
    "fiyat": 75.2,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7674,
+   "fiyat": 0.7653,
    "para": "USD",
-   "degisim": -3.3
+   "degisim": -3.56
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -244,9 +244,9 @@
    "degisim": 1.92
   },
   "GRAM_ALTIN": {
-   "fiyat": 6061.93,
+   "fiyat": 6075.36,
    "para": "TRY",
-   "degisim": -0.28
+   "degisim": -0.05
   }
  },
  "usdtry_gecmis": {
@@ -1184,23 +1184,14 @@
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
-  "2026-12-21": 51.4248
+  "2026-12-21": 51.4147
  },
  "haberler": [
   {
-   "baslik": "2026’da 25 yapay zeka hissesi %50+ kazandırdı; 2027 planınızı yapın",
-   "link": "https://tr.investing.com/news/stock-market-news/2026da-25-yapay-zeka-hissesi-50-kazandrd-2027-plannz-yapn-4200965",
-   "kaynak": "Investing TR",
-   "ts": 1797819667000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Buckle yöneticisi şirkete ait 40.475 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/buckle-yoneticisi-sirkete-ait-40475-dolarlk-hisse-satt-93CH-4200964",
-   "kaynak": "Investing TR",
-   "ts": 1797819396000,
+   "baslik": "Çin, gösterge kredi faizlerini sabit tuttu",
+   "link": "https://www.bloomberght.com/cin-gosterge-kredi-faizlerini-sabit-tuttu-3798331",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797825093000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -1209,64 +1200,100 @@
    "baslik": "Nvidia customer Megaspeed could face further action in Singapore",
    "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
    "kaynak": "CNBC",
-   "ts": 1797818554000,
+   "ts": 1797824281000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Grove Collaborative yöneticisi 49.775 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/grove-collaborative-yoneticisi-49775-dolarlk-hisse-satn-ald-93CH-4200963",
+   "baslik": "Smith-Midland yöneticisi şirketten 25 bin dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/smithmidland-yoneticisi-sirketten-25-bin-dolarlk-hisse-satn-ald-93CH-4200976",
    "kaynak": "Investing TR",
-   "ts": 1797818519000,
+   "ts": 1797823884000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Daxor CFO Robert J. Michel, şirketten 8.100 dolar değerinde hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/daxor-cfo-robert-j-michel-sirketten-8100-dolar-degerinde-hisse-satn-ald-93CH-4200962",
+   "baslik": "Dört merkez bankası faiz artırdı, biri sabit tuttu: Bu yapay zeka stratejileri piyasaları geride bıraktı",
+   "link": "https://tr.investing.com/news/stock-market-news/dort-merkez-bankas-faiz-artrd-biri-sabit-tuttu-yz-stratejileri-piyasalar-geride-brakt-4200975",
    "kaynak": "Investing TR",
-   "ts": 1797818481000,
+   "ts": 1797823442000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 2
+   "onemli": true,
+   "puan": 5
   },
   {
-   "baslik": "Irak açıklarında iki tankere insansız hava aracı saldırısı",
-   "link": "https://tr.investing.com/news/economy-news/irak-acklarnda-iki-tankere-insansz-hava-arac-saldrs-4200960",
+   "baslik": "Yapay zeka iyimserliği Asya borsalarını yükseltti, ABD çip kısıtlamaları görmezden gelindi",
+   "link": "https://tr.investing.com/news/stock-market-news/yapay-zeka-iyimserligi-asya-borsalarn-yukseltti-abd-cip-kstlamalar-gormezden-gelindi-4200974",
    "kaynak": "Investing TR",
-   "ts": 1797818284000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Chemung Financial yöneticisi şirkete ait hisse senedi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/chemung-financial-yoneticisi-sirkete-ait-hisse-senedi-satn-ald-93CH-4200959",
-   "kaynak": "Investing TR",
-   "ts": 1797817611000,
+   "ts": 1797822724000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Priority Technology Holdings yöneticisi 794.296 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/priority-technology-holdings-yoneticisi-794296-dolarlk-hisse-satt-93CH-4200958",
+   "baslik": "İran tanker saldırıları petrol fiyatlarını yukarı taşıdı",
+   "link": "https://tr.investing.com/news/commodities-news/iran-tanker-saldrlar-petrol-fiyatlarn-yukar-tasd-4200972",
    "kaynak": "Investing TR",
-   "ts": 1797817596000,
+   "ts": 1797822657000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Nadella, siber güvenlik uzmanları için daha ucuz yapay zeka erişimi talep etti",
-   "link": "https://tr.investing.com/news/stock-market-news/nadella-siber-guvenlik-uzmanlar-icin-daha-ucuz-yapay-zeka-erisimi-talep-etti-4200957",
+   "baslik": "Eurostar veri ihlali yaşadı; ödeme bilgileri etkilenmedi",
+   "link": "https://tr.investing.com/news/stock-market-news/eurostar-veri-ihlali-yasad-odeme-bilgileri-etkilenmedi-93CH-4200970",
    "kaynak": "Investing TR",
-   "ts": 1797817496000,
+   "ts": 1797822276000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Vanguard Australia, Asya-Pasifik bölgesi için yeni MD’sini atadı",
+   "link": "https://tr.investing.com/news/stock-market-news/vanguard-australia-asyapasifik-bolgesi-icin-yeni-mdsini-atad-93CH-4200969",
+   "kaynak": "Investing TR",
+   "ts": 1797822249000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Deere yöneticisi şirkete ait 150.153 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/deere-yoneticisi-sirkete-ait-150153-dolarlk-hisse-satt-93CH-4200968",
+   "kaynak": "Investing TR",
+   "ts": 1797822123000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Eagle Bancorp yöneticisi 348.543 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/eagle-bancorp-yoneticisi-348543-dolarlk-hisse-satt-93CH-4200967",
+   "kaynak": "Investing TR",
+   "ts": 1797822102000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "MGE Energy yöneticisi James Berbee, şirketten 21.250 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/mge-energy-yoneticisi-james-berbee-sirketten-21250-dolarlk-hisse-satn-ald-93CH-4200966",
+   "kaynak": "Investing TR",
+   "ts": 1797821220000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "2026’da 25 yapay zeka seçimi %50+ kazandırdı, 5 hisse ikiye katlandı",
+   "link": "https://tr.investing.com/news/stock-market-news/2026da-25-yapay-zeka-hissesi-50-kazandrd-2027-plannz-yapn-4200965",
+   "kaynak": "Investing TR",
+   "ts": 1797819667000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
   },
   {
    "baslik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
@@ -1276,24 +1303,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Brad Jacobs ve CKX Lands, 1,5 milyar dolarlık fon toplama anlaşmasına yakın",
-   "link": "https://tr.investing.com/news/stock-market-news/brad-jacobs-ve-ckx-lands-15-milyar-dolarlk-fon-toplama-anlasmasna-yakn-4200954",
-   "kaynak": "Investing TR",
-   "ts": 1797816406000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "SpaceX, yakıt sızıntısı nedeniyle Starship test uçuşunu erteledi",
-   "link": "https://tr.investing.com/news/stock-market-news/spacex-yakt-sznts-nedeniyle-starship-test-ucusunu-erteledi-4200952",
-   "kaynak": "Investing TR",
-   "ts": 1797816179000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
@@ -2254,15 +2263,6 @@
    "link": "https://www.bloomberght.com/bakan-bolat-tan-zincir-marketlere-asgari-ucret-uyarisi-3798256",
    "kaynak": "Bloomberg HT",
    "ts": 1797596420000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Volvo, fabrikalarını Geely'ye satarak yeniden yapılandırmayı hızlandırdı",
-   "link": "https://www.bloomberght.com/volvo-fabrikalarini-geelyye-satarak-yeniden-yapilandirmayi-hizlandirdi-3798255",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797596404000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
