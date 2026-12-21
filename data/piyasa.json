@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-21T05:13:09+00:00",
+ "guncelleme": "2026-12-21T06:13:12+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4254,
-   "degisim": 0.04
+   "deger": 51.4297,
+   "degisim": 0.05
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.9676,
-   "degisim": -0.4
+   "deger": 54.9907,
+   "degisim": -0.36
   },
   {
    "ad": "Gram altın",
-   "deger": 6093.97,
-   "degisim": 0.25
+   "deger": 6073.31,
+   "degisim": -0.09
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45654.94,
-   "degisim": -2.96
+   "deger": 45665.12,
+   "degisim": -2.94
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 5.938,
+   "fiyat": 5.946,
    "para": "USD",
-   "degisim": -3.3
+   "degisim": -3.17
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 45654.94,
+   "fiyat": 45665.12,
    "para": "USD",
-   "degisim": -2.96
+   "degisim": -2.94
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,14 +99,14 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1507.29,
+   "fiyat": 1510.8,
    "para": "USD",
-   "degisim": -3.59
+   "degisim": -3.36
   },
   "EURTRY=X": {
-   "fiyat": 54.9676,
+   "fiyat": 54.9907,
    "para": "TRY",
-   "degisim": -0.4
+   "degisim": -0.36
   },
   "GARAN.IS": {
    "fiyat": 139.8,
@@ -114,14 +114,14 @@
    "degisim": 0.79
   },
   "GBPTRY=X": {
-   "fiyat": 65.7138,
+   "fiyat": 65.7246,
    "para": "TRY",
-   "degisim": -0.12
+   "degisim": -0.1
   },
   "GC=F": {
-   "fiyat": 3685.8,
+   "fiyat": 3673.0,
    "para": "USD",
-   "degisim": 0.21
+   "degisim": -0.13
   },
   "GDXW": {
    "fiyat": 28.87,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.036493,
+   "fiyat": 0.036194,
    "para": "USD",
-   "degisim": -4.76
+   "degisim": -5.55
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 59.12,
+   "fiyat": 59.15,
    "para": "USD",
-   "degisim": -1.93
+   "degisim": -1.88
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -209,9 +209,9 @@
    "degisim": 5.86
   },
   "USDTRY=X": {
-   "fiyat": 51.4254,
+   "fiyat": 51.4297,
    "para": "TRY",
-   "degisim": 0.04
+   "degisim": 0.05
   },
   "VEYAS.IS": {
    "fiyat": 75.2,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7679,
+   "fiyat": 0.7684,
    "para": "USD",
-   "degisim": -3.24
+   "degisim": -3.17
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -244,9 +244,9 @@
    "degisim": 1.92
   },
   "GRAM_ALTIN": {
-   "fiyat": 6093.97,
+   "fiyat": 6073.31,
    "para": "TRY",
-   "degisim": 0.25
+   "degisim": -0.09
   }
  },
  "usdtry_gecmis": {
@@ -1184,9 +1184,171 @@
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
-  "2026-12-21": 51.4315
+  "2026-12-21": 51.4374
  },
  "haberler": [
+  {
+   "baslik": "Küresel piyasalar Noel haftasında toparlanma eğilimini sürdürüyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-noel-haftasinda-toparlanma-egilimini-surduruyor/4165504",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797833040000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Ascletis Pharma hisseleri neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/ascletis-pharma-hisseleri-neden-bugun-yukseliyor-93CH-4201003",
+   "kaynak": "Investing TR",
+   "ts": 1797833007000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Investors are betting on a bond bounce in 2027. Here's why",
+   "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+   "kaynak": "CNBC",
+   "ts": 1797832801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Ascletis hisseleri, ABD’deki obezite ilacı Faz I çalışmasıyla %7 yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/ascletis-hisseleri-abddeki-obezite-ilac-faz-i-calsmasyla-7-yukseldi-93CH-4201001",
+   "kaynak": "Investing TR",
+   "ts": 1797832570000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Aktivist fon Palliser, Hirose Electric’in değerinin altında olduğunu söyledi; 200 milyar yen geri alım talep etti",
+   "link": "https://tr.investing.com/news/stock-market-news/aktivist-fon-palliser-hirose-electricin-degerinin-altnda-oldugunu-soyledi-200-milyar-yen-geri-alm-talep-etti-93CH-4201000",
+   "kaynak": "Investing TR",
+   "ts": 1797832376000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Goldman Sachs, Güney Kore’nin robotik sektöründeki en iyi hisselerini açıkladı",
+   "link": "https://tr.investing.com/news/stock-market-news/goldman-sachs-guney-korenin-robotik-sektorundeki-en-iyi-hisselerini-acklad-4200999",
+   "kaynak": "Investing TR",
+   "ts": 1797832161000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Petrolde jeopolitik gerilimin etkileri sürüyor",
+   "link": "https://www.bloomberght.com/petrolde-jeopolitik-gerilimin-etkileri-suruyor-3798336",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797831966000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Kia hissesi neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/kia-hissesi-neden-bugun-yukseliyor-93CH-4200996",
+   "kaynak": "Investing TR",
+   "ts": 1797831831000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Hyundai Motor hisseleri neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/hyundai-motor-hisseleri-neden-bugun-yukseliyor-93CH-4200995",
+   "kaynak": "Investing TR",
+   "ts": 1797831768000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "ABD tahvil piyasasında gözler Ocak verilerinde",
+   "link": "https://www.bloomberght.com/abd-tahvil-piyasasinda-gozler-ocak-verilerinde-3798335",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797831312000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Küresel piyasalarda yeni haftaya iyimser başlangıç",
+   "link": "https://www.bloomberght.com/kuresel-piyasalarda-yeni-haftaya-iyimser-baslangic-3798334",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797830941000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Adani Enterprises hisseleri neden düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/adani-enterprises-hisseleri-neden-dusuyor-93CH-4200984",
+   "kaynak": "Investing TR",
+   "ts": 1797830694000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "HKMA, siber saldırıların ardından bankaları güvenlik sistemlerini gözden geçirmeye çağırdı",
+   "link": "https://tr.investing.com/news/stock-market-news/hkma-siber-saldrlarn-ardndan-bankalar-guvenlik-sistemlerini-gozden-gecirmeye-cagrd-4200986",
+   "kaynak": "Investing TR",
+   "ts": 1797830673000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Japonya, birleşik bütçe tekliflerinde 150 trilyon yeni aşmayı hedefliyor",
+   "link": "https://tr.investing.com/news/economy-news/japonya-birlesik-butce-tekliflerinde-150-trilyon-yeni-asmay-hedefliyor-4200985",
+   "kaynak": "Investing TR",
+   "ts": 1797830653000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Dr Reddy’s Laboratories hissesi neden düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/dr-reddys-laboratories-hissesi-neden-dusuyor-93CH-4200983",
+   "kaynak": "Investing TR",
+   "ts": 1797830485000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "OSD'den \"Türkiye’nin 'Made in Europe' dışında bırakılmasının Gümrük Birliği'ne aykırı olduğu\" açıklaması",
+   "link": "https://www.aa.com.tr/tr/ekonomi/osdden-turkiye-nin-made-in-europe-disinda-birakilmasinin-gumruk-birligine-aykiri-oldugu-aciklamasi/4165493",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797830415000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "2027 bütçesi TBMM'de onaylandı",
+   "link": "https://www.bloomberght.com/2027-butcesi-tbmm-de-onaylandi-3798333",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797830352000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Fon devleri gelişen piyasalarda daha seçici olacak",
+   "link": "https://www.bloomberght.com/fon-devleri-gelisen-piyasalarda-daha-secici-olacak-3798332",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797829904000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
    "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
@@ -1195,24 +1357,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Viavi Solutions yönetim kurulu üyesi Keith Barnes, 331.980 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/viavi-solutions-yonetim-kurulu-uyesi-keith-barnes-331980-dolarlk-hisse-satt-93CH-4200980",
-   "kaynak": "Investing TR",
-   "ts": 1797829318000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Bitcoin, 46.000 doların altına düştü: ETF çıkışları ve güvenlik endişeleri baskı yapıyor",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-46000-dolarn-altna-dustu-etf-ckslar-ve-guvenlik-endiseleri-bask-yapyor-4200978",
-   "kaynak": "Investing TR",
-   "ts": 1797826244000,
-   "bolge": "kripto",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "Çin, gösterge kredi faizlerini sabit tuttu",
@@ -1231,78 +1375,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Smith-Midland yöneticisi şirketten 25 bin dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/smithmidland-yoneticisi-sirketten-25-bin-dolarlk-hisse-satn-ald-93CH-4200976",
-   "kaynak": "Investing TR",
-   "ts": 1797823884000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Dört merkez bankası faiz artırdı, biri sabit tuttu: Bu yapay zeka stratejileri piyasaları geride bıraktı",
-   "link": "https://tr.investing.com/news/stock-market-news/dort-merkez-bankas-faiz-artrd-biri-sabit-tuttu-yz-stratejileri-piyasalar-geride-brakt-4200975",
-   "kaynak": "Investing TR",
-   "ts": 1797823442000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
-  },
-  {
-   "baslik": "Yapay zeka iyimserliği Asya hisselerini yükseltti, ABD’nin çip ihracat kısıtlamaları gündemde",
-   "link": "https://tr.investing.com/news/stock-market-news/yapay-zeka-iyimserligi-asya-borsalarn-yukseltti-abd-cip-kstlamalar-gormezden-gelindi-4200974",
-   "kaynak": "Investing TR",
-   "ts": 1797822724000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "İran tanker saldırıları petrol fiyatlarını yukarı taşıdı",
-   "link": "https://tr.investing.com/news/commodities-news/iran-tanker-saldrlar-petrol-fiyatlarn-yukar-tasd-4200972",
-   "kaynak": "Investing TR",
-   "ts": 1797822657000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Eurostar veri ihlali yaşadı; ödeme bilgileri etkilenmedi",
-   "link": "https://tr.investing.com/news/stock-market-news/eurostar-veri-ihlali-yasad-odeme-bilgileri-etkilenmedi-93CH-4200970",
-   "kaynak": "Investing TR",
-   "ts": 1797822276000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Vanguard Australia, Asya-Pasifik bölgesi için yeni MD’sini atadı",
-   "link": "https://tr.investing.com/news/stock-market-news/vanguard-australia-asyapasifik-bolgesi-icin-yeni-mdsini-atad-93CH-4200969",
-   "kaynak": "Investing TR",
-   "ts": 1797822249000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Deere yöneticisi şirkete ait 150.153 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/deere-yoneticisi-sirkete-ait-150153-dolarlk-hisse-satt-93CH-4200968",
-   "kaynak": "Investing TR",
-   "ts": 1797822123000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Eagle Bancorp yöneticisi 348.543 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/eagle-bancorp-yoneticisi-348543-dolarlk-hisse-satt-93CH-4200967",
-   "kaynak": "Investing TR",
-   "ts": 1797822102000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
@@ -1710,15 +1782,6 @@
    "puan": 0
   },
   {
-   "baslik": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-   "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-   "kaynak": "CNBC",
-   "ts": 1797685802000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
    "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
    "kaynak": "CNBC",
@@ -2043,15 +2106,6 @@
    "puan": 0
   },
   {
-   "baslik": "Bakan Bolat: (AB'nin sanayi düzenlemeleri) Avrupalı firmalara büyük zarar vereceğini kendilerine anlattık",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-abnin-sanayi-duzenlemeleri-avrupali-firmalara-buyuk-zarar-verecegini-kendilerine-anlattik/4164276",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797626753000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "AB'de şeker üretimi 40 yılın en düşük seviyesine düşebilir",
    "link": "https://www.bloomberght.com/ab-de-seker-uretimi-40-yilin-en-dusuk-seviyesine-dusebilir-3798303",
    "kaynak": "Bloomberg HT",
@@ -2212,60 +2266,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 6
-  },
-  {
-   "baslik": "ABD'nin cari açığında sert artış",
-   "link": "https://www.bloomberght.com/abd-nin-cari-aciginda-sert-artis-3798263",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797603243000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Market zincirine siber saldırı çiftçiyi vurdu",
-   "link": "https://www.bloomberght.com/market-zincirine-siber-saldiri-ciftciyi-vurdu-3798261",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797602558000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Rusya'dan yabancı yatırımcı hisselerinin 'rızasız' alımına izin",
-   "link": "https://www.bloomberght.com/rusya-dan-yabanci-yatirimci-hisselerinin-rizasiz-alimina-izin-3798260",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797602556000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Made in Europe için kritik toplantı iptal edildi",
-   "link": "https://www.bloomberght.com/made-in-europe-icin-kritik-toplanti-iptal-edildi-3798259",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797601207000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Putin'den yapay zeka mesajı",
-   "link": "https://www.bloomberght.com/putin-den-yapay-zeka-mesaji-3798257",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797600435000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Bakan Bolat'tan zincir marketlere asgari ücret uyarısı",
-   "link": "https://www.bloomberght.com/bakan-bolat-tan-zincir-marketlere-asgari-ucret-uyarisi-3798256",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797596420000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
