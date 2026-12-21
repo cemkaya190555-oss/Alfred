@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-21T01:43:50+00:00",
+ "guncelleme": "2026-12-21T03:03:55+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4289,
+   "deger": 51.4285,
    "degisim": 0.04
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.01,
-   "degisim": -0.33
+   "deger": 54.9697,
+   "degisim": -0.4
   },
   {
    "ad": "Gram altın",
-   "deger": 6107.45,
-   "degisim": 0.47
+   "deger": 6061.93,
+   "degisim": -0.28
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45904.05,
-   "degisim": -2.43
+   "deger": 45713.64,
+   "degisim": -2.83
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 5.912,
+   "fiyat": 5.903,
    "para": "USD",
-   "degisim": -3.73
+   "degisim": -3.87
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 45904.05,
+   "fiyat": 45713.64,
    "para": "USD",
-   "degisim": -2.43
+   "degisim": -2.83
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,14 +99,14 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1515.0,
+   "fiyat": 1502.0,
    "para": "USD",
-   "degisim": -3.09
+   "degisim": -3.92
   },
   "EURTRY=X": {
-   "fiyat": 55.01,
+   "fiyat": 54.9697,
    "para": "TRY",
-   "degisim": -0.33
+   "degisim": -0.4
   },
   "GARAN.IS": {
    "fiyat": 139.8,
@@ -114,14 +114,14 @@
    "degisim": 0.79
   },
   "GBPTRY=X": {
-   "fiyat": 65.7809,
+   "fiyat": 65.7268,
    "para": "TRY",
-   "degisim": -0.02
+   "degisim": -0.1
   },
   "GC=F": {
-   "fiyat": 3693.7,
+   "fiyat": 3666.2,
    "para": "USD",
-   "degisim": 0.43
+   "degisim": -0.32
   },
   "GDXW": {
    "fiyat": 28.87,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.036134,
+   "fiyat": 0.036205,
    "para": "USD",
-   "degisim": -5.7
+   "degisim": -5.52
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 58.79,
+   "fiyat": 58.92,
    "para": "USD",
-   "degisim": -2.47
+   "degisim": -2.26
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -209,7 +209,7 @@
    "degisim": 5.86
   },
   "USDTRY=X": {
-   "fiyat": 51.4289,
+   "fiyat": 51.4285,
    "para": "TRY",
    "degisim": 0.04
   },
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7682,
+   "fiyat": 0.7674,
    "para": "USD",
-   "degisim": -3.2
+   "degisim": -3.3
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -244,9 +244,9 @@
    "degisim": 1.92
   },
   "GRAM_ALTIN": {
-   "fiyat": 6107.45,
+   "fiyat": 6061.93,
    "para": "TRY",
-   "degisim": 0.47
+   "degisim": -0.28
   }
  },
  "usdtry_gecmis": {
@@ -1184,15 +1184,105 @@
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
-  "2026-12-21": 51.4347
+  "2026-12-21": 51.4248
  },
  "haberler": [
+  {
+   "baslik": "2026’da 25 yapay zeka hissesi %50+ kazandırdı; 2027 planınızı yapın",
+   "link": "https://tr.investing.com/news/stock-market-news/2026da-25-yapay-zeka-hissesi-50-kazandrd-2027-plannz-yapn-4200965",
+   "kaynak": "Investing TR",
+   "ts": 1797819667000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Buckle yöneticisi şirkete ait 40.475 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/buckle-yoneticisi-sirkete-ait-40475-dolarlk-hisse-satt-93CH-4200964",
+   "kaynak": "Investing TR",
+   "ts": 1797819396000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Nvidia customer Megaspeed could face further action in Singapore",
+   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "kaynak": "CNBC",
+   "ts": 1797818554000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Grove Collaborative yöneticisi 49.775 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/grove-collaborative-yoneticisi-49775-dolarlk-hisse-satn-ald-93CH-4200963",
+   "kaynak": "Investing TR",
+   "ts": 1797818519000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Daxor CFO Robert J. Michel, şirketten 8.100 dolar değerinde hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/daxor-cfo-robert-j-michel-sirketten-8100-dolar-degerinde-hisse-satn-ald-93CH-4200962",
+   "kaynak": "Investing TR",
+   "ts": 1797818481000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Irak açıklarında iki tankere insansız hava aracı saldırısı",
+   "link": "https://tr.investing.com/news/economy-news/irak-acklarnda-iki-tankere-insansz-hava-arac-saldrs-4200960",
+   "kaynak": "Investing TR",
+   "ts": 1797818284000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Chemung Financial yöneticisi şirkete ait hisse senedi satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/chemung-financial-yoneticisi-sirkete-ait-hisse-senedi-satn-ald-93CH-4200959",
+   "kaynak": "Investing TR",
+   "ts": 1797817611000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Priority Technology Holdings yöneticisi 794.296 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/priority-technology-holdings-yoneticisi-794296-dolarlk-hisse-satt-93CH-4200958",
+   "kaynak": "Investing TR",
+   "ts": 1797817596000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Nadella, siber güvenlik uzmanları için daha ucuz yapay zeka erişimi talep etti",
+   "link": "https://tr.investing.com/news/stock-market-news/nadella-siber-guvenlik-uzmanlar-icin-daha-ucuz-yapay-zeka-erisimi-talep-etti-4200957",
+   "kaynak": "Investing TR",
+   "ts": 1797817496000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
    "kaynak": "CNBC",
    "ts": 1797816958000,
    "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Brad Jacobs ve CKX Lands, 1,5 milyar dolarlık fon toplama anlaşmasına yakın",
+   "link": "https://tr.investing.com/news/stock-market-news/brad-jacobs-ve-ckx-lands-15-milyar-dolarlk-fon-toplama-anlasmasna-yakn-4200954",
+   "kaynak": "Investing TR",
+   "ts": 1797816406000,
+   "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
@@ -1204,87 +1294,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Çin, kredi faiz oranlarını 19. ay üst üste değiştirmedi",
-   "link": "https://tr.investing.com/news/economic-indicators/cin-kredi-faiz-oranlarn-19-ay-ust-uste-degistirmedi-4200950",
-   "kaynak": "Investing TR",
-   "ts": 1797816021000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Fluent yöneticisi Matthew Conlin şirketten 10.485 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/fluent-yoneticisi-matthew-conlin-sirketten-10485-dolarlk-hisse-satn-ald-93CH-4200949",
-   "kaynak": "Investing TR",
-   "ts": 1797815814000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "OrthoPediatrics yöneticisi 163.900 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/orthopediatrics-yoneticisi-163900-dolarlk-hisse-satt-93CH-4200948",
-   "kaynak": "Investing TR",
-   "ts": 1797815809000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Odyssey Marine CEO Mark Justh, şirketten 124.773 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/odyssey-marine-ceo-mark-justh-sirketten-124773-dolarlk-hisse-satn-ald-93CH-4200946",
-   "kaynak": "Investing TR",
-   "ts": 1797814898000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Dolar güçlenirken altın yükseldi; enflasyon verisi bekleniyor",
-   "link": "https://tr.investing.com/news/commodities-news/dolar-guclenirken-altn-yukseldi-enflasyon-verisi-bekleniyor-4200944",
-   "kaynak": "Investing TR",
-   "ts": 1797814706000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 5
-  },
-  {
-   "baslik": "Roblox CEO David Baszucki, 4,89 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/roblox-ceo-david-baszucki-489-milyon-dolarlk-hisse-satt-93CH-4200943",
-   "kaynak": "Investing TR",
-   "ts": 1797814045000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "LiveWire Group yöneticisi Erica Case, 5.544 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/livewire-group-yoneticisi-erica-case-5544-dolarlk-hisse-satt-93CH-4200942",
-   "kaynak": "Investing TR",
-   "ts": 1797813125000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "CrossAmerica Partners yöneticisi 95.250 dolarlık birim satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/crossamerica-partners-yoneticisi-95250-dolarlk-birim-satn-ald-93CH-4200941",
-   "kaynak": "Investing TR",
-   "ts": 1797813105000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Wall St vadeli işlemleri yatay seyrediyor: Yapay zeka ve Fed endişeleri",
-   "link": "https://tr.investing.com/news/stock-market-news/wall-st-vadeli-islemleri-yatay-seyrediyor-yapay-zeka-ve-fed-endiseleri-4200940",
-   "kaynak": "Investing TR",
-   "ts": 1797812892000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
@@ -1625,15 +1634,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1797700536000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
-   "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
-   "kaynak": "CNBC",
-   "ts": 1797694201000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
