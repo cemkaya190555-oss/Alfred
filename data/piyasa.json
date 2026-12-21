@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-21T22:52:29+00:00",
+ "guncelleme": "2026-12-21T23:48:11+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4604,
-   "degisim": 0.1
+   "deger": 51.4501,
+   "degisim": 0.08
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0806,
-   "degisim": -0.2
+   "deger": 55.1127,
+   "degisim": -0.14
   },
   {
    "ad": "Gram altın",
-   "deger": 6013.41,
-   "degisim": -1.07
+   "deger": 6020.47,
+   "degisim": -0.96
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45098.74,
-   "degisim": -2.82
+   "deger": 44963.37,
+   "degisim": -3.11
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 3.46
   },
   "AVAX-USD": {
-   "fiyat": 5.751,
+   "fiyat": 5.728,
    "para": "USD",
-   "degisim": -3.77
+   "degisim": -4.15
   },
   "BIMAS.IS": {
    "fiyat": 397.75,
@@ -69,9 +69,9 @@
    "degisim": 1.4
   },
   "BTC-USD": {
-   "fiyat": 45098.74,
+   "fiyat": 44963.37,
    "para": "USD",
-   "degisim": -2.82
+   "degisim": -3.11
   },
   "CCOLA.IS": {
    "fiyat": 77.5,
@@ -99,14 +99,14 @@
    "degisim": 1.81
   },
   "ETH-USD": {
-   "fiyat": 1485.68,
+   "fiyat": 1483.75,
    "para": "USD",
-   "degisim": -3.54
+   "degisim": -3.66
   },
   "EURTRY=X": {
-   "fiyat": 55.0806,
+   "fiyat": 55.1127,
    "para": "TRY",
-   "degisim": -0.2
+   "degisim": -0.14
   },
   "GARAN.IS": {
    "fiyat": 140.8,
@@ -114,14 +114,14 @@
    "degisim": 1.51
   },
   "GBPTRY=X": {
-   "fiyat": 65.7467,
+   "fiyat": 65.7472,
    "para": "TRY",
    "degisim": -0.07
   },
   "GC=F": {
-   "fiyat": 3634.6,
+   "fiyat": 3639.6,
    "para": "USD",
-   "degisim": -1.18
+   "degisim": -1.04
   },
   "GDXW": {
    "fiyat": 28.66,
@@ -159,9 +159,9 @@
    "degisim": 0.8
   },
   "MINA-USD": {
-   "fiyat": 0.035589,
+   "fiyat": 0.035444,
    "para": "USD",
-   "degisim": -3.59
+   "degisim": -3.99
   },
   "MSFT": {
    "fiyat": 458.76,
@@ -189,9 +189,9 @@
    "degisim": 2.21
   },
   "SOL-USD": {
-   "fiyat": 58.01,
+   "fiyat": 57.92,
    "para": "USD",
-   "degisim": -2.41
+   "degisim": -2.56
   },
   "THYAO.IS": {
    "fiyat": 339.5,
@@ -209,9 +209,9 @@
    "degisim": 6.93
   },
   "USDTRY=X": {
-   "fiyat": 51.4604,
+   "fiyat": 51.4501,
    "para": "TRY",
-   "degisim": 0.1
+   "degisim": 0.08
   },
   "VEYAS.IS": {
    "fiyat": 82.7,
@@ -219,9 +219,9 @@
    "degisim": 7.61
   },
   "XRP-USD": {
-   "fiyat": 0.7551,
+   "fiyat": 0.7537,
    "para": "USD",
-   "degisim": -2.89
+   "degisim": -3.07
   },
   "XU100.IS": {
    "fiyat": 11098.0,
@@ -244,9 +244,9 @@
    "degisim": 0.52
   },
   "GRAM_ALTIN": {
-   "fiyat": 6013.41,
+   "fiyat": 6020.47,
    "para": "TRY",
-   "degisim": -1.07
+   "degisim": -0.96
   }
  },
  "usdtry_gecmis": {
@@ -1184,107 +1184,125 @@
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
-  "2026-12-21": 51.4606
+  "2026-12-21": 51.4616
  },
  "haberler": [
   {
-   "baslik": "Kartoon Studios Acquisition Corp, NYSE’de 115 milyon dolarlık halka arzını tamamladı",
-   "link": "https://tr.investing.com/news/sec-filings/kartoon-studios-acquisition-corp-nysede-115-milyon-dolarlk-halka-arzn-tamamlad-93CH-4202048",
+   "baslik": "Agilon health, Varun Anand’ı teknoloji direktörü olarak atadı",
+   "link": "https://tr.investing.com/news/sec-filings/agilon-health-varun-anand-teknoloji-direktoru-olarak-atad-93CH-4202079",
    "kaynak": "Investing TR",
-   "ts": 1797892862000,
+   "ts": 1797896279000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "kaynak": "CNBC",
+   "ts": 1797896231000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Voss Capital, Flywire hisselerinden 35,6 milyon dolarlık satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/voss-capital-flywire-hisselerinden-356-milyon-dolarlk-sats-yapt-93CH-4202078",
+   "kaynak": "Investing TR",
+   "ts": 1797895965000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Nelnet yönetim kurulu başkanı 127 milyon dolarlık hisse satışı gerçekleştirdi",
+   "link": "https://tr.investing.com/news/insider-trading-news/nelnet-yonetim-kurulu-baskan-127-milyon-dolarlk-hisse-sats-gerceklestirdi-93CH-4202077",
+   "kaynak": "Investing TR",
+   "ts": 1797895936000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "New Era Energy & Digital, Odessa trafo merkezi varlıklarını satın almak için anlaşma imzaladı",
+   "link": "https://tr.investing.com/news/sec-filings/new-era-energy--digital-odessa-trafo-merkezi-varlklarn-satn-almak-icin-anlasma-imzalad-93CH-4202076",
+   "kaynak": "Investing TR",
+   "ts": 1797895914000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "TPG, CEO ve üst yöneticilere uzun vadeli hisse ödülleri verdi",
+   "link": "https://tr.investing.com/news/sec-filings/tpg-ceo-ve-ust-yoneticilere-uzun-vadeli-hisse-odulleri-verdi-93CH-4202075",
+   "kaynak": "Investing TR",
+   "ts": 1797895657000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "DC Blox, yeni sermaye arayışında satış seçeneğini değerlendiriyor",
-   "link": "https://tr.investing.com/news/stock-market-news/dc-blox-yeni-sermaye-araysnda-sats-secenegini-degerlendiriyor-93CH-4202047",
+   "baslik": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+   "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "kaynak": "CNBC",
+   "ts": 1797895501000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Chiron Real Estate yönetim kurulu üyesi Jeffrey Busch görevden ayrıldı",
+   "link": "https://tr.investing.com/news/sec-filings/chiron-real-estate-yonetim-kurulu-uyesi-jeffrey-busch-gorevden-ayrld-93CH-4202074",
    "kaynak": "Investing TR",
-   "ts": 1797892787000,
+   "ts": 1797895413000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "NeOnc Technologies, FDA toplantı tutanaklarını yatırımcılarla paylaştı",
+   "link": "https://tr.investing.com/news/sec-filings/neonc-technologies-fda-toplant-tutanaklarn-yatrmclarla-paylast-93CH-4202073",
+   "kaynak": "Investing TR",
+   "ts": 1797895207000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "JPMorgan Chase, Aberdeen Municipal Income hisselerinde 60 milyon dolar satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/jpmorgan-chase-aberdeen-municipal-income-hisselerinde-60-milyon-dolar-satn-ald-93CH-4202072",
+   "kaynak": "Investing TR",
+   "ts": 1797894994000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "UWM Holdings, imtiyazlı hisse senedi koşullarını ve yatırımcı hakları sözleşmesini güncelledi",
+   "link": "https://tr.investing.com/news/sec-filings/uwm-holdings-imtiyazl-hisse-senedi-kosullarn-ve-yatrmc-haklar-sozlesmesini-guncelledi-93CH-4202071",
+   "kaynak": "Investing TR",
+   "ts": 1797894984000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "Nike ends lifetime deal with Kevin Durant",
    "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
    "kaynak": "CNBC",
-   "ts": 1797892762000,
+   "ts": 1797894838000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "International Flavors & Fragrances, Icahn Grubu ile anlaşmayı sona erdirdi",
-   "link": "https://tr.investing.com/news/sec-filings/international-flavors--fragrances-icahn-grubu-ile-anlasmay-sona-erdirdi-93CH-4202046",
+   "baslik": "Quad/Graphics, çalışan emeklilik planındaki kısıtlama dönemini sona erdirdi",
+   "link": "https://tr.investing.com/news/sec-filings/quadgraphics-calsan-emeklilik-planndaki-kstlama-donemini-sona-erdirdi-93CH-4202070",
    "kaynak": "Investing TR",
-   "ts": 1797892656000,
+   "ts": 1797894617000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Plato Gold, 2027 keşif çalışmaları için 2 milyon C$ özel yerleştirme planlıyor",
-   "link": "https://tr.investing.com/news/company-news/plato-gold-2027-kesif-calsmalar-icin-2-milyon-c-ozel-yerlestirme-planlyor-93CH-4202044",
-   "kaynak": "Investing TR",
-   "ts": 1797892421000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Cero Therapeutics’in yönetim kurulu üyeleri, yan kuruluşun satışının ardından istifa etti",
-   "link": "https://tr.investing.com/news/sec-filings/cero-therapeuticsin-yonetim-kurulu-uyeleri-yan-kurulusun-satsnn-ardndan-istifa-etti-93CH-4202043",
-   "kaynak": "Investing TR",
-   "ts": 1797892372000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Creative Media & Community Trust yöneticisi 22.657 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/creative-media--community-trust-yoneticisi-22657-dolarlk-hisse-satn-ald-93CH-4202042",
-   "kaynak": "Investing TR",
-   "ts": 1797892340000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Southern Cross Gold, 175 milyon dolarlık finansman turunun 160 milyon dolarını kapattı",
-   "link": "https://tr.investing.com/news/company-news/southern-cross-gold-175-milyon-dolarlk-finansman-turunun-160-milyon-dolarn-kapatt-93CH-4202041",
-   "kaynak": "Investing TR",
-   "ts": 1797892167000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Viant Technology, şirket merkezini Delaware’den Teksas’a taşıdı",
-   "link": "https://tr.investing.com/news/sec-filings/viant-technology-sirket-merkezini-delawareden-teksasa-tasd-93CH-4202038",
-   "kaynak": "Investing TR",
-   "ts": 1797892080000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Trump, ABD antrasit kömürü ithalatına güvenlik gerekçesiyle yüzde 100 gümrük vergisi uyguluyor",
-   "link": "https://tr.investing.com/news/stock-market-news/trump-abd-antrasit-komuru-ithalatna-guvenlik-gerekcesiyle-yuzde-100-gumruk-vergisi-uyguluyor-4202040",
-   "kaynak": "Investing TR",
-   "ts": 1797892016000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Green Dot hissedarları yıllık toplantıda yöneticileri seçti",
-   "link": "https://tr.investing.com/news/sec-filings/green-dot-hissedarlar-yllk-toplantda-yoneticileri-secti-93CH-4202037",
-   "kaynak": "Investing TR",
-   "ts": 1797891850000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
@@ -1303,15 +1321,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "kaynak": "CNBC",
-   "ts": 1797887590000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
@@ -2254,15 +2263,6 @@
    "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
    "kaynak": "CNBC",
    "ts": 1797690601000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-   "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-   "kaynak": "CNBC",
-   "ts": 1797685201000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
