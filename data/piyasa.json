@@ -1,19 +1,19 @@
 {
- "guncelleme": "2026-12-21T19:54:57+00:00",
+ "guncelleme": "2026-12-21T20:55:30+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4361,
+   "deger": 51.4372,
    "degisim": 0.06
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0832,
-   "degisim": -0.19
+   "deger": 55.0568,
+   "degisim": -0.24
   },
   {
    "ad": "Gram altın",
-   "deger": 6009.24,
+   "deger": 6009.37,
    "degisim": -1.14
   },
   {
@@ -23,25 +23,25 @@
   },
   {
    "ad": "S&P 500",
-   "deger": 7336.67,
-   "degisim": 0.48
+   "deger": 7349.82,
+   "degisim": 0.66
   },
   {
    "ad": "Nasdaq",
-   "deger": 24947.64,
-   "degisim": 0.24
+   "deger": 24995.12,
+   "degisim": 0.43
   },
   {
    "ad": "Bitcoin",
-   "deger": 44802.32,
-   "degisim": -3.46
+   "deger": 44675.0,
+   "degisim": -3.73
   }
  ],
  "fiyatlar": {
   "AAPL": {
-   "fiyat": 341.13,
+   "fiyat": 342.445,
    "para": "USD",
-   "degisim": 1.0
+   "degisim": 1.39
   },
   "AFYON.IS": {
    "fiyat": 10.09,
@@ -49,9 +49,9 @@
    "degisim": 0.7
   },
   "AMZN": {
-   "fiyat": 268.76,
+   "fiyat": 269.75,
    "para": "USD",
-   "degisim": 1.66
+   "degisim": 2.03
   },
   "ASELS.IS": {
    "fiyat": 358.5,
@@ -59,9 +59,9 @@
    "degisim": 1.2
   },
   "AVAX-USD": {
-   "fiyat": 5.734,
+   "fiyat": 5.71,
    "para": "USD",
-   "degisim": -4.05
+   "degisim": -4.45
   },
   "BIMAS.IS": {
    "fiyat": 397.75,
@@ -69,9 +69,9 @@
    "degisim": 1.86
   },
   "BTC-USD": {
-   "fiyat": 44802.32,
+   "fiyat": 44675.0,
    "para": "USD",
-   "degisim": -3.46
+   "degisim": -3.73
   },
   "CCOLA.IS": {
    "fiyat": 77.5,
@@ -99,14 +99,14 @@
    "degisim": 0.86
   },
   "ETH-USD": {
-   "fiyat": 1477.75,
+   "fiyat": 1468.26,
    "para": "USD",
-   "degisim": -4.05
+   "degisim": -4.67
   },
   "EURTRY=X": {
-   "fiyat": 55.0832,
+   "fiyat": 55.0568,
    "para": "TRY",
-   "degisim": -0.19
+   "degisim": -0.24
   },
   "GARAN.IS": {
    "fiyat": 140.8,
@@ -114,9 +114,9 @@
    "degisim": 0.72
   },
   "GBPTRY=X": {
-   "fiyat": 65.7294,
+   "fiyat": 65.7063,
    "para": "TRY",
-   "degisim": -0.09
+   "degisim": -0.13
   },
   "GC=F": {
    "fiyat": 3633.8,
@@ -124,19 +124,19 @@
    "degisim": -1.2
   },
   "GDXW": {
-   "fiyat": 28.73,
+   "fiyat": 28.6199,
    "para": "USD",
-   "degisim": -0.48
+   "degisim": -0.87
   },
   "GOOG": {
-   "fiyat": 284.82,
+   "fiyat": 286.42,
    "para": "USD",
-   "degisim": 2.23
+   "degisim": 2.8
   },
   "GOOGL": {
-   "fiyat": 289.05,
+   "fiyat": 290.68,
    "para": "USD",
-   "degisim": 2.32
+   "degisim": 2.9
   },
   "KCHOL.IS": {
    "fiyat": 181.3,
@@ -149,9 +149,9 @@
    "degisim": 2.7
   },
   "META": {
-   "fiyat": 722.06,
+   "fiyat": 724.195,
    "para": "USD",
-   "degisim": 1.35
+   "degisim": 1.65
   },
   "METEN.IS": {
    "fiyat": 20.16,
@@ -159,24 +159,24 @@
    "degisim": 1.05
   },
   "MINA-USD": {
-   "fiyat": 0.035207,
+   "fiyat": 0.034965,
    "para": "USD",
-   "degisim": -4.63
+   "degisim": -5.28
   },
   "MSFT": {
-   "fiyat": 458.47,
+   "fiyat": 459.384,
    "para": "USD",
-   "degisim": 1.4
+   "degisim": 1.6
   },
   "NVDA": {
-   "fiyat": 140.794,
+   "fiyat": 140.795,
    "para": "USD",
    "degisim": -0.3
   },
   "OKTA": {
-   "fiyat": 223.8,
+   "fiyat": 224.085,
    "para": "USD",
-   "degisim": -0.04
+   "degisim": 0.09
   },
   "SDTTR.IS": {
    "fiyat": 9.98,
@@ -184,14 +184,14 @@
    "degisim": 2.25
   },
   "SECZ": {
-   "fiyat": 5.41,
+   "fiyat": 5.47,
    "para": "USD",
-   "degisim": -0.18
+   "degisim": 0.92
   },
   "SOL-USD": {
-   "fiyat": 57.15,
+   "fiyat": 56.94,
    "para": "USD",
-   "degisim": -3.86
+   "degisim": -4.21
   },
   "THYAO.IS": {
    "fiyat": 339.5,
@@ -199,9 +199,9 @@
    "degisim": 0.52
   },
   "TSLA": {
-   "fiyat": 394.075,
+   "fiyat": 392.06,
    "para": "USD",
-   "degisim": 0.19
+   "degisim": -0.32
   },
   "TUPRS.IS": {
    "fiyat": 351.0,
@@ -209,7 +209,7 @@
    "degisim": 1.01
   },
   "USDTRY=X": {
-   "fiyat": 51.4361,
+   "fiyat": 51.4372,
    "para": "TRY",
    "degisim": 0.06
   },
@@ -219,9 +219,9 @@
    "degisim": 9.97
   },
   "XRP-USD": {
-   "fiyat": 0.7493,
+   "fiyat": 0.7474,
    "para": "USD",
-   "degisim": -3.64
+   "degisim": -3.88
   },
   "XU100.IS": {
    "fiyat": 11098.0,
@@ -234,17 +234,17 @@
    "degisim": -0.35
   },
   "^GSPC": {
-   "fiyat": 7336.67,
+   "fiyat": 7349.82,
    "para": "USD",
-   "degisim": 0.48
+   "degisim": 0.66
   },
   "^IXIC": {
-   "fiyat": 24947.637,
+   "fiyat": 24995.12,
    "para": "USD",
-   "degisim": 0.24
+   "degisim": 0.43
   },
   "GRAM_ALTIN": {
-   "fiyat": 6009.24,
+   "fiyat": 6009.37,
    "para": "TRY",
    "degisim": -1.14
   }
@@ -1184,9 +1184,162 @@
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
-  "2026-12-21": 51.4363
+  "2026-12-21": 51.4365
  },
  "haberler": [
+  {
+   "baslik": "Musk’ın bağışladığı SpaceX hisseleri Trump Hesapları aracılığıyla ABD’li çocuklara dağıtılıyor",
+   "link": "https://tr.investing.com/news/stock-market-news/muskn-bagsladg-spacex-hisseleri-trump-hesaplar-araclgyla-abdli-cocuklara-dagtlyor-4201951",
+   "kaynak": "Investing TR",
+   "ts": 1797885667000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "AlTi Global hisseleri satın alma görüşmeleri haberinin ardından yüzde 17 yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/alti-global-hisseleri-satn-alma-gorusmeleri-haberinin-ardndan-yuzde-17-yukseldi-4201948",
+   "kaynak": "Investing TR",
+   "ts": 1797885211000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Viking Therapeutics hisseleri neden bugün sert düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/viking-therapeutics-hisseleri-neden-bugun-sert-dusuyor-93CH-4201945",
+   "kaynak": "Investing TR",
+   "ts": 1797885177000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Anthropic and OpenAI announce new models as safety debate intensifies",
+   "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+   "kaynak": "CNBC",
+   "ts": 1797885150000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Stifel, yapay zeka kazanımları ortasında FactSet hissesindeki \"Tut\" tavsiyesini korudu",
+   "link": "https://tr.investing.com/news/analyst-ratings/stifel-yapay-zeka-kazanmlar-ortasnda-factset-hissesindeki-tut-tavsiyesini-korudu-93CH-4201944",
+   "kaynak": "Investing TR",
+   "ts": 1797885142000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Roblox hissesi neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/roblox-hissesi-neden-bugun-yukseliyor-93CH-4201943",
+   "kaynak": "Investing TR",
+   "ts": 1797885130000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "GE Aerospace hisseleri neden yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/ge-aerospace-hisseleri-neden-yukseliyor-93CH-4201940",
+   "kaynak": "Investing TR",
+   "ts": 1797884931000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Boeing hissesi neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/boeing-hissesi-neden-bugun-yukseliyor-93CH-4201939",
+   "kaynak": "Investing TR",
+   "ts": 1797884920000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Centene hissesi neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/centene-hissesi-neden-bugun-yukseliyor-93CH-4201938",
+   "kaynak": "Investing TR",
+   "ts": 1797884908000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Elevance Health hissesi neden yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/elevance-health-hissesi-neden-yukseliyor-93CH-4201937",
+   "kaynak": "Investing TR",
+   "ts": 1797884892000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Anthropic Nasdaq 100’deki ilk gününde %11’e varan düşüş yaşadı",
+   "link": "https://tr.investing.com/news/economy-news/anthropic-nasdaq-100deki-ilk-gununde-11e-varan-dusus-yasad-4201936",
+   "kaynak": "Investing TR",
+   "ts": 1797884684000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "kaynak": "CNBC",
+   "ts": 1797883754000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Anthropic, 3D yeteneklerine sahip yeni modellerini piyasaya sürdü",
+   "link": "https://www.bloomberght.com/anthropic-3d-yeteneklerine-sahip-yeni-modellerini-piyasaya-surdu-3798432",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797883717000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+   "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+   "kaynak": "CNBC",
+   "ts": 1797883581000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+   "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "kaynak": "CNBC",
+   "ts": 1797883425000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Christmas tree indicator points to cautious consumer spending",
+   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "kaynak": "CNBC",
+   "ts": 1797883328000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "kaynak": "CNBC",
+   "ts": 1797882986000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
    "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
@@ -1197,22 +1350,13 @@
    "puan": 0
   },
   {
-   "baslik": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
-   "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+   "baslik": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+   "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
    "kaynak": "CNBC",
-   "ts": 1797881461000,
+   "ts": 1797882732000,
    "bolge": "dunya",
    "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-   "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-   "kaynak": "CNBC",
-   "ts": 1797881166000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
+   "puan": 1
   },
   {
    "baslik": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
@@ -1224,73 +1368,10 @@
    "puan": 1
   },
   {
-   "baslik": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "kaynak": "CNBC",
-   "ts": 1797880523000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "How wealthy investors use stock market volatility to save on taxes",
    "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
    "kaynak": "CNBC",
    "ts": 1797880158000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Pacific Booker Minerals, adını Libra Copper olarak değiştiriyor; borsa kodu LCC oluyor",
-   "link": "https://tr.investing.com/news/company-news/pacific-booker-minerals-adn-libra-copper-olarak-degistiriyor-borsa-kodu-lcc-oluyor-93CH-4201914",
-   "kaynak": "Investing TR",
-   "ts": 1797880144000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Huang, Nvidia çalışanlarından özür diledi: \"Tamamen buradayım\"",
-   "link": "https://tr.investing.com/news/stock-market-news/huang-nvidia-calsanlarndan-ozur-diledi-tamamen-buradaym-4201913",
-   "kaynak": "Investing TR",
-   "ts": 1797879350000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Christmas tree indicator points to cautious consumer spending",
-   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "kaynak": "CNBC",
-   "ts": 1797879052000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Demokratlar Obamacare sübvansiyonlarını geri kazanmak için harekete geçiyor",
-   "link": "https://tr.investing.com/news/economy-news/demokratlar-obamacare-subvansiyonlarn-geri-kazanmak-icin-harekete-geciyor-4201911",
-   "kaynak": "Investing TR",
-   "ts": 1797879017000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Picard Medical hissedarları özel yerleştirme ve hisse planını onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/picard-medical-hissedarlar-ozel-yerlestirme-ve-hisse-plann-onaylad-93CH-4201909",
-   "kaynak": "Investing TR",
-   "ts": 1797878895000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-   "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-   "kaynak": "CNBC",
-   "ts": 1797878708000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1301,42 +1382,6 @@
    "kaynak": "CNBC",
    "ts": 1797877633000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Boeing, GE9X motor sorununu 777X onayı için kritik görüyor",
-   "link": "https://tr.investing.com/news/stock-market-news/boeing-ge9x-motor-sorununu-777x-onay-icin-kritik-goruyor-4201904",
-   "kaynak": "Investing TR",
-   "ts": 1797877365000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Gap’in işten çıkarmaları ve mağaza kapanışları en az 215 çalışanı etkiliyor",
-   "link": "https://tr.investing.com/news/stock-market-news/gapin-isten-ckarmalar-ve-magaza-kapanslar-en-az-215-calsan-etkiliyor-4201902",
-   "kaynak": "Investing TR",
-   "ts": 1797876848000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "RH hissesi 52 haftanın en düşük seviyesi olan 56,26 dolara geriledi",
-   "link": "https://tr.investing.com/news/company-news/rh-hissesi-52-haftann-en-dusuk-seviyesi-olan-5626-dolara-geriledi-93CH-4201901",
-   "kaynak": "Investing TR",
-   "ts": 1797876127000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Anlaşmanın çökmesinin ardından XAU Resources hisseleri yeniden işleme açılıyor",
-   "link": "https://tr.investing.com/news/company-news/anlasmann-cokmesinin-ardndan-xau-resources-hisseleri-yeniden-isleme-aclyor-93CH-4201900",
-   "kaynak": "Investing TR",
-   "ts": 1797875843000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
@@ -1368,15 +1413,6 @@
    "puan": 1
   },
   {
-   "baslik": "Arrow Financial yönetim kurulu üyesi Kristine D. Duffy, 7.114 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/arrow-financial-yonetim-kurulu-uyesi-kristine-d-duffy-7114-dolarlk-hisse-satn-ald-93CH-4201898",
-   "kaynak": "Investing TR",
-   "ts": 1797874299000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Yapay zeka ajanları, Amazon'da alışveriş deneyimini kişiselleştirecek",
    "link": "https://www.bloomberght.com/yapay-zeka-ajanlari-amazon-da-alisveris-deneyimini-kisisellestirecek-3798429",
    "kaynak": "Bloomberg HT",
@@ -1384,24 +1420,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Nasdaq’tan silinme kararı sonrası H.C. Wainwright, Curis hisselerini Neutral’a indirdi",
-   "link": "https://tr.investing.com/news/analyst-ratings/nasdaqtan-silinme-karar-sonras-hc-wainwright-curis-hisselerini-neutrala-indirdi-93CH-4201897",
-   "kaynak": "Investing TR",
-   "ts": 1797873961000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Jim Cramer's list of stocks to buy — and names to trim — right now",
-   "link": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
-   "kaynak": "CNBC",
-   "ts": 1797871293000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Capital One to buy Cars.com for about $993 million",
@@ -1474,6 +1492,15 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+   "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+   "kaynak": "CNBC",
+   "ts": 1797866185000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
@@ -1647,6 +1674,15 @@
    "puan": 0
   },
   {
+   "baslik": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+   "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+   "kaynak": "CNBC",
+   "ts": 1797858901000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
    "baslik": "Rusya'nın petrol üretimi 23 yıl öncesine döndü",
    "link": "https://www.bloomberght.com/rusya-nin-petrol-uretimi-23-yil-oncesine-dondu-3798385",
    "kaynak": "Bloomberg HT",
@@ -1672,15 +1708,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-   "kaynak": "CNBC",
-   "ts": 1797855984000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Otomotivde Ocak ayında yüzde 3'e varan fiyat artışı beklentisi",
@@ -2223,24 +2250,6 @@
    "puan": 2
   },
   {
-   "baslik": "Çin 2027'de daha proaktif maliye politikası uygulayacak",
-   "link": "https://www.bloomberght.com/cin-2027de-daha-proaktif-maliye-politikasi-uygulayacak-3798323",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797749636000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-   "kaynak": "CNBC",
-   "ts": 1797692359000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
    "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
    "kaynak": "CNBC",
@@ -2257,15 +2266,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-   "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-   "kaynak": "CNBC",
-   "ts": 1797660001000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
@@ -2274,54 +2274,27 @@
     "sembol": "META",
     "ad": "Meta",
     "piyasa": "ABD",
-    "fiyat": 722.06,
+    "fiyat": 724.2,
     "para": "USD",
-    "h1": 9.55,
-    "a1": 21.11,
-    "rsi": 66.5,
-    "sma50": 649.77,
-    "sma200": 628.45,
-    "zirveUzak": -7.14,
+    "h1": 9.87,
+    "a1": 21.46,
+    "rsi": 66.8,
+    "sma50": 649.81,
+    "sma200": 628.46,
+    "zirveUzak": -6.87,
     "skor": 3.0,
     "gorunum": "Olumlu",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 66: nötr bölge",
-     "Son bir ayda +21,1% (güçlü momentum)"
+     "RSI 67: nötr bölge",
+     "Son bir ayda +21,5% (güçlü momentum)"
     ],
     "vol": 47.6,
     "risk": "Yüksek",
     "dikkat": [
      "Yüksek oynaklık (yıllık ~%48); fiyat sert dalgalanabilir",
-     "Son bir haftada +9,5%; sert yükselişlerden sonra düzeltme sık görülür"
-    ]
-   },
-   {
-    "sembol": "TSLA",
-    "ad": "Tesla",
-    "piyasa": "ABD",
-    "fiyat": 394.07,
-    "para": "USD",
-    "h1": 8.69,
-    "a1": 5.25,
-    "rsi": 55.6,
-    "sma50": 381.83,
-    "sma200": 379.06,
-    "zirveUzak": -19.37,
-    "skor": 3.0,
-    "gorunum": "Olumlu",
-    "nedenler": [
-     "Fiyat 50 günlük ortalamanın üstünde",
-     "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 56: nötr bölge",
-     "Son bir ayda +5,3% (güçlü momentum)"
-    ],
-    "vol": 64.5,
-    "risk": "Yüksek",
-    "dikkat": [
-     "Yüksek oynaklık (yıllık ~%65); fiyat sert dalgalanabilir",
-     "Son bir haftada +8,7%; sert yükselişlerden sonra düzeltme sık görülür"
+     "Son bir haftada +9,9%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
@@ -2354,24 +2327,50 @@
     "sembol": "AMZN",
     "ad": "Amazon",
     "piyasa": "ABD",
-    "fiyat": 268.76,
+    "fiyat": 269.75,
     "para": "USD",
-    "h1": 6.11,
-    "a1": 4.43,
-    "rsi": 60.1,
-    "sma50": 256.72,
-    "sma200": 249.98,
-    "zirveUzak": -5.37,
+    "h1": 6.5,
+    "a1": 4.81,
+    "rsi": 60.8,
+    "sma50": 256.74,
+    "sma200": 249.99,
+    "zirveUzak": -5.02,
     "skor": 2.0,
     "gorunum": "Olumlu",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 60: nötr bölge"
+     "RSI 61: nötr bölge"
     ],
-    "vol": 36.6,
+    "vol": 36.7,
     "risk": "Orta",
     "dikkat": []
+   },
+   {
+    "sembol": "TSLA",
+    "ad": "Tesla",
+    "piyasa": "ABD",
+    "fiyat": 392.06,
+    "para": "USD",
+    "h1": 8.13,
+    "a1": 4.71,
+    "rsi": 54.8,
+    "sma50": 381.79,
+    "sma200": 379.05,
+    "zirveUzak": -19.78,
+    "skor": 2.0,
+    "gorunum": "Olumlu",
+    "nedenler": [
+     "Fiyat 50 günlük ortalamanın üstünde",
+     "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
+     "RSI 55: nötr bölge"
+    ],
+    "vol": 64.5,
+    "risk": "Yüksek",
+    "dikkat": [
+     "Yüksek oynaklık (yıllık ~%65); fiyat sert dalgalanabilir",
+     "Son bir haftada +8,1%; sert yükselişlerden sonra düzeltme sık görülür"
+    ]
    },
    {
     "sembol": "GARAN",
@@ -2448,23 +2447,23 @@
     "sembol": "AAPL",
     "ad": "Apple",
     "piyasa": "ABD",
-    "fiyat": 341.13,
+    "fiyat": 342.44,
     "para": "USD",
-    "h1": 2.54,
-    "a1": -2.31,
-    "rsi": 48.6,
-    "sma50": 345.58,
+    "h1": 2.94,
+    "a1": -1.94,
+    "rsi": 49.8,
+    "sma50": 345.61,
     "sma200": 311.07,
-    "zirveUzak": -4.86,
+    "zirveUzak": -4.49,
     "skor": 0.5,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 49: nötr bölge",
-     "52 haftalık zirveye yakın (-4,9%)"
+     "RSI 50: nötr bölge",
+     "52 haftalık zirveye yakın (-4,5%)"
     ],
-    "vol": 21.7,
+    "vol": 21.9,
     "risk": "Düşük",
     "dikkat": []
    },
@@ -2496,23 +2495,23 @@
     "sembol": "MSFT",
     "ad": "Microsoft",
     "piyasa": "ABD",
-    "fiyat": 458.47,
+    "fiyat": 459.38,
     "para": "USD",
-    "h1": 7.07,
-    "a1": -7.99,
-    "rsi": 45.9,
-    "sma50": 500.3,
-    "sma200": 449.64,
-    "zirveUzak": -17.51,
+    "h1": 7.29,
+    "a1": -7.81,
+    "rsi": 46.3,
+    "sma50": 500.32,
+    "sma200": 449.65,
+    "zirveUzak": -17.35,
     "skor": -1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 46: nötr bölge",
-     "Son bir ayda -8,0% (zayıf momentum)"
+     "Son bir ayda -7,8% (zayıf momentum)"
     ],
-    "vol": 35.2,
+    "vol": 35.3,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2520,26 +2519,26 @@
     "sembol": "GOOGL",
     "ad": "Alphabet",
     "piyasa": "ABD",
-    "fiyat": 289.05,
+    "fiyat": 290.68,
     "para": "USD",
-    "h1": 8.42,
-    "a1": 6.01,
-    "rsi": 53.5,
-    "sma50": 296.24,
-    "sma200": 334.14,
-    "zirveUzak": -28.21,
+    "h1": 9.04,
+    "a1": 6.61,
+    "rsi": 54.5,
+    "sma50": 296.27,
+    "sma200": 334.15,
+    "zirveUzak": -27.8,
     "skor": -1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
      "RSI 54: nötr bölge",
-     "Son bir ayda +6,0% (güçlü momentum)"
+     "Son bir ayda +6,6% (güçlü momentum)"
     ],
-    "vol": 43.7,
+    "vol": 43.9,
     "risk": "Orta",
     "dikkat": [
-     "Son bir haftada +8,4%; sert yükselişlerden sonra düzeltme sık görülür"
+     "Son bir haftada +9,0%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
