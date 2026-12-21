@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-21T04:08:23+00:00",
+ "guncelleme": "2026-12-21T05:13:09+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4386,
-   "degisim": 0.06
+   "deger": 51.4254,
+   "degisim": 0.04
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.9586,
-   "degisim": -0.42
+   "deger": 54.9676,
+   "degisim": -0.4
   },
   {
    "ad": "Gram altın",
-   "deger": 6075.36,
-   "degisim": -0.05
+   "deger": 6093.97,
+   "degisim": 0.25
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45552.81,
-   "degisim": -3.18
+   "deger": 45654.94,
+   "degisim": -2.96
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.24
   },
   "AVAX-USD": {
-   "fiyat": 5.923,
+   "fiyat": 5.938,
    "para": "USD",
-   "degisim": -3.55
+   "degisim": -3.3
   },
   "BIMAS.IS": {
    "fiyat": 390.5,
@@ -69,9 +69,9 @@
    "degisim": -0.45
   },
   "BTC-USD": {
-   "fiyat": 45552.81,
+   "fiyat": 45654.94,
    "para": "USD",
-   "degisim": -3.18
+   "degisim": -2.96
   },
   "CCOLA.IS": {
    "fiyat": 80.3,
@@ -99,14 +99,14 @@
    "degisim": 0.94
   },
   "ETH-USD": {
-   "fiyat": 1504.03,
+   "fiyat": 1507.29,
    "para": "USD",
-   "degisim": -3.79
+   "degisim": -3.59
   },
   "EURTRY=X": {
-   "fiyat": 54.9586,
+   "fiyat": 54.9676,
    "para": "TRY",
-   "degisim": -0.42
+   "degisim": -0.4
   },
   "GARAN.IS": {
    "fiyat": 139.8,
@@ -114,14 +114,14 @@
    "degisim": 0.79
   },
   "GBPTRY=X": {
-   "fiyat": 65.7095,
+   "fiyat": 65.7138,
    "para": "TRY",
    "degisim": -0.12
   },
   "GC=F": {
-   "fiyat": 3673.6,
+   "fiyat": 3685.8,
    "para": "USD",
-   "degisim": -0.12
+   "degisim": 0.21
   },
   "GDXW": {
    "fiyat": 28.87,
@@ -159,9 +159,9 @@
    "degisim": -0.25
   },
   "MINA-USD": {
-   "fiyat": 0.036205,
+   "fiyat": 0.036493,
    "para": "USD",
-   "degisim": -5.52
+   "degisim": -4.76
   },
   "MSFT": {
    "fiyat": 452.15,
@@ -189,9 +189,9 @@
    "degisim": 7.97
   },
   "SOL-USD": {
-   "fiyat": 58.98,
+   "fiyat": 59.12,
    "para": "USD",
-   "degisim": -2.16
+   "degisim": -1.93
   },
   "THYAO.IS": {
    "fiyat": 337.75,
@@ -209,9 +209,9 @@
    "degisim": 5.86
   },
   "USDTRY=X": {
-   "fiyat": 51.4386,
+   "fiyat": 51.4254,
    "para": "TRY",
-   "degisim": 0.06
+   "degisim": 0.04
   },
   "VEYAS.IS": {
    "fiyat": 75.2,
@@ -219,9 +219,9 @@
    "degisim": -2.15
   },
   "XRP-USD": {
-   "fiyat": 0.7653,
+   "fiyat": 0.7679,
    "para": "USD",
-   "degisim": -3.56
+   "degisim": -3.24
   },
   "XU100.IS": {
    "fiyat": 11009.96,
@@ -244,9 +244,9 @@
    "degisim": 1.92
   },
   "GRAM_ALTIN": {
-   "fiyat": 6075.36,
+   "fiyat": 6093.97,
    "para": "TRY",
-   "degisim": -0.05
+   "degisim": 0.25
   }
  },
  "usdtry_gecmis": {
@@ -1184,9 +1184,36 @@
   "2026-12-16": 51.2349,
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
-  "2026-12-21": 51.4147
+  "2026-12-21": 51.4315
  },
  "haberler": [
+  {
+   "baslik": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "kaynak": "CNBC",
+   "ts": 1797829444000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Viavi Solutions yönetim kurulu üyesi Keith Barnes, 331.980 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/viavi-solutions-yonetim-kurulu-uyesi-keith-barnes-331980-dolarlk-hisse-satt-93CH-4200980",
+   "kaynak": "Investing TR",
+   "ts": 1797829318000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Bitcoin, 46.000 doların altına düştü: ETF çıkışları ve güvenlik endişeleri baskı yapıyor",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-46000-dolarn-altna-dustu-etf-ckslar-ve-guvenlik-endiseleri-bask-yapyor-4200978",
+   "kaynak": "Investing TR",
+   "ts": 1797826244000,
+   "bolge": "kripto",
+   "onemli": true,
+   "puan": 3
+  },
   {
    "baslik": "Çin, gösterge kredi faizlerini sabit tuttu",
    "link": "https://www.bloomberght.com/cin-gosterge-kredi-faizlerini-sabit-tuttu-3798331",
@@ -1224,7 +1251,7 @@
    "puan": 5
   },
   {
-   "baslik": "Yapay zeka iyimserliği Asya borsalarını yükseltti, ABD çip kısıtlamaları görmezden gelindi",
+   "baslik": "Yapay zeka iyimserliği Asya hisselerini yükseltti, ABD’nin çip ihracat kısıtlamaları gündemde",
    "link": "https://tr.investing.com/news/stock-market-news/yapay-zeka-iyimserligi-asya-borsalarn-yukseltti-abd-cip-kstlamalar-gormezden-gelindi-4200974",
    "kaynak": "Investing TR",
    "ts": 1797822724000,
@@ -1276,24 +1303,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "MGE Energy yöneticisi James Berbee, şirketten 21.250 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/mge-energy-yoneticisi-james-berbee-sirketten-21250-dolarlk-hisse-satn-ald-93CH-4200966",
-   "kaynak": "Investing TR",
-   "ts": 1797821220000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "2026’da 25 yapay zeka seçimi %50+ kazandırdı, 5 hisse ikiye katlandı",
-   "link": "https://tr.investing.com/news/stock-market-news/2026da-25-yapay-zeka-hissesi-50-kazandrd-2027-plannz-yapn-4200965",
-   "kaynak": "Investing TR",
-   "ts": 1797819667000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
@@ -1417,15 +1426,6 @@
    "link": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
    "kaynak": "CNBC",
    "ts": 1797775201000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-   "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-   "kaynak": "CNBC",
-   "ts": 1797773194000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
