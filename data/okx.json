@@ -1,46 +1,27 @@
 {
- "guncelleme": "2026-12-21T15:54:14+00:00",
+ "guncelleme": "2026-12-21T16:34:00+00:00",
  "trader": "Efe",
  "uniqueCode": "245FCB23F543F467",
- "bakiye": 33368.69373652175,
+ "bakiye": 33351.856883330795,
  "acik": [
-  {
-   "subPosId": "4195466612474720257",
-   "instId": "ANTHROPIC-USDT-SWAP",
-   "posSide": "short",
-   "lever": "1",
-   "openAvgPx": "145.4210681057592908",
-   "markPx": "140.85",
-   "uplRatio": "0.0314333278203881",
-   "upl": "106.12648821141387",
-   "margin": "3270.1144499999996",
-   "openTime": "1797537048551",
-   "subPos": "23.217",
-   "mgnMode": "cross",
-   "liqPx": "",
-   "notionalUsd": "3266.3538183824994",
-   "tpTriggerPx": "",
-   "slTriggerPx": "",
-   "oran": 0.097999
-  },
   {
    "subPosId": "4083720545216040964",
    "instId": "BTC-USDT-SWAP",
    "posSide": "long",
    "lever": "5",
    "openAvgPx": "50953.1280011968121278",
-   "markPx": "45154.1",
-   "uplRatio": "-0.5690551521253617",
-   "upl": "-768.3712101585778",
-   "margin": "2589.9542829593902867",
+   "markPx": "45142.7",
+   "uplRatio": "-0.5701738273124601",
+   "upl": "-769.881710158578",
+   "margin": "2589.9619500904701153",
    "openTime": "1794474766652",
    "subPos": "13.25",
    "mgnMode": "isolated",
    "liqPx": "",
-   "notionalUsd": "5976.0378940125",
+   "notionalUsd": "5974.94782963",
    "tpTriggerPx": "",
    "slTriggerPx": "",
-   "oran": 0.077616
+   "oran": 0.077656
   }
  ],
  "gecmis": [
@@ -50,12 +31,12 @@
    "posSide": "short",
    "lever": "1.0",
    "openAvgPx": "145.4210681057592908",
-   "closeAvgPx": "141.69",
-   "pnl": "126.3190417885865493",
-   "pnlRatio": "0.0219375172719176",
+   "closeAvgPx": "141.6127089867362851",
+   "pnl": "217.3544800000000043",
+   "pnlRatio": "0.0239227069794207",
    "openTime": "1797537048551",
-   "closeTime": "1797864081347",
-   "subPos": "33.856",
+   "closeTime": "1797868668698",
+   "subPos": "57.073",
    "mgnMode": "cross"
   },
   {
@@ -466,6 +447,16 @@
   }
  ],
  "olaylar": [
+  {
+   "ts": 1797870840778,
+   "tip": "kapatti",
+   "instId": "ANTHROPIC-USDT-SWAP",
+   "posSide": "short",
+   "lever": "1",
+   "fiyat": "140.85",
+   "pnlRatio": null,
+   "subPosId": "4195466612474720257"
+  },
   {
    "ts": 1797865765231,
    "tip": "azaltti",
