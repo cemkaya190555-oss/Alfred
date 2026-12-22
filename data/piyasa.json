@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-22T03:03:05+00:00",
+ "guncelleme": "2026-12-22T04:01:37+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4511,
+   "deger": 51.4507,
    "degisim": 0.26
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.9906,
-   "degisim": 0.22
+   "deger": 55.02,
+   "degisim": 0.27
   },
   {
    "ad": "Gram altın",
-   "deger": 6001.4,
-   "degisim": 0.04
+   "deger": 6005.99,
+   "degisim": 0.12
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45404.99,
-   "degisim": -2.16
+   "deger": 45796.96,
+   "degisim": -1.31
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 3.46
   },
   "AVAX-USD": {
-   "fiyat": 5.744,
+   "fiyat": 5.751,
    "para": "USD",
-   "degisim": -3.88
+   "degisim": -3.77
   },
   "BIMAS.IS": {
    "fiyat": 397.75,
@@ -69,9 +69,9 @@
    "degisim": 1.4
   },
   "BTC-USD": {
-   "fiyat": 45404.99,
+   "fiyat": 45796.96,
    "para": "USD",
-   "degisim": -2.16
+   "degisim": -1.31
   },
   "CCOLA.IS": {
    "fiyat": 77.5,
@@ -99,14 +99,14 @@
    "degisim": 1.81
   },
   "ETH-USD": {
-   "fiyat": 1502.28,
+   "fiyat": 1506.4,
    "para": "USD",
-   "degisim": -2.46
+   "degisim": -2.19
   },
   "EURTRY=X": {
-   "fiyat": 54.9906,
+   "fiyat": 55.02,
    "para": "TRY",
-   "degisim": 0.22
+   "degisim": 0.27
   },
   "GARAN.IS": {
    "fiyat": 140.8,
@@ -114,14 +114,14 @@
    "degisim": 1.51
   },
   "GBPTRY=X": {
-   "fiyat": 65.627,
+   "fiyat": 65.6633,
    "para": "TRY",
-   "degisim": -0.07
+   "degisim": -0.01
   },
   "GC=F": {
-   "fiyat": 3628.0,
+   "fiyat": 3630.8,
    "para": "USD",
-   "degisim": -0.22
+   "degisim": -0.14
   },
   "GDXW": {
    "fiyat": 28.66,
@@ -159,9 +159,9 @@
    "degisim": 0.8
   },
   "MINA-USD": {
-   "fiyat": 0.035506,
+   "fiyat": 0.035657,
    "para": "USD",
-   "degisim": -3.82
+   "degisim": -3.41
   },
   "MSFT": {
    "fiyat": 458.76,
@@ -189,9 +189,9 @@
    "degisim": 2.21
   },
   "SOL-USD": {
-   "fiyat": 57.84,
+   "fiyat": 58.08,
    "para": "USD",
-   "degisim": -2.7
+   "degisim": -2.29
   },
   "THYAO.IS": {
    "fiyat": 339.5,
@@ -209,7 +209,7 @@
    "degisim": 6.93
   },
   "USDTRY=X": {
-   "fiyat": 51.4511,
+   "fiyat": 51.4507,
    "para": "TRY",
    "degisim": 0.26
   },
@@ -219,9 +219,9 @@
    "degisim": 7.61
   },
   "XRP-USD": {
-   "fiyat": 0.7531,
+   "fiyat": 0.7567,
    "para": "USD",
-   "degisim": -3.15
+   "degisim": -2.68
   },
   "XU100.IS": {
    "fiyat": 11098.0,
@@ -244,9 +244,9 @@
    "degisim": 0.52
   },
   "GRAM_ALTIN": {
-   "fiyat": 6001.4,
+   "fiyat": 6005.99,
    "para": "TRY",
-   "degisim": 0.04
+   "degisim": 0.12
   }
  },
  "usdtry_gecmis": {
@@ -1185,9 +1185,99 @@
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
   "2026-12-21": 51.3191,
-  "2026-12-22": 51.4494
+  "2026-12-22": 51.4481
  },
  "haberler": [
+  {
+   "baslik": "Rimini Street yöneticisi 58.744 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-58744-dolarlk-hisse-satt-93CH-4202146",
+   "kaynak": "Investing TR",
+   "ts": 1797910576000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "FibroBiologics’in baş bilim sorumlusu 50.570 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/fibrobiologicsin-bas-bilim-sorumlusu-50570-dolarlk-hisse-satn-ald-93CH-4202145",
+   "kaynak": "Investing TR",
+   "ts": 1797910338000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Arrowhead Pharmaceuticals yöneticisi Hongbo Lu, 134 bin dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-pharmaceuticals-yoneticisi-hongbo-lu-134-bin-dolarlk-hisse-satt-93CH-4202144",
+   "kaynak": "Investing TR",
+   "ts": 1797910328000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Rimini Street yöneticisi Nancy Lyskawa 47.053 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-nancy-lyskawa-47053-dolarlk-hisse-satt-93CH-4202143",
+   "kaynak": "Investing TR",
+   "ts": 1797910323000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Asya’da yarı iletken hisseleri, ABD’nin yeni çip ihracat kısıtlamalarıyla geriledi",
+   "link": "https://tr.investing.com/news/stock-market-news/asyada-yar-iletken-hisseleri-abdnin-yeni-cip-ihracat-kstlamalaryla-geriledi-4202141",
+   "kaynak": "Investing TR",
+   "ts": 1797909904000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Arrowhead yöneticisi Mauro Ferrari 144.978 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yoneticisi-mauro-ferrari-144978-dolarlk-hisse-satt-93CH-4202138",
+   "kaynak": "Investing TR",
+   "ts": 1797909832000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Arrowhead Pharmaceuticals yöneticisi 148.582 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-pharmaceuticals-yoneticisi-148582-dolarlk-hisse-satt-93CH-4202137",
+   "kaynak": "Investing TR",
+   "ts": 1797909702000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Arrowhead yönetim kurulu üyesi Olukotun, 362.377 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yonetim-kurulu-uyesi-olukotun-362377-dolarlk-hisse-satt-93CH-4202136",
+   "kaynak": "Investing TR",
+   "ts": 1797909682000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Arrowhead yönetim kurulu üyesi 199.283 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yonetim-kurulu-uyesi-199283-dolarlk-hisse-satt-93CH-4202135",
+   "kaynak": "Investing TR",
+   "ts": 1797909476000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "kaynak": "CNBC",
+   "ts": 1797909035000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
    "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
@@ -1212,105 +1302,6 @@
    "kaynak": "CNBC",
    "ts": 1797907712000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "kaynak": "CNBC",
-   "ts": 1797907388000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Viant Technology CEO’su Timothy Vanderhook 303.900 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/viant-technology-ceosu-timothy-vanderhook-303900-dolarlk-hisse-satt-93CH-4202125",
-   "kaynak": "Investing TR",
-   "ts": 1797906703000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "SpaceX, Starship’in her iki aşamasını da geri kazanmayı hedefliyor",
-   "link": "https://tr.investing.com/news/stock-market-news/spacex-starshipin-her-iki-asamasn-da-geri-kazanmay-hedefliyor-4202124",
-   "kaynak": "Investing TR",
-   "ts": 1797906589000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Dorman Products yöneticisi Steven L Berman 365.708 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dorman-products-yoneticisi-steven-l-berman-365708-dolarlk-hisse-satt-93CH-4202120",
-   "kaynak": "Investing TR",
-   "ts": 1797905865000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "%543 ve devam ediyor: Yapay zekanın 2026’nın en iyi seçimi hâlâ portföyde",
-   "link": "https://tr.investing.com/news/stock-market-news/543-ve-devam-ediyor-yapay-zekann-2026nn-en-iyi-secimi-hala-portfoyde-4202122",
-   "kaynak": "Investing TR",
-   "ts": 1797905850000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Natera yöneticisi Jonathan Sheena, 480.052 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/natera-yoneticisi-jonathan-sheena-480052-dolarlk-hisse-satt-93CH-4202118",
-   "kaynak": "Investing TR",
-   "ts": 1797905844000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Dorman Products yöneticisi Steven L. Berman 992.294 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dorman-products-yoneticisi-steven-l-berman-992294-dolarlk-hisse-satt-93CH-4202117",
-   "kaynak": "Investing TR",
-   "ts": 1797905841000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Güney Kore, yapay zeka çip talebindeki artışla 2027 büyüme tahminini yükseltti",
-   "link": "https://tr.investing.com/news/economy-news/guney-kore-yapay-zeka-cip-talebindeki-artsla-2027-buyume-tahminini-yukseltti-4202119",
-   "kaynak": "Investing TR",
-   "ts": 1797905801000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Tamron hisseleri, Sony’nin satın alma teklifini geri çekmesinin ardından yüzde 17 düştü",
-   "link": "https://tr.investing.com/news/stock-market-news/tamron-hisseleri-sonynin-satn-alma-teklifini-geri-cekmesinin-ardndan-yuzde-17-dustu-4202115",
-   "kaynak": "Investing TR",
-   "ts": 1797905661000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Ooma CEO’su Eric Stang, 2,98 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ooma-ceosu-eric-stang-298-milyon-dolarlk-hisse-satt-93CH-4202114",
-   "kaynak": "Investing TR",
-   "ts": 1797904949000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "ATI yönetim kurulu üyesi 505.518 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ati-yonetim-kurulu-uyesi-505518-dolarlk-hisse-satt-93CH-4202113",
-   "kaynak": "Investing TR",
-   "ts": 1797904911000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
@@ -2264,6 +2255,15 @@
    "link": "https://www.bloomberght.com/wall-street-in-buyuk-hayal-kirikligi-cin-hisseleri-3798326",
    "kaynak": "Bloomberg HT",
    "ts": 1797761889000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Otomotiv sektöründen 'Made in Europe' için koordinasyon mesajı",
+   "link": "https://www.bloomberght.com/otomotiv-sektorunden-made-in-europe-icin-koordinasyon-mesaji-3798325",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797758501000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
