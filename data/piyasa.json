@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-22T22:50:35+00:00",
+ "guncelleme": "2026-12-22T23:49:19+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4753,
-   "degisim": 0.3
+   "deger": 51.4761,
+   "degisim": 0.31
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1862,
-   "degisim": 0.57
+   "deger": 55.2173,
+   "degisim": 0.63
   },
   {
    "ad": "Gram altın",
-   "deger": 5984.03,
-   "degisim": -0.25
+   "deger": 5989.75,
+   "degisim": -0.15
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48644.79,
-   "degisim": 8.14
+   "deger": 47958.64,
+   "degisim": 6.61
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.69
   },
   "AVAX-USD": {
-   "fiyat": 5.888,
+   "fiyat": 5.818,
    "para": "USD",
-   "degisim": 2.75
+   "degisim": 1.53
   },
   "BIMAS.IS": {
    "fiyat": 391.5,
@@ -69,9 +69,9 @@
    "degisim": 0.26
   },
   "BTC-USD": {
-   "fiyat": 48644.79,
+   "fiyat": 47958.64,
    "para": "USD",
-   "degisim": 8.14
+   "degisim": 6.61
   },
   "CCOLA.IS": {
    "fiyat": 75.8,
@@ -99,14 +99,14 @@
    "degisim": 1.66
   },
   "ETH-USD": {
-   "fiyat": 1561.86,
+   "fiyat": 1547.05,
    "para": "USD",
-   "degisim": 5.13
+   "degisim": 4.13
   },
   "EURTRY=X": {
-   "fiyat": 55.1862,
+   "fiyat": 55.2173,
    "para": "TRY",
-   "degisim": 0.57
+   "degisim": 0.63
   },
   "GARAN.IS": {
    "fiyat": 140.0,
@@ -114,14 +114,14 @@
    "degisim": 0.14
   },
   "GBPTRY=X": {
-   "fiyat": 65.8606,
+   "fiyat": 65.8745,
    "para": "TRY",
-   "degisim": 0.29
+   "degisim": 0.31
   },
   "GC=F": {
-   "fiyat": 3615.8,
+   "fiyat": 3619.2,
    "para": "USD",
-   "degisim": -0.55
+   "degisim": -0.46
   },
   "GDXW": {
    "fiyat": 28.56,
@@ -159,9 +159,9 @@
    "degisim": -0.8
   },
   "MINA-USD": {
-   "fiyat": 0.037948,
+   "fiyat": 0.037574,
    "para": "USD",
-   "degisim": 6.88
+   "degisim": 5.83
   },
   "MSFT": {
    "fiyat": 458.91,
@@ -189,9 +189,9 @@
    "degisim": 6.14
   },
   "SOL-USD": {
-   "fiyat": 61.56,
+   "fiyat": 60.4,
    "para": "USD",
-   "degisim": 6.13
+   "degisim": 4.13
   },
   "THYAO.IS": {
    "fiyat": 333.5,
@@ -209,9 +209,9 @@
    "degisim": 1.37
   },
   "USDTRY=X": {
-   "fiyat": 51.4753,
+   "fiyat": 51.4761,
    "para": "TRY",
-   "degisim": 0.3
+   "degisim": 0.31
   },
   "VEYAS.IS": {
    "fiyat": 80.05,
@@ -219,9 +219,9 @@
    "degisim": 6.45
   },
   "XRP-USD": {
-   "fiyat": 0.7868,
+   "fiyat": 0.7786,
    "para": "USD",
-   "degisim": 4.38
+   "degisim": 3.29
   },
   "XU100.IS": {
    "fiyat": 10929.59,
@@ -244,9 +244,9 @@
    "degisim": -1.08
   },
   "GRAM_ALTIN": {
-   "fiyat": 5984.03,
+   "fiyat": 5989.75,
    "para": "TRY",
-   "degisim": -0.25
+   "degisim": -0.15
   }
  },
  "usdtry_gecmis": {
@@ -1185,24 +1185,132 @@
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
   "2026-12-21": 51.3191,
-  "2026-12-22": 51.4838
+  "2026-12-22": 51.4732
  },
  "haberler": [
   {
-   "baslik": "MasTec yönetim kurulu üyesi Robert J. Dwyer yıl sonunda emekliye ayrılıyor",
-   "link": "https://tr.investing.com/news/sec-filings/mastec-yonetim-kurulu-uyesi-robert-j-dwyer-yl-sonunda-emekliye-ayrlyor-93CH-4203211",
-   "kaynak": "Investing TR",
-   "ts": 1797979300000,
+   "baslik": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+   "kaynak": "CNBC",
+   "ts": 1797983121000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Paribu'da para çekme ve yatırma işlemleri durduruldu",
+   "link": "https://www.bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797982963000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Eloro Resources, Cartier Silver’daki payını yüzde 15,34’e yükseltti",
-   "link": "https://tr.investing.com/news/company-news/eloro-resources-cartier-silverdaki-payn-yuzde-1534e-yukseltti-93CH-4203210",
+   "baslik": "Wingstop yönetim kuruluna yeni üye eklendi, bir direktör emekliye ayrılıyor",
+   "link": "https://tr.investing.com/news/sec-filings/wingstop-yonetim-kuruluna-yeni-uye-eklendi-bir-direktor-emekliye-ayrlyor-93CH-4203262",
    "kaynak": "Investing TR",
-   "ts": 1797979273000,
+   "ts": 1797982773000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "SS&C Technologies yöneticisi 4,03 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ssc-technologies-yoneticisi-403-milyon-dolarlk-hisse-satt-93CH-4203261",
+   "kaynak": "Investing TR",
+   "ts": 1797982553000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Clover Health CFO, vergi yükümlülüğü için 139.621 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/clover-health-cfo-vergi-yukumlulugu-icin-139621-dolarlk-hisse-satt-93CH-4203260",
+   "kaynak": "Investing TR",
+   "ts": 1797982551000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Clover Health yöneticisi 54.300 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/clover-health-yoneticisi-54300-dolarlk-hisse-satt-93CH-4203259",
+   "kaynak": "Investing TR",
+   "ts": 1797982550000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Advanced Flower Capital, TCGSL LLC ile kredi limitini 50 milyon dolara yükseltti",
+   "link": "https://tr.investing.com/news/sec-filings/advanced-flower-capital-tcgsl-llc-ile-kredi-limitini-50-milyon-dolara-yukseltti-93CH-4203258",
+   "kaynak": "Investing TR",
+   "ts": 1797982517000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Nexstar Media CFO, vergi yükümlülüğü için 68.246 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/nexstar-media-cfo-vergi-yukumlulugu-icin-68246-dolarlk-hisse-satt-93CH-4203257",
+   "kaynak": "Investing TR",
+   "ts": 1797982311000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Mercury Systems yöneticisi Stuart Kupinsky 89.110 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/mercury-systems-yoneticisi-stuart-kupinsky-89110-dolarlk-hisse-satt-93CH-4203255",
+   "kaynak": "Investing TR",
+   "ts": 1797982310000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Jushi Holdings CEO’su 175.708 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/jushi-holdings-ceosu-175708-dolarlk-hisse-satn-ald-93CH-4203256",
+   "kaynak": "Investing TR",
+   "ts": 1797982310000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Fair Isaac yönetim kurulu üyesi 2,02 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/fair-isaac-yonetim-kurulu-uyesi-202-milyon-dolarlk-hisse-satt-93CH-4203254",
+   "kaynak": "Investing TR",
+   "ts": 1797982306000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Grid Dynamics CEO, şirkete ait 630.400 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/grid-dynamics-ceo-sirkete-ait-630400-dolarlk-hisse-satt-93CH-4203253",
+   "kaynak": "Investing TR",
+   "ts": 1797982304000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "kaynak": "CNBC",
+   "ts": 1797981872000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+   "kaynak": "CNBC",
+   "ts": 1797981164000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1216,33 +1324,6 @@
    "puan": 0
   },
   {
-   "baslik": "Ambow Education yıllık toplantısında yöneticileri seçti ve denetçiyi onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/ambow-education-yllk-toplantsnda-yoneticileri-secti-ve-denetciyi-onaylad-93CH-4203209",
-   "kaynak": "Investing TR",
-   "ts": 1797978990000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Kripto hisseleri, Bitcoin’in Anthropic kuantum araştırmasıyla yükselmesiyle ralliye katıldı",
-   "link": "https://tr.investing.com/news/stock-market-news/kripto-hisseleri-bitcoinin-anthropic-kuantum-arastrmasyla-yukselmesiyle-ralliye-katld-4203208",
-   "kaynak": "Investing TR",
-   "ts": 1797978862000,
-   "bolge": "kripto",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Cartier Silver, Bolivya’daki lityum projesini satın aldı",
-   "link": "https://tr.investing.com/news/company-news/cartier-silver-bolivyadaki-lityum-projesini-satn-ald-93CH-4203206",
-   "kaynak": "Investing TR",
-   "ts": 1797978810000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Resmi Gazete'de bugün (23.12.2026)",
    "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-23122026-3798555",
    "kaynak": "Bloomberg HT",
@@ -1250,51 +1331,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "KLX Energy Services, Steel Partners’tan beklenmedik satın alma teklifi aldı",
-   "link": "https://tr.investing.com/news/sec-filings/klx-energy-services-steel-partnerstan-beklenmedik-satn-alma-teklifi-ald-93CH-4203205",
-   "kaynak": "Investing TR",
-   "ts": 1797978763000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "eBay yöneticisi Jordan Sweetnam, 3,6 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ebay-yoneticisi-jordan-sweetnam-36-milyon-dolarlk-hisse-satt-93CH-4203204",
-   "kaynak": "Investing TR",
-   "ts": 1797978734000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Nerdy’nin hukuk direktörü şirket hisselerini sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/nerdynin-hukuk-direktoru-sirket-hisselerini-satt-93CH-4203202",
-   "kaynak": "Investing TR",
-   "ts": 1797978723000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Cullinan Therapeutics’in hukuk direktörü 44 bin dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cullinan-therapeuticsin-hukuk-direktoru-44-bin-dolarlk-hisse-satt-93CH-4203203",
-   "kaynak": "Investing TR",
-   "ts": 1797978723000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Cullinan Therapeutics yöneticisi 58.103 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/cullinan-therapeutics-yoneticisi-58103-dolarlk-hisse-satt-93CH-4203201",
-   "kaynak": "Investing TR",
-   "ts": 1797978719000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Çevreyi kirletenlere uygulanan cezalar artırıldı",
@@ -1367,15 +1403,6 @@
    "bolge": "dunya",
    "onemli": true,
    "puan": 4
-  },
-  {
-   "baslik": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-   "kaynak": "CNBC",
-   "ts": 1797972986000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "İran: ABD'nin Irak'taki saldırısına güçlü karşılık vereceğiz",
@@ -1673,15 +1700,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-   "kaynak": "CNBC",
-   "ts": 1797951590000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Bitmine, Ethereum'un geleceği için kuantum sonrası ittifakın kurulduğunu duyurdu",
@@ -2197,15 +2215,6 @@
    "puan": 2
   },
   {
-   "baslik": "Fed, büyük bankaların ek sermaye gerekliliğini mevcut seviyesinde tutacak",
-   "link": "https://www.bloomberght.com/fed-buyuk-bankalarin-ek-sermaye-gerekliligini-mevcut-seviyesinde-tutacak-3798440",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797919708000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
    "baslik": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
    "kaynak": "CNBC Finance",
@@ -2258,15 +2267,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Capital One to buy Cars.com for about $993 million",
-   "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "kaynak": "CNBC",
-   "ts": 1797887155000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
