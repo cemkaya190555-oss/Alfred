@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-22T04:01:37+00:00",
+ "guncelleme": "2026-12-22T05:03:23+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4507,
+   "deger": 51.4514,
    "degisim": 0.26
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.02,
+   "deger": 55.0172,
    "degisim": 0.27
   },
   {
    "ad": "Gram altın",
-   "deger": 6005.99,
-   "degisim": 0.12
+   "deger": 5974.97,
+   "degisim": -1.54
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 45796.96,
-   "degisim": -1.31
+   "deger": 45524.64,
+   "degisim": -1.9
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 3.46
   },
   "AVAX-USD": {
-   "fiyat": 5.751,
+   "fiyat": 5.699,
    "para": "USD",
-   "degisim": -3.77
+   "degisim": -4.64
   },
   "BIMAS.IS": {
    "fiyat": 397.75,
@@ -69,9 +69,9 @@
    "degisim": 1.4
   },
   "BTC-USD": {
-   "fiyat": 45796.96,
+   "fiyat": 45524.64,
    "para": "USD",
-   "degisim": -1.31
+   "degisim": -1.9
   },
   "CCOLA.IS": {
    "fiyat": 77.5,
@@ -99,12 +99,12 @@
    "degisim": 1.81
   },
   "ETH-USD": {
-   "fiyat": 1506.4,
+   "fiyat": 1487.8,
    "para": "USD",
-   "degisim": -2.19
+   "degisim": -3.4
   },
   "EURTRY=X": {
-   "fiyat": 55.02,
+   "fiyat": 55.0172,
    "para": "TRY",
    "degisim": 0.27
   },
@@ -114,14 +114,14 @@
    "degisim": 1.51
   },
   "GBPTRY=X": {
-   "fiyat": 65.6633,
+   "fiyat": 65.6634,
    "para": "TRY",
    "degisim": -0.01
   },
   "GC=F": {
-   "fiyat": 3630.8,
+   "fiyat": 3612.0,
    "para": "USD",
-   "degisim": -0.14
+   "degisim": -1.79
   },
   "GDXW": {
    "fiyat": 28.66,
@@ -159,9 +159,9 @@
    "degisim": 0.8
   },
   "MINA-USD": {
-   "fiyat": 0.035657,
+   "fiyat": 0.035725,
    "para": "USD",
-   "degisim": -3.41
+   "degisim": -3.22
   },
   "MSFT": {
    "fiyat": 458.76,
@@ -189,9 +189,9 @@
    "degisim": 2.21
   },
   "SOL-USD": {
-   "fiyat": 58.08,
+   "fiyat": 57.7,
    "para": "USD",
-   "degisim": -2.29
+   "degisim": -2.93
   },
   "THYAO.IS": {
    "fiyat": 339.5,
@@ -209,7 +209,7 @@
    "degisim": 6.93
   },
   "USDTRY=X": {
-   "fiyat": 51.4507,
+   "fiyat": 51.4514,
    "para": "TRY",
    "degisim": 0.26
   },
@@ -219,9 +219,9 @@
    "degisim": 7.61
   },
   "XRP-USD": {
-   "fiyat": 0.7567,
+   "fiyat": 0.7534,
    "para": "USD",
-   "degisim": -2.68
+   "degisim": -3.11
   },
   "XU100.IS": {
    "fiyat": 11098.0,
@@ -244,9 +244,9 @@
    "degisim": 0.52
   },
   "GRAM_ALTIN": {
-   "fiyat": 6005.99,
+   "fiyat": 5974.97,
    "para": "TRY",
-   "degisim": 0.12
+   "degisim": -1.54
   }
  },
  "usdtry_gecmis": {
@@ -1185,86 +1185,104 @@
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
   "2026-12-21": 51.3191,
-  "2026-12-22": 51.4481
+  "2026-12-22": 51.4497
  },
  "haberler": [
   {
-   "baslik": "Rimini Street yöneticisi 58.744 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-58744-dolarlk-hisse-satt-93CH-4202146",
+   "baslik": "Tansun, Nvidia çipi alımını açıklama biçimi nedeniyle para cezasıyla karşılaştı",
+   "link": "https://tr.investing.com/news/stock-market-news/tansun-nvidia-cipi-almn-acklama-bicimi-nedeniyle-para-cezasyla-karslast-4202160",
    "kaynak": "Investing TR",
-   "ts": 1797910576000,
+   "ts": 1797914043000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Concentra yöneticisi 272.659 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/concentra-yoneticisi-272659-dolarlk-hisse-satt-93CH-4202159",
+   "kaynak": "Investing TR",
+   "ts": 1797913920000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "FibroBiologics’in baş bilim sorumlusu 50.570 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/fibrobiologicsin-bas-bilim-sorumlusu-50570-dolarlk-hisse-satn-ald-93CH-4202145",
+   "baslik": "RA Capital, Vor Biopharma hisselerinden 48,8 milyon dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ra-capital-vor-biopharma-hisselerinden-488-milyon-dolar-degerinde-sats-yapt-93CH-4202158",
    "kaynak": "Investing TR",
-   "ts": 1797910338000,
+   "ts": 1797913069000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Arrowhead Pharmaceuticals yöneticisi Hongbo Lu, 134 bin dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-pharmaceuticals-yoneticisi-hongbo-lu-134-bin-dolarlk-hisse-satt-93CH-4202144",
+   "baslik": "Çip üreticileri geriledi, Asya borsaları düştü",
+   "link": "https://tr.investing.com/news/stock-market-news/cip-ureticileri-geriledi-asya-borsalar-dustu-4202157",
    "kaynak": "Investing TR",
-   "ts": 1797910328000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Rimini Street yöneticisi Nancy Lyskawa 47.053 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-nancy-lyskawa-47053-dolarlk-hisse-satt-93CH-4202143",
-   "kaynak": "Investing TR",
-   "ts": 1797910323000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Asya’da yarı iletken hisseleri, ABD’nin yeni çip ihracat kısıtlamalarıyla geriledi",
-   "link": "https://tr.investing.com/news/stock-market-news/asyada-yar-iletken-hisseleri-abdnin-yeni-cip-ihracat-kstlamalaryla-geriledi-4202141",
-   "kaynak": "Investing TR",
-   "ts": 1797909904000,
+   "ts": 1797912741000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Arrowhead yöneticisi Mauro Ferrari 144.978 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yoneticisi-mauro-ferrari-144978-dolarlk-hisse-satt-93CH-4202138",
+   "baslik": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "kaynak": "CNBC",
+   "ts": 1797912258000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Globalstar yöneticisi şirkete ait 12 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/globalstar-yoneticisi-sirkete-ait-12-milyon-dolarlk-hisse-satt-93CH-4202154",
    "kaynak": "Investing TR",
-   "ts": 1797909832000,
+   "ts": 1797912154000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Arrowhead Pharmaceuticals yöneticisi 148.582 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-pharmaceuticals-yoneticisi-148582-dolarlk-hisse-satt-93CH-4202137",
+   "baslik": "Northwest Natural yönetim kurulu üyesi 71.878 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/northwest-natural-yonetim-kurulu-uyesi-71878-dolarlk-hisse-satt-93CH-4202153",
    "kaynak": "Investing TR",
-   "ts": 1797909702000,
+   "ts": 1797912153000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Arrowhead yönetim kurulu üyesi Olukotun, 362.377 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yonetim-kurulu-uyesi-olukotun-362377-dolarlk-hisse-satt-93CH-4202136",
+   "baslik": "Star Equity CEO Jeffrey Eberwein, tercih edilen hisselerden 18.030 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/star-equity-ceo-jeffrey-eberwein-tercih-edilen-hisselerden-18030-dolar-degerinde-sats-yapt-93CH-4202151",
    "kaynak": "Investing TR",
-   "ts": 1797909682000,
+   "ts": 1797912134000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Arrowhead yönetim kurulu üyesi 199.283 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/arrowhead-yonetim-kurulu-uyesi-199283-dolarlk-hisse-satt-93CH-4202135",
+   "baslik": "Rezolute’un tıp direktörü 34.992 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/rezoluteun-tp-direktoru-34992-dolarlk-hisse-satn-ald-93CH-4202150",
    "kaynak": "Investing TR",
-   "ts": 1797909476000,
+   "ts": 1797912131000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Moonshot AI, yeni düşük maliyetli yapay zeka modelini tanıttı",
+   "link": "https://tr.investing.com/news/stock-market-news/moonshot-ai-yeni-dusuk-maliyetli-yapay-zeka-modelini-tantt-4202155",
+   "kaynak": "Investing TR",
+   "ts": 1797912116000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Reddit CEO Steve Huffman 1,73 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/reddit-ceo-steve-huffman-173-milyon-dolarlk-hisse-satt-93CH-4202149",
+   "kaynak": "Investing TR",
+   "ts": 1797911250000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -1286,15 +1304,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-   "kaynak": "CNBC",
-   "ts": 1797907946000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
@@ -1340,6 +1349,15 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 3
+  },
+  {
+   "baslik": "ABD Temsilciler Meclisinden çiplerle ilgili yasa tasarılarına onay",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661",
+   "kaynak": "AA Ekonomi",
+   "ts": 1797898426000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
@@ -2152,15 +2170,6 @@
    "puan": 0
   },
   {
-   "baslik": "OSD'den \"Türkiye’nin 'Made in Europe' dışında bırakılmasının Gümrük Birliği'ne aykırı olduğu\" açıklaması",
-   "link": "https://www.aa.com.tr/tr/ekonomi/osdden-turkiye-nin-made-in-europe-disinda-birakilmasinin-gumruk-birligine-aykiri-oldugu-aciklamasi/4165493",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797830415000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "2027 bütçesi TBMM'de onaylandı",
    "link": "https://www.bloomberght.com/2027-butcesi-tbmm-de-onaylandi-3798333",
    "kaynak": "Bloomberg HT",
@@ -2255,15 +2264,6 @@
    "link": "https://www.bloomberght.com/wall-street-in-buyuk-hayal-kirikligi-cin-hisseleri-3798326",
    "kaynak": "Bloomberg HT",
    "ts": 1797761889000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Otomotiv sektöründen 'Made in Europe' için koordinasyon mesajı",
-   "link": "https://www.bloomberght.com/otomotiv-sektorunden-made-in-europe-icin-koordinasyon-mesaji-3798325",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797758501000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
