@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-22T21:51:26+00:00",
+ "guncelleme": "2026-12-22T22:50:35+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4673,
-   "degisim": 0.29
+   "deger": 51.4753,
+   "degisim": 0.3
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0786,
-   "degisim": 0.38
+   "deger": 55.1862,
+   "degisim": 0.57
   },
   {
    "ad": "Gram altın",
-   "deger": 5978.3,
-   "degisim": -0.35
+   "deger": 5984.03,
+   "degisim": -0.25
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48028.87,
-   "degisim": 6.77
+   "deger": 48644.79,
+   "degisim": 8.14
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.69
   },
   "AVAX-USD": {
-   "fiyat": 5.844,
+   "fiyat": 5.888,
    "para": "USD",
-   "degisim": 1.98
+   "degisim": 2.75
   },
   "BIMAS.IS": {
    "fiyat": 391.5,
@@ -69,9 +69,9 @@
    "degisim": 0.26
   },
   "BTC-USD": {
-   "fiyat": 48028.87,
+   "fiyat": 48644.79,
    "para": "USD",
-   "degisim": 6.77
+   "degisim": 8.14
   },
   "CCOLA.IS": {
    "fiyat": 75.8,
@@ -99,14 +99,14 @@
    "degisim": 1.66
   },
   "ETH-USD": {
-   "fiyat": 1549.15,
+   "fiyat": 1561.86,
    "para": "USD",
-   "degisim": 4.27
+   "degisim": 5.13
   },
   "EURTRY=X": {
-   "fiyat": 55.0786,
+   "fiyat": 55.1862,
    "para": "TRY",
-   "degisim": 0.38
+   "degisim": 0.57
   },
   "GARAN.IS": {
    "fiyat": 140.0,
@@ -114,14 +114,14 @@
    "degisim": 0.14
   },
   "GBPTRY=X": {
-   "fiyat": 65.8369,
+   "fiyat": 65.8606,
    "para": "TRY",
-   "degisim": 0.25
+   "degisim": 0.29
   },
   "GC=F": {
-   "fiyat": 3612.9,
+   "fiyat": 3615.8,
    "para": "USD",
-   "degisim": -0.63
+   "degisim": -0.55
   },
   "GDXW": {
    "fiyat": 28.56,
@@ -159,9 +159,9 @@
    "degisim": -0.8
   },
   "MINA-USD": {
-   "fiyat": 0.037558,
+   "fiyat": 0.037948,
    "para": "USD",
-   "degisim": 5.78
+   "degisim": 6.88
   },
   "MSFT": {
    "fiyat": 458.91,
@@ -189,9 +189,9 @@
    "degisim": 6.14
   },
   "SOL-USD": {
-   "fiyat": 61.13,
+   "fiyat": 61.56,
    "para": "USD",
-   "degisim": 5.38
+   "degisim": 6.13
   },
   "THYAO.IS": {
    "fiyat": 333.5,
@@ -209,9 +209,9 @@
    "degisim": 1.37
   },
   "USDTRY=X": {
-   "fiyat": 51.4673,
+   "fiyat": 51.4753,
    "para": "TRY",
-   "degisim": 0.29
+   "degisim": 0.3
   },
   "VEYAS.IS": {
    "fiyat": 80.05,
@@ -219,9 +219,9 @@
    "degisim": 6.45
   },
   "XRP-USD": {
-   "fiyat": 0.7835,
+   "fiyat": 0.7868,
    "para": "USD",
-   "degisim": 3.94
+   "degisim": 4.38
   },
   "XU100.IS": {
    "fiyat": 10929.59,
@@ -244,9 +244,9 @@
    "degisim": -1.08
   },
   "GRAM_ALTIN": {
-   "fiyat": 5978.3,
+   "fiyat": 5984.03,
    "para": "TRY",
-   "degisim": -0.35
+   "degisim": -0.25
   }
  },
  "usdtry_gecmis": {
@@ -1185,53 +1185,134 @@
   "2026-12-17": 51.256,
   "2026-12-18": 51.4065,
   "2026-12-21": 51.3191,
-  "2026-12-22": 51.4309
+  "2026-12-22": 51.4838
  },
  "haberler": [
   {
-   "baslik": "Boost Run, yönetim kuruluna Kay Benesh’i atadı; Erik Guckel direktör oldu",
-   "link": "https://tr.investing.com/news/sec-filings/boost-run-yonetim-kuruluna-kay-beneshi-atad-erik-guckel-direktor-oldu-93CH-4203162",
+   "baslik": "MasTec yönetim kurulu üyesi Robert J. Dwyer yıl sonunda emekliye ayrılıyor",
+   "link": "https://tr.investing.com/news/sec-filings/mastec-yonetim-kurulu-uyesi-robert-j-dwyer-yl-sonunda-emekliye-ayrlyor-93CH-4203211",
    "kaynak": "Investing TR",
-   "ts": 1797975851000,
+   "ts": 1797979300000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Northern Shield, özel plasmanın ilk dilimini 640.000 dolar ile kapattı",
-   "link": "https://tr.investing.com/news/company-news/northern-shield-ozel-plasmann-ilk-dilimini-640000-dolar-ile-kapatt-93CH-4203158",
+   "baslik": "Eloro Resources, Cartier Silver’daki payını yüzde 15,34’e yükseltti",
+   "link": "https://tr.investing.com/news/company-news/eloro-resources-cartier-silverdaki-payn-yuzde-1534e-yukseltti-93CH-4203210",
    "kaynak": "Investing TR",
-   "ts": 1797975671000,
+   "ts": 1797979273000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 1
+   "puan": 0
   },
   {
-   "baslik": "XCel Brands hissedarları, yıllık toplantıda yönetim kurulu adaylarını ve önemli teklifleri onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/xcel-brands-hissedarlar-yllk-toplantda-yonetim-kurulu-adaylarn-ve-onemli-teklifleri-onaylad-93CH-4203156",
+   "baslik": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "kaynak": "CNBC",
+   "ts": 1797979083000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Ambow Education yıllık toplantısında yöneticileri seçti ve denetçiyi onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/ambow-education-yllk-toplantsnda-yoneticileri-secti-ve-denetciyi-onaylad-93CH-4203209",
    "kaynak": "Investing TR",
-   "ts": 1797975596000,
+   "ts": 1797978990000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 1
+   "puan": 0
   },
   {
-   "baslik": "Brookfield, 3 milyar dolarlık hidroelektrik hissesini sattı",
-   "link": "https://tr.investing.com/news/stock-market-news/brookfield-3-milyar-dolarlk-hidroelektrik-hissesini-satt-4203155",
+   "baslik": "Kripto hisseleri, Bitcoin’in Anthropic kuantum araştırmasıyla yükselmesiyle ralliye katıldı",
+   "link": "https://tr.investing.com/news/stock-market-news/kripto-hisseleri-bitcoinin-anthropic-kuantum-arastrmasyla-yukselmesiyle-ralliye-katld-4203208",
    "kaynak": "Investing TR",
-   "ts": 1797975490000,
+   "ts": 1797978862000,
+   "bolge": "kripto",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Cartier Silver, Bolivya’daki lityum projesini satın aldı",
+   "link": "https://tr.investing.com/news/company-news/cartier-silver-bolivyadaki-lityum-projesini-satn-ald-93CH-4203206",
+   "kaynak": "Investing TR",
+   "ts": 1797978810000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Resmi Gazete'de bugün (23.12.2026)",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-23122026-3798555",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797978773000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "KLX Energy Services, Steel Partners’tan beklenmedik satın alma teklifi aldı",
+   "link": "https://tr.investing.com/news/sec-filings/klx-energy-services-steel-partnerstan-beklenmedik-satn-alma-teklifi-ald-93CH-4203205",
+   "kaynak": "Investing TR",
+   "ts": 1797978763000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "eBay yöneticisi Jordan Sweetnam, 3,6 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/ebay-yoneticisi-jordan-sweetnam-36-milyon-dolarlk-hisse-satt-93CH-4203204",
+   "kaynak": "Investing TR",
+   "ts": 1797978734000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Korn Ferry yönetim kurulu üyesi Martinez, 105.959 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/korn-ferry-yonetim-kurulu-uyesi-martinez-105959-dolarlk-hisse-satt-93CH-4203154",
+   "baslik": "Nerdy’nin hukuk direktörü şirket hisselerini sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/nerdynin-hukuk-direktoru-sirket-hisselerini-satt-93CH-4203202",
    "kaynak": "Investing TR",
-   "ts": 1797975344000,
+   "ts": 1797978723000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Cullinan Therapeutics’in hukuk direktörü 44 bin dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/cullinan-therapeuticsin-hukuk-direktoru-44-bin-dolarlk-hisse-satt-93CH-4203203",
+   "kaynak": "Investing TR",
+   "ts": 1797978723000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
+  },
+  {
+   "baslik": "Cullinan Therapeutics yöneticisi 58.103 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/cullinan-therapeutics-yoneticisi-58103-dolarlk-hisse-satt-93CH-4203201",
+   "kaynak": "Investing TR",
+   "ts": 1797978719000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Çevreyi kirletenlere uygulanan cezalar artırıldı",
+   "link": "https://www.bloomberght.com/cevreyi-kirletenlere-uygulanan-cezalar-artirildi-3798554",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797978384000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "SPK'dan iki şirketin sermaye artırımına onay",
+   "link": "https://www.bloomberght.com/spk-dan-iki-sirketin-sermaye-artirimina-onay-3798553",
+   "kaynak": "Bloomberg HT",
+   "ts": 1797977292000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "İcra satışlarında 2027 yılı gider tarifesi belirlendi",
@@ -1241,51 +1322,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Agenus, Tanya Lewis’i portföy strateji sorumlusu olarak atadı",
-   "link": "https://tr.investing.com/news/company-news/agenus-tanya-lewisi-portfoy-strateji-sorumlusu-olarak-atad-93CH-4203153",
-   "kaynak": "Investing TR",
-   "ts": 1797975281000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Northmark Metals, Saskatchewan’daki mineral hakları satın alımını tamamladı",
-   "link": "https://tr.investing.com/news/company-news/northmark-metals-saskatchewandaki-mineral-haklar-satn-almn-tamamlad-93CH-4203152",
-   "kaynak": "Investing TR",
-   "ts": 1797975227000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Aspen Aerogels 87,5 milyon dolarlık borcunu kapattı, MidCap anlaşmasını sonlandırdı",
-   "link": "https://tr.investing.com/news/company-news/aspen-aerogels-875-milyon-dolarlk-borcunu-kapatt-midcap-anlasmasn-sonlandrd-93CH-4203150",
-   "kaynak": "Investing TR",
-   "ts": 1797975226000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "American Healthcare REIT yöneticisi 2,68 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/american-healthcare-reit-yoneticisi-268-milyon-dolarlk-hisse-satt-93CH-4203151",
-   "kaynak": "Investing TR",
-   "ts": 1797975226000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "WhiteFiber, Kuzey Carolina veri merkezi için 200 milyon dolarlık kredi aldı",
-   "link": "https://tr.investing.com/news/company-news/whitefiber-kuzey-carolina-veri-merkezi-icin-200-milyon-dolarlk-kredi-ald-93CH-4203149",
-   "kaynak": "Investing TR",
-   "ts": 1797975214000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "KİT'lerin 2027 yılı yatırım ve finansman programının uygulama esasları belirlendi",
@@ -1319,15 +1355,6 @@
    "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
    "kaynak": "CNBC",
    "ts": 1797974362000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "kaynak": "CNBC",
-   "ts": 1797973570000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -2179,15 +2206,6 @@
    "puan": 3
   },
   {
-   "baslik": "Küresel piyasalarda çip kontrolleri baskısı",
-   "link": "https://www.bloomberght.com/kuresel-piyasalarda-cip-kontrolleri-baskisi-3798438",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797919192000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
    "kaynak": "CNBC Finance",
@@ -2195,24 +2213,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "UEA Başkanı Birol: Uluslararası Elektrifikasyon Zirvesi düzenlenecek",
-   "link": "https://www.bloomberght.com/uea-baskani-birol-uluslararasi-elektrifikasyon-zirvesi-duzenlenecek-3798437",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797918086000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Morgan Stanley'den ABD hisseleri için iyimser analiz",
-   "link": "https://www.bloomberght.com/morgan-stanley-den-abd-hisseleri-icin-iyimser-analiz-3798436",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797917629000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
