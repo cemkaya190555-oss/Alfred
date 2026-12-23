@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-23T22:52:46+00:00",
+ "guncelleme": "2026-12-23T23:50:03+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.427,
-   "degisim": -0.06
+   "deger": 51.6161,
+   "degisim": 0.3
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.104,
-   "degisim": -0.02
+   "deger": 55.103,
+   "degisim": -0.03
   },
   {
    "ad": "Gram altın",
-   "deger": 6020.75,
-   "degisim": 0.88
+   "deger": 6039.9,
+   "degisim": 1.2
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46904.74,
-   "degisim": -2.25
+   "deger": 46991.65,
+   "degisim": -2.07
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 0.14
   },
   "AVAX-USD": {
-   "fiyat": 5.797,
+   "fiyat": 5.826,
    "para": "USD",
-   "degisim": -0.39
+   "degisim": 0.11
   },
   "BIMAS.IS": {
    "fiyat": 390.25,
@@ -69,9 +69,9 @@
    "degisim": -1.89
   },
   "BTC-USD": {
-   "fiyat": 46904.74,
+   "fiyat": 46991.65,
    "para": "USD",
-   "degisim": -2.25
+   "degisim": -2.07
   },
   "CCOLA.IS": {
    "fiyat": 76.45,
@@ -99,14 +99,14 @@
    "degisim": 0.99
   },
   "ETH-USD": {
-   "fiyat": 1513.99,
+   "fiyat": 1523.79,
    "para": "USD",
-   "degisim": -2.01
+   "degisim": -1.37
   },
   "EURTRY=X": {
-   "fiyat": 55.104,
+   "fiyat": 55.103,
    "para": "TRY",
-   "degisim": -0.02
+   "degisim": -0.03
   },
   "GARAN.IS": {
    "fiyat": 139.3,
@@ -114,14 +114,14 @@
    "degisim": -1.07
   },
   "GBPTRY=X": {
-   "fiyat": 65.849,
+   "fiyat": 65.8235,
    "para": "TRY",
-   "degisim": 0.09
+   "degisim": 0.05
   },
   "GC=F": {
-   "fiyat": 3641.4,
+   "fiyat": 3639.6,
    "para": "USD",
-   "degisim": 0.95
+   "degisim": 0.9
   },
   "GDXW": {
    "fiyat": 29.0218,
@@ -159,9 +159,9 @@
    "degisim": -2.18
   },
   "MINA-USD": {
-   "fiyat": 0.036622,
+   "fiyat": 0.036459,
    "para": "USD",
-   "degisim": -2.81
+   "degisim": -3.24
   },
   "MSFT": {
    "fiyat": 460.21,
@@ -189,9 +189,9 @@
    "degisim": 5.96
   },
   "SOL-USD": {
-   "fiyat": 58.72,
+   "fiyat": 59.13,
    "para": "USD",
-   "degisim": -2.79
+   "degisim": -2.11
   },
   "THYAO.IS": {
    "fiyat": 339.0,
@@ -209,9 +209,9 @@
    "degisim": -0.57
   },
   "USDTRY=X": {
-   "fiyat": 51.427,
+   "fiyat": 51.6161,
    "para": "TRY",
-   "degisim": -0.06
+   "degisim": 0.3
   },
   "VEYAS.IS": {
    "fiyat": 86.0,
@@ -219,9 +219,9 @@
    "degisim": 3.99
   },
   "XRP-USD": {
-   "fiyat": 0.7709,
+   "fiyat": 0.7751,
    "para": "USD",
-   "degisim": -1.09
+   "degisim": -0.55
   },
   "XU100.IS": {
    "fiyat": 10949.43,
@@ -244,9 +244,9 @@
    "degisim": 0.05
   },
   "GRAM_ALTIN": {
-   "fiyat": 6020.75,
+   "fiyat": 6039.9,
    "para": "TRY",
-   "degisim": 0.88
+   "degisim": 1.2
   }
  },
  "usdtry_gecmis": {
@@ -1186,105 +1186,105 @@
   "2026-12-18": 51.4065,
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
-  "2026-12-23": 51.427
+  "2026-12-23": 51.6162
  },
  "haberler": [
   {
-   "baslik": "Ionis Pharmaceuticals, AstraZeneca ile eplontersen anlaşmasını güncelledi",
-   "link": "https://tr.investing.com/news/sec-filings/ionis-pharmaceuticals-astrazeneca-ile-eplontersen-anlasmasn-guncelledi-93CH-4204148",
+   "baslik": "StrategX, Nunavut keşfi için 2,88 milyon dolarlık özel yerleşim turunu kapattı",
+   "link": "https://tr.investing.com/news/company-news/strategx-nunavut-kesfi-icin-288-milyon-dolarlk-ozel-yerlesim-turunu-kapatt-93CH-4204185",
    "kaynak": "Investing TR",
-   "ts": 1798065795000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Micron, SEC dosyasıyla Wolfspeed’de yüzde 9,6 hisse aldığını resmileştirdi",
-   "link": "https://tr.investing.com/news/stock-market-news/micron-sec-dosyasyla-wolfspeedde-yuzde-96-hisse-aldgn-resmilestirdi-4204147",
-   "kaynak": "Investing TR",
-   "ts": 1798065643000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Alico CFO Bradley Heine görevden ayrılıyor, CEO John Kiernan görevi geçici olarak üstleniyor",
-   "link": "https://tr.investing.com/news/sec-filings/alico-cfo-bradley-heine-gorevden-ayrlyor-ceo-john-kiernan-gorevi-gecici-olarak-ustleniyor-93CH-4204145",
-   "kaynak": "Investing TR",
-   "ts": 1798065566000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "ImagineAR, 30.000 dolarlık özel yerleştirmeyi kapattı ve s3iai’yi satın aldı",
-   "link": "https://tr.investing.com/news/company-news/imaginear-30000-dolarlk-ozel-yerlestirmeyi-kapatt-ve-s3iaiyi-satn-ald-93CH-4204144",
-   "kaynak": "Investing TR",
-   "ts": 1798065439000,
+   "ts": 1798068787000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Lifecore Biomedical hissedarları, Lifecore Inc. ile birleşme anlaşmasını onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/lifecore-biomedical-hissedarlar-lifecore-inc-ile-birlesme-anlasmasn-onaylad-93CH-4204143",
+   "baslik": "Asana genel hukuk müşaviri şirkete ait 161.158 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/asana-genel-hukuk-musaviri-sirkete-ait-161158-dolarlk-hisse-satt-93CH-4204184",
    "kaynak": "Investing TR",
-   "ts": 1798065267000,
+   "ts": 1798068747000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Portland General Electric yöneticisi 14.332 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/portland-general-electric-yoneticisi-14332-dolarlk-hisse-satt-93CH-4204182",
+   "kaynak": "Investing TR",
+   "ts": 1798068720000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "PagerDuty yöneticisi 413.021 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/pagerduty-yoneticisi-413021-dolarlk-hisse-satt-93CH-4204183",
+   "kaynak": "Investing TR",
+   "ts": 1798068720000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Rush Street Interactive’in COO’su 280.124 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/rush-street-interactivein-coosu-280124-dolarlk-hisse-satt-93CH-4204181",
+   "kaynak": "Investing TR",
+   "ts": 1798068716000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Liberty Media yöneticisi şirkete ait 100.052 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/liberty-media-yoneticisi-sirkete-ait-100052-dolarlk-hisse-satt-93CH-4204180",
+   "kaynak": "Investing TR",
+   "ts": 1798068690000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Cadre Holdings, geçici CFO’sunun ücretini uzatıyor ve ikramiye veriyor",
+   "link": "https://tr.investing.com/news/sec-filings/cadre-holdings-gecici-cfosunun-ucretini-uzatyor-ve-ikramiye-veriyor-93CH-4204179",
+   "kaynak": "Investing TR",
+   "ts": 1798068425000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Aterian, koşullu değer hakkı sahiplerine ikinci nakit ödemeyi duyurdu",
+   "link": "https://tr.investing.com/news/sec-filings/aterian-kosullu-deger-hakk-sahiplerine-ikinci-nakit-odemeyi-duyurdu-93CH-4204178",
+   "kaynak": "Investing TR",
+   "ts": 1798068196000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Pasithea Therapeutics, 29 Aralık’ta 1’e 20 ters hisse senedi bölünmesi uygulayacak",
+   "link": "https://tr.investing.com/news/sec-filings/pasithea-therapeutics-29-aralkta-1e-20-ters-hisse-senedi-bolunmesi-uygulayacak-93CH-4204177",
+   "kaynak": "Investing TR",
+   "ts": 1798067978000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "Quantum-Si CEO Jeffrey Hawkins, 35.192 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/quantumsi-ceo-jeffrey-hawkins-35192-dolarlk-hisse-satt-93CH-4204176",
+   "kaynak": "Investing TR",
+   "ts": 1798067856000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
   },
   {
    "baslik": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
    "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
    "kaynak": "CNBC",
-   "ts": 1798065109000,
+   "ts": 1798066933000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Antero Resources, yöneticiler için yeni ertelenmiş ücret planını onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/antero-resources-yoneticiler-icin-yeni-ertelenmis-ucret-plann-onaylad-93CH-4204142",
-   "kaynak": "Investing TR",
-   "ts": 1798065013000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Antero Midstream, yöneticiler için yeni ertelenmiş ücret planını onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/antero-midstream-yoneticiler-icin-yeni-ertelenmis-ucret-plann-onaylad-93CH-4204141",
-   "kaynak": "Investing TR",
-   "ts": 1798064789000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Ni-Co Energy, 1,42 milyon dolarlık flow-through özel plasmanı kapattı",
-   "link": "https://tr.investing.com/news/company-news/nico-energy-142-milyon-dolarlk-flowthrough-ozel-plasman-kapatt-93CH-4204140",
-   "kaynak": "Investing TR",
-   "ts": 1798064709000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "CEL-SCI, FDA’ya klinik askı konularında ek yanıtlar sundu",
-   "link": "https://tr.investing.com/news/sec-filings/celsci-fdaya-klinik-ask-konularnda-ek-yantlar-sundu-93CH-4204139",
-   "kaynak": "Investing TR",
-   "ts": 1798064579000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Citius Oncology, 2026 mali yılında 9,2 milyon dolar gelir ve 52,8 milyon dolar net zarar açıkladı",
-   "link": "https://tr.investing.com/news/company-news/citius-oncology-2026-mali-ylnda-92-milyon-dolar-gelir-ve-528-milyon-dolar-net-zarar-acklad-93CH-4204137",
-   "kaynak": "Investing TR",
-   "ts": 1798064485000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
