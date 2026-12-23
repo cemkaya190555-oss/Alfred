@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-23T05:04:28+00:00",
+ "guncelleme": "2026-12-23T05:58:55+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4867,
+   "deger": 51.4856,
    "degisim": 0.05
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1318,
-   "degisim": 0.03
+   "deger": 55.065,
+   "degisim": -0.1
   },
   {
    "ad": "Gram altın",
-   "deger": 5956.72,
-   "degisim": -0.98
+   "deger": 5968.02,
+   "degisim": -0.0
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47196.72,
-   "degisim": 4.92
+   "deger": 47043.68,
+   "degisim": 4.58
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.69
   },
   "AVAX-USD": {
-   "fiyat": 5.684,
+   "fiyat": 5.69,
    "para": "USD",
-   "degisim": -0.81
+   "degisim": -0.7
   },
   "BIMAS.IS": {
    "fiyat": 391.5,
@@ -69,9 +69,9 @@
    "degisim": 0.26
   },
   "BTC-USD": {
-   "fiyat": 47196.72,
+   "fiyat": 47043.68,
    "para": "USD",
-   "degisim": 4.92
+   "degisim": 4.58
   },
   "CCOLA.IS": {
    "fiyat": 75.8,
@@ -99,14 +99,14 @@
    "degisim": 1.66
   },
   "ETH-USD": {
-   "fiyat": 1522.38,
+   "fiyat": 1519.99,
    "para": "USD",
-   "degisim": 2.47
+   "degisim": 2.31
   },
   "EURTRY=X": {
-   "fiyat": 55.1318,
+   "fiyat": 55.065,
    "para": "TRY",
-   "degisim": 0.03
+   "degisim": -0.1
   },
   "GARAN.IS": {
    "fiyat": 140.0,
@@ -114,14 +114,14 @@
    "degisim": 0.14
   },
   "GBPTRY=X": {
-   "fiyat": 65.6972,
+   "fiyat": 65.6879,
    "para": "TRY",
-   "degisim": -0.14
+   "degisim": -0.16
   },
   "GC=F": {
-   "fiyat": 3598.5,
+   "fiyat": 3605.4,
    "para": "USD",
-   "degisim": -1.03
+   "degisim": -0.05
   },
   "GDXW": {
    "fiyat": 28.56,
@@ -159,9 +159,9 @@
    "degisim": -0.8
   },
   "MINA-USD": {
-   "fiyat": 0.036873,
+   "fiyat": 0.036418,
    "para": "USD",
-   "degisim": 3.85
+   "degisim": 2.57
   },
   "MSFT": {
    "fiyat": 458.91,
@@ -189,9 +189,9 @@
    "degisim": 8.49
   },
   "SOL-USD": {
-   "fiyat": 58.58,
+   "fiyat": 58.32,
    "para": "USD",
-   "degisim": 0.99
+   "degisim": 0.54
   },
   "THYAO.IS": {
    "fiyat": 333.5,
@@ -209,7 +209,7 @@
    "degisim": 1.37
   },
   "USDTRY=X": {
-   "fiyat": 51.4867,
+   "fiyat": 51.4856,
    "para": "TRY",
    "degisim": 0.05
   },
@@ -219,9 +219,9 @@
    "degisim": 6.45
   },
   "XRP-USD": {
-   "fiyat": 0.7655,
+   "fiyat": 0.7635,
    "para": "USD",
-   "degisim": 1.55
+   "degisim": 1.29
   },
   "XU100.IS": {
    "fiyat": 10929.59,
@@ -244,9 +244,9 @@
    "degisim": -0.57
   },
   "GRAM_ALTIN": {
-   "fiyat": 5956.72,
+   "fiyat": 5968.02,
    "para": "TRY",
-   "degisim": -0.98
+   "degisim": -0.0
   }
  },
  "usdtry_gecmis": {
@@ -1186,9 +1186,171 @@
   "2026-12-18": 51.4065,
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
-  "2026-12-23": 51.4839
+  "2026-12-23": 51.4793
  },
  "haberler": [
+  {
+   "baslik": "Yapay zekâ sektöründe yönetim ve güvenlikte yeni endişeleri",
+   "link": "https://www.bloomberght.com/yapay-zek-sektorunde-yonetim-ve-guvenlik-endiseleri-3798565",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798004905000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Küresel piyasalarda yeniden satış dalgası",
+   "link": "https://www.bloomberght.com/kuresel-piyasalarda-yeniden-satis-dalgasi-3798564",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798004723000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Singapur’da TÜFE Kasım’da yüzde 2,3 arttı",
+   "link": "https://tr.investing.com/news/economic-indicators/singapurda-tufe-kasmda-yuzde-23-artt-93CH-4203391",
+   "kaynak": "Investing TR",
+   "ts": 1798004366000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çip ihracatı kısıtlamaları Trump'ı ikilemde bıraktı",
+   "link": "https://www.bloomberght.com/cip-ihracati-kisitlamalari-trumpi-ikilemde-birakti-3798563",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798004360000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "IPARD-III Programı kapsamında kırsal kalkınma alanında 157 projeye 2 milyar lira hibe verilecek",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ipard-iii-programi-kapsaminda-kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-verilecek/4167972",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798004265000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Avrupalı robot girişimleri fabrika uzmanlığıyla ABD ve Çin’e rakip olmayı hedefliyor",
+   "link": "https://tr.investing.com/news/economy-news/avrupal-robot-girisimleri-fabrika-uzmanlgyla-abd-ve-cine-rakip-olmay-hedefliyor-93CH-4203390",
+   "kaynak": "Investing TR",
+   "ts": 1798004245000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Anthropic'in kuantum araştırması Bitcoin'e ralli yaptırdı",
+   "link": "https://www.bloomberght.com/anthropicin-kuantum-arastirmasi-bitcoine-ralli-yaptirdi-3798562",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798004136000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Toyota, 2027 yılında küresel üretimde 10 milyon araç hedefliyor",
+   "link": "https://tr.investing.com/news/stock-market-news/toyota-2027-ylnda-kuresel-uretimde-10-milyon-arac-hedefliyor-4203388",
+   "kaynak": "Investing TR",
+   "ts": 1798003831000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Petrol fiyatları Trump'ın yeni İran açıklamalarıyla geriledi",
+   "link": "https://www.bloomberght.com/petrol-fiyatlari-trump-in-yeni-iran-aciklamalariyla-geriledi-3798561",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798003667000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Trump: İran'la ilgili acil bir plan yok",
+   "link": "https://www.bloomberght.com/trump-iran-la-ilgili-acil-bir-plan-yok-3798560",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798003626000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Singapur enflasyonu beklentilerin üzerinde yükseldi",
+   "link": "https://tr.investing.com/news/economic-indicators/singapur-enflasyonu-beklentilerin-uzerinde-yukseldi-4203385",
+   "kaynak": "Investing TR",
+   "ts": 1798003428000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Japonya'da rekor bütçe teklifi",
+   "link": "https://www.bloomberght.com/japonya-da-rekor-butce-teklifi-3798559",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798003217000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Ekonomi ve siyaset gündemi- 23 Aralık 2026",
+   "link": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-23-aralik-2026-3798558",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798002908000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Otomotiv sektöründe rekabet soruşturması",
+   "link": "https://www.bloomberght.com/otomotiv-sektorunde-rekabet-sorusturmasi-3798557",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798002576000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Japan’s megabanks are betting billions on India’s credit boom",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "kaynak": "CNBC",
+   "ts": 1798002459000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çin’in nadir toprak hamlesi korkusuyla Asya hisseleri yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/cinin-nadir-toprak-hamlesi-korkusuyla-asya-hisseleri-yukseldi-4203383",
+   "kaynak": "Investing TR",
+   "ts": 1798002321000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Japonya, 2027 mali yılı için rekor 151,7 trilyon yenlik bütçe açıkladı",
+   "link": "https://tr.investing.com/news/economy-news/japonya-2027-mali-yl-icin-rekor-1517-trilyon-yenlik-butce-acklad-4203380",
+   "kaynak": "Investing TR",
+   "ts": 1798002286000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "3 ayda +%189, 5 ayda +%114: Yapay zekamızın 2026’da kârla sattığı hisseler",
+   "link": "https://tr.investing.com/news/stock-market-news/3-ayda-189-5-ayda-114-yapay-zekamzn-2026da-karla-sattg-hisseler-4203379",
+   "kaynak": "Investing TR",
+   "ts": 1798001953000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
   {
    "baslik": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
    "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
@@ -1226,74 +1388,11 @@
    "puan": 1
   },
   {
-   "baslik": "Richard Ressler, Creative Media hisselerinde 2,55 milyon dolarlık alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/richard-ressler-creative-media-hisselerinde-255-milyon-dolarlk-alm-yapt-93CH-4203372",
-   "kaynak": "Investing TR",
-   "ts": 1797995821000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Avraham Shemesh, Creative Media hisselerinde 2,55 milyon dolarlık alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/avraham-shemesh-creative-media-hisselerinde-255-milyon-dolarlk-alm-yapt-93CH-4203371",
-   "kaynak": "Investing TR",
-   "ts": 1797995816000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Creative Media & Community Trust yöneticisi 2,55 milyon dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/creative-media--community-trust-yoneticisi-255-milyon-dolarlk-hisse-satn-ald-93CH-4203370",
-   "kaynak": "Investing TR",
-   "ts": 1797995809000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Trump says 'no immediate plan' for new military action against Iran",
    "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
    "kaynak": "CNBC",
    "ts": 1797995467000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Asya borsaları karışık seyretti: ABD çip kısıtlamaları ve PCE enflasyonu beklentisi",
-   "link": "https://tr.investing.com/news/stock-market-news/asya-borsalar-karsk-seyretti-abd-cip-kstlamalar-ve-pce-enflasyonu-beklentisi-4203368",
-   "kaynak": "Investing TR",
-   "ts": 1797995309000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 4
-  },
-  {
-   "baslik": "Solid Power yöneticisi Steven Goldberg 115.552 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/solid-power-yoneticisi-steven-goldberg-115552-dolarlk-hisse-satt-93CH-4203362",
-   "kaynak": "Investing TR",
-   "ts": 1797993104000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "XPeng, Guangzhou’da Level 4 robotaksi hizmetini halka açtı",
-   "link": "https://tr.investing.com/news/stock-market-news/xpeng-guangzhouda-level-4-robotaksi-hizmetini-halka-act-4203366",
-   "kaynak": "Investing TR",
-   "ts": 1797993078000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Hollywood efsanesi Clint Eastwood 96 yaşında hayatını kaybetti",
-   "link": "https://tr.investing.com/news/general-news/hollywood-efsanesi-clint-eastwood-96-yasnda-hayatn-kaybetti-4203363",
-   "kaynak": "Investing TR",
-   "ts": 1797993070000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1325,13 +1424,13 @@
    "puan": 0
   },
   {
-   "baslik": "Paribu'da para çekme ve yatırma işlemleri durduruldu",
+   "baslik": "Paribu'da TL ve kripto yatırma işlemleri normale döndü",
    "link": "https://www.bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
    "kaynak": "Bloomberg HT",
    "ts": 1797982963000,
-   "bolge": "tr",
+   "bolge": "kripto",
    "onemli": false,
-   "puan": 0
+   "puan": 1
   },
   {
    "baslik": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
@@ -1662,15 +1761,6 @@
    "link": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
    "kaynak": "CNBC",
    "ts": 1797958010000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "kaynak": "CNBC",
-   "ts": 1797957152000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -2144,15 +2234,6 @@
    "puan": 2
   },
   {
-   "baslik": "Türkiye'den yılbaşı için 15 milyon dolarlık çiçek ihracatı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyeden-yilbasi-icin-15-milyon-dolarlik-cicek-ihracati/4166887",
-   "kaynak": "AA Ekonomi",
-   "ts": 1797926442000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "TÜİK ilk kez Türkiye Gençlik Endeksi'ni açıkladı",
    "link": "https://www.bloomberght.com/tuik-ilk-kez-turkiye-genclik-endeksi-ni-acikladi-3798466",
    "kaynak": "Bloomberg HT",
@@ -2160,87 +2241,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Tarımsal girdi enflasyonunda yükseliş hız kesmiyor",
-   "link": "https://www.bloomberght.com/tarimsal-girdi-enflasyonunda-yukselis-hiz-kesmiyor-3798464",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797925787000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "İngiltere'de tasarruf oranı üç yılın en düşük seviyesinde",
-   "link": "https://www.bloomberght.com/ingilterede-tasarruf-orani-uc-yilin-en-dusuk-seviyesinde-3798463",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797925248000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "TÜSEDAD: Güncellenmeyen referans fiyat ticari dengeleri bozuyor",
-   "link": "https://www.bloomberght.com/tusedad-guncellenmeyen-referans-fiyat-ticari-dengeleri-bozuyor-3798462",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797924029000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Finansal hizmetler güveninde düşüş Aralık'ta da sürdü",
-   "link": "https://www.bloomberght.com/finansal-hizmetler-guveninde-dusus-aralikta-da-surdu-3798461",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797923287000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Gelir dağılımında ılımlı iyileşme",
-   "link": "https://www.bloomberght.com/gelir-dagiliminda-ilimli-iyilesme-3798451",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797922754000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Altın fiyatı petrol kıskacında",
-   "link": "https://www.bloomberght.com/altin-fiyati-petrol-kiskacinda-3798449",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797921956000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "AMB yetkilisinden 2027 için daha fazla faiz artışı sinyali",
-   "link": "https://www.bloomberght.com/amb-yetkilisinden-2027-icin-daha-fazla-faiz-artisi-sinyali-3798448",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797921950000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Motorine zam yapıldı",
-   "link": "https://www.bloomberght.com/motorine-zam-yapildi-3798447",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797921589000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Petrolde yönü Trump-Eisenkot görüşmesi belirleyecek",
-   "link": "https://www.bloomberght.com/petrolde-yonu-trump-eisenkot-gorusmesi-belirleyecek-3798445",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797921178000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
