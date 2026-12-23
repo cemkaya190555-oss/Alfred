@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-23T04:03:38+00:00",
+ "guncelleme": "2026-12-23T05:04:28+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4822,
-   "degisim": 0.04
-  },
-  {
-   "ad": "EUR/TRY",
-   "deger": 55.1456,
+   "deger": 51.4867,
    "degisim": 0.05
   },
   {
+   "ad": "EUR/TRY",
+   "deger": 55.1318,
+   "degisim": 0.03
+  },
+  {
    "ad": "Gram altın",
-   "deger": 5978.55,
-   "degisim": 0.18
+   "deger": 5956.72,
+   "degisim": -0.98
   },
   {
    "ad": "BIST 100",
@@ -24,17 +24,17 @@
   {
    "ad": "S&P 500",
    "deger": 7318.07,
-   "degisim": -0.42
+   "degisim": 0.23
   },
   {
    "ad": "Nasdaq",
    "deger": 24745.98,
-   "degisim": -1.08
+   "degisim": -0.57
   },
   {
    "ad": "Bitcoin",
-   "deger": 46954.29,
-   "degisim": 4.38
+   "deger": 47196.72,
+   "degisim": 4.92
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.69
   },
   "AVAX-USD": {
-   "fiyat": 5.668,
+   "fiyat": 5.684,
    "para": "USD",
-   "degisim": -1.09
+   "degisim": -0.81
   },
   "BIMAS.IS": {
    "fiyat": 391.5,
@@ -69,9 +69,9 @@
    "degisim": 0.26
   },
   "BTC-USD": {
-   "fiyat": 46954.29,
+   "fiyat": 47196.72,
    "para": "USD",
-   "degisim": 4.38
+   "degisim": 4.92
   },
   "CCOLA.IS": {
    "fiyat": 75.8,
@@ -99,14 +99,14 @@
    "degisim": 1.66
   },
   "ETH-USD": {
-   "fiyat": 1515.39,
+   "fiyat": 1522.38,
    "para": "USD",
-   "degisim": 2.0
+   "degisim": 2.47
   },
   "EURTRY=X": {
-   "fiyat": 55.1456,
+   "fiyat": 55.1318,
    "para": "TRY",
-   "degisim": 0.05
+   "degisim": 0.03
   },
   "GARAN.IS": {
    "fiyat": 140.0,
@@ -114,14 +114,14 @@
    "degisim": 0.14
   },
   "GBPTRY=X": {
-   "fiyat": 65.7697,
+   "fiyat": 65.6972,
    "para": "TRY",
-   "degisim": -0.03
+   "degisim": -0.14
   },
   "GC=F": {
-   "fiyat": 3612.0,
+   "fiyat": 3598.5,
    "para": "USD",
-   "degisim": 0.13
+   "degisim": -1.03
   },
   "GDXW": {
    "fiyat": 28.56,
@@ -159,9 +159,9 @@
    "degisim": -0.8
   },
   "MINA-USD": {
-   "fiyat": 0.036622,
+   "fiyat": 0.036873,
    "para": "USD",
-   "degisim": 3.14
+   "degisim": 3.85
   },
   "MSFT": {
    "fiyat": 458.91,
@@ -189,9 +189,9 @@
    "degisim": 8.49
   },
   "SOL-USD": {
-   "fiyat": 58.27,
+   "fiyat": 58.58,
    "para": "USD",
-   "degisim": 0.45
+   "degisim": 0.99
   },
   "THYAO.IS": {
    "fiyat": 333.5,
@@ -209,9 +209,9 @@
    "degisim": 1.37
   },
   "USDTRY=X": {
-   "fiyat": 51.4822,
+   "fiyat": 51.4867,
    "para": "TRY",
-   "degisim": 0.04
+   "degisim": 0.05
   },
   "VEYAS.IS": {
    "fiyat": 80.05,
@@ -219,9 +219,9 @@
    "degisim": 6.45
   },
   "XRP-USD": {
-   "fiyat": 0.7606,
+   "fiyat": 0.7655,
    "para": "USD",
-   "degisim": 0.9
+   "degisim": 1.55
   },
   "XU100.IS": {
    "fiyat": 10929.59,
@@ -236,17 +236,17 @@
   "^GSPC": {
    "fiyat": 7318.07,
    "para": "USD",
-   "degisim": -0.42
+   "degisim": 0.23
   },
   "^IXIC": {
    "fiyat": 24745.98,
    "para": "USD",
-   "degisim": -1.08
+   "degisim": -0.57
   },
   "GRAM_ALTIN": {
-   "fiyat": 5978.55,
+   "fiyat": 5956.72,
    "para": "TRY",
-   "degisim": 0.18
+   "degisim": -0.98
   }
  },
  "usdtry_gecmis": {
@@ -1186,9 +1186,45 @@
   "2026-12-18": 51.4065,
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
-  "2026-12-23": 51.4773
+  "2026-12-23": 51.4839
  },
  "haberler": [
+  {
+   "baslik": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+   "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+   "kaynak": "CNBC",
+   "ts": 1798001119000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Asya para birimleri, ABD enflasyon verisi öncesinde sakin seyrediyor",
+   "link": "https://tr.investing.com/news/forex-news/asya-para-birimleri-abd-enflasyon-verisi-oncesinde-sakin-seyrediyor-4203378",
+   "kaynak": "Investing TR",
+   "ts": 1798000429000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Hong Kong’lu demokrasi aktivisti Jimmy Lai hastaneye kaldırıldı",
+   "link": "https://tr.investing.com/news/stock-market-news/hong-konglu-demokrasi-aktivisti-jimmy-lai-hastaneye-kaldrld-93CH-4203376",
+   "kaynak": "Investing TR",
+   "ts": 1797998388000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Brookfield, Avustralyalı demiryolu şirketini 2 milyar dolara satıyor",
+   "link": "https://tr.investing.com/news/stock-market-news/brookfield-avustralyal-demiryolu-sirketini-2-milyar-dolara-satyor-4203375",
+   "kaynak": "Investing TR",
+   "ts": 1797997544000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
   {
    "baslik": "Richard Ressler, Creative Media hisselerinde 2,55 milyon dolarlık alım yaptı",
    "link": "https://tr.investing.com/news/insider-trading-news/richard-ressler-creative-media-hisselerinde-255-milyon-dolarlk-alm-yapt-93CH-4203372",
@@ -1260,33 +1296,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Navan CEO’su Ariel Cohen, vergi yükümlülükleri için 1,4 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/navan-ceosu-ariel-cohen-vergi-yukumlulukleri-icin-14-milyon-dolarlk-hisse-satt-93CH-4203360",
-   "kaynak": "Investing TR",
-   "ts": 1797992201000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Postal Realty Trust yöneticisi 169.009 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/postal-realty-trust-yoneticisi-169009-dolarlk-hisse-satt-93CH-4203359",
-   "kaynak": "Investing TR",
-   "ts": 1797992194000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Navan başkanı, vergi yükümlülükleri için 388.670 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/navan-baskan-vergi-yukumlulukleri-icin-388670-dolarlk-hisse-satt-93CH-4203358",
-   "kaynak": "Investing TR",
-   "ts": 1797992193000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
@@ -2259,15 +2268,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-   "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "kaynak": "CNBC",
-   "ts": 1797895501000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   }
  ],
  "analiz": {
