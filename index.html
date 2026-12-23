@@ -333,6 +333,11 @@ const HAFTALIK=['ders','is'];
 /* ---------- spor şablonları ---------- */
 const E=(ad,set,tekrar,kg)=>({ad,set,tekrar,kg});
 const SABLON={
+ zimba:{ad:'Zımba programı · Üst / Alt (4 gün, omuz dostu)',gunler:[
+  {ad:'Üst A · Güç',gun:1,saat:'19:00',egz:[E('Dambıl Bench Press (nötr tutuş)',4,'6-8',24),E('Göğüs Destekli Dambıl Row',4,'8-10',24),E('Landmine Press (tek kol)',3,'8-10',20),E('Lat Pulldown (nötr/dar tutuş)',3,'8-10',55),E('Kablo Lateral Raise (omuz hizasına kadar)',3,'12-15',5),E('Halat Triceps Pushdown',3,'10-12',25),E('Face Pull',3,'15',20)]},
+  {ad:'Alt A · Güç',gun:2,saat:'19:00',egz:[E('Hack Squat',4,'6-8',80),E('Romanian Deadlift',3,'8',70),E('Bulgarian Split Squat',3,'8-10 / bacak',14),E('Lying Leg Curl',3,'10-12',35),E('Ayakta Calf Raise',4,'10-15',60),E('Pallof Press',3,'12 / taraf',15)]},
+  {ad:'Üst B · Hacim',gun:4,saat:'19:00',egz:[E('Incline Dambıl Press (30°, nötr tutuş)',4,'8-10',20),E('Nötr Tutuş Barfiks / Asistli',3,'6-10',0),E('Makine Chest Press',3,'10-12',40),E('Tek Kol Kablo Row',3,'10-12',25),E('Hammer Curl',3,'10-12',12),E('Reverse Fly Makine',3,'12-15',25),E('Kablo Dış Rotasyon',3,'15',5)]},
+  {ad:'Alt B · Hacim',gun:5,saat:'19:00',egz:[E('Trap Bar Deadlift',4,'5',100),E('Leg Press',3,'10-12',140),E('Hip Thrust',3,'8-10',80),E('Walking Lunge',3,'12 adım',12),E('Leg Extension',3,'12-15',40),E('Kablo Crunch',3,'12-15',30)]}]},
  ppl:{ad:'İtiş / Çekiş / Bacak (3 gün)',gunler:[
   {ad:'İtiş',gun:1,saat:'19:00',egz:[E('Bench Press',4,'6-8',60),E('Overhead Press',3,'8-10',35),E('Incline Dumbbell Press',3,'10',22),E('Lateral Raise',3,'12-15',8),E('Triceps Pushdown',3,'12',25)]},
   {ad:'Çekiş',gun:3,saat:'19:00',egz:[E('Lat Pulldown',4,'8-10',55),E('Barbell Row',4,'8',50),E('Seated Cable Row',3,'10-12',45),E('Face Pull',3,'15',20),E('Biceps Curl',3,'10-12',12)]},
@@ -539,6 +544,44 @@ function planIs(){return `<div class="btns"><button class="btn" data-a="yeni" da
 
 /* ---------- spor ---------- */
 const e1=(kg,r)=>(+kg||0)*(1+(+r||0)/30);
+const SPOR_REHBER=`<details class="kat"><summary>Antrenman kuralları ve omuz</summary><div class="card sm"><ul style="margin:0;padding-left:18px;line-height:1.6">
+<li><b>Yoğunluk:</b> her sette 1–2 tekrar yedekte kalacak kadar ağır çalış (RIR 1–2). İlk hareketlerin son setinde tükenişe yakın git.</li>
+<li><b>İlerleme:</b> bir hareketin bütün setlerinde aralığın üst sınırına ulaşınca ağırlığı artır: üst vücutta 1–2,5 kg, bacakta 2,5–5 kg.</li>
+<li><b>Dinlenme:</b> ilk iki ağır harekette 2–3 dk, diğerlerinde 60–90 sn.</li>
+<li><b>Isınma:</b> 5 dk kardiyo, ardından bantla omuz dış/iç rotasyon ve kürek kemiği hareketleri (2×15). Sonra ilk harekette 2 hafif ısınma seti.</li>
+<li><b>Kardiyo:</b> antrenman sonrası 15–20 dk eğimli yürüyüş (eğim %8–12, hız 4,5–5,5). Her gün 8–10 bin adım. Haftada 1 gün isteğe bağlı 30–40 dk tempolu yürüyüş ya da bisiklet.</li>
+<li><b>Hafif hafta:</b> her 6. haftada ağırlıkları %30 azalt ve set sayısını yarıya indir.</li>
+<li><b>Sağ omuz (MR, 30.11.2026):</b> biseps uzun baş tendonu çevresinde sıvı (tendinit), subdeltoid bursada sıvı (bursit), AC eklemde dejeneratif değişiklik. Rotator manşet tendonları ve labrum normal. Bu yüzden program nötr tutuşlu, omzu sıkıştırmayan hareketlerle kuruldu.</li>
+<li><b>Yapma:</b> boyun arkası press ya da pulldown, upright row, dips, geniş tutuşla barbell bench, ağır barbell overhead press, incline dambıl curl, derin esneyen fly.</li>
+<li><b>Ağrı kuralı:</b> hareket sırasında ve ertesi gün ağrı 10 üzerinden 3'ü geçmiyorsa devam et. Geçiyorsa o harekette ağırlığı ve hareket açıklığını azalt; batma, keskin ağrı ya da gece ağrısı olursa bırak ve ortopedistine danış. Doktorunun verdiği kısıtlamalar bu programdan önce gelir.</li>
+</ul></div></details>`;
+const BESLENME=`<details class="kat"><summary>Beslenme programı</summary><div class="card sm">
+<div class="hdf" style="margin:0 0 10px"><span>Antrenman günü <b>~2.250 kcal</b></span><span>Dinlenme günü <b>~2.000 kcal</b></span><span>Protein <b>160 g</b></span><span>Yağ <b>60–70 g</b></span><span>Karbonhidrat <b>240 g / 180 g</b></span><span>Su <b>3 L</b></span></div>
+<p class="mut" style="margin:0 0 8px">172 cm, 78 kg ve haftada 4 antrenman için hesaplandı: yağ yakarken kası korumak ve büyütmek için günlük yaklaşık 350–450 kcal açık, yüksek protein.</p>
+<b>Örnek antrenman günü</b>
+<ul style="margin:6px 0 10px;padding-left:18px;line-height:1.6">
+<li><b>Kahvaltı (08:00–09:00):</b> 3 yumurta + 2 dilim tam buğday ekmeği + beyaz peynir (30 g) + domates, salatalık, yeşillik. <i class="mut">Kahvaltı yapmazsan bu öğünün proteinini öğleye ekle; günlük 160 g protein hedefi değişmez.</i></li>
+<li><b>Öğle (11:30–12:00):</b> 180–200 g ızgara tavuk, hindi ya da yağsız köfte + 150 g pişmiş bulgur ya da pirinç + büyük salata + 1 yemek kaşığı zeytinyağı.</li>
+<li><b>Antrenman öncesi (16:30–17:00):</b> 200 g süzme yoğurt ya da skyr + 1 muz + 30 g yulaf.</li>
+<li><b>Akşam, antrenman sonrası (20:30):</b> 180–200 g balık ya da yağsız kırmızı et + 250 g haşlanmış patates ya da 80 g (çiğ) makarna + bol sebze.</li>
+<li><b>Gece (isteğe bağlı):</b> 200 g lor ya da süzme yoğurt + tarçın.</li>
+</ul>
+<b>Dinlenme günü:</b> aynı düzen; antrenman öncesi ara öğündeki muzu ve yulafı, akşamki patates ya da makarnayı yarıya indir.
+<b style="display:block;margin-top:10px">Esneklik (disiplini bozmadan)</b>
+<ul style="margin:6px 0 10px;padding-left:18px;line-height:1.6">
+<li><b>Değişim listesi:</b> tavuk ↔ hindi ↔ balık ↔ yağsız kıyma ↔ ton balığı ↔ 5 yumurta. Bulgur ↔ pirinç ↔ patates ↔ tam buğday makarna ↔ ekmek (150 g pişmiş bulgur ≈ 2 dilim ekmek).</li>
+<li><b>Dışarıda:</b> ızgara et ya da tavuk + salata + pilavın yarısı; sos ve kızartma yok.</li>
+<li><b>Serbest öğün:</b> haftada 2, her biri en fazla ~800 kcal; o gün protein hedefi yine tutsun. Arka arkaya iki gün olmasın.</li>
+<li><b>Tatlı ve atıştırma:</b> günde 1 küçük porsiyon (≤150 kcal) hesaba dahil edilerek yenebilir.</li>
+<li><b>Alkol:</b> mümkünse yok; olursa haftada 1 gün, 2 kadehi geçmesin.</li>
+</ul>
+<b>Takip ve ayar</b>
+<ul style="margin:6px 0 0;padding-left:18px;line-height:1.6">
+<li>Her sabah aç karnına tartıl, haftalık ortalamaya bak; tek günlük değişime değil.</li>
+<li>Hedef: haftada 0,3–0,6 kg kayıp ve ağırlıkların artması. 2 hafta üst üste ortalama düşmüyorsa günlük 150 kcal azalt (önce karbonhidrattan). Haftada 0,8 kg'dan hızlı düşüyorsan ya da güç düşüyorsa 150 kcal ekle.</li>
+<li>Her 4 haftada bel ölçüsü ve aynı ışıkta fotoğraf al; tartı tek başına yanıltabilir.</li>
+<li>Uyku 7–8 saat; kas burada yapılır.</li>
+</ul></div></details>`;
 function vSpor(){
  if(S.aktif)return vAntrenman();
  const k=bugun(),h=haftaSpor(k),n=h.filter(x=>x.on).length,nx=sonrakiAnt(k);
@@ -550,6 +593,7 @@ function vSpor(){
  ${nx?`<div class="btns" style="margin-top:14px"><button class="btn pri full" data-a="sporBasla" data-id="${nx.p.id}">Antrenmanı başlat: ${esc(nx.p.ad)}${nx.g&&nx.g!==k?' ('+tarihYaz(nx.g)+')':''}</button></div>`:''}
  <h2>Programım</h2>${S.spor.program.map(p=>`<button class="prg" style="display:block;width:100%;text-align:left;border:0;cursor:pointer" data-a="progDuz" data-id="${p.id}"><div class="row"><b>${esc(p.ad)}</b><small>${p.gun?GUNU[p.gun-1]:'Serbest gün'}${p.saat?' · '+esc(p.saat):''}</small></div><small>${p.egz.map(e=>esc(e.ad)+' '+e.set+'×'+esc(e.tekrar)).join(' · ')}</small></button>`).join('')||'<div class="empty">Program yok. Bir şablon seç.</div>'}
  <div class="btns"><button class="btn" data-a="progDuz">+ Gün ekle</button><button class="btn" data-a="sablon">Şablon seç</button></div>
+ ${SPOR_REHBER}${BESLENME}
  ${adlar.length?`<h2>Gelişim</h2><div class="card"><select class="in" id="egzSec" aria-label="Hareket seç">${adlar.map(a=>`<option ${a===P.egz?'selected':''}>${esc(a)}</option>`).join('')}</select><div class="fig" id="gfig"><svg></svg></div><p class="mut sm" style="margin:6px 0 0">Her antrenmanın en iyi setinden tahmini 1 tekrar maksimum (Epley).</p></div>`:''}
  <h2>Geçmiş</h2>${logs.slice(0,15).map(l=>`<button class="lg2" data-a="logGor" data-id="${l.id}"><b>${esc(l.ad)}</b><span class="mut sm">${tarihYaz(l.tarih)}</span><small class="mut">${l.egz.length} hareket · ${l.egz.reduce((s,e)=>s+e.setler.length,0)} set · ${sayi(hacim(l),0)} kg hacim</small><small class="mut">${l.sure} dk</small></button>`).join('')||'<div class="empty">Henüz antrenman kaydı yok.</div>'}`;
 }
@@ -1179,7 +1223,7 @@ setInterval(()=>{if(document.visibilityState==='visible')veriYenile()},120000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){veriYenile();senkron(false)}else if(SY.zm){clearTimeout(SY.zm);senkron(false)}});window.addEventListener('online',()=>senkron(false));
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!location.hostname.endsWith('claude.ai')&&!location.hostname.includes('claudeusercontent'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});if(navigator.serviceWorker.controller){let y=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!y){y=true;location.reload()}})}}catch(e){}
 {const g={},yeni=[];S.portfoy.varliklar.forEach(v=>{const k=anahtar(v);if(g[k]&&!g[k].ornek&&!v.ornek)birlestir(g[k],v);else{g[k]=v;yeni.push(v)}});if(yeni.length!==S.portfoy.varliklar.length){S.portfoy.varliklar=yeni;kaydet()}}
-SY.iz=ozIz();rota();havaGetir();document.addEventListener('visibilitychange',()=>{if(!document.hidden)havaGetir()});document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#hHava'))havaGetir(true,true)});veriYenile().finally(()=>ozetYaz());setTimeout(()=>ozetYaz(),8000);senkron(false).then(()=>raporOku());
+if(S.spor&&S.spor.zimba!==1){S.spor.program=sablonKur('zimba');S.spor.hedef=4;S.spor.zimba=1;kaydet()}SY.iz=ozIz();rota();havaGetir();document.addEventListener('visibilitychange',()=>{if(!document.hidden)havaGetir()});document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#hHava'))havaGetir(true,true)});veriYenile().finally(()=>ozetYaz());setTimeout(()=>ozetYaz(),8000);senkron(false).then(()=>raporOku());
 }
 </script>
 </body>
