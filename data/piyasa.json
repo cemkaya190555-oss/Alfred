@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-23T01:23:12+00:00",
+ "guncelleme": "2026-12-23T03:00:07+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4756,
-   "degisim": 0.03
+   "deger": 51.4878,
+   "degisim": 0.06
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0704,
-   "degisim": -0.09
+   "deger": 55.1664,
+   "degisim": 0.09
   },
   {
    "ad": "Gram altın",
-   "deger": 5978.77,
-   "degisim": 0.18
+   "deger": 5995.75,
+   "degisim": 0.46
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47491.22,
-   "degisim": 5.57
+   "deger": 47406.37,
+   "degisim": 5.38
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.69
   },
   "AVAX-USD": {
-   "fiyat": 5.757,
+   "fiyat": 5.73,
    "para": "USD",
-   "degisim": 0.47
+   "degisim": -0.01
   },
   "BIMAS.IS": {
    "fiyat": 391.5,
@@ -69,9 +69,9 @@
    "degisim": 0.26
   },
   "BTC-USD": {
-   "fiyat": 47491.22,
+   "fiyat": 47406.37,
    "para": "USD",
-   "degisim": 5.57
+   "degisim": 5.38
   },
   "CCOLA.IS": {
    "fiyat": 75.8,
@@ -99,14 +99,14 @@
    "degisim": 1.66
   },
   "ETH-USD": {
-   "fiyat": 1525.91,
+   "fiyat": 1526.37,
    "para": "USD",
-   "degisim": 2.71
+   "degisim": 2.74
   },
   "EURTRY=X": {
-   "fiyat": 55.0704,
+   "fiyat": 55.1664,
    "para": "TRY",
-   "degisim": -0.09
+   "degisim": 0.09
   },
   "GARAN.IS": {
    "fiyat": 140.0,
@@ -114,14 +114,14 @@
    "degisim": 0.14
   },
   "GBPTRY=X": {
-   "fiyat": 65.8216,
+   "fiyat": 65.7933,
    "para": "TRY",
-   "degisim": 0.04
+   "degisim": 0.0
   },
   "GC=F": {
-   "fiyat": 3612.6,
+   "fiyat": 3622.0,
    "para": "USD",
-   "degisim": 0.15
+   "degisim": 0.41
   },
   "GDXW": {
    "fiyat": 28.56,
@@ -159,9 +159,9 @@
    "degisim": -0.8
   },
   "MINA-USD": {
-   "fiyat": 0.037365,
+   "fiyat": 0.036661,
    "para": "USD",
-   "degisim": 5.24
+   "degisim": 3.25
   },
   "MSFT": {
    "fiyat": 458.91,
@@ -189,9 +189,9 @@
    "degisim": 8.49
   },
   "SOL-USD": {
-   "fiyat": 59.29,
+   "fiyat": 58.86,
    "para": "USD",
-   "degisim": 2.21
+   "degisim": 1.47
   },
   "THYAO.IS": {
    "fiyat": 333.5,
@@ -209,9 +209,9 @@
    "degisim": 1.37
   },
   "USDTRY=X": {
-   "fiyat": 51.4756,
+   "fiyat": 51.4878,
    "para": "TRY",
-   "degisim": 0.03
+   "degisim": 0.06
   },
   "VEYAS.IS": {
    "fiyat": 80.05,
@@ -219,9 +219,9 @@
    "degisim": 6.45
   },
   "XRP-USD": {
-   "fiyat": 0.7715,
+   "fiyat": 0.7666,
    "para": "USD",
-   "degisim": 2.35
+   "degisim": 1.7
   },
   "XU100.IS": {
    "fiyat": 10929.59,
@@ -244,9 +244,9 @@
    "degisim": -1.08
   },
   "GRAM_ALTIN": {
-   "fiyat": 5978.77,
+   "fiyat": 5995.75,
    "para": "TRY",
-   "degisim": 0.18
+   "degisim": 0.46
   }
  },
  "usdtry_gecmis": {
@@ -1186,95 +1186,104 @@
   "2026-12-18": 51.4065,
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
-  "2026-12-23": 51.4745
+  "2026-12-23": 51.4864
  },
  "haberler": [
   {
-   "baslik": "Wayfair CEO’su Niraj Shah, 3,9 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/wayfair-ceosu-niraj-shah-39-milyon-dolarlk-hisse-satt-93CH-4203303",
-   "kaynak": "Investing TR",
-   "ts": 1797987737000,
-   "bolge": "tr",
+   "baslik": "Trump says 'no immediate plan' for new military action against Iran",
+   "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "kaynak": "CNBC",
+   "ts": 1797993975000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "Gilde Healthcare, Shoulder Innovations hisselerini 333.456 dolar karşılığında sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/gilde-healthcare-shoulder-innovations-hisselerini-333456-dolar-karslgnda-satt-93CH-4203302",
+   "baslik": "Solid Power yöneticisi Steven Goldberg 115.552 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/solid-power-yoneticisi-steven-goldberg-115552-dolarlk-hisse-satt-93CH-4203362",
    "kaynak": "Investing TR",
-   "ts": 1797987732000,
+   "ts": 1797993104000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 2
+   "onemli": true,
+   "puan": 3
   },
   {
-   "baslik": "Oklo’nun hukuk müdürü şirkete ait 2.002 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/oklonun-hukuk-muduru-sirkete-ait-2002-dolarlk-hisse-satt-93CH-4203301",
+   "baslik": "XPeng, Guangzhou’da Level 4 robotaksi hizmetini halka açtı",
+   "link": "https://tr.investing.com/news/stock-market-news/xpeng-guangzhouda-level-4-robotaksi-hizmetini-halka-act-4203366",
    "kaynak": "Investing TR",
-   "ts": 1797987717000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Kodiak Sciences CFO, 12,6 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/kodiak-sciences-cfo-126-milyon-dolarlk-hisse-satt-93CH-4203300",
-   "kaynak": "Investing TR",
-   "ts": 1797986846000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Golub Capital BDC yönetim kurulu üyesi 171.000 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/golub-capital-bdc-yonetim-kurulu-uyesi-171000-dolarlk-hisse-satn-ald-93CH-4203299",
-   "kaynak": "Investing TR",
-   "ts": 1797986843000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Anterix’in yönetim kurulu başkanı Thomas Kuhn, 550.000 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/anterixin-yonetim-kurulu-baskan-thomas-kuhn-550000-dolarlk-hisse-satt-93CH-4203298",
-   "kaynak": "Investing TR",
-   "ts": 1797986831000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Kodiak Sciences CEO’su Victor Perlroth 50,4 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/kodiak-sciences-ceosu-victor-perlroth-504-milyon-dolarlk-hisse-satt-93CH-4203297",
-   "kaynak": "Investing TR",
-   "ts": 1797986814000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Saba Capital, PIMCO Dynamic Income hisselerinden 281.587 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/saba-capital-pimco-dynamic-income-hisselerinden-281587-dolar-degerinde-sats-yapt-93CH-4203296",
-   "kaynak": "Investing TR",
-   "ts": 1797986779000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Nextech3D.ai, ARway Corporation’ın satın alımını tamamladı",
-   "link": "https://tr.investing.com/news/company-news/nextech3dai-arway-corporationn-satn-almn-tamamlad-93CH-4203295",
-   "kaynak": "Investing TR",
-   "ts": 1797986710000,
+   "ts": 1797993078000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Lightspeed, Netskope hisselerinden 247 bin dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lightspeed-netskope-hisselerinden-247-bin-dolar-degerinde-sats-yapt-93CH-4203294",
+   "baslik": "Hollywood efsanesi Clint Eastwood 96 yaşında hayatını kaybetti",
+   "link": "https://tr.investing.com/news/general-news/hollywood-efsanesi-clint-eastwood-96-yasnda-hayatn-kaybetti-4203363",
    "kaynak": "Investing TR",
-   "ts": 1797985978000,
+   "ts": 1797993070000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Navan CEO’su Ariel Cohen, vergi yükümlülükleri için 1,4 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/navan-ceosu-ariel-cohen-vergi-yukumlulukleri-icin-14-milyon-dolarlk-hisse-satt-93CH-4203360",
+   "kaynak": "Investing TR",
+   "ts": 1797992201000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Postal Realty Trust yöneticisi 169.009 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/postal-realty-trust-yoneticisi-169009-dolarlk-hisse-satt-93CH-4203359",
+   "kaynak": "Investing TR",
+   "ts": 1797992194000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Navan başkanı, vergi yükümlülükleri için 388.670 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/navan-baskan-vergi-yukumlulukleri-icin-388670-dolarlk-hisse-satt-93CH-4203358",
+   "kaynak": "Investing TR",
+   "ts": 1797992193000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Enerji fiyatları yükselirken altın baskı altında kalmaya devam ediyor",
+   "link": "https://tr.investing.com/news/commodities-news/enerji-fiyatlar-yukselirken-altn-bask-altnda-kalmaya-devam-ediyor-4203361",
+   "kaynak": "Investing TR",
+   "ts": 1797992120000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Guardian Pharmacy yöneticisi Thomas Salentine Jr. 9,53 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/guardian-pharmacy-yoneticisi-thomas-salentine-jr-953-milyon-dolarlk-hisse-satt-93CH-4203356",
+   "kaynak": "Investing TR",
+   "ts": 1797991614000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Guardian Pharmacy yöneticisi 3,48 milyon dolarlık hisse satışı gerçekleştirdi",
+   "link": "https://tr.investing.com/news/insider-trading-news/guardian-pharmacy-yoneticisi-348-milyon-dolarlk-hisse-sats-gerceklestirdi-93CH-4203355",
+   "kaynak": "Investing TR",
+   "ts": 1797991592000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Bindley Capital, Guardian Pharmacy Services hisselerinden 9,53 milyon dolarlık satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/bindley-capital-guardian-pharmacy-services-hisselerinden-953-milyon-dolarlk-sats-yapt-93CH-4203354",
+   "kaynak": "Investing TR",
+   "ts": 1797991589000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -2247,15 +2256,6 @@
    "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
    "kaynak": "CNBC Finance",
    "ts": 1797901697000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "kaynak": "CNBC",
-   "ts": 1797899525000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
