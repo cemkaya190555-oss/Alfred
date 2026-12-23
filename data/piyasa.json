@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-23T03:00:07+00:00",
+ "guncelleme": "2026-12-23T04:03:38+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4878,
-   "degisim": 0.06
+   "deger": 51.4822,
+   "degisim": 0.04
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1664,
-   "degisim": 0.09
+   "deger": 55.1456,
+   "degisim": 0.05
   },
   {
    "ad": "Gram altın",
-   "deger": 5995.75,
-   "degisim": 0.46
+   "deger": 5978.55,
+   "degisim": 0.18
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47406.37,
-   "degisim": 5.38
+   "deger": 46954.29,
+   "degisim": 4.38
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.69
   },
   "AVAX-USD": {
-   "fiyat": 5.73,
+   "fiyat": 5.668,
    "para": "USD",
-   "degisim": -0.01
+   "degisim": -1.09
   },
   "BIMAS.IS": {
    "fiyat": 391.5,
@@ -69,9 +69,9 @@
    "degisim": 0.26
   },
   "BTC-USD": {
-   "fiyat": 47406.37,
+   "fiyat": 46954.29,
    "para": "USD",
-   "degisim": 5.38
+   "degisim": 4.38
   },
   "CCOLA.IS": {
    "fiyat": 75.8,
@@ -99,14 +99,14 @@
    "degisim": 1.66
   },
   "ETH-USD": {
-   "fiyat": 1526.37,
+   "fiyat": 1515.39,
    "para": "USD",
-   "degisim": 2.74
+   "degisim": 2.0
   },
   "EURTRY=X": {
-   "fiyat": 55.1664,
+   "fiyat": 55.1456,
    "para": "TRY",
-   "degisim": 0.09
+   "degisim": 0.05
   },
   "GARAN.IS": {
    "fiyat": 140.0,
@@ -114,14 +114,14 @@
    "degisim": 0.14
   },
   "GBPTRY=X": {
-   "fiyat": 65.7933,
+   "fiyat": 65.7697,
    "para": "TRY",
-   "degisim": 0.0
+   "degisim": -0.03
   },
   "GC=F": {
-   "fiyat": 3622.0,
+   "fiyat": 3612.0,
    "para": "USD",
-   "degisim": 0.41
+   "degisim": 0.13
   },
   "GDXW": {
    "fiyat": 28.56,
@@ -159,9 +159,9 @@
    "degisim": -0.8
   },
   "MINA-USD": {
-   "fiyat": 0.036661,
+   "fiyat": 0.036622,
    "para": "USD",
-   "degisim": 3.25
+   "degisim": 3.14
   },
   "MSFT": {
    "fiyat": 458.91,
@@ -189,9 +189,9 @@
    "degisim": 8.49
   },
   "SOL-USD": {
-   "fiyat": 58.86,
+   "fiyat": 58.27,
    "para": "USD",
-   "degisim": 1.47
+   "degisim": 0.45
   },
   "THYAO.IS": {
    "fiyat": 333.5,
@@ -209,9 +209,9 @@
    "degisim": 1.37
   },
   "USDTRY=X": {
-   "fiyat": 51.4878,
+   "fiyat": 51.4822,
    "para": "TRY",
-   "degisim": 0.06
+   "degisim": 0.04
   },
   "VEYAS.IS": {
    "fiyat": 80.05,
@@ -219,9 +219,9 @@
    "degisim": 6.45
   },
   "XRP-USD": {
-   "fiyat": 0.7666,
+   "fiyat": 0.7606,
    "para": "USD",
-   "degisim": 1.7
+   "degisim": 0.9
   },
   "XU100.IS": {
    "fiyat": 10929.59,
@@ -244,9 +244,9 @@
    "degisim": -1.08
   },
   "GRAM_ALTIN": {
-   "fiyat": 5995.75,
+   "fiyat": 5978.55,
    "para": "TRY",
-   "degisim": 0.46
+   "degisim": 0.18
   }
  },
  "usdtry_gecmis": {
@@ -1186,17 +1186,53 @@
   "2026-12-18": 51.4065,
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
-  "2026-12-23": 51.4864
+  "2026-12-23": 51.4773
  },
  "haberler": [
+  {
+   "baslik": "Richard Ressler, Creative Media hisselerinde 2,55 milyon dolarlık alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/richard-ressler-creative-media-hisselerinde-255-milyon-dolarlk-alm-yapt-93CH-4203372",
+   "kaynak": "Investing TR",
+   "ts": 1797995821000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Avraham Shemesh, Creative Media hisselerinde 2,55 milyon dolarlık alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/avraham-shemesh-creative-media-hisselerinde-255-milyon-dolarlk-alm-yapt-93CH-4203371",
+   "kaynak": "Investing TR",
+   "ts": 1797995816000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Creative Media & Community Trust yöneticisi 2,55 milyon dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/creative-media--community-trust-yoneticisi-255-milyon-dolarlk-hisse-satn-ald-93CH-4203370",
+   "kaynak": "Investing TR",
+   "ts": 1797995809000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "Trump says 'no immediate plan' for new military action against Iran",
    "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
    "kaynak": "CNBC",
-   "ts": 1797993975000,
+   "ts": 1797995467000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Asya borsaları karışık seyretti: ABD çip kısıtlamaları ve PCE enflasyonu beklentisi",
+   "link": "https://tr.investing.com/news/stock-market-news/asya-borsalar-karsk-seyretti-abd-cip-kstlamalar-ve-pce-enflasyonu-beklentisi-4203368",
+   "kaynak": "Investing TR",
+   "ts": 1797995309000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 4
   },
   {
    "baslik": "Solid Power yöneticisi Steven Goldberg 115.552 dolarlık hisse sattı",
@@ -1248,42 +1284,6 @@
    "link": "https://tr.investing.com/news/insider-trading-news/navan-baskan-vergi-yukumlulukleri-icin-388670-dolarlk-hisse-satt-93CH-4203358",
    "kaynak": "Investing TR",
    "ts": 1797992193000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Enerji fiyatları yükselirken altın baskı altında kalmaya devam ediyor",
-   "link": "https://tr.investing.com/news/commodities-news/enerji-fiyatlar-yukselirken-altn-bask-altnda-kalmaya-devam-ediyor-4203361",
-   "kaynak": "Investing TR",
-   "ts": 1797992120000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Guardian Pharmacy yöneticisi Thomas Salentine Jr. 9,53 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/guardian-pharmacy-yoneticisi-thomas-salentine-jr-953-milyon-dolarlk-hisse-satt-93CH-4203356",
-   "kaynak": "Investing TR",
-   "ts": 1797991614000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Guardian Pharmacy yöneticisi 3,48 milyon dolarlık hisse satışı gerçekleştirdi",
-   "link": "https://tr.investing.com/news/insider-trading-news/guardian-pharmacy-yoneticisi-348-milyon-dolarlk-hisse-sats-gerceklestirdi-93CH-4203355",
-   "kaynak": "Investing TR",
-   "ts": 1797991592000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Bindley Capital, Guardian Pharmacy Services hisselerinden 9,53 milyon dolarlık satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/bindley-capital-guardian-pharmacy-services-hisselerinden-953-milyon-dolarlk-sats-yapt-93CH-4203354",
-   "kaynak": "Investing TR",
-   "ts": 1797991589000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
