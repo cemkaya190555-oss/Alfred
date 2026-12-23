@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-23T21:52:20+00:00",
+ "guncelleme": "2026-12-23T22:52:46+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.4312,
-   "degisim": -0.05
+   "deger": 51.427,
+   "degisim": -0.06
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0532,
-   "degisim": -0.12
+   "deger": 55.104,
+   "degisim": -0.02
   },
   {
    "ad": "Gram altın",
-   "deger": 6016.61,
-   "degisim": 0.81
+   "deger": 6020.75,
+   "degisim": 0.88
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46892.58,
-   "degisim": -2.27
+   "deger": 46904.74,
+   "degisim": -2.25
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 0.14
   },
   "AVAX-USD": {
-   "fiyat": 5.785,
+   "fiyat": 5.797,
    "para": "USD",
-   "degisim": -0.59
+   "degisim": -0.39
   },
   "BIMAS.IS": {
    "fiyat": 390.25,
@@ -69,9 +69,9 @@
    "degisim": -1.89
   },
   "BTC-USD": {
-   "fiyat": 46892.58,
+   "fiyat": 46904.74,
    "para": "USD",
-   "degisim": -2.27
+   "degisim": -2.25
   },
   "CCOLA.IS": {
    "fiyat": 76.45,
@@ -99,14 +99,14 @@
    "degisim": 0.99
   },
   "ETH-USD": {
-   "fiyat": 1515.79,
+   "fiyat": 1513.99,
    "para": "USD",
-   "degisim": -1.89
+   "degisim": -2.01
   },
   "EURTRY=X": {
-   "fiyat": 55.0532,
+   "fiyat": 55.104,
    "para": "TRY",
-   "degisim": -0.12
+   "degisim": -0.02
   },
   "GARAN.IS": {
    "fiyat": 139.3,
@@ -114,14 +114,14 @@
    "degisim": -1.07
   },
   "GBPTRY=X": {
-   "fiyat": 65.6531,
+   "fiyat": 65.849,
    "para": "TRY",
-   "degisim": -0.21
+   "degisim": 0.09
   },
   "GC=F": {
-   "fiyat": 3638.6,
+   "fiyat": 3641.4,
    "para": "USD",
-   "degisim": 0.87
+   "degisim": 0.95
   },
   "GDXW": {
    "fiyat": 29.0218,
@@ -159,9 +159,9 @@
    "degisim": -2.18
   },
   "MINA-USD": {
-   "fiyat": 0.036387,
+   "fiyat": 0.036622,
    "para": "USD",
-   "degisim": -3.43
+   "degisim": -2.81
   },
   "MSFT": {
    "fiyat": 460.21,
@@ -189,9 +189,9 @@
    "degisim": 5.96
   },
   "SOL-USD": {
-   "fiyat": 58.73,
+   "fiyat": 58.72,
    "para": "USD",
-   "degisim": -2.78
+   "degisim": -2.79
   },
   "THYAO.IS": {
    "fiyat": 339.0,
@@ -209,9 +209,9 @@
    "degisim": -0.57
   },
   "USDTRY=X": {
-   "fiyat": 51.4312,
+   "fiyat": 51.427,
    "para": "TRY",
-   "degisim": -0.05
+   "degisim": -0.06
   },
   "VEYAS.IS": {
    "fiyat": 86.0,
@@ -219,9 +219,9 @@
    "degisim": 3.99
   },
   "XRP-USD": {
-   "fiyat": 0.7685,
+   "fiyat": 0.7709,
    "para": "USD",
-   "degisim": -1.4
+   "degisim": -1.09
   },
   "XU100.IS": {
    "fiyat": 10949.43,
@@ -244,9 +244,9 @@
    "degisim": 0.05
   },
   "GRAM_ALTIN": {
-   "fiyat": 6016.61,
+   "fiyat": 6020.75,
    "para": "TRY",
-   "degisim": 0.81
+   "degisim": 0.88
   }
  },
  "usdtry_gecmis": {
@@ -1186,71 +1186,170 @@
   "2026-12-18": 51.4065,
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
-  "2026-12-23": 51.4312
+  "2026-12-23": 51.427
  },
  "haberler": [
   {
-   "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-   "kaynak": "CNBC",
-   "ts": 1798062470000,
-   "bolge": "dunya",
+   "baslik": "Ionis Pharmaceuticals, AstraZeneca ile eplontersen anlaşmasını güncelledi",
+   "link": "https://tr.investing.com/news/sec-filings/ionis-pharmaceuticals-astrazeneca-ile-eplontersen-anlasmasn-guncelledi-93CH-4204148",
+   "kaynak": "Investing TR",
+   "ts": 1798065795000,
+   "bolge": "tr",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Micron, SEC dosyasıyla Wolfspeed’de yüzde 9,6 hisse aldığını resmileştirdi",
+   "link": "https://tr.investing.com/news/stock-market-news/micron-sec-dosyasyla-wolfspeedde-yuzde-96-hisse-aldgn-resmilestirdi-4204147",
+   "kaynak": "Investing TR",
+   "ts": 1798065643000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Alico CFO Bradley Heine görevden ayrılıyor, CEO John Kiernan görevi geçici olarak üstleniyor",
+   "link": "https://tr.investing.com/news/sec-filings/alico-cfo-bradley-heine-gorevden-ayrlyor-ceo-john-kiernan-gorevi-gecici-olarak-ustleniyor-93CH-4204145",
+   "kaynak": "Investing TR",
+   "ts": 1798065566000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ImagineAR, 30.000 dolarlık özel yerleştirmeyi kapattı ve s3iai’yi satın aldı",
+   "link": "https://tr.investing.com/news/company-news/imaginear-30000-dolarlk-ozel-yerlestirmeyi-kapatt-ve-s3iaiyi-satn-ald-93CH-4204144",
+   "kaynak": "Investing TR",
+   "ts": 1798065439000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Lifecore Biomedical hissedarları, Lifecore Inc. ile birleşme anlaşmasını onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/lifecore-biomedical-hissedarlar-lifecore-inc-ile-birlesme-anlasmasn-onaylad-93CH-4204143",
+   "kaynak": "Investing TR",
+   "ts": 1798065267000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
    "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
    "kaynak": "CNBC",
-   "ts": 1798062199000,
+   "ts": 1798065109000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Faeth Therapeutics, çalışan hisse senedi opsiyonlarını hisse başına 7,80 dolara yeniden fiyatlandırdı",
-   "link": "https://tr.investing.com/news/sec-filings/faeth-therapeutics-calsan-hisse-senedi-opsiyonlarn-hisse-basna-780-dolara-yeniden-fiyatlandrd-93CH-4204096",
+   "baslik": "Antero Resources, yöneticiler için yeni ertelenmiş ücret planını onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/antero-resources-yoneticiler-icin-yeni-ertelenmis-ucret-plann-onaylad-93CH-4204142",
    "kaynak": "Investing TR",
-   "ts": 1798062113000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Gold Runner, 2,23 milyon dolarlık flow-through özel plasmanı kapattı",
-   "link": "https://tr.investing.com/news/company-news/gold-runner-223-milyon-dolarlk-flowthrough-ozel-plasman-kapatt-93CH-4204095",
-   "kaynak": "Investing TR",
-   "ts": 1798062084000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "CACI International alacak hesapları anlaşmasını değiştirdi, süreyi 2027’ye uzattı",
-   "link": "https://tr.investing.com/news/sec-filings/caci-international-alacak-hesaplar-anlasmasn-degistirdi-sureyi-2027ye-uzatt-93CH-4204091",
-   "kaynak": "Investing TR",
-   "ts": 1798061858000,
+   "ts": 1798065013000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "SOL Strategies, Houdini büyümesiyle Q4’te 3,9 milyon CAD gelir elde etti",
-   "link": "https://tr.investing.com/news/company-news/sol-strategies-houdini-buyumesiyle-q4te-39-milyon-cad-gelir-elde-etti-93CH-4204090",
+   "baslik": "Antero Midstream, yöneticiler için yeni ertelenmiş ücret planını onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/antero-midstream-yoneticiler-icin-yeni-ertelenmis-ucret-plann-onaylad-93CH-4204141",
    "kaynak": "Investing TR",
-   "ts": 1798061837000,
+   "ts": 1798064789000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "CopperCorp, özel plasmanın ilk dilimini 568.315,97 dolar ile kapattı",
-   "link": "https://tr.investing.com/news/company-news/coppercorp-ozel-plasmann-ilk-dilimini-56831597-dolar-ile-kapatt-93CH-4204089",
+   "baslik": "Ni-Co Energy, 1,42 milyon dolarlık flow-through özel plasmanı kapattı",
+   "link": "https://tr.investing.com/news/company-news/nico-energy-142-milyon-dolarlk-flowthrough-ozel-plasman-kapatt-93CH-4204140",
    "kaynak": "Investing TR",
-   "ts": 1798061835000,
+   "ts": 1798064709000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "CEL-SCI, FDA’ya klinik askı konularında ek yanıtlar sundu",
+   "link": "https://tr.investing.com/news/sec-filings/celsci-fdaya-klinik-ask-konularnda-ek-yantlar-sundu-93CH-4204139",
+   "kaynak": "Investing TR",
+   "ts": 1798064579000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Citius Oncology, 2026 mali yılında 9,2 milyon dolar gelir ve 52,8 milyon dolar net zarar açıkladı",
+   "link": "https://tr.investing.com/news/company-news/citius-oncology-2026-mali-ylnda-92-milyon-dolar-gelir-ve-528-milyon-dolar-net-zarar-acklad-93CH-4204137",
+   "kaynak": "Investing TR",
+   "ts": 1798064485000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "kaynak": "CNBC",
+   "ts": 1798064393000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "kaynak": "CNBC",
+   "ts": 1798063969000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ABD ile Çin, Busan Mutabakatı'nı 6 ay uzattı",
+   "link": "https://www.bloomberght.com/abd-ile-cin-busan-mutabakati-ni-6-ay-uzatti-3798687",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798063462000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+   "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "kaynak": "CNBC",
+   "ts": 1798062901000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ABD ve Çin, Busan mutabakatını 10 Temmuz 2027'ye kadar uzatma konusunda anlaştı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-ve-cin-busan-mutabakatini-10-temmuz-2027ye-kadar-uzatma-konusunda-anlasti/4169249",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798062876000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Resmi Gazete'de bugün (24.12.2026)",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-24122026-3798686",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798062619000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Taksilerde hasılat esaslı vergilendirme düzenlemesi",
+   "link": "https://www.bloomberght.com/taksilerde-hasilat-esasli-vergilendirme-duzenlemesi-3798685",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798062119000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -1262,53 +1361,8 @@
    "puan": 1
   },
   {
-   "baslik": "CrowdStrike, ertelenmiş ücret planını hisse senedi ödüllerini kapsayacak şekilde genişletti",
-   "link": "https://tr.investing.com/news/sec-filings/crowdstrike-ertelenmis-ucret-plann-hisse-senedi-odullerini-kapsayacak-sekilde-genisletti-93CH-4204088",
-   "kaynak": "Investing TR",
-   "ts": 1798061570000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "ATN International’ın büyük hissedarı 60.800 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/atn-internationaln-buyuk-hissedar-60800-dolarlk-hisse-satt-93CH-4204085",
-   "kaynak": "Investing TR",
-   "ts": 1798061516000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Dynatrace CRO Dan Zugelder, şirkete ait 265.121 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dynatrace-cro-dan-zugelder-sirkete-ait-265121-dolarlk-hisse-satt-93CH-4204084",
-   "kaynak": "Investing TR",
-   "ts": 1798061504000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "PIMCO Municipal Income Fund II yöneticisi 321.250 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/pimco-municipal-income-fund-ii-yoneticisi-321250-dolarlk-hisse-satn-ald-93CH-4204083",
-   "kaynak": "Investing TR",
-   "ts": 1798061493000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Quantum Battery Metals, 285.000 dolarlık özel yerleşim planı açıkladı",
-   "link": "https://tr.investing.com/news/company-news/quantum-battery-metals-285000-dolarlk-ozel-yerlesim-plan-acklad-93CH-4204079",
-   "kaynak": "Investing TR",
-   "ts": 1798061339000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "İmalatçıya 5 puanlık SGK prim desteği uzatıldı",
-   "link": "https://www.bloomberght.com/imalatciya-5-puanlik-sgk-prim-destegi-uzatildi-3798684",
+   "baslik": "İmalatçıya 5 puanlık SGK prim indirimi uzatıldı",
+   "link": "https://www.bloomberght.com/imalatciya-5-puanlik-sgk-prim-indirimi-uzatildi-3798684",
    "kaynak": "Bloomberg HT",
    "ts": 1798060624000,
    "bolge": "tr",
@@ -1341,15 +1395,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-   "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-   "kaynak": "CNBC",
-   "ts": 1798057365000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "İSO Başkanı Dalgakıran: AB, duvar örerek çıkış yolu bulamaz",
@@ -1404,15 +1449,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-   "kaynak": "CNBC",
-   "ts": 1798048477000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "İSO Başkanı Dalgakıran: Avrupa'nın da Türkiye'yi rakip değil, güçlü bir çözüm ortağı olarak görmesi gerekir",
@@ -1548,15 +1584,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Republicans are losing faith in the economy under Trump, surveys show",
-   "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-   "kaynak": "CNBC",
-   "ts": 1798038198000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Bakan Kacır: Otomotivde yatırım ve dönüşüm programı ilan edeceğiz",
@@ -2036,15 +2063,6 @@
    "puan": 0
   },
   {
-   "baslik": "TCMB aralık ayı Hanehalkı Beklenti Anketi'ni yayımladı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tcmb-aralik-ayi-hanehalki-beklenti-anketini-yayimladi/4168050",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798010360000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
    "baslik": "America's relationships and global order will be tested in 2027's electoral supercycle",
    "link": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
    "kaynak": "CNBC",
@@ -2234,29 +2252,11 @@
    "puan": 0
   },
   {
-   "baslik": "Paribu'da TL ve kripto yatırma işlemleri normale döndü",
-   "link": "https://www.bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797982963000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Resmi Gazete'de bugün (23.12.2026)",
-   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-23122026-3798555",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797978773000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çevreyi kirletenlere uygulanan cezalar artırıldı",
-   "link": "https://www.bloomberght.com/cevreyi-kirletenlere-uygulanan-cezalar-artirildi-3798554",
-   "kaynak": "Bloomberg HT",
-   "ts": 1797978384000,
-   "bolge": "tr",
+   "baslik": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "kaynak": "CNBC",
+   "ts": 1797981872000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
