@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-24T04:03:48+00:00",
+ "guncelleme": "2026-12-24T05:06:07+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.606,
-   "degisim": 0.23
+   "deger": 51.6228,
+   "degisim": 0.27
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1629,
-   "degisim": -0.17
+   "deger": 55.1536,
+   "degisim": -0.18
   },
   {
    "ad": "Gram altın",
-   "deger": 6053.32,
-   "degisim": 1.06
+   "deger": 6070.56,
+   "degisim": 1.35
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47114.92,
-   "degisim": -1.81
+   "deger": 47136.62,
+   "degisim": -1.76
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 0.14
   },
   "AVAX-USD": {
-   "fiyat": 5.821,
+   "fiyat": 5.802,
    "para": "USD",
-   "degisim": 0.03
+   "degisim": -0.3
   },
   "BIMAS.IS": {
    "fiyat": 390.25,
@@ -69,9 +69,9 @@
    "degisim": -1.89
   },
   "BTC-USD": {
-   "fiyat": 47114.92,
+   "fiyat": 47136.62,
    "para": "USD",
-   "degisim": -1.81
+   "degisim": -1.76
   },
   "CCOLA.IS": {
    "fiyat": 76.45,
@@ -99,14 +99,14 @@
    "degisim": 0.99
   },
   "ETH-USD": {
-   "fiyat": 1527.4,
+   "fiyat": 1530.25,
    "para": "USD",
-   "degisim": -1.14
+   "degisim": -0.96
   },
   "EURTRY=X": {
-   "fiyat": 55.1629,
+   "fiyat": 55.1536,
    "para": "TRY",
-   "degisim": -0.17
+   "degisim": -0.18
   },
   "GARAN.IS": {
    "fiyat": 139.3,
@@ -114,14 +114,14 @@
    "degisim": -1.07
   },
   "GBPTRY=X": {
-   "fiyat": 65.9387,
+   "fiyat": 65.9243,
    "para": "TRY",
-   "degisim": -0.26
+   "degisim": -0.29
   },
   "GC=F": {
-   "fiyat": 3648.4,
+   "fiyat": 3657.6,
    "para": "USD",
-   "degisim": 0.82
+   "degisim": 1.08
   },
   "GDXW": {
    "fiyat": 29.0218,
@@ -159,9 +159,9 @@
    "degisim": -2.18
   },
   "MINA-USD": {
-   "fiyat": 0.03615,
+   "fiyat": 0.036192,
    "para": "USD",
-   "degisim": -4.06
+   "degisim": -3.95
   },
   "MSFT": {
    "fiyat": 460.21,
@@ -189,9 +189,9 @@
    "degisim": 5.96
   },
   "SOL-USD": {
-   "fiyat": 59.02,
+   "fiyat": 59.09,
    "para": "USD",
-   "degisim": -2.3
+   "degisim": -2.18
   },
   "THYAO.IS": {
    "fiyat": 339.0,
@@ -209,9 +209,9 @@
    "degisim": -0.57
   },
   "USDTRY=X": {
-   "fiyat": 51.606,
+   "fiyat": 51.6228,
    "para": "TRY",
-   "degisim": 0.23
+   "degisim": 0.27
   },
   "VEYAS.IS": {
    "fiyat": 86.0,
@@ -219,9 +219,9 @@
    "degisim": 3.99
   },
   "XRP-USD": {
-   "fiyat": 0.7789,
+   "fiyat": 0.7803,
    "para": "USD",
-   "degisim": -0.07
+   "degisim": 0.11
   },
   "XU100.IS": {
    "fiyat": 10949.43,
@@ -244,9 +244,9 @@
    "degisim": 1.14
   },
   "GRAM_ALTIN": {
-   "fiyat": 6053.32,
+   "fiyat": 6070.56,
    "para": "TRY",
-   "degisim": 1.06
+   "degisim": 1.35
   }
  },
  "usdtry_gecmis": {
@@ -1187,9 +1187,18 @@
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
-  "2026-12-24": 51.6061
+  "2026-12-24": 51.6231
  },
  "haberler": [
+  {
+   "baslik": "Sam Altman ABD’de yapay zeka düzenleyicisi kurulmasını istedi; OpenAI model geliştirmeyi yavaşlattı",
+   "link": "https://tr.investing.com/news/stock-market-news/sam-altman-abdde-yapay-zeka-duzenleyicisi-kurulmasn-istedi-openai-model-gelistirmeyi-yavaslatt-4204265",
+   "kaynak": "Investing TR",
+   "ts": 1798085966000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Fortescue hisseleri neden bugün yükseliyor?",
    "link": "https://tr.investing.com/news/stock-market-news/fortescue-hisseleri-neden-bugun-yukseliyor-93CH-4204262",
@@ -1270,15 +1279,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "Rimini Street yöneticisi Nancy Lyskawa, 74.143 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rimini-street-yoneticisi-nancy-lyskawa-74143-dolarlk-hisse-satt-93CH-4204248",
-   "kaynak": "Investing TR",
-   "ts": 1798077743000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
