@@ -1,40 +1,40 @@
 {
- "guncelleme": "2026-12-23T23:50:03+00:00",
+ "guncelleme": "2026-12-24T01:20:45+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6161,
-   "degisim": 0.3
+   "deger": 51.5691,
+   "degisim": 0.16
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.103,
-   "degisim": -0.03
+   "deger": 55.094,
+   "degisim": -0.29
   },
   {
    "ad": "Gram altın",
-   "deger": 6039.9,
-   "degisim": 1.2
+   "deger": 6015.5,
+   "degisim": 0.43
   },
   {
    "ad": "BIST 100",
    "deger": 10949.43,
-   "degisim": -0.55
+   "degisim": -1.34
   },
   {
    "ad": "S&P 500",
    "deger": 7378.44,
-   "degisim": 0.4
+   "degisim": 0.82
   },
   {
    "ad": "Nasdaq",
    "deger": 25028.96,
-   "degisim": 0.05
+   "degisim": 1.14
   },
   {
    "ad": "Bitcoin",
-   "deger": 46991.65,
-   "degisim": -2.07
+   "deger": 47115.64,
+   "degisim": -1.81
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 0.14
   },
   "AVAX-USD": {
-   "fiyat": 5.826,
+   "fiyat": 5.828,
    "para": "USD",
-   "degisim": 0.11
+   "degisim": 0.15
   },
   "BIMAS.IS": {
    "fiyat": 390.25,
@@ -69,9 +69,9 @@
    "degisim": -1.89
   },
   "BTC-USD": {
-   "fiyat": 46991.65,
+   "fiyat": 47115.64,
    "para": "USD",
-   "degisim": -2.07
+   "degisim": -1.81
   },
   "CCOLA.IS": {
    "fiyat": 76.45,
@@ -99,14 +99,14 @@
    "degisim": 0.99
   },
   "ETH-USD": {
-   "fiyat": 1523.79,
+   "fiyat": 1527.93,
    "para": "USD",
-   "degisim": -1.37
+   "degisim": -1.11
   },
   "EURTRY=X": {
-   "fiyat": 55.103,
+   "fiyat": 55.094,
    "para": "TRY",
-   "degisim": -0.03
+   "degisim": -0.29
   },
   "GARAN.IS": {
    "fiyat": 139.3,
@@ -114,14 +114,14 @@
    "degisim": -1.07
   },
   "GBPTRY=X": {
-   "fiyat": 65.8235,
+   "fiyat": 65.7864,
    "para": "TRY",
-   "degisim": 0.05
+   "degisim": -0.49
   },
   "GC=F": {
-   "fiyat": 3639.6,
+   "fiyat": 3628.2,
    "para": "USD",
-   "degisim": 0.9
+   "degisim": 0.27
   },
   "GDXW": {
    "fiyat": 29.0218,
@@ -159,9 +159,9 @@
    "degisim": -2.18
   },
   "MINA-USD": {
-   "fiyat": 0.036459,
+   "fiyat": 0.036104,
    "para": "USD",
-   "degisim": -3.24
+   "degisim": -4.19
   },
   "MSFT": {
    "fiyat": 460.21,
@@ -189,9 +189,9 @@
    "degisim": 5.96
   },
   "SOL-USD": {
-   "fiyat": 59.13,
+   "fiyat": 59.05,
    "para": "USD",
-   "degisim": -2.11
+   "degisim": -2.25
   },
   "THYAO.IS": {
    "fiyat": 339.0,
@@ -209,9 +209,9 @@
    "degisim": -0.57
   },
   "USDTRY=X": {
-   "fiyat": 51.6161,
+   "fiyat": 51.5691,
    "para": "TRY",
-   "degisim": 0.3
+   "degisim": 0.16
   },
   "VEYAS.IS": {
    "fiyat": 86.0,
@@ -219,14 +219,14 @@
    "degisim": 3.99
   },
   "XRP-USD": {
-   "fiyat": 0.7751,
+   "fiyat": 0.7739,
    "para": "USD",
-   "degisim": -0.55
+   "degisim": -0.71
   },
   "XU100.IS": {
    "fiyat": 10949.43,
    "para": "TRY",
-   "degisim": -0.55
+   "degisim": -1.34
   },
   "YGGYO.IS": {
    "fiyat": 154.1,
@@ -236,17 +236,17 @@
   "^GSPC": {
    "fiyat": 7378.44,
    "para": "USD",
-   "degisim": 0.4
+   "degisim": 0.82
   },
   "^IXIC": {
    "fiyat": 25028.963,
    "para": "USD",
-   "degisim": 0.05
+   "degisim": 1.14
   },
   "GRAM_ALTIN": {
-   "fiyat": 6039.9,
+   "fiyat": 6015.5,
    "para": "TRY",
-   "degisim": 1.2
+   "degisim": 0.43
   }
  },
  "usdtry_gecmis": {
@@ -668,7 +668,7 @@
   "2024-12-02": 34.738,
   "2024-12-09": 34.943,
   "2024-12-16": 35.0698,
-  "2024-12-23": 35.1311,
+  "2024-12-23": 35.138,
   "2024-12-24": 35.2316,
   "2024-12-25": 34.8839,
   "2024-12-26": 35.1195,
@@ -1186,107 +1186,135 @@
   "2026-12-18": 51.4065,
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
-  "2026-12-23": 51.6162
+  "2026-12-23": 51.4857,
+  "2026-12-24": 51.5518
  },
  "haberler": [
   {
-   "baslik": "StrategX, Nunavut keşfi için 2,88 milyon dolarlık özel yerleşim turunu kapattı",
-   "link": "https://tr.investing.com/news/company-news/strategx-nunavut-kesfi-icin-288-milyon-dolarlk-ozel-yerlesim-turunu-kapatt-93CH-4204185",
+   "baslik": "Ibotta CEO’su Bryan Leach, şirket hisselerinden 843.074 dolar elde etti",
+   "link": "https://tr.investing.com/news/insider-trading-news/ibotta-ceosu-bryan-leach-sirket-hisselerinden-843074-dolar-elde-etti-93CH-4204230",
    "kaynak": "Investing TR",
-   "ts": 1798068787000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Asana genel hukuk müşaviri şirkete ait 161.158 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/asana-genel-hukuk-musaviri-sirkete-ait-161158-dolarlk-hisse-satt-93CH-4204184",
-   "kaynak": "Investing TR",
-   "ts": 1798068747000,
+   "ts": 1798074220000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Portland General Electric yöneticisi 14.332 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/portland-general-electric-yoneticisi-14332-dolarlk-hisse-satt-93CH-4204182",
+   "baslik": "Applied Industrial Technologies CFO 1,45 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/applied-industrial-technologies-cfo-145-milyon-dolarlk-hisse-satt-93CH-4204229",
    "kaynak": "Investing TR",
-   "ts": 1798068720000,
+   "ts": 1798074216000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "PagerDuty yöneticisi 413.021 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/pagerduty-yoneticisi-413021-dolarlk-hisse-satt-93CH-4204183",
+   "baslik": "Hinge Health başkanı 3,3 milyon dolardan fazla hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/hinge-health-baskan-33-milyon-dolardan-fazla-hisse-satt-93CH-4204228",
    "kaynak": "Investing TR",
-   "ts": 1798068720000,
+   "ts": 1798074172000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Rush Street Interactive’in COO’su 280.124 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/rush-street-interactivein-coosu-280124-dolarlk-hisse-satt-93CH-4204181",
+   "baslik": "Agora CEO’su Bin Zhao, şirket hisselerinden 95.181 dolar değerinde alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/agora-ceosu-bin-zhao-sirket-hisselerinden-95181-dolar-degerinde-alm-yapt-93CH-4204227",
    "kaynak": "Investing TR",
-   "ts": 1798068716000,
+   "ts": 1798074164000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Liberty Media yöneticisi şirkete ait 100.052 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/liberty-media-yoneticisi-sirkete-ait-100052-dolarlk-hisse-satt-93CH-4204180",
+   "baslik": "Consumers Bancorp yöneticisi 2.629 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/consumers-bancorp-yoneticisi-2629-dolarlk-hisse-satn-ald-93CH-4204226",
    "kaynak": "Investing TR",
-   "ts": 1798068690000,
+   "ts": 1798074146000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Cadre Holdings, geçici CFO’sunun ücretini uzatıyor ve ikramiye veriyor",
-   "link": "https://tr.investing.com/news/sec-filings/cadre-holdings-gecici-cfosunun-ucretini-uzatyor-ve-ikramiye-veriyor-93CH-4204179",
+   "baslik": "Jushi Holdings CEO’su 123.000 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/jushi-holdings-ceosu-123000-dolarlk-hisse-satn-ald-93CH-4204225",
    "kaynak": "Investing TR",
-   "ts": 1798068425000,
+   "ts": 1798074130000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Adaptive Biotechnologies yöneticisi 82.025 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/adaptive-biotechnologies-yoneticisi-82025-dolarlk-hisse-satt-93CH-4204224",
+   "kaynak": "Investing TR",
+   "ts": 1798074125000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Vivmark Residential yöneticisi Neithercut, 4,97 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/vivmark-residential-yoneticisi-neithercut-497-milyon-dolarlk-hisse-satt-93CH-4204222",
+   "kaynak": "Investing TR",
+   "ts": 1798073237000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Fastly’nin CTO’su Artur Bergman şirket hisselerinden 388.222 dolar elde etti",
+   "link": "https://tr.investing.com/news/insider-trading-news/fastlynin-ctosu-artur-bergman-sirket-hisselerinden-388222-dolar-elde-etti-93CH-4204221",
+   "kaynak": "Investing TR",
+   "ts": 1798073235000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "NextNRG’nin büyük hissedarı Ezra Jack Cattan 13.224 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/nextnrgnin-buyuk-hissedar-ezra-jack-cattan-13224-dolarlk-hisse-satt-93CH-4204220",
+   "kaynak": "Investing TR",
+   "ts": 1798073206000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "kaynak": "CNBC",
+   "ts": 1798072847000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Aterian, koşullu değer hakkı sahiplerine ikinci nakit ödemeyi duyurdu",
-   "link": "https://tr.investing.com/news/sec-filings/aterian-kosullu-deger-hakk-sahiplerine-ikinci-nakit-odemeyi-duyurdu-93CH-4204178",
-   "kaynak": "Investing TR",
-   "ts": 1798068196000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Pasithea Therapeutics, 29 Aralık’ta 1’e 20 ters hisse senedi bölünmesi uygulayacak",
-   "link": "https://tr.investing.com/news/sec-filings/pasithea-therapeutics-29-aralkta-1e-20-ters-hisse-senedi-bolunmesi-uygulayacak-93CH-4204177",
-   "kaynak": "Investing TR",
-   "ts": 1798067978000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Quantum-Si CEO Jeffrey Hawkins, 35.192 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/quantumsi-ceo-jeffrey-hawkins-35192-dolarlk-hisse-satt-93CH-4204176",
-   "kaynak": "Investing TR",
-   "ts": 1798067856000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
    "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
    "kaynak": "CNBC",
-   "ts": 1798066933000,
+   "ts": 1798072067000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+   "kaynak": "CNBC",
+   "ts": 1798070289000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ABD Başkanı Trump 5 yıllık tarım yasasını imzaladı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi/4169261",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798065662000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -1645,15 +1673,6 @@
    "kaynak": "AA Ekonomi",
    "ts": 1798032923000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-   "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-   "kaynak": "CNBC",
-   "ts": 1798032430000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -2054,24 +2073,6 @@
    "puan": 0
   },
   {
-   "baslik": "Güven endeksi aralıkta inşaat ve hizmet sektöründe arttı, perakende ticarette azaldı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/guven-endeksi-aralikta-insaat-ve-hizmet-sektorunde-artti-perakende-ticarette-azaldi/4168057",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798010742000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "America's relationships and global order will be tested in 2027's electoral supercycle",
-   "link": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
-   "kaynak": "CNBC",
-   "ts": 1798010250000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Sektörel güven hizmet ve inşaatta arttı, perakendede azaldı",
    "link": "https://www.bloomberght.com/sektorel-guven-hizmet-ve-insaatta-artti-perakendede-azaldi-3798586",
    "kaynak": "Bloomberg HT",
@@ -2207,6 +2208,15 @@
    "puan": 0
   },
   {
+   "baslik": "Japan’s megabanks are betting billions on India’s credit boom",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "kaynak": "CNBC",
+   "ts": 1798002459000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
    "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
    "kaynak": "CNBC",
@@ -2247,15 +2257,6 @@
    "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
    "kaynak": "CNBC",
    "ts": 1797983121000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-   "kaynak": "CNBC",
-   "ts": 1797981872000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
