@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-24T19:00:48+00:00",
+ "guncelleme": "2026-12-24T19:54:29+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6134,
-   "degisim": 0.25
+   "deger": 51.5945,
+   "degisim": 0.21
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.2589,
-   "degisim": 0.01
+   "deger": 55.2474,
+   "degisim": -0.01
   },
   {
    "ad": "Gram altın",
-   "deger": 6051.36,
-   "degisim": 1.03
+   "deger": 6049.15,
+   "degisim": 0.99
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48615.72,
-   "degisim": 3.44
+   "deger": 48325.67,
+   "degisim": 2.82
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.74
   },
   "AVAX-USD": {
-   "fiyat": 5.929,
+   "fiyat": 5.893,
    "para": "USD",
-   "degisim": 1.53
+   "degisim": 0.91
   },
   "BIMAS.IS": {
    "fiyat": 394.75,
@@ -69,9 +69,9 @@
    "degisim": 1.15
   },
   "BTC-USD": {
-   "fiyat": 48615.72,
+   "fiyat": 48325.67,
    "para": "USD",
-   "degisim": 3.44
+   "degisim": 2.82
   },
   "CCOLA.IS": {
    "fiyat": 76.4,
@@ -99,14 +99,14 @@
    "degisim": 2.86
   },
   "ETH-USD": {
-   "fiyat": 1545.02,
+   "fiyat": 1532.64,
    "para": "USD",
-   "degisim": 1.37
+   "degisim": 0.56
   },
   "EURTRY=X": {
-   "fiyat": 55.2589,
+   "fiyat": 55.2474,
    "para": "TRY",
-   "degisim": 0.01
+   "degisim": -0.01
   },
   "GARAN.IS": {
    "fiyat": 140.7,
@@ -114,9 +114,9 @@
    "degisim": 1.01
   },
   "GBPTRY=X": {
-   "fiyat": 66.0552,
+   "fiyat": 66.0433,
    "para": "TRY",
-   "degisim": -0.09
+   "degisim": -0.11
   },
   "GC=F": {
    "fiyat": 3646.7,
@@ -159,9 +159,9 @@
    "degisim": 0.81
   },
   "MINA-USD": {
-   "fiyat": 0.03731,
+   "fiyat": 0.036931,
    "para": "USD",
-   "degisim": 2.35
+   "degisim": 1.31
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 60.14,
+   "fiyat": 59.79,
    "para": "USD",
-   "degisim": 1.68
+   "degisim": 1.09
   },
   "THYAO.IS": {
    "fiyat": 340.25,
@@ -209,9 +209,9 @@
    "degisim": -0.21
   },
   "USDTRY=X": {
-   "fiyat": 51.6134,
+   "fiyat": 51.5945,
    "para": "TRY",
-   "degisim": 0.25
+   "degisim": 0.21
   },
   "VEYAS.IS": {
    "fiyat": 94.6,
@@ -219,9 +219,9 @@
    "degisim": 10.0
   },
   "XRP-USD": {
-   "fiyat": 0.8023,
+   "fiyat": 0.7973,
    "para": "USD",
-   "degisim": 3.58
+   "degisim": 2.93
   },
   "XU100.IS": {
    "fiyat": 11094.44,
@@ -244,9 +244,9 @@
    "degisim": 0.63
   },
   "GRAM_ALTIN": {
-   "fiyat": 6051.36,
+   "fiyat": 6049.15,
    "para": "TRY",
-   "degisim": 1.03
+   "degisim": 0.99
   }
  },
  "usdtry_gecmis": {
@@ -1187,9 +1187,45 @@
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
-  "2026-12-24": 51.6132
+  "2026-12-24": 51.5945
  },
  "haberler": [
+  {
+   "baslik": "Bakan Şimşek: Eldeki imkanları büyük oranda emeklilerimiz için seferber edeceğiz",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-eldeki-imkanlari-buyuk-oranda-emeklilerimiz-icin-seferber-edecegiz/4170392",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798139484000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Gold Strike Resources, 1,5 milyon Kanada doları özel yerleşim turunu kapattı",
+   "link": "https://tr.investing.com/news/company-news/gold-strike-resources-15-milyon-kanada-dolar-ozel-yerlesim-turunu-kapatt-93CH-4204651",
+   "kaynak": "Investing TR",
+   "ts": 1798139344000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Sable Offshore, primli özel yerleşimle 101,9 milyon dolar topladı",
+   "link": "https://tr.investing.com/news/company-news/sable-offshore-primli-ozel-yerlesimle-1019-milyon-dolar-toplad-93CH-4204648",
+   "kaynak": "Investing TR",
+   "ts": 1798138899000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
+   "link": "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798138759000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "ABD Başkanı Trump, beyaz yakalı işlerin yurt dışına kaydırılmasına karşı önlem alınmasını istedi",
    "link": "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-beyaz-yakali-islerin-yurt-disina-kaydirilmasina-karsi-onlem-alinmasini-istedi/4170375",
@@ -1333,24 +1369,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "ADT hissesi 52 haftanın en yüksek seviyesi olan 10,00 dolara ulaştı",
-   "link": "https://tr.investing.com/news/company-news/adt-hissesi-52-haftann-en-yuksek-seviyesi-olan-1000-dolara-ulast-93CH-4204631",
-   "kaynak": "Investing TR",
-   "ts": 1798133306000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "MARA Holdings hisseleri neden yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/mara-holdings-hisseleri-neden-yukseliyor-93CH-4204629",
-   "kaynak": "Investing TR",
-   "ts": 1798132369000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Ticaret Bakanlığı'ndan \"Made in EU\" açıklaması: Yol haritası güncelleniyor",
@@ -1866,15 +1884,6 @@
    "puan": 3
   },
   {
-   "baslik": "Trilyon dolarlık yapay zeka yarışında yükselen tahvil faizleri ve gelir endişeleri sektörü zorluyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/trilyon-dolarlik-yapay-zeka-yarisinda-yukselen-tahvil-faizleri-ve-gelir-endiseleri-sektoru-zorluyor/4169528",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798100046000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 4
-  },
-  {
    "baslik": "El Nino'nun küresel ekonomide yol açabileceği kayıp 6 yılda 17,6 trilyon doları bulabilir",
    "link": "https://www.aa.com.tr/tr/ekonomi/el-ninonun-kuresel-ekonomide-yol-acabilecegi-kayip-6-yilda-17-6-trilyon-dolari-bulabilir/4169498",
    "kaynak": "AA Ekonomi",
@@ -2105,15 +2114,6 @@
    "kaynak": "CNBC",
    "ts": 1798063969000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "ABD ile Çin, Busan Mutabakatı'nı 6 ay uzattı",
-   "link": "https://www.bloomberght.com/abd-ile-cin-busan-mutabakati-ni-6-ay-uzatti-3798687",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798063462000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
