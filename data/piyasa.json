@@ -1,19 +1,19 @@
 {
- "guncelleme": "2026-12-24T21:51:01+00:00",
+ "guncelleme": "2026-12-24T22:55:48+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6123,
-   "degisim": 0.25
+   "deger": 51.6111,
+   "degisim": 0.24
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.2211,
-   "degisim": -0.06
+   "deger": 55.2546,
+   "degisim": -0.0
   },
   {
    "ad": "Gram altın",
-   "deger": 6051.23,
+   "deger": 6051.09,
    "degisim": 1.02
   },
   {
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48430.28,
-   "degisim": 3.05
+   "deger": 49197.14,
+   "degisim": 4.68
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.39
   },
   "AVAX-USD": {
-   "fiyat": 5.903,
+   "fiyat": 5.98,
    "para": "USD",
-   "degisim": 1.08
+   "degisim": 2.4
   },
   "BIMAS.IS": {
    "fiyat": 394.75,
@@ -69,9 +69,9 @@
    "degisim": 0.83
   },
   "BTC-USD": {
-   "fiyat": 48430.28,
+   "fiyat": 49197.14,
    "para": "USD",
-   "degisim": 3.05
+   "degisim": 4.68
   },
   "CCOLA.IS": {
    "fiyat": 76.4,
@@ -99,14 +99,14 @@
    "degisim": 3.06
   },
   "ETH-USD": {
-   "fiyat": 1545.32,
+   "fiyat": 1562.13,
    "para": "USD",
-   "degisim": 1.39
+   "degisim": 2.49
   },
   "EURTRY=X": {
-   "fiyat": 55.2211,
+   "fiyat": 55.2546,
    "para": "TRY",
-   "degisim": -0.06
+   "degisim": -0.0
   },
   "GARAN.IS": {
    "fiyat": 140.7,
@@ -114,9 +114,9 @@
    "degisim": 0.5
   },
   "GBPTRY=X": {
-   "fiyat": 66.0179,
+   "fiyat": 66.0086,
    "para": "TRY",
-   "degisim": -0.14
+   "degisim": -0.16
   },
   "GC=F": {
    "fiyat": 3646.7,
@@ -159,9 +159,9 @@
    "degisim": 0.45
   },
   "MINA-USD": {
-   "fiyat": 0.037042,
+   "fiyat": 0.037562,
    "para": "USD",
-   "degisim": 1.62
+   "degisim": 3.04
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 60.22,
+   "fiyat": 61.08,
    "para": "USD",
-   "degisim": 1.82
+   "degisim": 3.27
   },
   "THYAO.IS": {
    "fiyat": 340.25,
@@ -209,9 +209,9 @@
    "degisim": -1.14
   },
   "USDTRY=X": {
-   "fiyat": 51.6123,
+   "fiyat": 51.6111,
    "para": "TRY",
-   "degisim": 0.25
+   "degisim": 0.24
   },
   "VEYAS.IS": {
    "fiyat": 94.6,
@@ -219,9 +219,9 @@
    "degisim": 18.18
   },
   "XRP-USD": {
-   "fiyat": 0.7964,
+   "fiyat": 0.8116,
    "para": "USD",
-   "degisim": 2.82
+   "degisim": 4.78
   },
   "XU100.IS": {
    "fiyat": 11094.44,
@@ -244,7 +244,7 @@
    "degisim": 0.63
   },
   "GRAM_ALTIN": {
-   "fiyat": 6051.23,
+   "fiyat": 6051.09,
    "para": "TRY",
    "degisim": 1.02
   }
@@ -1187,9 +1187,72 @@
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
-  "2026-12-24": 51.613
+  "2026-12-24": 51.611
  },
  "haberler": [
+  {
+   "baslik": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "kaynak": "CNBC",
+   "ts": 1798151823000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Business is booming in the year-round Christmas town",
+   "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+   "kaynak": "CNBC",
+   "ts": 1798151724000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Resmi Gazete'de bugün (25.12.2026)",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-25122026-3798800",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798151329000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Citi, Celsius’un fiyat hedefini 48 dolara yükseltti",
+   "link": "https://tr.investing.com/news/stock-market-news/citi-celsiusun-fiyat-hedefini-48-dolara-yukseltti-4204658",
+   "kaynak": "Investing TR",
+   "ts": 1798150537000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Enerji iletim yatırımlarının aksamaması için genelge yayımlandı",
+   "link": "https://www.bloomberght.com/enerji-iletim-yatirimlarinin-aksamamasi-icin-genelge-yayimlandi-3798799",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798150298000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Western Gold ilk dilimi kapattı, 1,56 milyon CAD topladı",
+   "link": "https://tr.investing.com/news/company-news/western-gold-ilk-dilimi-kapatt-156-milyon-cad-toplad-93CH-4204656",
+   "kaynak": "Investing TR",
+   "ts": 1798149923000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Tesla, ilk Cybercab aracını özel bir müşteriye teslim etti",
+   "link": "https://www.bloomberght.com/tesla-ilk-cybercab-aracini-ozel-bir-musteriye-teslim-etti-3798798",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798148694000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Tüketici hakem heyeti başvuru sınırı artırıldı",
    "link": "https://www.bloomberght.com/tuketici-hakem-heyeti-basvuru-siniri-artirildi-3798797",
@@ -1207,15 +1270,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "kaynak": "CNBC",
-   "ts": 1798147417000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "İkinci el araç satışında 6 ay şartı 4 aya indirildi, kilometre sınırı kaldırıldı",
@@ -1398,24 +1452,6 @@
    "puan": 0
   },
   {
-   "baslik": "UnitedHealthcare ve Jefferson Health yeni ağ anlaşması imzaladı",
-   "link": "https://tr.investing.com/news/company-news/unitedhealthcare-ve-jefferson-health-yeni-ag-anlasmas-imzalad-93CH-4204634",
-   "kaynak": "Investing TR",
-   "ts": 1798133601000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Thermo Fisher Scientific hissesi 727,58 dolarlık rekor seviyeye ulaştı",
-   "link": "https://tr.investing.com/news/company-news/thermo-fisher-scientific-hissesi-72758-dolarlk-rekor-seviyeye-ulast-93CH-4204632",
-   "kaynak": "Investing TR",
-   "ts": 1798133399000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Ticaret Bakanlığı'ndan \"Made in EU\" açıklaması: Yol haritası güncelleniyor",
    "link": "https://www.bloomberght.com/ticaret-bakanligi-ndan-made-in-eu-aciklamasi-yol-haritasi-guncelleniyor-3798779",
    "kaynak": "Bloomberg HT",
@@ -1468,15 +1504,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Business is booming in the year-round Christmas town",
-   "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-   "kaynak": "CNBC",
-   "ts": 1798128481000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "İran: Saldırılara coğrafi sınır gözetmeden karşılık vereceğiz",
@@ -2068,33 +2095,6 @@
    "link": "https://www.bloomberght.com/benzine-zam-yapildi-3798695",
    "kaynak": "Bloomberg HT",
    "ts": 1798090790000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Otomotivde büyük birleşme yeniden canlandı",
-   "link": "https://www.bloomberght.com/otomotivde-buyuk-birlesme-yeniden-canlandi-3798693",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798090295000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çin'den ABD'ye çip kısıtlamaları nedeniyle misilleme tehdidi",
-   "link": "https://www.bloomberght.com/cinden-abdye-cip-kisitlamalari-nedeniyle-misilleme-tehdidi-3798692",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798089760000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Küresel piyasalara ABD verileri desteği",
-   "link": "https://www.bloomberght.com/kuresel-piyasalara-abd-verileri-destegi-3798691",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798089424000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
