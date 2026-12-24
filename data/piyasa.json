@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-24T19:54:29+00:00",
+ "guncelleme": "2026-12-24T20:54:24+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.5945,
-   "degisim": 0.21
+   "deger": 51.6129,
+   "degisim": 0.25
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.2474,
+   "deger": 55.2489,
    "degisim": -0.01
   },
   {
    "ad": "Gram altın",
-   "deger": 6049.15,
-   "degisim": 0.99
+   "deger": 6051.3,
+   "degisim": 1.03
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48325.67,
-   "degisim": 2.82
+   "deger": 48403.63,
+   "degisim": 2.99
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.74
   },
   "AVAX-USD": {
-   "fiyat": 5.893,
+   "fiyat": 5.904,
    "para": "USD",
-   "degisim": 0.91
+   "degisim": 1.1
   },
   "BIMAS.IS": {
    "fiyat": 394.75,
@@ -69,9 +69,9 @@
    "degisim": 1.15
   },
   "BTC-USD": {
-   "fiyat": 48325.67,
+   "fiyat": 48403.63,
    "para": "USD",
-   "degisim": 2.82
+   "degisim": 2.99
   },
   "CCOLA.IS": {
    "fiyat": 76.4,
@@ -99,12 +99,12 @@
    "degisim": 2.86
   },
   "ETH-USD": {
-   "fiyat": 1532.64,
+   "fiyat": 1542.64,
    "para": "USD",
-   "degisim": 0.56
+   "degisim": 1.22
   },
   "EURTRY=X": {
-   "fiyat": 55.2474,
+   "fiyat": 55.2489,
    "para": "TRY",
    "degisim": -0.01
   },
@@ -114,9 +114,9 @@
    "degisim": 1.01
   },
   "GBPTRY=X": {
-   "fiyat": 66.0433,
+   "fiyat": 66.0217,
    "para": "TRY",
-   "degisim": -0.11
+   "degisim": -0.14
   },
   "GC=F": {
    "fiyat": 3646.7,
@@ -159,9 +159,9 @@
    "degisim": 0.81
   },
   "MINA-USD": {
-   "fiyat": 0.036931,
+   "fiyat": 0.037042,
    "para": "USD",
-   "degisim": 1.31
+   "degisim": 1.62
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 59.79,
+   "fiyat": 60.16,
    "para": "USD",
-   "degisim": 1.09
+   "degisim": 1.72
   },
   "THYAO.IS": {
    "fiyat": 340.25,
@@ -209,9 +209,9 @@
    "degisim": -0.21
   },
   "USDTRY=X": {
-   "fiyat": 51.5945,
+   "fiyat": 51.6129,
    "para": "TRY",
-   "degisim": 0.21
+   "degisim": 0.25
   },
   "VEYAS.IS": {
    "fiyat": 94.6,
@@ -219,9 +219,9 @@
    "degisim": 10.0
   },
   "XRP-USD": {
-   "fiyat": 0.7973,
+   "fiyat": 0.7974,
    "para": "USD",
-   "degisim": 2.93
+   "degisim": 2.95
   },
   "XU100.IS": {
    "fiyat": 11094.44,
@@ -244,9 +244,9 @@
    "degisim": 0.63
   },
   "GRAM_ALTIN": {
-   "fiyat": 6049.15,
+   "fiyat": 6051.3,
    "para": "TRY",
-   "degisim": 0.99
+   "degisim": 1.03
   }
  },
  "usdtry_gecmis": {
@@ -1187,9 +1187,18 @@
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
-  "2026-12-24": 51.5945
+  "2026-12-24": 51.5943
  },
  "haberler": [
+  {
+   "baslik": "Şimşek: Gelir vergisi, kurumlar vergisi ve KDV'de artış olmayacak",
+   "link": "https://www.bloomberght.com/simsek-gelir-vergisi-kurumlar-vergisi-ve-kdv-de-artis-olmayacak-3798794",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798142549000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Bakan Şimşek: Eldeki imkanları büyük oranda emeklilerimiz için seferber edeceğiz",
    "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-eldeki-imkanlari-buyuk-oranda-emeklilerimiz-icin-seferber-edecegiz/4170392",
@@ -2080,15 +2089,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 5
-  },
-  {
-   "baslik": "Petrolde Hürmüz'deki gelişmelerle yatay seyir",
-   "link": "https://www.bloomberght.com/petrolde-hurmuzdeki-gelismelerle-yatay-seyir-3798688",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798088356000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
