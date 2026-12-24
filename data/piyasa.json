@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-24T03:01:44+00:00",
+ "guncelleme": "2026-12-24T04:03:48+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6269,
-   "degisim": 0.27
+   "deger": 51.606,
+   "degisim": 0.23
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1828,
-   "degisim": -0.13
+   "deger": 55.1629,
+   "degisim": -0.17
   },
   {
    "ad": "Gram altın",
-   "deger": 6055.1,
-   "degisim": 1.09
+   "deger": 6053.32,
+   "degisim": 1.06
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47122.52,
-   "degisim": -1.79
+   "deger": 47114.92,
+   "degisim": -1.81
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 0.14
   },
   "AVAX-USD": {
-   "fiyat": 5.842,
+   "fiyat": 5.821,
    "para": "USD",
-   "degisim": 0.39
+   "degisim": 0.03
   },
   "BIMAS.IS": {
    "fiyat": 390.25,
@@ -69,9 +69,9 @@
    "degisim": -1.89
   },
   "BTC-USD": {
-   "fiyat": 47122.52,
+   "fiyat": 47114.92,
    "para": "USD",
-   "degisim": -1.79
+   "degisim": -1.81
   },
   "CCOLA.IS": {
    "fiyat": 76.45,
@@ -99,14 +99,14 @@
    "degisim": 0.99
   },
   "ETH-USD": {
-   "fiyat": 1532.89,
+   "fiyat": 1527.4,
    "para": "USD",
-   "degisim": -0.78
+   "degisim": -1.14
   },
   "EURTRY=X": {
-   "fiyat": 55.1828,
+   "fiyat": 55.1629,
    "para": "TRY",
-   "degisim": -0.13
+   "degisim": -0.17
   },
   "GARAN.IS": {
    "fiyat": 139.3,
@@ -114,14 +114,14 @@
    "degisim": -1.07
   },
   "GBPTRY=X": {
-   "fiyat": 65.8832,
+   "fiyat": 65.9387,
    "para": "TRY",
-   "degisim": -0.35
+   "degisim": -0.26
   },
   "GC=F": {
-   "fiyat": 3648.0,
+   "fiyat": 3648.4,
    "para": "USD",
-   "degisim": 0.81
+   "degisim": 0.82
   },
   "GDXW": {
    "fiyat": 29.0218,
@@ -159,9 +159,9 @@
    "degisim": -2.18
   },
   "MINA-USD": {
-   "fiyat": 0.036179,
+   "fiyat": 0.03615,
    "para": "USD",
-   "degisim": -3.99
+   "degisim": -4.06
   },
   "MSFT": {
    "fiyat": 460.21,
@@ -189,9 +189,9 @@
    "degisim": 5.96
   },
   "SOL-USD": {
-   "fiyat": 59.08,
+   "fiyat": 59.02,
    "para": "USD",
-   "degisim": -2.2
+   "degisim": -2.3
   },
   "THYAO.IS": {
    "fiyat": 339.0,
@@ -209,9 +209,9 @@
    "degisim": -0.57
   },
   "USDTRY=X": {
-   "fiyat": 51.6269,
+   "fiyat": 51.606,
    "para": "TRY",
-   "degisim": 0.27
+   "degisim": 0.23
   },
   "VEYAS.IS": {
    "fiyat": 86.0,
@@ -219,9 +219,9 @@
    "degisim": 3.99
   },
   "XRP-USD": {
-   "fiyat": 0.7755,
+   "fiyat": 0.7789,
    "para": "USD",
-   "degisim": -0.5
+   "degisim": -0.07
   },
   "XU100.IS": {
    "fiyat": 10949.43,
@@ -244,9 +244,9 @@
    "degisim": 1.14
   },
   "GRAM_ALTIN": {
-   "fiyat": 6055.1,
+   "fiyat": 6053.32,
    "para": "TRY",
-   "degisim": 1.09
+   "degisim": 1.06
   }
  },
  "usdtry_gecmis": {
@@ -1187,9 +1187,63 @@
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
-  "2026-12-24": 51.6271
+  "2026-12-24": 51.6061
  },
  "haberler": [
+  {
+   "baslik": "Fortescue hisseleri neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/fortescue-hisseleri-neden-bugun-yukseliyor-93CH-4204262",
+   "kaynak": "Investing TR",
+   "ts": 1798083978000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "OpenAI, deneysel yapay zeka kullanımını daha sıkı kısıtlamalarla yeniden başlatıyor",
+   "link": "https://tr.investing.com/news/stock-market-news/openai-deneysel-yapay-zeka-kullanmn-daha-sk-kstlamalarla-yeniden-baslatyor-4204261",
+   "kaynak": "Investing TR",
+   "ts": 1798083680000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Altın fiyatları karışık seyretti: ABD harcama verileri ve Fed belirsizliği yatırımcıları temkinli tutuyor",
+   "link": "https://tr.investing.com/news/commodities-news/altn-fiyatlar-karsk-seyretti-abd-harcama-verileri-ve-fed-belirsizligi-yatrmclar-temkinli-tutuyor-4204258",
+   "kaynak": "Investing TR",
+   "ts": 1798083482000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "ABD-Çin ticaret ateşkesinin uzatılması Asya borsalarını yükseltti",
+   "link": "https://tr.investing.com/news/stock-market-news/abdcin-ticaret-ateskesinin-uzatlmas-asya-borsalarn-yukseltti-4204256",
+   "kaynak": "Investing TR",
+   "ts": 1798081375000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Dianthus Therapeutics CEO’su 20,3 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/dianthus-therapeutics-ceosu-203-milyon-dolarlk-hisse-satt-93CH-4204254",
+   "kaynak": "Investing TR",
+   "ts": 1798081353000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Jonathan M. Rothberg, Butterfly Network hisselerinde 2 milyon dolarlık satış gerçekleştirdi",
+   "link": "https://tr.investing.com/news/insider-trading-news/jonathan-m-rothberg-butterfly-network-hisselerinde-2-milyon-dolarlk-sats-gerceklestirdi-93CH-4204253",
+   "kaynak": "Investing TR",
+   "ts": 1798080435000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "NightFood Holdings CEO, hisse başına 0,01 dolar ödeyerek tercihli hisse senedi satın aldı",
    "link": "https://tr.investing.com/news/insider-trading-news/nightfood-holdings-ceo-hisse-basna-001-dolar-odeyerek-tercihli-hisse-senedi-satn-ald-93CH-4204252",
@@ -1225,60 +1279,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Dell yönetim kurulu üyesi Radakovich, 684.730 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dell-yonetim-kurulu-uyesi-radakovich-684730-dolarlk-hisse-satt-93CH-4204247",
-   "kaynak": "Investing TR",
-   "ts": 1798075938000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Beta Bionics’in ticari direktörü 30.279 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/beta-bionicsin-ticari-direktoru-30279-dolarlk-hisse-satt-93CH-4204246",
-   "kaynak": "Investing TR",
-   "ts": 1798075928000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Axogen yöneticisi şirkete ait 1,42 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/axogen-yoneticisi-sirkete-ait-142-milyon-dolarlk-hisse-satt-93CH-4204245",
-   "kaynak": "Investing TR",
-   "ts": 1798075927000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Lamar Advertising yöneticisi 455.700 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lamar-advertising-yoneticisi-455700-dolarlk-hisse-satt-93CH-4204244",
-   "kaynak": "Investing TR",
-   "ts": 1798075918000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Frequency Electronics yöneticisi 952.333 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/frequency-electronics-yoneticisi-952333-dolarlk-hisse-satt-93CH-4204243",
-   "kaynak": "Investing TR",
-   "ts": 1798075917000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Eric L. Oliver, San Juan Basin Royalty Trust birimlerinde 231.525 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/eric-l-oliver-san-juan-basin-royalty-trust-birimlerinde-231525-dolar-degerinde-alm-yapt-93CH-4204242",
-   "kaynak": "Investing TR",
-   "ts": 1798075894000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
