@@ -1,8 +1,8 @@
 {
  "baslangic": "2026-12-09",
  "sermaye": 1000.0,
- "nakit": 827.386587715041,
- "ozkaynak": 981.35,
+ "nakit": 858.9087512958874,
+ "ozkaynak": 972.36,
  "zirve": 1061.8,
  "durduruldu": false,
  "kurallar": {
@@ -34,7 +34,7 @@
    "risk_oran": 0.015,
    "kaldirac": 6,
    "giris": 60.30098889877045,
-   "guncel": 61.220001220703125,
+   "guncel": 61.34000015258789,
    "miktar": 4.045846423055706,
    "marjin": 40.661423373802045,
    "zararKes": 62.66789621802137,
@@ -43,10 +43,10 @@
    "risk_usd": 15.3,
    "tasfiye": 70.8055,
    "acilis": "2026-12-09T21:17:34+00:00",
-   "son_kontrol": 1798060500000,
+   "son_kontrol": 1798123500000,
    "son_fonlama": 1796851054543,
    "gider": 0.12198427012140613,
-   "kz_usd": -3.84,
+   "kz_usd": -4.33,
    "gerekce": "Günlük grafikte 55 günün dibi (63.29) kırıldı; fiyat 200 günlük ortalamanın (73.14) altında, 50 günlük ortalama 200'ün altında → güçlü düşüş trendi. Pozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -93,7 +93,7 @@
    "risk_oran": 0.015,
    "kaldirac": 5,
    "giris": 208.10000610351562,
-   "guncel": 205.05999755859375,
+   "guncel": 209.3699951171875,
    "miktar": 0.6634373845187832,
    "marjin": 27.612264753531843,
    "zararKes": 221.48910340727917,
@@ -102,10 +102,10 @@
    "risk_usd": 14.71,
    "tasfiye": 245.558007,
    "acilis": "2026-12-10T05:48:22+00:00",
-   "son_kontrol": 1798060500000,
+   "son_kontrol": 1798123500000,
    "son_fonlama": 1796881702087,
    "gider": 0.06903066188382961,
-   "kz_usd": 1.95,
+   "kz_usd": -0.91,
    "gerekce": "Günlük grafikte 55 günün dibi (213.4) kırıldı; fiyat 200 günlük ortalamanın (253.8) altında, 50 günlük ortalama 200'ün altında → güçlü düşüş trendi. Pozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -135,65 +135,6 @@
    "hedef_surum": 2
   },
   {
-   "id": "JPM-1797120695944",
-   "sembol": "JPM",
-   "ad": "JPMorgan",
-   "yon": "short",
-   "acilis_ms": 1797120695944,
-   "en_iyi": 288.0899963378906,
-   "en_kotu": 309.6650085449219,
-   "ozkaynak_once": 1022.52,
-   "risk_oran": 0.015,
-   "kaldirac": 9,
-   "giris": 296.5176368166283,
-   "guncel": 308.989990234375,
-   "miktar": 1.6830882702961627,
-   "marjin": 55.45170627355607,
-   "zararKes": 310.45281684476316,
-   "ilkStop": 321.53567765221146,
-   "hedef": 282.868141,
-   "risk_usd": 25.46,
-   "tasfiye": 333.189993,
-   "acilis": "2026-12-13T00:11:35+00:00",
-   "son_kontrol": 1798060500000,
-   "son_fonlama": 1797120695944,
-   "gider": 0.24953267823100234,
-   "kz_usd": -21.24,
-   "gerekce": "Günlük grafikte 55 günün dibi (303) kırıldı; fiyat 200 günlük ortalamanın (328.6) altında, 50 günlük ortalama 200'ün altında → düşüş trendi.\nTalep/arz: son 20 günde para akışı hacmin %-34,0'i (satıcılar baskın); MACD histogramı -1.5 (güçleniyor); RSI 30.\nPozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
-   "kaynak": "strateji",
-   "strateji": "gunluk",
-   "son_ekleme": 290.4100036621094,
-   "eklemeler": [
-    {
-     "fiyat": 290.4100036621094,
-     "miktar": 0.8600543424271939,
-     "zaman": "2026-12-16T14:12:36+00:00"
-    }
-   ],
-   "birim_risk": 15.34,
-   "atr": 7.454273502290843,
-   "cikis": {
-    "ad": "destek_don_iz2",
-    "hedef": "destek",
-    "mom": true,
-    "iz2": 2.0
-   },
-   "iz": 3.0,
-   "hedefler": [
-    {
-     "ad": "Hedef 1 (destek)",
-     "fiyat": 282.868141,
-     "oran": 0.4
-    },
-    {
-     "ad": "Hedef 2 (sonraki destek)",
-     "fiyat": 251.791996,
-     "oran": 0.5
-    }
-   ],
-   "hedef_surum": 2
-  },
-  {
    "id": "CRM-1797120695944",
    "sembol": "CRM",
    "ad": "Salesforce",
@@ -205,7 +146,7 @@
    "risk_oran": 0.011843467143349018,
    "kaldirac": 4,
    "giris": 159.7519164124053,
-   "guncel": 153.8000030517578,
+   "guncel": 156.14999389648438,
    "miktar": 1.153437829229987,
    "marjin": 46.06597592051377,
    "zararKes": 179.8620214334429,
@@ -214,10 +155,10 @@
    "risk_usd": 23.2,
    "tasfiye": 201.573754,
    "acilis": "2026-12-13T00:11:35+00:00",
-   "son_kontrol": 1798060500000,
+   "son_kontrol": 1798123500000,
    "son_fonlama": 1797120695944,
    "gider": 0.09213195184102754,
-   "kz_usd": 6.77,
+   "kz_usd": 4.06,
    "gerekce": "Günlük grafikte 55 günün dibi (166.9) kırıldı; fiyat 200 günlük ortalamanın (208.8) altında, 50 günlük ortalama 200'ün altında → düşüş trendi.\nTalep/arz: son 20 günde para akışı hacmin %-18,5'i (satıcılar baskın); MACD histogramı -1.3 (güçleniyor); RSI 24.\nPozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -254,6 +195,43 @@
   }
  ],
  "kapali": [
+  {
+   "id": "JPM-1797120695944",
+   "sembol": "JPM",
+   "ad": "JPMorgan",
+   "yon": "short",
+   "kaldirac": 9,
+   "giris": 296.5176368166283,
+   "miktar": 1.6830882702961627,
+   "marjin": 55.45170627355607,
+   "ilkStop": 321.53567765221146,
+   "zararKes": 310.45281684476316,
+   "hedef": 282.868141,
+   "risk_usd": 25.46,
+   "acilis": "2026-12-13T00:11:35+00:00",
+   "gerekce": "Günlük grafikte 55 günün dibi (303) kırıldı; fiyat 200 günlük ortalamanın (328.6) altında, 50 günlük ortalama 200'ün altında → düşüş trendi.\nTalep/arz: son 20 günde para akışı hacmin %-34,0'i (satıcılar baskın); MACD histogramı -1.5 (güçleniyor); RSI 30.\nPozisyon trend sürdükçe tutulur, fiyat 1 ATR ilerledikçe büyütülür; çıkış 3 ATR iz süren stop ile.",
+   "kaynak": "strateji",
+   "strateji": "gunluk",
+   "eklemeler": [
+    {
+     "fiyat": 290.4100036621094,
+     "miktar": 0.8600543424271939,
+     "zaman": "2026-12-16T14:12:36+00:00"
+    }
+   ],
+   "en_iyi": 288.0899963378906,
+   "en_kotu": 311.1650085449219,
+   "cikis": 310.5799865722656,
+   "neden": "zarar-kes",
+   "kapanis": "2026-12-24T14:30:00+00:00",
+   "sonuc_usd": -24.18,
+   "brut_usd": -23.67,
+   "gider_usd": 0.51,
+   "sonuc_r": -0.95,
+   "sonuc_yuzde": -43.6,
+   "sure_saat": 278.3,
+   "ozkaynak_sonra": 975.07
+  },
   {
    "id": "BAC-1797023693864",
    "sembol": "BAC",
@@ -504,7 +482,7 @@
   },
   {
    "tarih": "2026-12-24",
-   "ozkaynak": 981.35
+   "ozkaynak": 972.36
   }
  ],
  "notlar": [
@@ -527,7 +505,7 @@
  ],
  "islenen_emirler": [],
  "gider": {
-  "komisyon": 2.8375894797281997,
+  "komisyon": 3.0989562459224596,
   "fonlama": 0.05291395942737341
  },
  "bakilan": [
@@ -1132,7 +1110,7 @@
   "XRPUSDT:1798117200000",
   "DOGEUSDT:1798117200000"
  ],
- "guncelleme": "2026-12-24T14:02:06+00:00",
+ "guncelleme": "2026-12-24T14:54:02+00:00",
  "fiyatlar": {
   "BTCUSDT": 48538.96,
   "ETHUSDT": 1565.76,
@@ -1168,7 +1146,7 @@
   "AVGO": 399.649994,
   "NFLX": 64.75,
   "COST": 1046.569946,
-  "JPM": 308.98999,
+  "JPM": 311.079987,
   "V": 440.76001,
   "MA": 673.369995,
   "UNH": 346.309998,
@@ -1178,14 +1156,14 @@
   "BAC": 46.889999,
   "WMT": 123.349998,
   "ORCL": 117.82,
-  "CRM": 153.800003,
-  "ADBE": 205.059998,
+  "CRM": 156.149994,
+  "ADBE": 209.369995,
   "INTC": 58.0,
   "QCOM": 164.190002,
   "MU": 771.030029,
   "PLTR": 207.830002,
   "MSTR": 61.41,
-  "UBER": 61.220001,
+  "UBER": 61.34,
   "SHOP": 178.479996,
   "TLT": 79.889999,
   "XLE": 61.540001,
@@ -1195,6 +1173,6 @@
  },
  "strateji_surum": 2,
  "marjin_surum": 2,
- "risk_seviyesi": 22.1,
+ "risk_seviyesi": 14.3,
  "cikis_surum": 2
 }
