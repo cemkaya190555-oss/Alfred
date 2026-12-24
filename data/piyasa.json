@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-24T05:06:07+00:00",
+ "guncelleme": "2026-12-24T06:00:20+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6228,
+   "deger": 51.6231,
    "degisim": 0.27
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1536,
-   "degisim": -0.18
+   "deger": 55.1883,
+   "degisim": -0.12
   },
   {
    "ad": "Gram altın",
-   "deger": 6070.56,
-   "degisim": 1.35
+   "deger": 6076.4,
+   "degisim": 1.44
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47136.62,
-   "degisim": -1.76
+   "deger": 47655.4,
+   "degisim": -0.68
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 0.14
   },
   "AVAX-USD": {
-   "fiyat": 5.802,
+   "fiyat": 5.858,
    "para": "USD",
-   "degisim": -0.3
+   "degisim": 0.66
   },
   "BIMAS.IS": {
    "fiyat": 390.25,
@@ -69,9 +69,9 @@
    "degisim": -1.89
   },
   "BTC-USD": {
-   "fiyat": 47136.62,
+   "fiyat": 47655.4,
    "para": "USD",
-   "degisim": -1.76
+   "degisim": -0.68
   },
   "CCOLA.IS": {
    "fiyat": 76.45,
@@ -99,14 +99,14 @@
    "degisim": 0.99
   },
   "ETH-USD": {
-   "fiyat": 1530.25,
+   "fiyat": 1541.46,
    "para": "USD",
-   "degisim": -0.96
+   "degisim": -0.23
   },
   "EURTRY=X": {
-   "fiyat": 55.1536,
+   "fiyat": 55.1883,
    "para": "TRY",
-   "degisim": -0.18
+   "degisim": -0.12
   },
   "GARAN.IS": {
    "fiyat": 139.3,
@@ -114,14 +114,14 @@
    "degisim": -1.07
   },
   "GBPTRY=X": {
-   "fiyat": 65.9243,
+   "fiyat": 65.9373,
    "para": "TRY",
-   "degisim": -0.29
+   "degisim": -0.27
   },
   "GC=F": {
-   "fiyat": 3657.6,
+   "fiyat": 3661.1,
    "para": "USD",
-   "degisim": 1.08
+   "degisim": 1.17
   },
   "GDXW": {
    "fiyat": 29.0218,
@@ -159,9 +159,9 @@
    "degisim": -2.18
   },
   "MINA-USD": {
-   "fiyat": 0.036192,
+   "fiyat": 0.036666,
    "para": "USD",
-   "degisim": -3.95
+   "degisim": -2.69
   },
   "MSFT": {
    "fiyat": 460.21,
@@ -189,9 +189,9 @@
    "degisim": 5.96
   },
   "SOL-USD": {
-   "fiyat": 59.09,
+   "fiyat": 59.51,
    "para": "USD",
-   "degisim": -2.18
+   "degisim": -1.49
   },
   "THYAO.IS": {
    "fiyat": 339.0,
@@ -209,7 +209,7 @@
    "degisim": -0.57
   },
   "USDTRY=X": {
-   "fiyat": 51.6228,
+   "fiyat": 51.6231,
    "para": "TRY",
    "degisim": 0.27
   },
@@ -219,9 +219,9 @@
    "degisim": 3.99
   },
   "XRP-USD": {
-   "fiyat": 0.7803,
+   "fiyat": 0.784,
    "para": "USD",
-   "degisim": 0.11
+   "degisim": 0.59
   },
   "XU100.IS": {
    "fiyat": 10949.43,
@@ -244,9 +244,9 @@
    "degisim": 1.14
   },
   "GRAM_ALTIN": {
-   "fiyat": 6070.56,
+   "fiyat": 6076.4,
    "para": "TRY",
-   "degisim": 1.35
+   "degisim": 1.44
   }
  },
  "usdtry_gecmis": {
@@ -1187,9 +1187,126 @@
   "2026-12-21": 51.3191,
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
-  "2026-12-24": 51.6231
+  "2026-12-24": 51.6029
  },
  "haberler": [
+  {
+   "baslik": "ABD'den Avrupa'ya LNG'de 13 yıllık büyük plan",
+   "link": "https://www.bloomberght.com/abd-den-avrupaya-lng-de-13-yillik-buyuk-plan-3798696",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798091061000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Benzine zam yapıldı",
+   "link": "https://www.bloomberght.com/benzine-zam-yapildi-3798695",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798090790000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Ekonomi ve siyaset gündemi- 24 Aralık 2026",
+   "link": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-24-aralik-2026-3798694",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798090459000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Otomotivde büyük birleşme yeniden canlandı",
+   "link": "https://www.bloomberght.com/otomotivde-buyuk-birlesme-yeniden-canlandi-3798693",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798090295000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Toyota’nın küresel satışları 10. kez üst üste düştü",
+   "link": "https://tr.investing.com/news/stock-market-news/toyotann-kuresel-satslar-10-kez-ust-uste-dustu-4204272",
+   "kaynak": "Investing TR",
+   "ts": 1798089815000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çin'den ABD'ye çip kısıtlamaları nedeniyle misilleme tehdidi",
+   "link": "https://www.bloomberght.com/cinden-abdye-cip-kisitlamalari-nedeniyle-misilleme-tehdidi-3798692",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798089760000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "kaynak": "CNBC",
+   "ts": 1798089474000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Küresel piyasalara ABD verileri desteği",
+   "link": "https://www.bloomberght.com/kuresel-piyasalara-abd-verileri-destegi-3798691",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798089424000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "OpenAI CEO'su Altman'dan yapay zekaya federal düzenleme çağrısı",
+   "link": "https://www.bloomberght.com/openai-ceo-su-altman-dan-yapay-zekaya-federal-duzenleme-cagrisi-3798690",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798089158000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "ABD verileri sonrası Fed'den faiz artışı beklentisi korunuyor",
+   "link": "https://www.bloomberght.com/abd-verileri-sonrasi-fedden-faiz-artisi-beklentisi-korunuyor-3798689",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798089158000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Nissan hisseleri Honda birleşmesi ve Toyota iş birliği haberleriyle yüzde 13 yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/nissan-hisseleri-honda-birlesmesi-ve-toyota-is-birligi-haberleriyle-yuzde-13-yukseldi-4204269",
+   "kaynak": "Investing TR",
+   "ts": 1798089036000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Petrolde Hürmüz'deki gelişmelerle yatay seyir",
+   "link": "https://www.bloomberght.com/petrolde-hurmuzdeki-gelismelerle-yatay-seyir-3798688",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798088356000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Dolar geriledi, Asya para birimleri yükseldi; won ve yuan öne çıktı",
+   "link": "https://tr.investing.com/news/forex-news/dolar-geriledi-asya-para-birimleri-yukseldi-won-ve-yuan-one-ckt-4204267",
+   "kaynak": "Investing TR",
+   "ts": 1798088215000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
   {
    "baslik": "Sam Altman ABD’de yapay zeka düzenleyicisi kurulmasını istedi; OpenAI model geliştirmeyi yavaşlattı",
    "link": "https://tr.investing.com/news/stock-market-news/sam-altman-abdde-yapay-zeka-duzenleyicisi-kurulmasn-istedi-openai-model-gelistirmeyi-yavaslatt-4204265",
@@ -1252,33 +1369,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "NightFood Holdings CEO, hisse başına 0,01 dolar ödeyerek tercihli hisse senedi satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/nightfood-holdings-ceo-hisse-basna-001-dolar-odeyerek-tercihli-hisse-senedi-satn-ald-93CH-4204252",
-   "kaynak": "Investing TR",
-   "ts": 1798079517000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "eBay CEO Jamie Iannone, 2,69 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ebay-ceo-jamie-iannone-269-milyon-dolarlk-hisse-satt-93CH-4204251",
-   "kaynak": "Investing TR",
-   "ts": 1798078644000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Orta Doğu riskleri ve güçlü arz dengesi petrol fiyatlarını baskı altında tutuyor",
-   "link": "https://tr.investing.com/news/commodities-news/orta-dogu-riskleri-ve-guclu-arz-dengesi-petrol-fiyatlarn-bask-altnda-tutuyor-4204249",
-   "kaynak": "Investing TR",
-   "ts": 1798077744000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
@@ -2127,87 +2217,6 @@
    "puan": 1
   },
   {
-   "baslik": "Yapay zekâ sektöründe yönetim ve güvenlikte yeni endişeler",
-   "link": "https://www.bloomberght.com/yapay-zek-sektorunde-yonetim-ve-guvenlik-endiseleri-3798565",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798004905000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Küresel piyasalarda yeniden satış dalgası",
-   "link": "https://www.bloomberght.com/kuresel-piyasalarda-yeniden-satis-dalgasi-3798564",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798004723000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çip ihracatı kısıtlamaları Trump'ı ikilemde bıraktı",
-   "link": "https://www.bloomberght.com/cip-ihracati-kisitlamalari-trumpi-ikilemde-birakti-3798563",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798004360000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Anthropic'in kuantum araştırması Bitcoin'e ralli yaptırdı",
-   "link": "https://www.bloomberght.com/anthropicin-kuantum-arastirmasi-bitcoine-ralli-yaptirdi-3798562",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798004136000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Petrol fiyatları Trump'ın yeni İran açıklamalarıyla geriledi",
-   "link": "https://www.bloomberght.com/petrol-fiyatlari-trump-in-yeni-iran-aciklamalariyla-geriledi-3798561",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798003667000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Trump: İran'la ilgili acil bir plan yok",
-   "link": "https://www.bloomberght.com/trump-iran-la-ilgili-acil-bir-plan-yok-3798560",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798003626000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Japonya'da rekor bütçe teklifi",
-   "link": "https://www.bloomberght.com/japonya-da-rekor-butce-teklifi-3798559",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798003217000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Ekonomi ve siyaset gündemi- 23 Aralık 2026",
-   "link": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-23-aralik-2026-3798558",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798002908000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Otomotiv sektöründe rekabet soruşturması",
-   "link": "https://www.bloomberght.com/otomotiv-sektorunde-rekabet-sorusturmasi-3798557",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798002576000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Japan’s megabanks are betting billions on India’s credit boom",
    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
    "kaynak": "CNBC",
@@ -2251,15 +2260,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-   "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
-   "kaynak": "CNBC",
-   "ts": 1797983121000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
