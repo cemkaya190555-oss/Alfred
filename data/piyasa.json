@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T22:50:28+00:00",
+ "guncelleme": "2026-12-25T23:45:24+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49721.6,
-   "degisim": 1.09
+   "deger": 49927.0,
+   "degisim": 1.5
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.46
   },
   "AVAX-USD": {
-   "fiyat": 5.888,
+   "fiyat": 5.934,
    "para": "USD",
-   "degisim": -1.49
+   "degisim": -0.72
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": 0.7
   },
   "BTC-USD": {
-   "fiyat": 49721.6,
+   "fiyat": 49927.0,
    "para": "USD",
-   "degisim": 1.09
+   "degisim": 1.5
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,9 +99,9 @@
    "degisim": 1.56
   },
   "ETH-USD": {
-   "fiyat": 1584.89,
+   "fiyat": 1589.76,
    "para": "USD",
-   "degisim": 1.6
+   "degisim": 1.91
   },
   "EURTRY=X": {
    "fiyat": 55.2169,
@@ -159,9 +159,9 @@
    "degisim": 1.01
   },
   "MINA-USD": {
-   "fiyat": 0.037101,
+   "fiyat": 0.037164,
    "para": "USD",
-   "degisim": -2.4
+   "degisim": -2.23
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 61.13,
+   "fiyat": 61.45,
    "para": "USD",
-   "degisim": -0.21
+   "degisim": 0.31
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -219,9 +219,9 @@
    "degisim": -0.99
   },
   "XRP-USD": {
-   "fiyat": 0.8143,
+   "fiyat": 0.8194,
    "para": "USD",
-   "degisim": 0.26
+   "degisim": 0.89
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -1191,6 +1191,24 @@
  },
  "haberler": [
   {
+   "baslik": "Kataib Hizbullah, Kuveyt’teki ABD üssüne saldırı düzenlediğini açıkladı",
+   "link": "https://tr.investing.com/news/economy-news/kataib-hizbullah-kuveytteki-abd-ussune-saldr-duzenledigini-acklad-4204797",
+   "kaynak": "Investing TR",
+   "ts": 1798240612000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Rusya, Noel ateşkesinin sona ermesinin ardından Kiev’i vurdu",
+   "link": "https://tr.investing.com/news/economy-news/rusya-noel-ateskesinin-sona-ermesinin-ardndan-kievi-vurdu-4204795",
+   "kaynak": "Investing TR",
+   "ts": 1798240171000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Resmi Gazete'de bugün (26.12.2026)",
    "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-26122026-3798979",
    "kaynak": "Bloomberg HT",
@@ -1378,24 +1396,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "[Son Dakika] MKK: Üç şirket 25 Aralık tahvil ödemelerini yapamadı",
-   "link": "https://tr.investing.com/news/global-filings/son-dakika-mkk-uc-sirket-25-aralk-tahvil-odemelerini-yapamad-93CH-4204772",
-   "kaynak": "Investing TR",
-   "ts": 1798211115000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Borsa İstanbul, 15,378 milyar TL’lik dört tahvili işleme açıyor",
-   "link": "https://tr.investing.com/news/global-filings/borsa-istanbul-15378-milyar-tllik-dort-tahvili-isleme-acyor-93CH-4204771",
-   "kaynak": "Investing TR",
-   "ts": 1798210959000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "2026'da karbon emisyonlarında beklenmedik düşüş",
