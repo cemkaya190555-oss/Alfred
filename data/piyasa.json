@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-26T03:58:18+00:00",
+ "guncelleme": "2026-12-26T04:58:12+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
    "deger": 51.6098,
-   "degisim": 0.24
+   "degisim": -0.01
   },
   {
    "ad": "EUR/TRY",
@@ -14,7 +14,7 @@
   {
    "ad": "Gram altın",
    "deger": 6050.94,
-   "degisim": 1.02
+   "degisim": 0.76
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48996.27,
-   "degisim": -0.39
+   "deger": 49009.79,
+   "degisim": -0.36
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 1.46
   },
   "AVAX-USD": {
-   "fiyat": 5.794,
+   "fiyat": 5.762,
    "para": "USD",
-   "degisim": -3.06
+   "degisim": -3.6
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": 0.7
   },
   "BTC-USD": {
-   "fiyat": 48996.27,
+   "fiyat": 49009.79,
    "para": "USD",
-   "degisim": -0.39
+   "degisim": -0.36
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,9 +99,9 @@
    "degisim": 1.56
   },
   "ETH-USD": {
-   "fiyat": 1561.88,
+   "fiyat": 1558.45,
    "para": "USD",
-   "degisim": 0.12
+   "degisim": -0.1
   },
   "EURTRY=X": {
    "fiyat": 55.2169,
@@ -159,9 +159,9 @@
    "degisim": 1.01
   },
   "MINA-USD": {
-   "fiyat": 0.036917,
+   "fiyat": 0.036694,
    "para": "USD",
-   "degisim": -2.88
+   "degisim": -3.47
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 59.97,
+   "fiyat": 59.82,
    "para": "USD",
-   "degisim": -2.1
+   "degisim": -2.35
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -211,7 +211,7 @@
   "USDTRY=X": {
    "fiyat": 51.6098,
    "para": "TRY",
-   "degisim": 0.24
+   "degisim": -0.01
   },
   "VEYAS.IS": {
    "fiyat": 85.15,
@@ -219,9 +219,9 @@
    "degisim": -0.99
   },
   "XRP-USD": {
-   "fiyat": 0.8036,
+   "fiyat": 0.8021,
    "para": "USD",
-   "degisim": -1.06
+   "degisim": -1.24
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -246,7 +246,7 @@
   "GRAM_ALTIN": {
    "fiyat": 6050.94,
    "para": "TRY",
-   "degisim": 1.02
+   "degisim": 0.76
   }
  },
  "usdtry_gecmis": {
@@ -1187,9 +1187,36 @@
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
-  "2026-12-25": 51.6098
+  "2026-12-26": 51.6098
  },
  "haberler": [
+  {
+   "baslik": "Güney Kore nükleer denizaltı tasarım çalışmalarına başladı",
+   "link": "https://tr.investing.com/news/economy-news/guney-kore-nukleer-denizalt-tasarm-calsmalarna-baslad-4204807",
+   "kaynak": "Investing TR",
+   "ts": 1798259813000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Küba açıklarında ABD savaş gemisi görüldü: Gerilim tırmanıyor",
+   "link": "https://tr.investing.com/news/economy-news/kuba-acklarnda-abd-savas-gemisi-goruldu-gerilim-trmanyor-4204805",
+   "kaynak": "Investing TR",
+   "ts": 1798259364000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Çin, yapay zeka veri kurallarını hızlandırıyor ve ulusal veri pazarı kuruyor",
+   "link": "https://tr.investing.com/news/economy-news/cin-yapay-zeka-veri-kurallarn-hzlandryor-ve-ulusal-veri-pazar-kuruyor-4204803",
+   "kaynak": "Investing TR",
+   "ts": 1798258198000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Britanya, lisanssız kumar sponsorluklarını Ağustos 2027’den itibaren yasaklıyor",
    "link": "https://tr.investing.com/news/economy-news/britanya-lisanssz-kumar-sponsorluklarn-agustos-2027den-itibaren-yasaklyor-4204799",
@@ -1366,33 +1393,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177",
    "kaynak": "AA Ekonomi",
    "ts": 1798211805000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "CW Enerji, 7,88 milyon USD’lik ürün satış sözleşmesi imzaladı",
-   "link": "https://tr.investing.com/news/global-filings/cw-enerji-788-milyon-usdlik-urun-sats-sozlesmesi-imzalad-93CH-4204777",
-   "kaynak": "Investing TR",
-   "ts": 1798211580000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "[Son Dakika] Kayatur Filo, TRFKYTRA2633 tahvil ödemesini gerçekleştiremedi",
-   "link": "https://tr.investing.com/news/global-filings/son-dakika-kayatur-filo-trfkytra2633-tahvil-odemesini-gerceklestiremedi-93CH-4204776",
-   "kaynak": "Investing TR",
-   "ts": 1798211471000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "SDT, Yönetim Kurulu üyeliğine Sinan Şenol’u seçti",
-   "link": "https://tr.investing.com/news/global-filings/sdt-yonetim-kurulu-uyeligine-sinan-senolu-secti-93CH-4204774",
-   "kaynak": "Investing TR",
-   "ts": 1798211312000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2257,15 +2257,6 @@
    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
    "kaynak": "CNBC",
    "ts": 1798002459000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-   "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-   "kaynak": "CNBC",
-   "ts": 1798001119000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
