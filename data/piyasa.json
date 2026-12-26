@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T13:53:19+00:00",
+ "guncelleme": "2026-12-26T14:48:43+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,7 +33,7 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49340.64,
+   "deger": 49343.19,
    "degisim": -1.03
   }
  ],
@@ -59,9 +59,9 @@
    "degisim": -0.27
   },
   "AVAX-USD": {
-   "fiyat": 5.713,
+   "fiyat": 5.728,
    "para": "USD",
-   "degisim": -3.69
+   "degisim": -3.44
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,7 +69,7 @@
    "degisim": -0.44
   },
   "BTC-USD": {
-   "fiyat": 49340.64,
+   "fiyat": 49343.19,
    "para": "USD",
    "degisim": -1.03
   },
@@ -99,9 +99,9 @@
    "degisim": -1.27
   },
   "ETH-USD": {
-   "fiyat": 1575.57,
+   "fiyat": 1576.38,
    "para": "USD",
-   "degisim": -0.77
+   "degisim": -0.72
   },
   "EURTRY=X": {
    "fiyat": 55.2169,
@@ -159,9 +159,9 @@
    "degisim": 0.2
   },
   "MINA-USD": {
-   "fiyat": 0.036409,
+   "fiyat": 0.036105,
    "para": "USD",
-   "degisim": -2.15
+   "degisim": -2.97
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 60.16,
+   "fiyat": 60.11,
    "para": "USD",
-   "degisim": -1.96
+   "degisim": -2.04
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -219,9 +219,9 @@
    "degisim": -9.99
   },
   "XRP-USD": {
-   "fiyat": 0.8063,
+   "fiyat": 0.8048,
    "para": "USD",
-   "degisim": -1.53
+   "degisim": -1.72
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -1191,11 +1191,47 @@
  },
  "haberler": [
   {
+   "baslik": "Avrupa'nın doğalgaz stoklarındaki erime yavaşladı",
+   "link": "https://www.bloomberght.com/avrupanin-dogalgaz-stoklarindaki-erime-yavasladi-3798991",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798295081000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+   "link": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+   "kaynak": "CNBC",
+   "ts": 1798293961000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ebebek ve Vitadoza Kurucusu Erdoğmuş, Ticaret Mektebi Derneğinin söyleşisinde deneyimlerini aktardı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ebebek-ve-vitadoza-kurucusu-erdogmus-ticaret-mektebi-derneginin-soylesisinde-deneyimlerini-aktardi/4171850",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798293315000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Buffett's children remain in control at Berkshire... for now",
    "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
    "kaynak": "CNBC",
    "ts": 1798293130000,
    "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "DEİK küresel enerji dönüşümünde Türkiye'nin rolüne odaklandı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/deik-kuresel-enerji-donusumunde-turkiyenin-rolune-odaklandi/4171840",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798292555000,
+   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1776,15 +1812,6 @@
    "puan": 1
   },
   {
-   "baslik": "MAKFED Başkanı Karavelioğlu: 'Made in Europe'u yalnızca ticari bir adım olarak görenler doğru stratejiler geliştiremez",
-   "link": "https://www.aa.com.tr/tr/ekonomi/makfed-baskani-karavelioglu-made-in-europeu-yalnizca-ticari-bir-adim-olarak-gorenler-dogru-stratejiler-gelistiremez/4170914",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798197393000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 4
-  },
-  {
    "baslik": "Finlandiya: Düşürülen nesne Rus seyir füzesi",
    "link": "https://www.bloomberght.com/finlandiya-dusurulen-nesne-rus-seyir-fuzesi-3798890",
    "kaynak": "Bloomberg HT",
@@ -1873,15 +1900,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Gram altında son durum ne? 25 Aralık 2026 Cuma altın fiyatları…",
-   "link": "https://www.bloomberght.com/gram-altinda-son-durum-ne-25-aralik-2026-cuma-altin-fiyatlari-pkh1-3798816",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798182016000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "TEPAV: Aralık'ta gıda enflasyonu hızlandı",
