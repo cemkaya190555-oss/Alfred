@@ -2,7 +2,7 @@
  "baslangic": "2026-12-10",
  "sermaye": 1000.0,
  "nakit": 259.3386460362355,
- "ozkaynak": 966.17,
+ "ozkaynak": 967.31,
  "zirve": 1236.08,
  "durduruldu": false,
  "kurallar": {
@@ -150,7 +150,7 @@
    "risk_oran": 0.05599344909632338,
    "kaldirac": 13,
    "giris": 447.0000915527344,
-   "guncel": 447.0000915527344,
+   "guncel": 447.4100036621094,
    "miktar": 2.7581722855638238,
    "marjin": 94.83871262809568,
    "zararKes": 427.3623976357011,
@@ -162,7 +162,7 @@
    "son_kontrol": 1798319423512,
    "son_fonlama": 1798319423512,
    "gider": 0.616451632082622,
-   "kz_usd": -0.616451632082622,
+   "kz_usd": 0.51,
    "gerekce": "Günlük grafikte 55 günün zirvesi (442.2) kırıldı; fiyat 200 günlük ortalamanın (377.4) üstünde, 50 günlük ortalama 200'ün üstünde → yükseliş trendi.\nTalep/arz: son 20 günde para akışı hacmin %+4,9'i (alıcılar baskın); MACD histogramı +1.02 (güçleniyor); RSI 67.\nKâr kademeli alınır: Hedef 1'de %40, Hedef 2'de %30; Hedef 1'den sonra zarar-kes girişe çekilir. Kalan kısım trend sürdükçe iz süren stopla taşınır; dönüş işaretinde (RSI + MACD + talep/arz) kalanın yarısı kapanır.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -215,7 +215,7 @@
    "son_kontrol": 1798319423512,
    "son_fonlama": 1798319423512,
    "gider": 0.5350322466560181,
-   "kz_usd": -0.5350322466560181,
+   "kz_usd": -0.54,
    "gerekce": "Günlük grafikte 55 günün zirvesi (682.2) kırıldı; fiyat 200 günlük ortalamanın (586.4) üstünde, 50 günlük ortalama 200'ün üstünde → yükseliş trendi.\nTalep/arz: son 20 günde para akışı hacmin %+4,3'i (alıcılar baskın); MACD histogramı +0.941 (güçleniyor); RSI 65.\nKâr kademeli alınır: Hedef 1'de %40, Hedef 2'de %30; Hedef 1'den sonra zarar-kes girişe çekilir. Kalan kısım trend sürdükçe iz süren stopla taşınır; dönüş işaretinde (RSI + MACD + talep/arz) kalanın yarısı kapanır.",
    "kaynak": "strateji",
    "strateji": "gunluk",
@@ -506,7 +506,7 @@
   },
   {
    "tarih": "2026-12-27",
-   "ozkaynak": 966.17
+   "ozkaynak": 967.31
   }
  ],
  "notlar": [
@@ -908,8 +908,8 @@
   "G:XLF:1798122600000",
   "G:SMH:1798122600000"
  ],
- "risk_seviyesi": 49.2,
- "guncelleme": "2026-12-26T21:10:26+00:00",
+ "risk_seviyesi": 49.1,
+ "guncelleme": "2026-12-26T21:39:23+00:00",
  "fiyatlar": {
   "BTCUSDT": 49402.52,
   "ETHUSDT": 1576.94,
@@ -942,7 +942,7 @@
   "NFLX": 65.558197,
   "COST": 1051.0,
   "JPM": 311.162811,
-  "V": 447.000092,
+  "V": 447.410004,
   "MA": 684.97998,
   "UNH": 350.100006,
   "LLY": 1345.605835,
