@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T18:56:57+00:00",
+ "guncelleme": "2026-12-26T19:47:07+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49579.0,
-   "degisim": -0.56
+   "deger": 49414.4,
+   "degisim": -0.89
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.27
   },
   "AVAX-USD": {
-   "fiyat": 5.748,
+   "fiyat": 5.75,
    "para": "USD",
-   "degisim": -3.1
+   "degisim": -3.07
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": -0.44
   },
   "BTC-USD": {
-   "fiyat": 49579.0,
+   "fiyat": 49414.4,
    "para": "USD",
-   "degisim": -0.56
+   "degisim": -0.89
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,9 +99,9 @@
    "degisim": -1.27
   },
   "ETH-USD": {
-   "fiyat": 1580.75,
+   "fiyat": 1578.0,
    "para": "USD",
-   "degisim": -0.45
+   "degisim": -0.62
   },
   "EURTRY=X": {
    "fiyat": 55.2169,
@@ -159,9 +159,9 @@
    "degisim": 0.2
   },
   "MINA-USD": {
-   "fiyat": 0.036133,
+   "fiyat": 0.036007,
    "para": "USD",
-   "degisim": -2.89
+   "degisim": -3.23
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 60.29,
+   "fiyat": 60.25,
    "para": "USD",
-   "degisim": -1.75
+   "degisim": -1.81
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -219,9 +219,9 @@
    "degisim": -9.99
   },
   "XRP-USD": {
-   "fiyat": 0.8077,
+   "fiyat": 0.8058,
    "para": "USD",
-   "degisim": -1.36
+   "degisim": -1.59
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -1191,6 +1191,24 @@
  },
  "haberler": [
   {
+   "baslik": "Küba açıklarında ABD savaş gemisi görüldü, yakıt ikmali tankerleri Florida’ya konuşlandı",
+   "link": "https://tr.investing.com/news/most-popular-news/kuba-acklarnda-abd-savas-gemisi-goruldu-yakt-ikmali-tankerleri-floridaya-konusland-4204834",
+   "kaynak": "Investing TR",
+   "ts": 1798313015000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Kanada’nın Rogers iletişim devi siber saldırıya uğradı",
+   "link": "https://tr.investing.com/news/stock-market-news/rogers-communications-siber-saldrdan-etkilendi-internet-ve-tv-musterileri-risk-altnda-4204832",
+   "kaynak": "Investing TR",
+   "ts": 1798311185000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
    "kaynak": "CNBC",
@@ -1362,15 +1380,6 @@
    "puan": 0
   },
   {
-   "baslik": "İran askeri, Hürmüz Boğazı yakınında dört tankerin mayına çarptığını açıkladı",
-   "link": "https://tr.investing.com/news/economy-news/hurmuzun-dogusunda-mayna-carpan-ucuncu-tanker-alev-ald-4204816",
-   "kaynak": "Investing TR",
-   "ts": 1798280809000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "YASED, 2027'de ekonomik koşulların iyileşmesiyle yatırım iştahının artmasını bekliyor",
    "link": "https://www.aa.com.tr/tr/ekonomi/yased-2027de-ekonomik-kosullarin-iyilesmesiyle-yatirim-istahinin-artmasini-bekliyor/4171646",
    "kaynak": "AA Ekonomi",
@@ -1504,15 +1513,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Japonya’da kar fırtınası: Japan Airlines ve ANA 117 uçuşu iptal etti",
-   "link": "https://tr.investing.com/news/stock-market-news/japonyada-kar-frtnas-japan-airlines-ve-ana-117-ucusu-iptal-etti-4204813",
-   "kaynak": "Investing TR",
-   "ts": 1798272841000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Enerji ve Tabii Kaynaklar Bakanlığı 63 yaşında",
