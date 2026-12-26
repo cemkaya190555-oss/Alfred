@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T09:51:14+00:00",
+ "guncelleme": "2026-12-26T10:47:17+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48800.99,
-   "degisim": -2.12
+   "deger": 49026.02,
+   "degisim": -1.67
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.27
   },
   "AVAX-USD": {
-   "fiyat": 5.705,
+   "fiyat": 5.716,
    "para": "USD",
-   "degisim": -3.83
+   "degisim": -3.64
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": -0.44
   },
   "BTC-USD": {
-   "fiyat": 48800.99,
+   "fiyat": 49026.02,
    "para": "USD",
-   "degisim": -2.12
+   "degisim": -1.67
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,9 +99,9 @@
    "degisim": -1.27
   },
   "ETH-USD": {
-   "fiyat": 1558.82,
+   "fiyat": 1566.78,
    "para": "USD",
-   "degisim": -1.83
+   "degisim": -1.33
   },
   "EURTRY=X": {
    "fiyat": 55.2169,
@@ -159,9 +159,9 @@
    "degisim": 0.2
   },
   "MINA-USD": {
-   "fiyat": 0.036695,
+   "fiyat": 0.036476,
    "para": "USD",
-   "degisim": -1.38
+   "degisim": -1.97
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 59.73,
+   "fiyat": 59.84,
    "para": "USD",
-   "degisim": -2.66
+   "degisim": -2.48
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -219,9 +219,9 @@
    "degisim": -9.99
   },
   "XRP-USD": {
-   "fiyat": 0.8013,
+   "fiyat": 0.8011,
    "para": "USD",
-   "degisim": -2.14
+   "degisim": -2.17
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -1191,6 +1191,60 @@
  },
  "haberler": [
   {
+   "baslik": "Hürmüz’ün doğusunda mayına çarpan üçüncü tanker alev aldı",
+   "link": "https://tr.investing.com/news/economy-news/hurmuzun-dogusunda-mayna-carpan-ucuncu-tanker-alev-ald-4204816",
+   "kaynak": "Investing TR",
+   "ts": 1798280809000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "YASED, 2027'de ekonomik koşulların iyileşmesiyle yatırım iştahının artmasını bekliyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yased-2027de-ekonomik-kosullarin-iyilesmesiyle-yatirim-istahinin-artmasini-bekliyor/4171646",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798280295000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "TÜGİAD'dan AB'ye \"Made in Europe\" yerine \"Made with Europe\" çağrısı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tugiaddan-abye-made-in-europe-yerine-made-with-europe-cagrisi/4171645",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798280176000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "2026'nın en çok kaybeden milyarderleri",
+   "link": "https://www.bloomberght.com/2026-nin-en-cok-kaybeden-milyarderleri-3798987",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798279678000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Reuters: Endonezya Türkiye'den S-400'leri alacağı yönündeki haberleri yalanladı",
+   "link": "https://www.bloomberght.com/reuters-endonezya-turkiye-den-s-400-leri-alacagi-yonundeki-haberleri-yalanladi-3798986",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798279333000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Türk şirketlerinin 2027 refinansman sınavı",
+   "link": "https://www.bloomberght.com/turk-sirketlerinin-2027-refinansman-sinavi-3798985",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798278402000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Yiyecek ve içecek sektörüne rekabet soruşturması",
    "link": "https://www.bloomberght.com/yiyecek-ve-icecek-sektorune-rekabet-sorusturmasi-3798984",
    "kaynak": "Bloomberg HT",
@@ -1479,15 +1533,6 @@
    "puan": 0
   },
   {
-   "baslik": "Coinbase: Bir hata, şirket kasasından küçük miktarda para çalınmasına yol açtı",
-   "link": "https://tr.investing.com/news/company-news/coinbase-bir-hata-sirket-kasasndan-kucuk-miktarda-para-calnmasna-yol-act-4204792",
-   "kaynak": "Investing TR",
-   "ts": 1798233369000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Üç şirketin borçlanma araçlarında ödemeler gerçekleştirilemedi",
    "link": "https://www.bloomberght.com/uc-sirketin-borclanma-araclarinda-odemeler-gerceklestirilemedi-3798977",
    "kaynak": "Bloomberg HT",
@@ -1668,15 +1713,6 @@
    "puan": 0
   },
   {
-   "baslik": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-   "kaynak": "CNBC",
-   "ts": 1798200001000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Bulls Yatırım bono ödemesinde temerrüde düştü",
    "link": "https://www.bloomberght.com/bulls-yatirim-bono-odemesinde-temerrude-dustu-3798931",
    "kaynak": "Bloomberg HT",
@@ -1744,24 +1780,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yilini-doldurdu/4170862",
    "kaynak": "AA Ekonomi",
    "ts": 1798193622000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "MASFED'den ikinci el araç ticaretine yönelik düzenlemeye destek",
-   "link": "https://www.aa.com.tr/tr/ekonomi/masfedden-ikinci-el-arac-ticaretine-yonelik-duzenlemeye-destek/4170813",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798191285000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Türkiye, yatak yan sanayisinde Çin'in ardından ikinci sırada",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-yatak-yan-sanayisinde-cinin-ardindan-ikinci-sirada/4170731",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798187147000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2019,33 +2037,6 @@
    "puan": 0
   },
   {
-   "baslik": "Şimşek: Gelir vergisi, kurumlar vergisi ve KDV'de artış olmayacak",
-   "link": "https://www.bloomberght.com/simsek-gelir-vergisi-kurumlar-vergisi-ve-kdv-de-artis-olmayacak-3798794",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798142549000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
-   "link": "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798138759000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "KAAN'ın seri üretime esas prototipi ilk uçuşunu gerçekleştirdi",
-   "link": "https://www.bloomberght.com/kaan-in-seri-uretime-esas-prototipi-ilk-ucusunu-gerceklestirdi-3798792",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798137442000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
    "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
    "kaynak": "CNBC",
@@ -2057,7 +2048,7 @@
   {
    "baslik": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
    "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "kaynak": "CNBC",
+   "kaynak": "CNBC Finance",
    "ts": 1798130068000,
    "bolge": "dunya",
    "onemli": false,
@@ -2190,13 +2181,13 @@
    "puan": 0
   },
   {
-   "baslik": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+   "baslik": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+   "link": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
    "kaynak": "CNBC",
-   "ts": 1798044033000,
-   "bolge": "kripto",
+   "ts": 1798042953000,
+   "bolge": "dunya",
    "onemli": false,
-   "puan": 1
+   "puan": 0
   },
   {
    "baslik": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
@@ -2230,6 +2221,15 @@
    "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
    "kaynak": "CNBC",
    "ts": 1798038198000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
+   "link": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
+   "kaynak": "CNBC",
+   "ts": 1798036442000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
