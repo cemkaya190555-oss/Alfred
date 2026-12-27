@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T07:13:32+00:00",
+ "guncelleme": "2026-12-27T08:05:06+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49494.74,
-   "degisim": 0.4
+   "deger": 49530.03,
+   "degisim": 0.47
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.27
   },
   "AVAX-USD": {
-   "fiyat": 5.757,
+   "fiyat": 5.76,
    "para": "USD",
-   "degisim": 0.06
+   "degisim": 0.11
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": -0.44
   },
   "BTC-USD": {
-   "fiyat": 49494.74,
+   "fiyat": 49530.03,
    "para": "USD",
-   "degisim": 0.4
+   "degisim": 0.47
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,9 +99,9 @@
    "degisim": -1.27
   },
   "ETH-USD": {
-   "fiyat": 1585.5,
+   "fiyat": 1588.62,
    "para": "USD",
-   "degisim": 0.47
+   "degisim": 0.67
   },
   "EURTRY=X": {
    "fiyat": 55.2169,
@@ -159,9 +159,9 @@
    "degisim": 0.2
   },
   "MINA-USD": {
-   "fiyat": 0.035925,
+   "fiyat": 0.035858,
    "para": "USD",
-   "degisim": -0.34
+   "degisim": -0.53
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 60.2,
+   "fiyat": 60.22,
    "para": "USD",
-   "degisim": 0.45
+   "degisim": 0.49
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -219,9 +219,9 @@
    "degisim": -9.99
   },
   "XRP-USD": {
-   "fiyat": 0.8056,
+   "fiyat": 0.8055,
    "para": "USD",
-   "degisim": 0.22
+   "degisim": 0.21
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -1191,6 +1191,42 @@
  },
  "haberler": [
   {
+   "baslik": "Rus LNG tankerleri yasak öncesi zamanla yarışıyor",
+   "link": "https://www.bloomberght.com/rus-lng-tankerleri-yasak-oncesi-zamanla-yarisiyor-3798995",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798357380000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Coinbase siber saldırısında hasar belli oldu",
+   "link": "https://www.bloomberght.com/coinbase-siber-saldirisinda-hasar-belli-oldu-3798994",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798356461000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Yapay zeka destekli siber saldırılar ilk kez Çin'e sıçradı",
+   "link": "https://www.bloomberght.com/cin-de-odeme-kuruluslarina-yapay-zeka-destekli-siber-saldiri-3798993",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798355986000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çin'de sanayi kârlarına yapay zeka desteği",
+   "link": "https://www.bloomberght.com/cin-de-sanayi-krlarina-yapay-zeka-destegi-3798992",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798355413000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "OSB'ler ve endüstri bölgeleri için 2027'de uygulanacak elektrik dağıtım bedelleri belirlendi",
    "link": "https://www.aa.com.tr/tr/ekonomi/osbler-ve-endustri-bolgeleri-icin-2027de-uygulanacak-elektrik-dagitim-bedelleri-belirlendi/4172178",
    "kaynak": "AA Ekonomi",
@@ -1749,15 +1785,6 @@
    "puan": 1
   },
   {
-   "baslik": "Piyasa özeti: 25 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
-   "link": "https://www.bloomberght.com/piyasa-ozeti-25-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798963",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798212614000,
-   "bolge": "kripto",
-   "onemli": true,
-   "puan": 3
-  },
-  {
    "baslik": "2026'da karbon emisyonlarında beklenmedik düşüş",
    "link": "https://www.bloomberght.com/2026da-karbon-emisyonlarinda-beklenmedik-dusus-3798961",
    "kaynak": "Bloomberg HT",
@@ -2041,33 +2068,6 @@
    "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-25122026-3798800",
    "kaynak": "Bloomberg HT",
    "ts": 1798151329000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Enerji iletim yatırımlarının aksamaması için genelge yayımlandı",
-   "link": "https://www.bloomberght.com/enerji-iletim-yatirimlarinin-aksamamasi-icin-genelge-yayimlandi-3798799",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798150298000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Tesla, ilk Cybercab aracını özel bir müşteriye teslim etti",
-   "link": "https://www.bloomberght.com/tesla-ilk-cybercab-aracini-ozel-bir-musteriye-teslim-etti-3798798",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798148694000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Tüketici hakem heyeti başvuru sınırı artırıldı",
-   "link": "https://www.bloomberght.com/tuketici-hakem-heyeti-basvuru-siniri-artirildi-3798797",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798148438000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
