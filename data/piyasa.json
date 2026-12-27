@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-27T21:46:55+00:00",
+ "guncelleme": "2026-12-27T22:49:12+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6213,
-   "degisim": 0.01
+   "deger": 51.614,
+   "degisim": -0.01
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.2169,
-   "degisim": -0.07
+   "deger": 55.2423,
+   "degisim": 0.26
   },
   {
    "ad": "Gram altın",
-   "deger": 6060.26,
-   "degisim": 0.92
+   "deger": 6059.4,
+   "degisim": 0.9
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49512.67,
-   "degisim": 0.44
+   "deger": 49477.52,
+   "degisim": 0.36
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.27
   },
   "AVAX-USD": {
-   "fiyat": 5.746,
+   "fiyat": 5.726,
    "para": "USD",
-   "degisim": -0.13
+   "degisim": -0.48
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": -0.44
   },
   "BTC-USD": {
-   "fiyat": 49512.67,
+   "fiyat": 49477.52,
    "para": "USD",
-   "degisim": 0.44
+   "degisim": 0.36
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,14 +99,14 @@
    "degisim": -1.27
   },
   "ETH-USD": {
-   "fiyat": 1582.12,
+   "fiyat": 1582.47,
    "para": "USD",
-   "degisim": 0.26
+   "degisim": 0.28
   },
   "EURTRY=X": {
-   "fiyat": 55.2169,
+   "fiyat": 55.2423,
    "para": "TRY",
-   "degisim": -0.07
+   "degisim": 0.26
   },
   "GARAN.IS": {
    "fiyat": 139.7,
@@ -114,9 +114,9 @@
    "degisim": -0.71
   },
   "GBPTRY=X": {
-   "fiyat": 65.9957,
+   "fiyat": 66.0352,
    "para": "TRY",
-   "degisim": 0.27
+   "degisim": 0.33
   },
   "GC=F": {
    "fiyat": 3651.5,
@@ -159,9 +159,9 @@
    "degisim": 0.2
   },
   "MINA-USD": {
-   "fiyat": 0.03584,
+   "fiyat": 0.035474,
    "para": "USD",
-   "degisim": -0.58
+   "degisim": -1.59
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 60.17,
+   "fiyat": 60.0,
    "para": "USD",
-   "degisim": 0.4
+   "degisim": 0.12
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -209,9 +209,9 @@
    "degisim": -0.86
   },
   "USDTRY=X": {
-   "fiyat": 51.6213,
+   "fiyat": 51.614,
    "para": "TRY",
-   "degisim": 0.01
+   "degisim": -0.01
   },
   "VEYAS.IS": {
    "fiyat": 85.15,
@@ -219,9 +219,9 @@
    "degisim": -9.99
   },
   "XRP-USD": {
-   "fiyat": 0.7969,
+   "fiyat": 0.7954,
    "para": "USD",
-   "degisim": -0.86
+   "degisim": -1.05
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -244,9 +244,9 @@
    "degisim": 0.63
   },
   "GRAM_ALTIN": {
-   "fiyat": 6060.26,
+   "fiyat": 6059.4,
    "para": "TRY",
-   "degisim": 0.92
+   "degisim": 0.9
   }
  },
  "usdtry_gecmis": {
@@ -1187,9 +1187,54 @@
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
-  "2026-12-27": 51.6176
+  "2026-12-27": 51.614
  },
  "haberler": [
+  {
+   "baslik": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+   "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+   "kaynak": "CNBC",
+   "ts": 1798411536000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Trump says he will let export-control bill become law without his signature",
+   "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "kaynak": "CNBC",
+   "ts": 1798411257000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "2 big things we're watching in the stock market in the week ahead",
+   "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "kaynak": "CNBC",
+   "ts": 1798410610000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Google, Gemini’ye şifreleme korumaları ekledi: Wall Street’te yapay zeka endişesi",
+   "link": "https://tr.investing.com/news/stock-market-news/google-geminiye-sifreleme-korumalar-ekledi-wall-streette-yapay-zeka-endisesi-4204870",
+   "kaynak": "Investing TR",
+   "ts": 1798410609000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Trump, Çin çip tasarısını imzalamayacak ama yasalaşmasına izin verecek",
+   "link": "https://tr.investing.com/news/stock-market-news/trump-cin-cip-tasarsn-imzalamayacak-ama-yasalasmasna-izin-verecek-4204868",
+   "kaynak": "Investing TR",
+   "ts": 1798409764000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Bitcoin yeniden 50 bin doların üzerine çıktı",
    "link": "https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti/4172761",
@@ -1232,24 +1277,6 @@
    "kaynak": "AA Ekonomi",
    "ts": 1798386432000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-   "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-   "kaynak": "CNBC",
-   "ts": 1798381061000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-   "link": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-   "kaynak": "CNBC",
-   "ts": 1798380901000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1342,15 +1369,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Wall Street 5 hisse seçti, yapay zekâ sadece 2’sini: 2027 favorileri",
-   "link": "https://tr.investing.com/news/stock-market-news/wall-street-5-hisse-secti-yapay-zeka-sadece-2sini-2027-favorileri-4204852",
-   "kaynak": "Investing TR",
-   "ts": 1798363832000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "2B arazilerinde 5 milyon kişinin tapu engeli kalktı",
@@ -1452,15 +1470,6 @@
    "puan": 1
   },
   {
-   "baslik": "UBS’in 2027 için öne çıkardığı 13 küçük ve orta ölçekli biyoteknoloji hissesi",
-   "link": "https://tr.investing.com/news/stock-market-news/ubsin-2027-icin-one-ckardg-kucuk-ve-orta-olcekli-biyoteknoloji-hisseleri-4204851",
-   "kaynak": "Investing TR",
-   "ts": 1798358651000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Taşımacılıkta Suriye hattı Türkiye'nin ihracat rotalarını çeşitlendirecek",
    "link": "https://www.aa.com.tr/tr/ekonomi/tasimacilikta-suriye-hatti-turkiyenin-ihracat-rotalarini-cesitlendirecek/4172239",
    "kaynak": "AA Ekonomi",
@@ -1547,15 +1556,6 @@
    "kaynak": "AA Ekonomi",
    "ts": 1798330237000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-   "kaynak": "CNBC",
-   "ts": 1798319080000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -2089,15 +2089,6 @@
    "bolge": "kripto",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Business is booming in the year-round Christmas town",
-   "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-   "kaynak": "CNBC",
-   "ts": 1798151724000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
