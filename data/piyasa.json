@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T02:59:48+00:00",
+ "guncelleme": "2026-12-27T04:01:57+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49171.75,
-   "degisim": -1.37
+   "deger": 49291.0,
+   "degisim": -1.13
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.27
   },
   "AVAX-USD": {
-   "fiyat": 5.706,
+   "fiyat": 5.71,
    "para": "USD",
-   "degisim": -3.81
+   "degisim": -3.74
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": -0.44
   },
   "BTC-USD": {
-   "fiyat": 49171.75,
+   "fiyat": 49291.0,
    "para": "USD",
-   "degisim": -1.37
+   "degisim": -1.13
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,9 +99,9 @@
    "degisim": -1.27
   },
   "ETH-USD": {
-   "fiyat": 1574.99,
+   "fiyat": 1578.93,
    "para": "USD",
-   "degisim": -0.81
+   "degisim": -0.56
   },
   "EURTRY=X": {
    "fiyat": 55.2169,
@@ -159,9 +159,9 @@
    "degisim": 0.2
   },
   "MINA-USD": {
-   "fiyat": 0.035679,
+   "fiyat": 0.035681,
    "para": "USD",
-   "degisim": -4.12
+   "degisim": -4.11
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 59.51,
+   "fiyat": 59.83,
    "para": "USD",
-   "degisim": -3.02
+   "degisim": -2.5
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -219,9 +219,9 @@
    "degisim": -9.99
   },
   "XRP-USD": {
-   "fiyat": 0.7983,
+   "fiyat": 0.803,
    "para": "USD",
-   "degisim": -2.51
+   "degisim": -1.94
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -1191,6 +1191,24 @@
  },
  "haberler": [
   {
+   "baslik": "Bitcoin, faiz beklentileri ve likidite endişeleriyle 49.000 dolar civarında seyrediyor",
+   "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-faiz-beklentileri-ve-likidite-endiseleriyle-49000-dolar-civarnda-seyrediyor-4204844",
+   "kaynak": "Investing TR",
+   "ts": 1798342935000,
+   "bolge": "kripto",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "Musk: SpaceX, yeni açılan çocuk hesaplarına iki hisse verecek",
+   "link": "https://tr.investing.com/news/stock-market-news/musk-spacex-yeni-aclan-cocuk-hesaplarna-iki-hisse-verecek-4204842",
+   "kaynak": "Investing TR",
+   "ts": 1798340964000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
    "baslik": "SK Hynix, yeni nesil HBM4E çiplerini seri üretime aldı",
    "link": "https://tr.investing.com/news/stock-market-news/sk-hynix-yeni-nesil-hbm4e-ciplerini-seri-uretime-ald-4204840",
    "kaynak": "Investing TR",
@@ -1348,24 +1366,6 @@
    "link": "https://tr.investing.com/news/general-news/pakistan-barrick-madenine-yaplan-saldrnn-haberlestirilmesi-nedeniyle-al-jazeeray-kapatt-4204823",
    "kaynak": "Investing TR",
    "ts": 1798286992000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Quick Sigorta, InvestingPro’nun düşük değer tespitinin ardından 2 ayda yüzde 34 yükseldi",
-   "link": "https://tr.investing.com/news/investment-ideas/quick-sigorta-investingpronun-dusuk-deger-tespitinin-ardndan-2-ayda-yuzde-34-yukseldi-93CH-4204822",
-   "kaynak": "Investing TR",
-   "ts": 1798285400000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "InvestingPro Adil Değer modeli, HRKET’in %40’lık çöküşünü önceden tespit etti",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpro-adil-deger-modeli-hrketin-40lk-cokusunu-onceden-tespit-etti-93CH-4204821",
-   "kaynak": "Investing TR",
-   "ts": 1798285114000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
