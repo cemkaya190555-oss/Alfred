@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T10:48:48+00:00",
+ "guncelleme": "2026-12-27T11:50:30+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49694.31,
-   "degisim": 0.8
+   "deger": 49930.01,
+   "degisim": 1.28
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.27
   },
   "AVAX-USD": {
-   "fiyat": 5.761,
+   "fiyat": 5.772,
    "para": "USD",
-   "degisim": 0.13
+   "degisim": 0.32
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": -0.44
   },
   "BTC-USD": {
-   "fiyat": 49694.31,
+   "fiyat": 49930.01,
    "para": "USD",
-   "degisim": 0.8
+   "degisim": 1.28
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,9 +99,9 @@
    "degisim": -1.27
   },
   "ETH-USD": {
-   "fiyat": 1590.0,
+   "fiyat": 1595.24,
    "para": "USD",
-   "degisim": 0.76
+   "degisim": 1.09
   },
   "EURTRY=X": {
    "fiyat": 55.2169,
@@ -159,9 +159,9 @@
    "degisim": 0.2
   },
   "MINA-USD": {
-   "fiyat": 0.035824,
+   "fiyat": 0.035862,
    "para": "USD",
-   "degisim": -0.62
+   "degisim": -0.52
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 60.28,
+   "fiyat": 60.42,
    "para": "USD",
-   "degisim": 0.59
+   "degisim": 0.82
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -219,9 +219,9 @@
    "degisim": -9.99
   },
   "XRP-USD": {
-   "fiyat": 0.8048,
+   "fiyat": 0.8071,
    "para": "USD",
-   "degisim": 0.12
+   "degisim": 0.4
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -1191,6 +1191,33 @@
  },
  "haberler": [
   {
+   "baslik": "IS:MAALT hissesinde yüzde 47’lik düşüşle InvestingPro’nun aşırı değerli tespiti doğrulandı",
+   "link": "https://tr.investing.com/news/investment-ideas/ismaalt-hissesinde-yuzde-47lik-dususle-investingpronun-asr-degerli-tespiti-dogruland-93CH-4204855",
+   "kaynak": "Investing TR",
+   "ts": 1798371275000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "InvestingPro’nun EPC için adil değer tahmini 7 ayda %61 kazandırdı",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-epc-icin-adil-deger-tahmini-7-ayda-61-kazandrd-93CH-4204854",
+   "kaynak": "Investing TR",
+   "ts": 1798369870000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "InvestingPro, KARD’ın yüzde 47’lik düşüşünü öngördü; Wall Street \"al\" dedi",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-kardn-yuzde-47lik-dususunu-ongordu-wall-street-al-dedi-93CH-4204853",
+   "kaynak": "Investing TR",
+   "ts": 1798369447000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Yeni Yıl İndirimi: InvestingPro’ya ayda 200 TL’den az ödeyin",
    "link": "https://tr.investing.com/news/stock-market-news/yeni-yl-indirimi-investingpro-ile-aylk-850-dolardan-az-odeyin-4199250",
    "kaynak": "Investing TR",
@@ -1425,46 +1452,19 @@
    "puan": 0
   },
   {
-   "baslik": "Bitcoin, faiz beklentileri ve likidite endişeleriyle 49.000 dolar civarında seyrediyor",
+   "baslik": "Bitcoin 50.000 dolara yaklaşıyor ancak piyasa havası durgun",
    "link": "https://tr.investing.com/news/cryptocurrency-news/bitcoin-faiz-beklentileri-ve-likidite-endiseleriyle-49000-dolar-civarnda-seyrediyor-4204844",
    "kaynak": "Investing TR",
    "ts": 1798342935000,
    "bolge": "kripto",
-   "onemli": true,
-   "puan": 4
-  },
-  {
-   "baslik": "Musk: SpaceX, yeni açılan çocuk hesaplarına iki hisse verecek",
-   "link": "https://tr.investing.com/news/stock-market-news/musk-spacex-yeni-aclan-cocuk-hesaplarna-iki-hisse-verecek-4204842",
-   "kaynak": "Investing TR",
-   "ts": 1798340964000,
-   "bolge": "tr",
    "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "SK Hynix, yeni nesil HBM4E çiplerini seri üretime aldı",
-   "link": "https://tr.investing.com/news/stock-market-news/sk-hynix-yeni-nesil-hbm4e-ciplerini-seri-uretime-ald-4204840",
-   "kaynak": "Investing TR",
-   "ts": 1798331133000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
+   "puan": 2
   },
   {
    "baslik": "Coinbase'de yazılım hatası nedeniyle şirketin nakit varlıklarının bir bölümü ele geçirildi",
    "link": "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129",
    "kaynak": "AA Ekonomi",
    "ts": 1798330237000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Coinbase, Noel günü para yatırma açığından kaynaklanan saldırıya uğradı",
-   "link": "https://tr.investing.com/news/cryptocurrency-news/coinbase-noel-gunu-para-yatrma-acgndan-kaynaklanan-saldrya-ugrad-4204837",
-   "kaynak": "Investing TR",
-   "ts": 1798323686000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
