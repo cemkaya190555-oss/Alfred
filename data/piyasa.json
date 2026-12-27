@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T23:45:17+00:00",
+ "guncelleme": "2026-12-27T01:18:23+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49274.27,
-   "degisim": -1.17
+   "deger": 49239.33,
+   "degisim": -1.24
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.27
   },
   "AVAX-USD": {
-   "fiyat": 5.756,
+   "fiyat": 5.721,
    "para": "USD",
-   "degisim": -2.97
+   "degisim": -3.56
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": -0.44
   },
   "BTC-USD": {
-   "fiyat": 49274.27,
+   "fiyat": 49239.33,
    "para": "USD",
-   "degisim": -1.17
+   "degisim": -1.24
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,9 +99,9 @@
    "degisim": -1.27
   },
   "ETH-USD": {
-   "fiyat": 1577.8,
+   "fiyat": 1578.57,
    "para": "USD",
-   "degisim": -0.63
+   "degisim": -0.58
   },
   "EURTRY=X": {
    "fiyat": 55.2169,
@@ -159,9 +159,9 @@
    "degisim": 0.2
   },
   "MINA-USD": {
-   "fiyat": 0.03605,
+   "fiyat": 0.036092,
    "para": "USD",
-   "degisim": -3.12
+   "degisim": -3.0
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 59.95,
+   "fiyat": 59.78,
    "para": "USD",
-   "degisim": -2.3
+   "degisim": -2.58
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -219,9 +219,9 @@
    "degisim": -9.99
   },
   "XRP-USD": {
-   "fiyat": 0.8034,
+   "fiyat": 0.8011,
    "para": "USD",
-   "degisim": -1.89
+   "degisim": -2.17
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -1191,6 +1191,24 @@
  },
  "haberler": [
   {
+   "baslik": "SK Hynix, yeni nesil HBM4E çiplerini seri üretime aldı",
+   "link": "https://tr.investing.com/news/stock-market-news/sk-hynix-yeni-nesil-hbm4e-ciplerini-seri-uretime-ald-4204840",
+   "kaynak": "Investing TR",
+   "ts": 1798331133000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Coinbase'de yazılım hatası nedeniyle şirketin nakit varlıklarının bir bölümü ele geçirildi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/coinbasede-yazilim-hatasi-nedeniyle-sirketin-nakit-varliklarinin-bir-bolumu-ele-gecirildi/4172129",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798330237000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Coinbase, Noel günü para yatırma açığından kaynaklanan saldırıya uğradı",
    "link": "https://tr.investing.com/news/cryptocurrency-news/coinbase-noel-gunu-para-yatrma-acgndan-kaynaklanan-saldrya-ugrad-4204837",
    "kaynak": "Investing TR",
@@ -1348,15 +1366,6 @@
    "link": "https://tr.investing.com/news/investment-ideas/investingpro-adil-deger-modeli-hrketin-40lk-cokusunu-onceden-tespit-etti-93CH-4204821",
    "kaynak": "Investing TR",
    "ts": 1798285114000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "InvestingPro’nun Adil Değer modeli GSL’nin %62’lik rallisini nasıl öngördü?",
-   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-gslnin-62lik-rallisini-nasl-ongordu-93CH-4204820",
-   "kaynak": "Investing TR",
-   "ts": 1798283541000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1767,15 +1776,6 @@
    "puan": 2
   },
   {
-   "baslik": "İkinci el otomobil satışlarında yeni düzenlemeyle piyasada hareketliliğin artması bekleniyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ikinci-el-otomobil-satislarinda-yeni-duzenlemeyle-piyasada-hareketliligin-artmasi-bekleniyor/4170974",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798201341000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "İran'dan 'Çin diplomatik rol oynayabilir' mesajı",
    "link": "https://www.bloomberght.com/iran-dan-cin-diplomatik-rol-oynayabilir-mesaji-3798957",
    "kaynak": "Bloomberg HT",
@@ -2143,15 +2143,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-   "kaynak": "CNBC",
-   "ts": 1798072067000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   }
  ],
  "analiz": {
