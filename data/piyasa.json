@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-28T04:14:38+00:00",
+ "guncelleme": "2026-12-28T05:26:43+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6336,
-   "degisim": 0.03
+   "deger": 51.6426,
+   "degisim": 0.05
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1784,
-   "degisim": 0.15
+   "deger": 55.1957,
+   "degisim": 0.18
   },
   {
    "ad": "Gram altın",
-   "deger": 5976.04,
-   "degisim": -1.25
+   "deger": 6014.61,
+   "degisim": -0.61
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48392.85,
-   "degisim": -1.84
+   "deger": 48330.66,
+   "degisim": -1.96
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.27
   },
   "AVAX-USD": {
-   "fiyat": 5.628,
+   "fiyat": 5.627,
    "para": "USD",
-   "degisim": -2.18
+   "degisim": -2.2
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": -0.44
   },
   "BTC-USD": {
-   "fiyat": 48392.85,
+   "fiyat": 48330.66,
    "para": "USD",
-   "degisim": -1.84
+   "degisim": -1.96
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,14 +99,14 @@
    "degisim": -1.27
   },
   "ETH-USD": {
-   "fiyat": 1558.86,
+   "fiyat": 1556.03,
    "para": "USD",
-   "degisim": -1.22
+   "degisim": -1.4
   },
   "EURTRY=X": {
-   "fiyat": 55.1784,
+   "fiyat": 55.1957,
    "para": "TRY",
-   "degisim": 0.15
+   "degisim": 0.18
   },
   "GARAN.IS": {
    "fiyat": 139.7,
@@ -114,14 +114,14 @@
    "degisim": -0.71
   },
   "GBPTRY=X": {
-   "fiyat": 65.8808,
+   "fiyat": 65.9357,
    "para": "TRY",
-   "degisim": 0.09
+   "degisim": 0.18
   },
   "GC=F": {
-   "fiyat": 3599.9,
+   "fiyat": 3622.5,
    "para": "USD",
-   "degisim": -1.28
+   "degisim": -0.66
   },
   "GDXW": {
    "fiyat": 29.24,
@@ -159,9 +159,9 @@
    "degisim": 0.2
   },
   "MINA-USD": {
-   "fiyat": 0.034982,
+   "fiyat": 0.034845,
    "para": "USD",
-   "degisim": -2.96
+   "degisim": -3.34
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 59.17,
+   "fiyat": 59.21,
    "para": "USD",
-   "degisim": -1.27
+   "degisim": -1.2
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -209,9 +209,9 @@
    "degisim": -0.86
   },
   "USDTRY=X": {
-   "fiyat": 51.6336,
+   "fiyat": 51.6426,
    "para": "TRY",
-   "degisim": 0.03
+   "degisim": 0.05
   },
   "VEYAS.IS": {
    "fiyat": 85.15,
@@ -219,9 +219,9 @@
    "degisim": -9.99
   },
   "XRP-USD": {
-   "fiyat": 0.7802,
+   "fiyat": 0.7799,
    "para": "USD",
-   "degisim": -2.94
+   "degisim": -2.98
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -244,9 +244,9 @@
    "degisim": 0.63
   },
   "GRAM_ALTIN": {
-   "fiyat": 5976.04,
+   "fiyat": 6014.61,
    "para": "TRY",
-   "degisim": -1.25
+   "degisim": -0.61
   }
  },
  "usdtry_gecmis": {
@@ -1183,9 +1183,36 @@
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
-  "2026-12-28": 51.6431
+  "2026-12-28": 51.6348
  },
  "haberler": [
+  {
+   "baslik": "OpenAI’ın gelir büyümesi yavaşladı, Q4 hedefleri tutturulamadı",
+   "link": "https://tr.investing.com/news/stock-market-news/openain-gelir-buyumesi-yavaslad-q4-hedefleri-tutturulamad-4204903",
+   "kaynak": "Investing TR",
+   "ts": 1798435110000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "SK Hynix hisseleri neden bugün düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/sk-hynix-hisseleri-neden-bugun-dusuyor-93CH-4204900",
+   "kaynak": "Investing TR",
+   "ts": 1798430872000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Japon yeni bugün neden düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/japon-yeni-bugun-neden-dusuyor-93CH-4204899",
+   "kaynak": "Investing TR",
+   "ts": 1798430781000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
    "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
@@ -1194,6 +1221,15 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Yes Bank hisseleri neden yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/yes-bank-hisseleri-neden-yukseliyor-93CH-4204898",
+   "kaynak": "Investing TR",
+   "ts": 1798430688000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "Samsung’un bulut sistemleri, tedarikçi ihlali yoluyla hacklendi",
@@ -1302,42 +1338,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "Maybank Singapur’da siber saldırı: Yetkisiz transferler gerçekleşti",
-   "link": "https://tr.investing.com/news/stock-market-news/maybank-singapurda-siber-saldr-yetkisiz-transferler-gerceklesti-4204883",
-   "kaynak": "Investing TR",
-   "ts": 1798420695000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Küresel arz fazlası endişeleri Orta Doğu gerilimlerini gölgede bıraktı, petrol geriledi",
-   "link": "https://tr.investing.com/news/commodities-news/petrol-90-dolarn-altna-geriledi-iran-muzakereyi-reddetti-hurmuz-saldrlar-suruyor-4204882",
-   "kaynak": "Investing TR",
-   "ts": 1798420253000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Japonya’da fabrika üretimi ve perakende satışlar beklentilerin altında kaldı",
-   "link": "https://tr.investing.com/news/economic-indicators/japonyada-fabrika-uretimi-ve-perakende-satslar-beklentilerin-altnda-kald-4204879",
-   "kaynak": "Investing TR",
-   "ts": 1798417621000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Japonya’nın SMFG, Hindistan’ın Yes Bank’ını 8,1 milyar dolara satın alıyor",
-   "link": "https://tr.investing.com/news/stock-market-news/japonyann-smfg-hindistann-yes-bankn-81-milyar-dolara-satn-alyor-4204877",
-   "kaynak": "Investing TR",
-   "ts": 1798417096000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Trump says he will let export-control bill become law without his signature",
