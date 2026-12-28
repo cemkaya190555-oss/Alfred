@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-28T01:27:25+00:00",
+ "guncelleme": "2026-12-28T03:01:50+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6459,
-   "degisim": 0.06
+   "deger": 51.6266,
+   "degisim": 0.02
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.2848,
-   "degisim": 0.34
+   "deger": 55.1992,
+   "degisim": 0.18
   },
   {
    "ad": "Gram altın",
-   "deger": 6051.02,
-   "degisim": -0.01
+   "deger": 5991.17,
+   "degisim": -1.0
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48991.41,
-   "degisim": -0.62
+   "deger": 48539.45,
+   "degisim": -1.54
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.27
   },
   "AVAX-USD": {
-   "fiyat": 5.678,
+   "fiyat": 5.632,
    "para": "USD",
-   "degisim": -1.31
+   "degisim": -2.11
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": -0.44
   },
   "BTC-USD": {
-   "fiyat": 48991.41,
+   "fiyat": 48539.45,
    "para": "USD",
-   "degisim": -0.62
+   "degisim": -1.54
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,14 +99,14 @@
    "degisim": -1.27
   },
   "ETH-USD": {
-   "fiyat": 1569.63,
+   "fiyat": 1558.69,
    "para": "USD",
-   "degisim": -0.54
+   "degisim": -1.23
   },
   "EURTRY=X": {
-   "fiyat": 55.2848,
+   "fiyat": 55.1992,
    "para": "TRY",
-   "degisim": 0.34
+   "degisim": 0.18
   },
   "GARAN.IS": {
    "fiyat": 139.7,
@@ -114,14 +114,14 @@
    "degisim": -0.71
   },
   "GBPTRY=X": {
-   "fiyat": 66.0209,
+   "fiyat": 65.9365,
    "para": "TRY",
-   "degisim": 0.31
+   "degisim": 0.18
   },
   "GC=F": {
-   "fiyat": 3644.2,
+   "fiyat": 3609.5,
    "para": "USD",
-   "degisim": -0.07
+   "degisim": -1.02
   },
   "GDXW": {
    "fiyat": 29.24,
@@ -159,9 +159,9 @@
    "degisim": 0.2
   },
   "MINA-USD": {
-   "fiyat": 0.035317,
+   "fiyat": 0.035145,
    "para": "USD",
-   "degisim": -2.03
+   "degisim": -2.5
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 59.6,
+   "fiyat": 59.14,
    "para": "USD",
-   "degisim": -0.55
+   "degisim": -1.32
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -209,9 +209,9 @@
    "degisim": -0.86
   },
   "USDTRY=X": {
-   "fiyat": 51.6459,
+   "fiyat": 51.6266,
    "para": "TRY",
-   "degisim": 0.06
+   "degisim": 0.02
   },
   "VEYAS.IS": {
    "fiyat": 85.15,
@@ -219,9 +219,9 @@
    "degisim": -9.99
   },
   "XRP-USD": {
-   "fiyat": 0.786,
+   "fiyat": 0.78,
    "para": "USD",
-   "degisim": -2.22
+   "degisim": -2.97
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -244,9 +244,9 @@
    "degisim": 0.63
   },
   "GRAM_ALTIN": {
-   "fiyat": 6051.02,
+   "fiyat": 5991.17,
    "para": "TRY",
-   "degisim": -0.01
+   "degisim": -1.0
   }
  },
  "usdtry_gecmis": {
@@ -1183,17 +1183,62 @@
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
-  "2026-12-28": 51.6256
+  "2026-12-28": 51.642
  },
  "haberler": [
+  {
+   "baslik": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "kaynak": "CNBC",
+   "ts": 1798424942000,
+   "bolge": "dunya",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "Yen, BOJ’un politika sinyallerinin ardından 5 aylık dibe geriledi",
+   "link": "https://tr.investing.com/news/forex-news/yen-bojun-politika-sinyallerinin-ardndan-5-aylk-dibe-geriledi-4204888",
+   "kaynak": "Investing TR",
+   "ts": 1798424482000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Japan’s megabanks are betting billions on India’s credit boom",
    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
    "kaynak": "CNBC",
-   "ts": 1798420943000,
+   "ts": 1798423314000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+   "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+   "kaynak": "CNBC",
+   "ts": 1798422898000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Altın fiyatları Fed faiz artışı beklentileri ve güçlü dolarla geriledi",
+   "link": "https://tr.investing.com/news/commodities-news/altn-fiyatlar-fed-faiz-arts-beklentileri-ve-guclu-dolarla-geriledi-4204885",
+   "kaynak": "Investing TR",
+   "ts": 1798421938000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 7
+  },
+  {
+   "baslik": "Trump, Fed'i ABD'nin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/trump-fedi-abdnin-en-buyuk-ve-en-tehlikeli-dusmani-olarak-nitelendirdi/4172834",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798421108000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
   },
   {
    "baslik": "Maybank Singapur’da siber saldırı: Yetkisiz transferler gerçekleşti",
@@ -1230,15 +1275,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-   "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-   "kaynak": "CNBC",
-   "ts": 1798415697000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Trump, Çin’e yapay zeka çipi ihracatını kısıtlayan yasayı onaylamadı",
@@ -1311,24 +1347,6 @@
    "bolge": "kripto",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "BofA, ABD demografik dönüşümünde 5 piyasa fırsatı belirledi",
-   "link": "https://tr.investing.com/news/stock-market-news/bofa-abd-demografik-donusumunde-5-piyasa-frsat-belirledi-4204864",
-   "kaynak": "Investing TR",
-   "ts": 1798392892000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Piper Sandler’dan sürpriz konut toparlanması senaryosu: 2027’ye dikkat",
-   "link": "https://tr.investing.com/news/stock-market-news/piper-sandlerdan-surpriz-konut-toparlanmas-senaryosu-2027ye-dikkat-4204863",
-   "kaynak": "Investing TR",
-   "ts": 1798389315000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Türkiye Şeker Fabrikaları AŞ 259 sürekli işçi alacak",
@@ -1574,6 +1592,15 @@
    "puan": 0
   },
   {
+   "baslik": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+   "kaynak": "CNBC",
+   "ts": 1798319080000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "İzmir İş Dünyası Toplantısı yapıldı",
    "link": "https://www.aa.com.tr/tr/ekonomi/izmir-is-dunyasi-toplantisi-yapildi/4171977",
    "kaynak": "AA Ekonomi",
@@ -1740,15 +1767,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/kuru-yemis-alisverisinin-vazgecilmez-uclusu-cekirdek-leblebi-ve-fistik-oldu/4171578",
    "kaynak": "AA Ekonomi",
    "ts": 1798274283000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Cumhuriyet tarihinin en kapsamlı tarım sayımı sonuçlarının 29 Aralık'ta açıklanması bekleniyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclarinin-29-aralikta-aciklanmasi-bekleniyor/4171576",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798274140000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2074,15 +2092,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1798180037000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Copper faces a $332 billion mining investment gap even as prices slide",
-   "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-   "kaynak": "CNBC",
-   "ts": 1798165565000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   }
