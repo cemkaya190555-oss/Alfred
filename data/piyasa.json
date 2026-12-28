@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-28T21:52:20+00:00",
+ "guncelleme": "2026-12-28T22:55:03+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6079,
-   "degisim": -0.02
+   "deger": 51.6593,
+   "degisim": 0.08
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0912,
-   "degisim": -0.01
+   "deger": 55.0794,
+   "degisim": -0.03
   },
   {
    "ad": "Gram altın",
-   "deger": 5983.52,
-   "degisim": -1.13
+   "deger": 5990.81,
+   "degisim": -1.01
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48577.16,
-   "degisim": -1.34
+   "deger": 48629.77,
+   "degisim": -1.23
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.07
   },
   "AVAX-USD": {
-   "fiyat": 5.564,
+   "fiyat": 5.579,
    "para": "USD",
-   "degisim": -2.43
+   "degisim": -2.16
   },
   "BIMAS.IS": {
    "fiyat": 389.0,
@@ -69,9 +69,9 @@
    "degisim": -1.46
   },
   "BTC-USD": {
-   "fiyat": 48577.16,
+   "fiyat": 48629.77,
    "para": "USD",
-   "degisim": -1.34
+   "degisim": -1.23
   },
   "CCOLA.IS": {
    "fiyat": 76.6,
@@ -99,14 +99,14 @@
    "degisim": -2.28
   },
   "ETH-USD": {
-   "fiyat": 1553.12,
+   "fiyat": 1558.16,
    "para": "USD",
-   "degisim": -1.55
+   "degisim": -1.23
   },
   "EURTRY=X": {
-   "fiyat": 55.0912,
+   "fiyat": 55.0794,
    "para": "TRY",
-   "degisim": -0.01
+   "degisim": -0.03
   },
   "GARAN.IS": {
    "fiyat": 138.3,
@@ -114,14 +114,14 @@
    "degisim": -1.71
   },
   "GBPTRY=X": {
-   "fiyat": 65.8761,
+   "fiyat": 66.0015,
    "para": "TRY",
-   "degisim": 0.09
+   "degisim": 0.28
   },
   "GC=F": {
-   "fiyat": 3606.2,
+   "fiyat": 3607.0,
    "para": "USD",
-   "degisim": -1.11
+   "degisim": -1.09
   },
   "GDXW": {
    "fiyat": 28.52,
@@ -159,9 +159,9 @@
    "degisim": -0.6
   },
   "MINA-USD": {
-   "fiyat": 0.034663,
+   "fiyat": 0.034652,
    "para": "USD",
-   "degisim": -1.81
+   "degisim": -1.84
   },
   "MSFT": {
    "fiyat": 463.73,
@@ -189,9 +189,9 @@
    "degisim": -4.85
   },
   "SOL-USD": {
-   "fiyat": 59.15,
+   "fiyat": 59.48,
    "para": "USD",
-   "degisim": -1.0
+   "degisim": -0.45
   },
   "THYAO.IS": {
    "fiyat": 333.5,
@@ -209,9 +209,9 @@
    "degisim": 0.79
   },
   "USDTRY=X": {
-   "fiyat": 51.6079,
+   "fiyat": 51.6593,
    "para": "TRY",
-   "degisim": -0.02
+   "degisim": 0.08
   },
   "VEYAS.IS": {
    "fiyat": 79.5,
@@ -219,9 +219,9 @@
    "degisim": -15.96
   },
   "XRP-USD": {
-   "fiyat": 0.7644,
+   "fiyat": 0.7682,
    "para": "USD",
-   "degisim": -3.15
+   "degisim": -2.67
   },
   "XU100.IS": {
    "fiyat": 11043.34,
@@ -244,9 +244,9 @@
    "degisim": -0.38
   },
   "GRAM_ALTIN": {
-   "fiyat": 5983.52,
+   "fiyat": 5990.81,
    "para": "TRY",
-   "degisim": -1.13
+   "degisim": -1.01
   }
  },
  "usdtry_gecmis": {
@@ -1183,104 +1183,122 @@
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
-  "2026-12-28": 51.6429
+  "2026-12-28": 51.6494
  },
  "haberler": [
   {
-   "baslik": "First Trust Intermediate Duration Preferred & Income Fund’un mütevelli heyeti üyesi emekliye ayrılıyor",
-   "link": "https://tr.investing.com/news/sec-filings/first-trust-intermediate-duration-preferred--income-fundun-mutevelli-heyeti-uyesi-emekliye-ayrlyor-93CH-4205445",
+   "baslik": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "kaynak": "CNBC",
+   "ts": 1798498188000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "IONQ hissesi neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/ionq-hissesi-neden-bugun-yukseliyor-93CH-4205478",
    "kaynak": "Investing TR",
-   "ts": 1798494086000,
+   "ts": 1798497634000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "GameSquare Holdings, varlık satın alımının ardından yöneticilere hisse senedi ödülleri verdi",
+   "link": "https://tr.investing.com/news/sec-filings/gamesquare-holdings-varlk-satn-almnn-ardndan-yoneticilere-hisse-senedi-odulleri-verdi-93CH-4205477",
+   "kaynak": "Investing TR",
+   "ts": 1798497563000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Axe Compute, Duos Edge AI satın alımı için 40 milyon dolar ödeyecek",
+   "link": "https://tr.investing.com/news/sec-filings/axe-compute-duos-edge-ai-satn-alm-icin-40-milyon-dolar-odeyecek-93CH-4205475",
+   "kaynak": "Investing TR",
+   "ts": 1798497325000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Glow Holdings, madencilik platformu için filo yönetim planlarını açıkladı",
+   "link": "https://tr.investing.com/news/company-news/glow-holdings-madencilik-platformu-icin-filo-yonetim-planlarn-acklad-93CH-4205473",
+   "kaynak": "Investing TR",
+   "ts": 1798497208000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "StubHub Holdings, Nayaab Islam’ın görev tanımını değiştirdi",
-   "link": "https://tr.investing.com/news/sec-filings/stubhub-holdings-nayaab-islamn-gorev-tanmn-degistirdi-93CH-4205443",
+   "baslik": "Endeks yeniden yapılanmasında Axiom Solutions S&P 500’e, IonQ MidCap 400’e giriyor",
+   "link": "https://tr.investing.com/news/stock-market-news/endeks-yeniden-yaplanmasnda-axiom-solutions-sp-500e-ionq-midcap-400e-giriyor-4205476",
    "kaynak": "Investing TR",
-   "ts": 1798493905000,
+   "ts": 1798497152000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "VirnetX Holding, WithumSmith+Brown’ı yeni bağımsız denetçi olarak atadı",
+   "link": "https://tr.investing.com/news/sec-filings/virnetx-holding-withumsmithbrown-yeni-bagmsz-denetci-olarak-atad-93CH-4205472",
+   "kaynak": "Investing TR",
+   "ts": 1798497089000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "First Trust Mortgage Income Fund mütevelli heyeti üyesinin emekliliğini duyurdu",
-   "link": "https://tr.investing.com/news/sec-filings/first-trust-mortgage-income-fund-mutevelli-heyeti-uyesinin-emekliligini-duyurdu-93CH-4205442",
+   "baslik": "Compass Minerals, 325 milyon dolarlık kredi limitini 2032’ye uzattı",
+   "link": "https://tr.investing.com/news/sec-filings/compass-minerals-325-milyon-dolarlk-kredi-limitini-2032ye-uzatt-93CH-4205471",
    "kaynak": "Investing TR",
-   "ts": 1798493695000,
+   "ts": 1798496803000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Pantages Capital Acquisition hissedarları yıllık toplantıda yöneticiyi yeniden seçti",
+   "link": "https://tr.investing.com/news/sec-filings/pantages-capital-acquisition-hissedarlar-yllk-toplantda-yoneticiyi-yeniden-secti-93CH-4205470",
+   "kaynak": "Investing TR",
+   "ts": 1798496533000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Gulf Resources, Çin’deki brom ve ham tuz varlıklarının satın alımını tamamladı",
+   "link": "https://tr.investing.com/news/sec-filings/gulf-resources-cindeki-brom-ve-ham-tuz-varlklarnn-satn-almn-tamamlad-93CH-4205469",
+   "kaynak": "Investing TR",
+   "ts": 1798496319000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "L.B. Foster CEO şirkete ait 30.088 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/lb-foster-ceo-sirkete-ait-30088-dolarlk-hisse-satt-93CH-4205467",
+   "kaynak": "Investing TR",
+   "ts": 1798496240000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+   "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+   "kaynak": "CNBC",
+   "ts": 1798495355000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "Google, Gemini'ın şifreleme sistemlerini kırmasını önlemek için tedbirler getiriyor",
    "link": "https://www.bloomberght.com/google-gemini-in-sifreleme-sistemlerini-kirmasini-onlemek-icin-tedbirler-getiriyor-3799103",
    "kaynak": "Bloomberg HT",
    "ts": 1798493595000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Vertiv Holdings yöneticisi 19,7 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/vertiv-holdings-yoneticisi-197-milyon-dolarlk-hisse-satt-93CH-4205440",
-   "kaynak": "Investing TR",
-   "ts": 1798493553000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "QNB Corp. başkanı şirket hisselerinden 17.878 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/qnb-corp-baskan-sirket-hisselerinden-17878-dolar-degerinde-alm-yapt-93CH-4205439",
-   "kaynak": "Investing TR",
-   "ts": 1798493519000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Immunovant yöneticisi Atul Pande, 54.375 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/immunovant-yoneticisi-atul-pande-54375-dolarlk-hisse-satt-93CH-4205438",
-   "kaynak": "Investing TR",
-   "ts": 1798493508000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Immunovant’ın baş hukuk müdürü 100.144 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/immunovantn-bas-hukuk-muduru-100144-dolarlk-hisse-satt-93CH-4205437",
-   "kaynak": "Investing TR",
-   "ts": 1798493506000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Maison Solutions yönetici istifası Nasdaq komite uyumsuzluğuna yol açtı",
-   "link": "https://tr.investing.com/news/sec-filings/maison-solutions-yonetici-istifas-nasdaq-komite-uyumsuzluguna-yol-act-93CH-4205433",
-   "kaynak": "Investing TR",
-   "ts": 1798493419000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Radiopharm, 1 milyon dolarlık doğrudan halka arz işlemini kapattı",
-   "link": "https://tr.investing.com/news/company-news/radiopharm-1-milyon-dolarlk-dogrudan-halka-arz-islemini-kapatt-93CH-4205432",
-   "kaynak": "Investing TR",
-   "ts": 1798493350000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Advantage Solutions yönetim kurulu üyesi Tiffany Han, yıl sonunda görevden ayrılıyor",
-   "link": "https://tr.investing.com/news/sec-filings/advantage-solutions-yonetim-kurulu-uyesi-tiffany-han-yl-sonunda-gorevden-ayrlyor-93CH-4205430",
-   "kaynak": "Investing TR",
-   "ts": 1798493176000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1293,15 +1311,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-   "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-   "kaynak": "CNBC",
-   "ts": 1798492846000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Kamu konutlarında 2027 kira bedelleri açıklandı",
@@ -1353,15 +1362,6 @@
    "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
    "kaynak": "CNBC",
    "ts": 1798487360000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "kaynak": "CNBC",
-   "ts": 1798481508000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
