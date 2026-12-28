@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-28T03:01:50+00:00",
+ "guncelleme": "2026-12-28T04:14:38+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6266,
-   "degisim": 0.02
+   "deger": 51.6336,
+   "degisim": 0.03
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1992,
-   "degisim": 0.18
+   "deger": 55.1784,
+   "degisim": 0.15
   },
   {
    "ad": "Gram altın",
-   "deger": 5991.17,
-   "degisim": -1.0
+   "deger": 5976.04,
+   "degisim": -1.25
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48539.45,
-   "degisim": -1.54
+   "deger": 48392.85,
+   "degisim": -1.84
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.27
   },
   "AVAX-USD": {
-   "fiyat": 5.632,
+   "fiyat": 5.628,
    "para": "USD",
-   "degisim": -2.11
+   "degisim": -2.18
   },
   "BIMAS.IS": {
    "fiyat": 393.0,
@@ -69,9 +69,9 @@
    "degisim": -0.44
   },
   "BTC-USD": {
-   "fiyat": 48539.45,
+   "fiyat": 48392.85,
    "para": "USD",
-   "degisim": -1.54
+   "degisim": -1.84
   },
   "CCOLA.IS": {
    "fiyat": 76.35,
@@ -99,14 +99,14 @@
    "degisim": -1.27
   },
   "ETH-USD": {
-   "fiyat": 1558.69,
+   "fiyat": 1558.86,
    "para": "USD",
-   "degisim": -1.23
+   "degisim": -1.22
   },
   "EURTRY=X": {
-   "fiyat": 55.1992,
+   "fiyat": 55.1784,
    "para": "TRY",
-   "degisim": 0.18
+   "degisim": 0.15
   },
   "GARAN.IS": {
    "fiyat": 139.7,
@@ -114,14 +114,14 @@
    "degisim": -0.71
   },
   "GBPTRY=X": {
-   "fiyat": 65.9365,
+   "fiyat": 65.8808,
    "para": "TRY",
-   "degisim": 0.18
+   "degisim": 0.09
   },
   "GC=F": {
-   "fiyat": 3609.5,
+   "fiyat": 3599.9,
    "para": "USD",
-   "degisim": -1.02
+   "degisim": -1.28
   },
   "GDXW": {
    "fiyat": 29.24,
@@ -159,9 +159,9 @@
    "degisim": 0.2
   },
   "MINA-USD": {
-   "fiyat": 0.035145,
+   "fiyat": 0.034982,
    "para": "USD",
-   "degisim": -2.5
+   "degisim": -2.96
   },
   "MSFT": {
    "fiyat": 466.63,
@@ -189,9 +189,9 @@
    "degisim": 1.87
   },
   "SOL-USD": {
-   "fiyat": 59.14,
+   "fiyat": 59.17,
    "para": "USD",
-   "degisim": -1.32
+   "degisim": -1.27
   },
   "THYAO.IS": {
    "fiyat": 337.25,
@@ -209,9 +209,9 @@
    "degisim": -0.86
   },
   "USDTRY=X": {
-   "fiyat": 51.6266,
+   "fiyat": 51.6336,
    "para": "TRY",
-   "degisim": 0.02
+   "degisim": 0.03
   },
   "VEYAS.IS": {
    "fiyat": 85.15,
@@ -219,9 +219,9 @@
    "degisim": -9.99
   },
   "XRP-USD": {
-   "fiyat": 0.78,
+   "fiyat": 0.7802,
    "para": "USD",
-   "degisim": -2.97
+   "degisim": -2.94
   },
   "XU100.IS": {
    "fiyat": 11073.51,
@@ -244,9 +244,9 @@
    "degisim": 0.63
   },
   "GRAM_ALTIN": {
-   "fiyat": 5991.17,
+   "fiyat": 5976.04,
    "para": "TRY",
-   "degisim": -1.0
+   "degisim": -1.25
   }
  },
  "usdtry_gecmis": {
@@ -1183,9 +1183,72 @@
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
-  "2026-12-28": 51.642
+  "2026-12-28": 51.6431
  },
  "haberler": [
+  {
+   "baslik": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "kaynak": "CNBC",
+   "ts": 1798430699000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Samsung’un bulut sistemleri, tedarikçi ihlali yoluyla hacklendi",
+   "link": "https://tr.investing.com/news/stock-market-news/samsungun-bulut-sistemleri-tedarikci-ihlali-yoluyla-hacklendi-4204895",
+   "kaynak": "Investing TR",
+   "ts": 1798430082000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "kaynak": "CNBC",
+   "ts": 1798429914000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Asya hisseleri, ABD’nin Çin’in yapay zeka çiplerine erişimini kısıtlayan yasa tasarısıyla geriledi",
+   "link": "https://tr.investing.com/news/stock-market-news/asya-borsalar-abdnin-cinin-yapay-zeka-ciplerine-erisimini-hedef-alan-yasa-tasarsyla-geriledi-4204894",
+   "kaynak": "Investing TR",
+   "ts": 1798428889000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Trump çip ihracatını kısıtlayan tasarıyı imzalamayacak",
+   "link": "https://www.bloomberght.com/trump-cip-ihracatini-kisitlayan-tasariyi-imzalamayacak-3799000",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798428660000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Singapur, Megaspeed’i suç gelirlerini işlemekle suçladı",
+   "link": "https://tr.investing.com/news/stock-market-news/singapur-megaspeedi-suc-gelirlerini-islemekle-suclad-4204891",
+   "kaynak": "Investing TR",
+   "ts": 1798427522000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Yen 5 aylık dibe geriledi: BOJ enflasyon risklerine dikkat çekti",
+   "link": "https://tr.investing.com/news/forex-news/yen-5-aylk-dibe-geriledi-boj-enflasyon-risklerine-dikkat-cekti-4204890",
+   "kaynak": "Investing TR",
+   "ts": 1798426691000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
   {
    "baslik": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
@@ -1250,13 +1313,13 @@
    "puan": 0
   },
   {
-   "baslik": "Petrol 90 doların altına geriledi: İran müzakereyi reddetti, Hürmüz saldırıları sürüyor",
+   "baslik": "Küresel arz fazlası endişeleri Orta Doğu gerilimlerini gölgede bıraktı, petrol geriledi",
    "link": "https://tr.investing.com/news/commodities-news/petrol-90-dolarn-altna-geriledi-iran-muzakereyi-reddetti-hurmuz-saldrlar-suruyor-4204882",
    "kaynak": "Investing TR",
    "ts": 1798420253000,
    "bolge": "tr",
-   "onemli": true,
-   "puan": 4
+   "onemli": false,
+   "puan": 2
   },
   {
    "baslik": "Japonya’da fabrika üretimi ve perakende satışlar beklentilerin altında kaldı",
@@ -1277,15 +1340,6 @@
    "puan": 1
   },
   {
-   "baslik": "Trump, Çin’e yapay zeka çipi ihracatını kısıtlayan yasayı onaylamadı",
-   "link": "https://tr.investing.com/news/stock-market-news/trump-cine-yapay-zeka-cipi-ihracatn-kstlayan-yasay-onaylamad-4204874",
-   "kaynak": "Investing TR",
-   "ts": 1798414922000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Trump says he will let export-control bill become law without his signature",
    "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
    "kaynak": "CNBC",
@@ -1304,38 +1358,11 @@
    "puan": 2
   },
   {
-   "baslik": "Bir haftada %22 yükselen İş Bankası hisseleri hâlâ ucuz mu?",
-   "link": "https://tr.investing.com/news/stock-market-news/bir-haftada-22-yukselen-is-bankas-hisseleri-hala-ucuz-mu-4204872",
-   "kaynak": "Investing TR",
-   "ts": 1798411439000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "2 big things we're watching in the stock market in the week ahead",
    "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
    "kaynak": "CNBC",
    "ts": 1798410610000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Google, Gemini’ye şifreleme korumaları ekledi: Wall Street’te yapay zeka endişesi",
-   "link": "https://tr.investing.com/news/stock-market-news/google-geminiye-sifreleme-korumalar-ekledi-wall-streette-yapay-zeka-endisesi-4204870",
-   "kaynak": "Investing TR",
-   "ts": 1798410609000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Trump, Çin çip tasarısını imzalamayacak ama yasalaşmasına izin verecek",
-   "link": "https://tr.investing.com/news/stock-market-news/trump-cin-cip-tasarsn-imzalamayacak-ama-yasalasmasna-izin-verecek-4204868",
-   "kaynak": "Investing TR",
-   "ts": 1798409764000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -2082,15 +2109,6 @@
    "link": "https://www.bloomberght.com/epdk-2027-de-uygulanacak-idari-para-cezalarini-yeniden-belirledi-3798810",
    "kaynak": "Bloomberg HT",
    "ts": 1798181366000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Japonya'da kabine rekor bütçeyi onayladı",
-   "link": "https://www.bloomberght.com/japonya-da-kabine-rekor-butceyi-onayladi-3798805",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798180037000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
