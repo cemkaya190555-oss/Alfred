@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-28T22:55:03+00:00",
+ "guncelleme": "2026-12-28T23:52:02+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6593,
-   "degisim": 0.08
+   "deger": 51.6485,
+   "degisim": 0.06
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0794,
-   "degisim": -0.03
+   "deger": 55.1387,
+   "degisim": 0.07
   },
   {
    "ad": "Gram altın",
-   "deger": 5990.81,
-   "degisim": -1.01
+   "deger": 6013.47,
+   "degisim": -0.63
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48629.77,
-   "degisim": -1.23
+   "deger": 49034.42,
+   "degisim": -0.41
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.07
   },
   "AVAX-USD": {
-   "fiyat": 5.579,
+   "fiyat": 5.635,
    "para": "USD",
-   "degisim": -2.16
+   "degisim": -1.18
   },
   "BIMAS.IS": {
    "fiyat": 389.0,
@@ -69,9 +69,9 @@
    "degisim": -1.46
   },
   "BTC-USD": {
-   "fiyat": 48629.77,
+   "fiyat": 49034.42,
    "para": "USD",
-   "degisim": -1.23
+   "degisim": -0.41
   },
   "CCOLA.IS": {
    "fiyat": 76.6,
@@ -99,14 +99,14 @@
    "degisim": -2.28
   },
   "ETH-USD": {
-   "fiyat": 1558.16,
+   "fiyat": 1573.69,
    "para": "USD",
-   "degisim": -1.23
+   "degisim": -0.24
   },
   "EURTRY=X": {
-   "fiyat": 55.0794,
+   "fiyat": 55.1387,
    "para": "TRY",
-   "degisim": -0.03
+   "degisim": 0.07
   },
   "GARAN.IS": {
    "fiyat": 138.3,
@@ -114,14 +114,14 @@
    "degisim": -1.71
   },
   "GBPTRY=X": {
-   "fiyat": 66.0015,
+   "fiyat": 66.0079,
    "para": "TRY",
-   "degisim": 0.28
+   "degisim": 0.29
   },
   "GC=F": {
-   "fiyat": 3607.0,
+   "fiyat": 3621.4,
    "para": "USD",
-   "degisim": -1.09
+   "degisim": -0.69
   },
   "GDXW": {
    "fiyat": 28.52,
@@ -159,9 +159,9 @@
    "degisim": -0.6
   },
   "MINA-USD": {
-   "fiyat": 0.034652,
+   "fiyat": 0.035088,
    "para": "USD",
-   "degisim": -1.84
+   "degisim": -0.61
   },
   "MSFT": {
    "fiyat": 463.73,
@@ -189,9 +189,9 @@
    "degisim": -4.85
   },
   "SOL-USD": {
-   "fiyat": 59.48,
+   "fiyat": 60.04,
    "para": "USD",
-   "degisim": -0.45
+   "degisim": 0.49
   },
   "THYAO.IS": {
    "fiyat": 333.5,
@@ -209,9 +209,9 @@
    "degisim": 0.79
   },
   "USDTRY=X": {
-   "fiyat": 51.6593,
+   "fiyat": 51.6485,
    "para": "TRY",
-   "degisim": 0.08
+   "degisim": 0.06
   },
   "VEYAS.IS": {
    "fiyat": 79.5,
@@ -219,9 +219,9 @@
    "degisim": -15.96
   },
   "XRP-USD": {
-   "fiyat": 0.7682,
+   "fiyat": 0.773,
    "para": "USD",
-   "degisim": -2.67
+   "degisim": -2.06
   },
   "XU100.IS": {
    "fiyat": 11043.34,
@@ -244,9 +244,9 @@
    "degisim": -0.38
   },
   "GRAM_ALTIN": {
-   "fiyat": 5990.81,
+   "fiyat": 6013.47,
    "para": "TRY",
-   "degisim": -1.01
+   "degisim": -0.63
   }
  },
  "usdtry_gecmis": {
@@ -1183,9 +1183,99 @@
   "2026-12-22": 51.4592,
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
-  "2026-12-28": 51.6494
+  "2026-12-28": 51.6513
  },
  "haberler": [
+  {
+   "baslik": "Samsara CTO’su John Bicket, 12 milyon dolardan fazla hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/samsara-ctosu-john-bicket-12-milyon-dolardan-fazla-hisse-satt-93CH-4205506",
+   "kaynak": "Investing TR",
+   "ts": 1798500765000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Coliseum Capital, Universal Technical Institute hisselerinde 25,24 milyon dolarlık alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/coliseum-capital-universal-technical-institute-hisselerinde-2524-milyon-dolarlk-alm-yapt-93CH-4205505",
+   "kaynak": "Investing TR",
+   "ts": 1798500763000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Chiron Real Estate yöneticisi Philip L. Hawkins hisse senedi satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/chiron-real-estate-yoneticisi-philip-l-hawkins-hisse-senedi-satn-ald-93CH-4205504",
+   "kaynak": "Investing TR",
+   "ts": 1798500730000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Arthur J. Gallagher’ın başkan yardımcısı 3,5 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/arthur-j-gallaghern-baskan-yardmcs-35-milyon-dolarlk-hisse-satt-93CH-4205503",
+   "kaynak": "Investing TR",
+   "ts": 1798500724000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Snowflake’in mühendislik başkan yardımcısı 1,6 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/snowflakein-muhendislik-baskan-yardmcs-16-milyon-dolarlk-hisse-satt-93CH-4205502",
+   "kaynak": "Investing TR",
+   "ts": 1798500721000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Snowflake’in baş muhasebe sorumlusu 1,37 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/snowflakein-bas-muhasebe-sorumlusu-137-milyon-dolarlk-hisse-satt-93CH-4205500",
+   "kaynak": "Investing TR",
+   "ts": 1798500711000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Snowflake’in satış direktörü 4,92 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/snowflakein-sats-direktoru-492-milyon-dolarlk-hisse-satt-93CH-4205501",
+   "kaynak": "Investing TR",
+   "ts": 1798500711000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Nano Nuclear Energy yönetim kurulu üyesi şirket hisselerini sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/nano-nuclear-energy-yonetim-kurulu-uyesi-sirket-hisselerini-satt-93CH-4205499",
+   "kaynak": "Investing TR",
+   "ts": 1798499857000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Reddit CEO Steve Huffman, şirket hisselerinden 1,96 milyon dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/reddit-ceo-steve-huffman-sirket-hisselerinden-196-milyon-dolar-degerinde-sats-yapt-93CH-4205498",
+   "kaynak": "Investing TR",
+   "ts": 1798499854000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Prem Watsa, Under Armour hisselerinde 23,3 milyon dolarlık alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/prem-watsa-under-armour-hisselerinde-233-milyon-dolarlk-alm-yapt-93CH-4205497",
+   "kaynak": "Investing TR",
+   "ts": 1798499846000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
@@ -1194,96 +1284,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "IONQ hissesi neden bugün yükseliyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/ionq-hissesi-neden-bugun-yukseliyor-93CH-4205478",
-   "kaynak": "Investing TR",
-   "ts": 1798497634000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "GameSquare Holdings, varlık satın alımının ardından yöneticilere hisse senedi ödülleri verdi",
-   "link": "https://tr.investing.com/news/sec-filings/gamesquare-holdings-varlk-satn-almnn-ardndan-yoneticilere-hisse-senedi-odulleri-verdi-93CH-4205477",
-   "kaynak": "Investing TR",
-   "ts": 1798497563000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Axe Compute, Duos Edge AI satın alımı için 40 milyon dolar ödeyecek",
-   "link": "https://tr.investing.com/news/sec-filings/axe-compute-duos-edge-ai-satn-alm-icin-40-milyon-dolar-odeyecek-93CH-4205475",
-   "kaynak": "Investing TR",
-   "ts": 1798497325000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Glow Holdings, madencilik platformu için filo yönetim planlarını açıkladı",
-   "link": "https://tr.investing.com/news/company-news/glow-holdings-madencilik-platformu-icin-filo-yonetim-planlarn-acklad-93CH-4205473",
-   "kaynak": "Investing TR",
-   "ts": 1798497208000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Endeks yeniden yapılanmasında Axiom Solutions S&P 500’e, IonQ MidCap 400’e giriyor",
-   "link": "https://tr.investing.com/news/stock-market-news/endeks-yeniden-yaplanmasnda-axiom-solutions-sp-500e-ionq-midcap-400e-giriyor-4205476",
-   "kaynak": "Investing TR",
-   "ts": 1798497152000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "VirnetX Holding, WithumSmith+Brown’ı yeni bağımsız denetçi olarak atadı",
-   "link": "https://tr.investing.com/news/sec-filings/virnetx-holding-withumsmithbrown-yeni-bagmsz-denetci-olarak-atad-93CH-4205472",
-   "kaynak": "Investing TR",
-   "ts": 1798497089000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Compass Minerals, 325 milyon dolarlık kredi limitini 2032’ye uzattı",
-   "link": "https://tr.investing.com/news/sec-filings/compass-minerals-325-milyon-dolarlk-kredi-limitini-2032ye-uzatt-93CH-4205471",
-   "kaynak": "Investing TR",
-   "ts": 1798496803000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Pantages Capital Acquisition hissedarları yıllık toplantıda yöneticiyi yeniden seçti",
-   "link": "https://tr.investing.com/news/sec-filings/pantages-capital-acquisition-hissedarlar-yllk-toplantda-yoneticiyi-yeniden-secti-93CH-4205470",
-   "kaynak": "Investing TR",
-   "ts": 1798496533000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Gulf Resources, Çin’deki brom ve ham tuz varlıklarının satın alımını tamamladı",
-   "link": "https://tr.investing.com/news/sec-filings/gulf-resources-cindeki-brom-ve-ham-tuz-varlklarnn-satn-almn-tamamlad-93CH-4205469",
-   "kaynak": "Investing TR",
-   "ts": 1798496319000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "L.B. Foster CEO şirkete ait 30.088 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/lb-foster-ceo-sirkete-ait-30088-dolarlk-hisse-satt-93CH-4205467",
-   "kaynak": "Investing TR",
-   "ts": 1798496240000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
@@ -1416,15 +1416,6 @@
    "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
    "kaynak": "CNBC",
    "ts": 1798477161000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "kaynak": "CNBC",
-   "ts": 1798476751000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
