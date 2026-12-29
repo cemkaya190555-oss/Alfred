@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-29T21:53:52+00:00",
+ "guncelleme": "2026-12-29T22:49:34+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6698,
-   "degisim": 0.04
+   "deger": 51.6934,
+   "degisim": 0.09
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.9269,
-   "degisim": -0.64
+   "deger": 54.9416,
+   "degisim": -0.62
   },
   {
    "ad": "Gram altın",
-   "deger": 5908.3,
-   "degisim": -1.25
+   "deger": 5910.33,
+   "degisim": -1.21
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48046.51,
-   "degisim": -1.88
+   "deger": 48061.34,
+   "degisim": -1.85
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 9.13
   },
   "AVAX-USD": {
-   "fiyat": 5.506,
+   "fiyat": 5.503,
    "para": "USD",
-   "degisim": -2.23
+   "degisim": -2.28
   },
   "BIMAS.IS": {
    "fiyat": 409.0,
@@ -69,9 +69,9 @@
    "degisim": 4.07
   },
   "BTC-USD": {
-   "fiyat": 48046.51,
+   "fiyat": 48061.34,
    "para": "USD",
-   "degisim": -1.88
+   "degisim": -1.85
   },
   "CCOLA.IS": {
    "fiyat": 77.95,
@@ -99,14 +99,14 @@
    "degisim": 1.47
   },
   "ETH-USD": {
-   "fiyat": 1538.29,
+   "fiyat": 1534.66,
    "para": "USD",
-   "degisim": -2.2
+   "degisim": -2.43
   },
   "EURTRY=X": {
-   "fiyat": 54.9269,
+   "fiyat": 54.9416,
    "para": "TRY",
-   "degisim": -0.64
+   "degisim": -0.62
   },
   "GARAN.IS": {
    "fiyat": 143.1,
@@ -114,14 +114,14 @@
    "degisim": 2.43
   },
   "GBPTRY=X": {
-   "fiyat": 65.7873,
+   "fiyat": 65.8296,
    "para": "TRY",
-   "degisim": -0.43
+   "degisim": -0.36
   },
   "GC=F": {
-   "fiyat": 3556.6,
+   "fiyat": 3556.2,
    "para": "USD",
-   "degisim": -1.29
+   "degisim": -1.3
   },
   "GDXW": {
    "fiyat": 27.911,
@@ -159,9 +159,9 @@
    "degisim": 7.23
   },
   "MINA-USD": {
-   "fiyat": 0.034675,
+   "fiyat": 0.034647,
    "para": "USD",
-   "degisim": -1.59
+   "degisim": -1.67
   },
   "MSFT": {
    "fiyat": 461.84,
@@ -189,9 +189,9 @@
    "degisim": -7.21
   },
   "SOL-USD": {
-   "fiyat": 59.21,
+   "fiyat": 59.28,
    "para": "USD",
-   "degisim": -1.34
+   "degisim": -1.22
   },
   "THYAO.IS": {
    "fiyat": 336.0,
@@ -209,9 +209,9 @@
    "degisim": 4.85
   },
   "USDTRY=X": {
-   "fiyat": 51.6698,
+   "fiyat": 51.6934,
    "para": "TRY",
-   "degisim": 0.04
+   "degisim": 0.09
   },
   "VEYAS.IS": {
    "fiyat": 82.0,
@@ -219,9 +219,9 @@
    "degisim": -3.7
   },
   "XRP-USD": {
-   "fiyat": 0.7478,
+   "fiyat": 0.7501,
    "para": "USD",
-   "degisim": -3.16
+   "degisim": -2.87
   },
   "XU100.IS": {
    "fiyat": 11475.92,
@@ -244,9 +244,9 @@
    "degisim": -0.61
   },
   "GRAM_ALTIN": {
-   "fiyat": 5908.3,
+   "fiyat": 5910.33,
    "para": "TRY",
-   "degisim": -1.25
+   "degisim": -1.21
   }
  },
  "usdtry_gecmis": {
@@ -1184,9 +1184,135 @@
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
   "2026-12-28": 51.648,
-  "2026-12-29": 51.6704
+  "2026-12-29": 51.6891
  },
  "haberler": [
+  {
+   "baslik": "Real REMAX Group’un sahibi David L. Liniger 1,2 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/real-remax-groupun-sahibi-david-l-liniger-12-milyon-dolarlk-hisse-satt-93CH-4206103",
+   "kaynak": "Investing TR",
+   "ts": 1798583518000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Liberty Media yöneticisi, C serisi hisselerden 49.817 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/liberty-media-yoneticisi-c-serisi-hisselerden-49817-dolar-degerinde-sats-yapt-93CH-4206101",
+   "kaynak": "Investing TR",
+   "ts": 1798583514000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Becton Dickinson yöneticisi şirkete ait 43.303 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/becton-dickinson-yoneticisi-sirkete-ait-43303-dolarlk-hisse-satt-93CH-4206102",
+   "kaynak": "Investing TR",
+   "ts": 1798583514000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "BioNexus Gene Lab hissedarları hisse senedi planı değişikliğini onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/bionexus-gene-lab-hissedarlar-hisse-senedi-plan-degisikligini-onaylad-93CH-4206100",
+   "kaynak": "Investing TR",
+   "ts": 1798583349000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Canary Staked TRX ETF, hissedarlara staking geliri dağıtacak",
+   "link": "https://tr.investing.com/news/sec-filings/canary-staked-trx-etf-hissedarlara-staking-geliri-dagtacak-93CH-4206099",
+   "kaynak": "Investing TR",
+   "ts": 1798583144000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Apimeds Pharmaceuticals yıllık toplantısında yöneticilerini seçti ve denetçisini onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/apimeds-pharmaceuticals-yllk-toplantsnda-yoneticilerini-secti-ve-denetcisini-onaylad-93CH-4206097",
+   "kaynak": "Investing TR",
+   "ts": 1798582953000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Anteros Metals, özel plasmanın ikinci dilimini iptal etti",
+   "link": "https://tr.investing.com/news/company-news/anteros-metals-ozel-plasmann-ikinci-dilimini-iptal-etti-93CH-4206096",
+   "kaynak": "Investing TR",
+   "ts": 1798582860000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "BitGo Holdings yönetim kurulu üyesi Brian Murray, 31 Aralık’ta görevden ayrılıyor",
+   "link": "https://tr.investing.com/news/sec-filings/bitgo-holdings-yonetim-kurulu-uyesi-brian-murray-31-aralkta-gorevden-ayrlyor-93CH-4206095",
+   "kaynak": "Investing TR",
+   "ts": 1798582769000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Johnson & Johnson'ın talk davalarında 5,5 milyar dolarlık uzlaşma süreci ilerliyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/johnson-johnsonin-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-/4175139",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798582683000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Akreditasyonsuz \"helal uygunluk\" hizmetine uygulanan cezalar artırıldı",
+   "link": "https://www.bloomberght.com/akreditasyonsuz-helal-uygunluk-hizmetine-uygulanan-cezalar-artirildi-3799196",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798582638000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Enliven Therapeutics CFO şirkete ait 325.589 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/enliven-therapeutics-cfo-sirkete-ait-325589-dolarlk-hisse-satt-93CH-4206094",
+   "kaynak": "Investing TR",
+   "ts": 1798582625000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Enliven Therapeutics’in CMO’su Helen Collins, 251.592 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/enliven-therapeuticsin-cmosu-helen-collins-251592-dolarlk-hisse-satt-93CH-4206093",
+   "kaynak": "Investing TR",
+   "ts": 1798582611000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Askeri yardımlarda 2027 limiti 3,5 milyar lira oldu",
+   "link": "https://www.bloomberght.com/askeri-yardimlarda-2027-limiti-3-5-milyar-lira-oldu-3799195",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798582359000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Gümrük müşavirliği ücret tarifesi güncellendi",
+   "link": "https://www.bloomberght.com/gumruk-musavirligi-ucret-tarifesi-guncellendi-3799194",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798581330000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
   {
    "baslik": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
    "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
@@ -1197,49 +1323,13 @@
    "puan": 0
   },
   {
-   "baslik": "Blackstone Private Equity Strategies Fund, 655 milyon dolarlık kayıtsız birim satışı bildirdi",
-   "link": "https://tr.investing.com/news/sec-filings/blackstone-private-equity-strategies-fund-655-milyon-dolarlk-kaytsz-birim-sats-bildirdi-93CH-4206074",
-   "kaynak": "Investing TR",
-   "ts": 1798579997000,
+   "baslik": "İzinsiz drone uçurmanın cezası 139 bin liraya çıkıyor",
+   "link": "https://www.bloomberght.com/izinsiz-drone-ucurmanin-cezasi-139-bin-liraya-cikiyor-3799193",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798580979000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Mind Technology yönetim kurulu üyesi 76.000 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/mind-technology-yonetim-kurulu-uyesi-76000-dolarlk-hisse-satn-ald-93CH-4206073",
-   "kaynak": "Investing TR",
-   "ts": 1798579945000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Armour Residential REIT yöneticisi 10.000 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/armour-residential-reit-yoneticisi-10000-dolarlk-hisse-satn-ald-93CH-4206072",
-   "kaynak": "Investing TR",
-   "ts": 1798579936000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Designer Brands yöneticisi Laura Davis, 356.354 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/designer-brands-yoneticisi-laura-davis-356354-dolarlk-hisse-satt-93CH-4206071",
-   "kaynak": "Investing TR",
-   "ts": 1798579928000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "SiTime yöneticisi şirkete ait 78.961 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/sitime-yoneticisi-sirkete-ait-78961-dolarlk-hisse-satt-93CH-4206069",
-   "kaynak": "Investing TR",
-   "ts": 1798579909000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
    "baslik": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
@@ -1251,53 +1341,8 @@
    "puan": 0
   },
   {
-   "baslik": "Mobile Infrastructure Corp, Ocak ayında tercihli hisse senedi temettüsü ödeyecek",
-   "link": "https://tr.investing.com/news/sec-filings/mobile-infrastructure-corp-ocak-aynda-tercihli-hisse-senedi-temettusu-odeyecek-93CH-4206064",
-   "kaynak": "Investing TR",
-   "ts": 1798579728000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "GP-Act III Acquisition, Antonio Bonchristiano’yu CFO olarak atadı",
-   "link": "https://tr.investing.com/news/sec-filings/gpact-iii-acquisition-antonio-bonchristianoyu-cfo-olarak-atad-93CH-4206061",
-   "kaynak": "Investing TR",
-   "ts": 1798579500000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Arbutus-Moderna patent davasında Federal Devre mahkemesi kararı bozdu",
-   "link": "https://tr.investing.com/news/company-news/arbutusmoderna-patent-davasnda-federal-devre-mahkemesi-karar-bozdu-93CH-4206058",
-   "kaynak": "Investing TR",
-   "ts": 1798579302000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Concord Medical, birimini CEO kontrolündeki firmaya 4,48 milyon dolara sattı",
-   "link": "https://tr.investing.com/news/company-news/concord-medical-birimini-ceo-kontrolundeki-firmaya-448-milyon-dolara-satt-93CH-4206057",
-   "kaynak": "Investing TR",
-   "ts": 1798579288000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "HeartCore Enterprises, olası kontrol değişikliği görüşmelerini güncelledi",
-   "link": "https://tr.investing.com/news/sec-filings/heartcore-enterprises-olas-kontrol-degisikligi-gorusmelerini-guncelledi-93CH-4206056",
-   "kaynak": "Investing TR",
-   "ts": 1798579228000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "SPK: 131 fonun 97'sinde tasfiye tamamlandı",
-   "link": "https://www.bloomberght.com/spk-131-fonun-97-sinde-tasfiye-tamamlandi-3799192",
+   "baslik": "SPK'den yatırım fonlarında şeffaflık ve yatırımcıyı koruma vurgusu",
+   "link": "https://www.bloomberght.com/spk-den-yatirim-fonlarinda-seffaflik-ve-yatirimciyi-koruma-vurgusu-3799192",
    "kaynak": "Bloomberg HT",
    "ts": 1798579180000,
    "bolge": "tr",
@@ -1501,15 +1546,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Piyasa özeti: 29 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum",
-   "link": "https://www.bloomberght.com/piyasa-ozeti-29-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3799171",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798558212000,
-   "bolge": "kripto",
-   "onemli": true,
-   "puan": 3
   },
   {
    "baslik": "Borsa günü yükselişle tamamladı",
@@ -1989,15 +2025,6 @@
    "puan": 0
   },
   {
-   "baslik": "Küresel kömür talebinin yıl sonu itibarıyla rekor kırması bekleniyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-komur-talebinin-yil-sonu-itibariyla-rekor-kirmasi-bekleniyor/4174259",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798531525000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "2026'nın servetini en çok artıran milyarderleri",
    "link": "https://www.bloomberght.com/2026-nin-servetini-en-cok-artiran-milyarderleri-3799127",
    "kaynak": "Bloomberg HT",
@@ -2115,15 +2142,6 @@
    "puan": 1
   },
   {
-   "baslik": "Yendeki düşüşe rağmen müdahale beklentisi sınırlı",
-   "link": "https://www.bloomberght.com/yendeki-dususe-ragmen-mudahale-beklentisi-sinirli-3799104",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798521607000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
    "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
    "kaynak": "CNBC",
@@ -2149,24 +2167,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Google, Gemini'ın şifreleme sistemlerini kırmasını önlemek için tedbirler getiriyor",
-   "link": "https://www.bloomberght.com/google-gemini-in-sifreleme-sistemlerini-kirmasini-onlemek-icin-tedbirler-getiriyor-3799103",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798493595000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Resmi Gazete'de bugün (29.12.2026)",
-   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-29122026-3799102",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798492989000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "The housing market is still struggling, but prices keep rising. Here's why",
