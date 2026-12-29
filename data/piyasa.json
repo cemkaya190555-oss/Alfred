@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-29T04:16:55+00:00",
+ "guncelleme": "2026-12-29T06:01:52+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6645,
-   "degisim": 0.03
+   "deger": 51.6682,
+   "degisim": 0.04
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.1321,
-   "degisim": -0.27
+   "deger": 55.148,
+   "degisim": -0.24
   },
   {
    "ad": "Gram altın",
-   "deger": 6025.3,
-   "degisim": 0.71
+   "deger": 6023.9,
+   "degisim": 0.68
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49240.0,
-   "degisim": 0.01
+   "deger": 48963.43,
+   "degisim": -0.56
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": -0.07
   },
   "AVAX-USD": {
-   "fiyat": 5.668,
+   "fiyat": 5.633,
    "para": "USD",
-   "degisim": -0.6
+   "degisim": -1.22
   },
   "BIMAS.IS": {
    "fiyat": 389.0,
@@ -69,9 +69,9 @@
    "degisim": -1.46
   },
   "BTC-USD": {
-   "fiyat": 49240.0,
+   "fiyat": 48963.43,
    "para": "USD",
-   "degisim": 0.01
+   "degisim": -0.56
   },
   "CCOLA.IS": {
    "fiyat": 76.6,
@@ -99,14 +99,14 @@
    "degisim": -2.28
   },
   "ETH-USD": {
-   "fiyat": 1581.75,
+   "fiyat": 1574.41,
    "para": "USD",
-   "degisim": 0.27
+   "degisim": -0.2
   },
   "EURTRY=X": {
-   "fiyat": 55.1321,
+   "fiyat": 55.148,
    "para": "TRY",
-   "degisim": -0.27
+   "degisim": -0.24
   },
   "GARAN.IS": {
    "fiyat": 138.3,
@@ -114,14 +114,14 @@
    "degisim": -1.71
   },
   "GBPTRY=X": {
-   "fiyat": 66.0384,
+   "fiyat": 66.0312,
    "para": "TRY",
-   "degisim": -0.05
+   "degisim": -0.06
   },
   "GC=F": {
-   "fiyat": 3627.4,
+   "fiyat": 3626.3,
    "para": "USD",
-   "degisim": 0.67
+   "degisim": 0.64
   },
   "GDXW": {
    "fiyat": 28.52,
@@ -159,9 +159,9 @@
    "degisim": -0.6
   },
   "MINA-USD": {
-   "fiyat": 0.035653,
+   "fiyat": 0.035463,
    "para": "USD",
-   "degisim": 1.0
+   "degisim": 0.45
   },
   "MSFT": {
    "fiyat": 463.73,
@@ -189,9 +189,9 @@
    "degisim": -4.85
   },
   "SOL-USD": {
-   "fiyat": 60.23,
+   "fiyat": 60.05,
    "para": "USD",
-   "degisim": 0.81
+   "degisim": 0.51
   },
   "THYAO.IS": {
    "fiyat": 333.5,
@@ -209,9 +209,9 @@
    "degisim": 0.79
   },
   "USDTRY=X": {
-   "fiyat": 51.6645,
+   "fiyat": 51.6682,
    "para": "TRY",
-   "degisim": 0.03
+   "degisim": 0.04
   },
   "VEYAS.IS": {
    "fiyat": 79.5,
@@ -219,9 +219,9 @@
    "degisim": -15.96
   },
   "XRP-USD": {
-   "fiyat": 0.7734,
+   "fiyat": 0.7664,
    "para": "USD",
-   "degisim": -2.01
+   "degisim": -2.9
   },
   "XU100.IS": {
    "fiyat": 11043.34,
@@ -244,9 +244,9 @@
    "degisim": -0.38
   },
   "GRAM_ALTIN": {
-   "fiyat": 6025.3,
+   "fiyat": 6023.9,
    "para": "TRY",
-   "degisim": 0.71
+   "degisim": 0.68
   }
  },
  "usdtry_gecmis": {
@@ -1184,26 +1184,125 @@
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
   "2026-12-28": 51.648,
-  "2026-12-29": 51.668
+  "2026-12-29": 51.6591
  },
  "haberler": [
+  {
+   "baslik": "Küresel piyasalarda ABD'nin Küba saldırısı iştahı düşürdü",
+   "link": "https://www.bloomberght.com/kuresel-piyasalarda-abd-nin-kuba-saldirisi-istahi-dusurdu-3799106",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798522637000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Strategy Bitcoin alımlarına ara verdi",
+   "link": "https://www.bloomberght.com/strategy-bitcoin-alimlarina-ara-verdi-3799105",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798522233000,
+   "bolge": "kripto",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Yendeki düşüşe rağmen müdahale beklentisi sınırlı",
+   "link": "https://www.bloomberght.com/yendeki-dususe-ragmen-mudahale-beklentisi-sinirli-3799104",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798521607000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
    "kaynak": "CNBC",
-   "ts": 1798516773000,
+   "ts": 1798521451000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+   "baslik": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
    "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
    "kaynak": "CNBC",
-   "ts": 1798516519000,
+   "ts": 1798519362000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
+  },
+  {
+   "baslik": "CXMT hissesi neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/cxmt-hissesi-neden-bugun-yukseliyor-93CH-4205576",
+   "kaynak": "Investing TR",
+   "ts": 1798519315000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Musk ve Tesla’nın SEC uzlaşmasından doğan 40 milyon dolarlık fon kapatıldı",
+   "link": "https://tr.investing.com/news/stock-market-news/musk-ve-teslann-sec-uzlasmasndan-dogan-40-milyon-dolarlk-fon-kapatld-4205574",
+   "kaynak": "Investing TR",
+   "ts": 1798519086000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "CXMT hisseleri, ABD’nin askeri kara listesinden çıkarmasının ardından yükseldi",
+   "link": "https://tr.investing.com/news/stock-market-news/cxmt-hisseleri-abdnin-askeri-kara-listesinden-ckarmasnn-ardndan-yukseldi-4205572",
+   "kaynak": "Investing TR",
+   "ts": 1798518865000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Hong Kong’da konut fiyatları iki ay üst üste düştü",
+   "link": "https://tr.investing.com/news/stock-market-news/hong-kongda-konut-fiyatlar-iki-ay-ust-uste-dustu-93CH-4205571",
+   "kaynak": "Investing TR",
+   "ts": 1798518612000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çin’in Wang Yi’si, ABD’nin Küba’ya yönelik saldırılarına karşı çıktı",
+   "link": "https://tr.investing.com/news/stock-market-news/cinin-wang-yisi-abdnin-kubaya-yonelik-saldrlarna-kars-ckt-93CH-4205570",
+   "kaynak": "Investing TR",
+   "ts": 1798518064000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İngiltere finansal düzenleyicisi, banka şifrelerini yapay zeka ajanlarıyla paylaşmama konusunda uyardı",
+   "link": "https://tr.investing.com/news/stock-market-news/ingiltere-finansal-duzenleyicisi-banka-sifrelerini-yapay-zeka-ajanlaryla-paylasmama-konusunda-uyard-93CH-4205569",
+   "kaynak": "Investing TR",
+   "ts": 1798517913000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Avustralya, ABD’nin Küba’ya yönelik saldırılarına karşı çıktı",
+   "link": "https://tr.investing.com/news/stock-market-news/avustralya-abdnin-kubaya-yonelik-saldrlarna-kars-ckt-93CH-4205568",
+   "kaynak": "Investing TR",
+   "ts": 1798517860000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Yen müdahale eşiğine yaklaşırken dolar talebi artıyor",
+   "link": "https://tr.investing.com/news/forex-news/yen-mudahale-esigine-yaklasrken-dolar-talebi-artyor-4205567",
+   "kaynak": "Investing TR",
+   "ts": 1798517574000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
   },
   {
    "baslik": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
@@ -1233,24 +1332,6 @@
    "puan": 1
   },
   {
-   "baslik": "Paysafe’in risk şefi Richard Swales, 47 bin dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/paysafein-risk-sefi-richard-swales-47-bin-dolarlk-hisse-satt-93CH-4205559",
-   "kaynak": "Investing TR",
-   "ts": 1798514205000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "China Vanke hisseleri neden düşüyor?",
-   "link": "https://tr.investing.com/news/stock-market-news/china-vanke-hisseleri-neden-dusuyor-93CH-4205558",
-   "kaynak": "Investing TR",
-   "ts": 1798512667000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
    "kaynak": "CNBC",
@@ -1258,60 +1339,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Glenbrook Capital, SenesTech hisselerinde 57.704 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/glenbrook-capital-senestech-hisselerinde-57704-dolar-degerinde-alm-yapt-93CH-4205557",
-   "kaynak": "Investing TR",
-   "ts": 1798512450000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "China Vanke, 13,03 milyar yuanlık iç tahvillerini yeniden yapılandırmayı planlıyor; hisseler düştü",
-   "link": "https://tr.investing.com/news/stock-market-news/china-vanke-1303-milyar-yuanlk-ic-tahvillerini-yeniden-yaplandrmay-planlyor-hisseler-dustu-4205556",
-   "kaynak": "Investing TR",
-   "ts": 1798511857000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ondas CFO, 24.320 dolarlık hisse senedi sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ondas-cfo-24320-dolarlk-hisse-senedi-satt-93CH-4205553",
-   "kaynak": "Investing TR",
-   "ts": 1798510621000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Ceva CEO’su Amir Panush, şirket hisselerinden 105.294 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ceva-ceosu-amir-panush-sirket-hisselerinden-105294-dolar-degerinde-sats-yapt-93CH-4205552",
-   "kaynak": "Investing TR",
-   "ts": 1798510610000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Singapur, Nvidia çiplerini kaçakçılıkla suçlanan Megaspeed’i mahkemeye verdi",
-   "link": "https://tr.investing.com/news/stock-market-news/singapur-nvidia-ciplerini-kacakclkla-suclanan-megaspeedi-mahkemeye-verdi-4205554",
-   "kaynak": "Investing TR",
-   "ts": 1798510539000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Navan CEO’su Ariel Cohen, 1,47 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/navan-ceosu-ariel-cohen-147-milyon-dolarlk-hisse-satt-93CH-4205550",
-   "kaynak": "Investing TR",
-   "ts": 1798509734000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
@@ -1890,15 +1917,6 @@
    "puan": 0
   },
   {
-   "baslik": "2027: Dünya yeni bir dengenin peşinde",
-   "link": "https://www.bloomberght.com/yorum/dr-ali-cinar/3799035-2027-dunya-yeni-bir-dengenin-pesinde",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798444240000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "SPK: Tasfiye edilen yatırım fonlarında 199,5 milyar TL ödeme yapıldı",
    "link": "https://www.bloomberght.com/spk-tasfiye-edilen-yatirim-fonlarinda-199-5-milyar-tl-odeme-yapildi-3799033",
    "kaynak": "Bloomberg HT",
@@ -1978,15 +1996,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Cin atı",
-   "link": "https://www.bloomberght.com/yorum/caglar-kuzlukluoglu/3799015-cin-ati",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798440278000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Beyaz eşyada ihracat geriledi, ithalat arttı",
@@ -2124,15 +2133,6 @@
    "puan": 0
   },
   {
-   "baslik": "Güney Koreli şirketten yeni hamle: Çipte liderlik yarışı kızışıyor",
-   "link": "https://www.bloomberght.com/guney-koreli-sirketten-yeni-hamle-cipte-liderlik-yarisi-kizisiyor-3798999",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798379105000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
    "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
    "kaynak": "CNBC",
@@ -2191,15 +2191,6 @@
    "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
    "kaynak": "CNBC",
    "ts": 1798293130000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-   "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-   "kaynak": "CNBC",
-   "ts": 1798264801000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
