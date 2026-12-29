@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-29T22:49:34+00:00",
+ "guncelleme": "2026-12-29T23:49:01+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6934,
-   "degisim": 0.09
+   "deger": 51.6883,
+   "degisim": 0.08
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.9416,
-   "degisim": -0.62
+   "deger": 55.0452,
+   "degisim": -0.43
   },
   {
    "ad": "Gram altın",
-   "deger": 5910.33,
-   "degisim": -1.21
+   "deger": 5904.6,
+   "degisim": -1.31
   },
   {
    "ad": "BIST 100",
@@ -33,7 +33,7 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48061.34,
+   "deger": 48057.15,
    "degisim": -1.85
   }
  ],
@@ -59,9 +59,9 @@
    "degisim": 9.13
   },
   "AVAX-USD": {
-   "fiyat": 5.503,
+   "fiyat": 5.494,
    "para": "USD",
-   "degisim": -2.28
+   "degisim": -2.44
   },
   "BIMAS.IS": {
    "fiyat": 409.0,
@@ -69,7 +69,7 @@
    "degisim": 4.07
   },
   "BTC-USD": {
-   "fiyat": 48061.34,
+   "fiyat": 48057.15,
    "para": "USD",
    "degisim": -1.85
   },
@@ -99,14 +99,14 @@
    "degisim": 1.47
   },
   "ETH-USD": {
-   "fiyat": 1534.66,
+   "fiyat": 1535.93,
    "para": "USD",
-   "degisim": -2.43
+   "degisim": -2.35
   },
   "EURTRY=X": {
-   "fiyat": 54.9416,
+   "fiyat": 55.0452,
    "para": "TRY",
-   "degisim": -0.62
+   "degisim": -0.43
   },
   "GARAN.IS": {
    "fiyat": 143.1,
@@ -114,14 +114,14 @@
    "degisim": 2.43
   },
   "GBPTRY=X": {
-   "fiyat": 65.8296,
+   "fiyat": 65.8165,
    "para": "TRY",
-   "degisim": -0.36
+   "degisim": -0.38
   },
   "GC=F": {
-   "fiyat": 3556.2,
+   "fiyat": 3553.1,
    "para": "USD",
-   "degisim": -1.3
+   "degisim": -1.39
   },
   "GDXW": {
    "fiyat": 27.911,
@@ -159,9 +159,9 @@
    "degisim": 7.23
   },
   "MINA-USD": {
-   "fiyat": 0.034647,
+   "fiyat": 0.034654,
    "para": "USD",
-   "degisim": -1.67
+   "degisim": -1.65
   },
   "MSFT": {
    "fiyat": 461.84,
@@ -189,9 +189,9 @@
    "degisim": -7.21
   },
   "SOL-USD": {
-   "fiyat": 59.28,
+   "fiyat": 59.31,
    "para": "USD",
-   "degisim": -1.22
+   "degisim": -1.17
   },
   "THYAO.IS": {
    "fiyat": 336.0,
@@ -209,9 +209,9 @@
    "degisim": 4.85
   },
   "USDTRY=X": {
-   "fiyat": 51.6934,
+   "fiyat": 51.6883,
    "para": "TRY",
-   "degisim": 0.09
+   "degisim": 0.08
   },
   "VEYAS.IS": {
    "fiyat": 82.0,
@@ -219,9 +219,9 @@
    "degisim": -3.7
   },
   "XRP-USD": {
-   "fiyat": 0.7501,
+   "fiyat": 0.7489,
    "para": "USD",
-   "degisim": -2.87
+   "degisim": -3.02
   },
   "XU100.IS": {
    "fiyat": 11475.92,
@@ -244,9 +244,9 @@
    "degisim": -0.61
   },
   "GRAM_ALTIN": {
-   "fiyat": 5910.33,
+   "fiyat": 5904.6,
    "para": "TRY",
-   "degisim": -1.21
+   "degisim": -1.31
   }
  },
  "usdtry_gecmis": {
@@ -1184,77 +1184,104 @@
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
   "2026-12-28": 51.648,
-  "2026-12-29": 51.6891
+  "2026-12-29": 51.6883
  },
  "haberler": [
   {
-   "baslik": "Real REMAX Group’un sahibi David L. Liniger 1,2 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/real-remax-groupun-sahibi-david-l-liniger-12-milyon-dolarlk-hisse-satt-93CH-4206103",
+   "baslik": "Plato Gold, 645.000 Kanada dolarlık flow-through özel plasmanı tamamladı",
+   "link": "https://tr.investing.com/news/company-news/plato-gold-645000-kanada-dolarlk-flowthrough-ozel-plasman-tamamlad-93CH-4206129",
    "kaynak": "Investing TR",
-   "ts": 1798583518000,
+   "ts": 1798586475000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Liberty Media yöneticisi, C serisi hisselerden 49.817 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/liberty-media-yoneticisi-c-serisi-hisselerden-49817-dolar-degerinde-sats-yapt-93CH-4206101",
+   "baslik": "Aviat Networks kredi anlaşmasını değiştirdi, kredi limitini 70 milyon dolara indirdi",
+   "link": "https://tr.investing.com/news/sec-filings/aviat-networks-kredi-anlasmasn-degistirdi-kredi-limitini-70-milyon-dolara-indirdi-93CH-4206128",
    "kaynak": "Investing TR",
-   "ts": 1798583514000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Becton Dickinson yöneticisi şirkete ait 43.303 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/becton-dickinson-yoneticisi-sirkete-ait-43303-dolarlk-hisse-satt-93CH-4206102",
-   "kaynak": "Investing TR",
-   "ts": 1798583514000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "BioNexus Gene Lab hissedarları hisse senedi planı değişikliğini onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/bionexus-gene-lab-hissedarlar-hisse-senedi-plan-degisikligini-onaylad-93CH-4206100",
-   "kaynak": "Investing TR",
-   "ts": 1798583349000,
+   "ts": 1798586380000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Canary Staked TRX ETF, hissedarlara staking geliri dağıtacak",
-   "link": "https://tr.investing.com/news/sec-filings/canary-staked-trx-etf-hissedarlara-staking-geliri-dagtacak-93CH-4206099",
+   "baslik": "NIQ Global Intelligence, Nicole Nahlous’u baş muhasebe sorumlusu olarak atadı",
+   "link": "https://tr.investing.com/news/sec-filings/niq-global-intelligence-nicole-nahlousu-bas-muhasebe-sorumlusu-olarak-atad-93CH-4206127",
    "kaynak": "Investing TR",
-   "ts": 1798583144000,
+   "ts": 1798586144000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "XWELL, XpresSpa Holdings ve XpresTest’i Express Wellness Group’a sattı",
+   "link": "https://tr.investing.com/news/sec-filings/xwell-xpresspa-holdings-ve-xprestesti-express-wellness-groupa-satt-93CH-4206126",
+   "kaynak": "Investing TR",
+   "ts": 1798585898000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Jaguar Health, ödeme vadelerini uzatmak için anlaşmalarını revize etti",
+   "link": "https://tr.investing.com/news/sec-filings/jaguar-health-odeme-vadelerini-uzatmak-icin-anlasmalarn-revize-etti-93CH-4206125",
+   "kaynak": "Investing TR",
+   "ts": 1798585610000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Game Your Game, yönetici tazminat programını ve hisse senedi opsiyonlarını güncelledi",
+   "link": "https://tr.investing.com/news/sec-filings/game-your-game-yonetici-tazminat-programn-ve-hisse-senedi-opsiyonlarn-guncelledi-93CH-4206123",
+   "kaynak": "Investing TR",
+   "ts": 1798585376000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Apimeds Pharmaceuticals yıllık toplantısında yöneticilerini seçti ve denetçisini onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/apimeds-pharmaceuticals-yllk-toplantsnda-yoneticilerini-secti-ve-denetcisini-onaylad-93CH-4206097",
+   "baslik": "Globalstar CFO’su Rebecca Clary, 125.596 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/globalstar-cfosu-rebecca-clary-125596-dolarlk-hisse-satt-93CH-4206122",
    "kaynak": "Investing TR",
-   "ts": 1798582953000,
+   "ts": 1798585336000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Samsara yöneticisi Adam Eltoukhy, 315.002 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/samsara-yoneticisi-adam-eltoukhy-315002-dolarlk-hisse-satt-93CH-4206121",
+   "kaynak": "Investing TR",
+   "ts": 1798585322000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Vivos başkanı şirketten 5.000 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/vivos-baskan-sirketten-5000-dolarlk-hisse-satn-ald-93CH-4206120",
+   "kaynak": "Investing TR",
+   "ts": 1798585293000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Dream Finders Homes, Beazer Homes satın alımının ardından güncel finansalları açıkladı",
+   "link": "https://tr.investing.com/news/sec-filings/dream-finders-homes-beazer-homes-satn-almnn-ardndan-guncel-finansallar-acklad-93CH-4206119",
+   "kaynak": "Investing TR",
+   "ts": 1798585175000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Anteros Metals, özel plasmanın ikinci dilimini iptal etti",
-   "link": "https://tr.investing.com/news/company-news/anteros-metals-ozel-plasmann-ikinci-dilimini-iptal-etti-93CH-4206096",
-   "kaynak": "Investing TR",
-   "ts": 1798582860000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "BitGo Holdings yönetim kurulu üyesi Brian Murray, 31 Aralık’ta görevden ayrılıyor",
-   "link": "https://tr.investing.com/news/sec-filings/bitgo-holdings-yonetim-kurulu-uyesi-brian-murray-31-aralkta-gorevden-ayrlyor-93CH-4206095",
-   "kaynak": "Investing TR",
-   "ts": 1798582769000,
+   "baslik": "Resmi Gazete'de bugün (30.12.2026)",
+   "link": "https://www.bloomberght.com/resmi-gazete-de-bugun-30122026-3799197",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798584670000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1276,24 +1303,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Enliven Therapeutics CFO şirkete ait 325.589 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/enliven-therapeutics-cfo-sirkete-ait-325589-dolarlk-hisse-satt-93CH-4206094",
-   "kaynak": "Investing TR",
-   "ts": 1798582625000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Enliven Therapeutics’in CMO’su Helen Collins, 251.592 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/enliven-therapeuticsin-cmosu-helen-collins-251592-dolarlk-hisse-satt-93CH-4206093",
-   "kaynak": "Investing TR",
-   "ts": 1798582611000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Askeri yardımlarda 2027 limiti 3,5 milyar lira oldu",
@@ -1341,8 +1350,8 @@
    "puan": 0
   },
   {
-   "baslik": "SPK'den yatırım fonlarında şeffaflık ve yatırımcıyı koruma vurgusu",
-   "link": "https://www.bloomberght.com/spk-den-yatirim-fonlarinda-seffaflik-ve-yatirimciyi-koruma-vurgusu-3799192",
+   "baslik": "SPK, yatırım fonlarına yönelik düzenlemelerin ayrıntılarını açıkladı",
+   "link": "https://www.bloomberght.com/spk-yatirim-fonlarina-yonelik-duzenlemelerin-ayrintilarini-acikladi-3799192",
    "kaynak": "Bloomberg HT",
    "ts": 1798579180000,
    "bolge": "tr",
@@ -2131,15 +2140,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Strategy Bitcoin alımlarına ara verdi",
-   "link": "https://www.bloomberght.com/strategy-bitcoin-alimlarina-ara-verdi-3799105",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798522233000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
