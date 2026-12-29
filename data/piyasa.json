@@ -1,25 +1,25 @@
 {
- "guncelleme": "2026-12-29T11:02:19+00:00",
+ "guncelleme": "2026-12-29T11:56:35+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6755,
+   "deger": 51.6723,
    "degisim": 0.05
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.209,
-   "degisim": -0.13
+   "deger": 55.2197,
+   "degisim": -0.11
   },
   {
    "ad": "Gram altın",
-   "deger": 5991.86,
-   "degisim": 0.15
+   "deger": 5991.48,
+   "degisim": 0.14
   },
   {
    "ad": "BIST 100",
-   "deger": 11341.53,
-   "degisim": 2.7
+   "deger": 11350.94,
+   "degisim": 2.79
   },
   {
    "ad": "S&P 500",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48222.13,
-   "degisim": -1.52
+   "deger": 48249.33,
+   "degisim": -1.46
   }
  ],
  "fiyatlar": {
@@ -44,9 +44,9 @@
    "degisim": -0.55
   },
   "AFYON.IS": {
-   "fiyat": 9.78,
+   "fiyat": 9.8,
    "para": "TRY",
-   "degisim": 1.56
+   "degisim": 1.77
   },
   "AMZN": {
    "fiyat": 274.04,
@@ -54,69 +54,69 @@
    "degisim": -0.06
   },
   "ASELS.IS": {
-   "fiyat": 387.75,
+   "fiyat": 388.5,
    "para": "TRY",
-   "degisim": 6.23
+   "degisim": 6.44
   },
   "AVAX-USD": {
-   "fiyat": 5.556,
+   "fiyat": 5.583,
    "para": "USD",
-   "degisim": -1.34
+   "degisim": -0.86
   },
   "BIMAS.IS": {
-   "fiyat": 406.5,
+   "fiyat": 407.0,
    "para": "TRY",
-   "degisim": 4.5
+   "degisim": 4.63
   },
   "BTC-USD": {
-   "fiyat": 48222.13,
+   "fiyat": 48249.33,
    "para": "USD",
-   "degisim": -1.52
+   "degisim": -1.46
   },
   "CCOLA.IS": {
-   "fiyat": 77.4,
+   "fiyat": 77.3,
    "para": "TRY",
-   "degisim": 1.04
+   "degisim": 0.91
   },
   "CVKMD.IS": {
-   "fiyat": 10.84,
+   "fiyat": 10.9,
    "para": "TRY",
-   "degisim": 3.44
+   "degisim": 4.01
   },
   "ENJSA.IS": {
-   "fiyat": 107.7,
+   "fiyat": 108.7,
    "para": "TRY",
-   "degisim": 2.96
+   "degisim": 3.92
   },
   "ENPRA.IS": {
-   "fiyat": 35.5,
+   "fiyat": 36.96,
    "para": "TRY",
-   "degisim": -4.05
+   "degisim": -0.11
   },
   "EREGL.IS": {
-   "fiyat": 31.56,
+   "fiyat": 31.54,
    "para": "TRY",
-   "degisim": 2.14
+   "degisim": 2.07
   },
   "ETH-USD": {
-   "fiyat": 1545.71,
+   "fiyat": 1547.09,
    "para": "USD",
-   "degisim": -1.73
+   "degisim": -1.64
   },
   "EURTRY=X": {
-   "fiyat": 55.209,
+   "fiyat": 55.2197,
    "para": "TRY",
-   "degisim": -0.13
+   "degisim": -0.11
   },
   "GARAN.IS": {
-   "fiyat": 142.9,
+   "fiyat": 142.8,
    "para": "TRY",
-   "degisim": 3.33
+   "degisim": 3.25
   },
   "GBPTRY=X": {
-   "fiyat": 66.0873,
+   "fiyat": 66.1007,
    "para": "TRY",
-   "degisim": 0.03
+   "degisim": 0.05
   },
   "GC=F": {
    "fiyat": 3606.5,
@@ -144,9 +144,9 @@
    "degisim": 2.59
   },
   "MASFN.IS": {
-   "fiyat": 28.28,
+   "fiyat": 28.94,
    "para": "TRY",
-   "degisim": 3.59
+   "degisim": 6.01
   },
   "META": {
    "fiyat": 729.11,
@@ -154,14 +154,14 @@
    "degisim": -1.06
   },
   "METEN.IS": {
-   "fiyat": 21.48,
+   "fiyat": 21.36,
    "para": "TRY",
-   "degisim": 8.7
+   "degisim": 8.1
   },
   "MINA-USD": {
-   "fiyat": 0.035434,
+   "fiyat": 0.035253,
    "para": "USD",
-   "degisim": 0.57
+   "degisim": 0.05
   },
   "MSFT": {
    "fiyat": 463.73,
@@ -179,9 +179,9 @@
    "degisim": 0.22
   },
   "SDTTR.IS": {
-   "fiyat": 10.51,
+   "fiyat": 10.52,
    "para": "TRY",
-   "degisim": 6.59
+   "degisim": 6.69
   },
   "SECZ": {
    "fiyat": 5.69,
@@ -189,14 +189,14 @@
    "degisim": -4.85
   },
   "SOL-USD": {
-   "fiyat": 59.29,
+   "fiyat": 59.48,
    "para": "USD",
-   "degisim": -1.2
+   "degisim": -0.89
   },
   "THYAO.IS": {
-   "fiyat": 334.75,
+   "fiyat": 334.25,
    "para": "TRY",
-   "degisim": 0.37
+   "degisim": 0.22
   },
   "TSLA": {
    "fiyat": 385.83,
@@ -204,34 +204,34 @@
    "degisim": -1.95
   },
   "TUPRS.IS": {
-   "fiyat": 355.0,
+   "fiyat": 354.75,
    "para": "TRY",
-   "degisim": 1.14
+   "degisim": 1.07
   },
   "USDTRY=X": {
-   "fiyat": 51.6755,
+   "fiyat": 51.6723,
    "para": "TRY",
    "degisim": 0.05
   },
   "VEYAS.IS": {
-   "fiyat": 82.95,
+   "fiyat": 82.45,
    "para": "TRY",
-   "degisim": 4.34
+   "degisim": 3.71
   },
   "XRP-USD": {
-   "fiyat": 0.7522,
+   "fiyat": 0.7547,
    "para": "USD",
-   "degisim": -2.59
+   "degisim": -2.27
   },
   "XU100.IS": {
-   "fiyat": 11341.53,
+   "fiyat": 11350.94,
    "para": "TRY",
-   "degisim": 2.7
+   "degisim": 2.79
   },
   "YGGYO.IS": {
-   "fiyat": 159.1,
+   "fiyat": 158.9,
    "para": "TRY",
-   "degisim": -0.0
+   "degisim": -0.13
   },
   "^GSPC": {
    "fiyat": 7418.97,
@@ -244,9 +244,9 @@
    "degisim": -0.38
   },
   "GRAM_ALTIN": {
-   "fiyat": 5991.86,
+   "fiyat": 5991.48,
    "para": "TRY",
-   "degisim": 0.15
+   "degisim": 0.14
   }
  },
  "usdtry_gecmis": {
@@ -1184,32 +1184,131 @@
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
   "2026-12-28": 51.648,
-  "2026-12-29": 51.6753
+  "2026-12-29": 51.6725
  },
  "haberler": [
   {
-   "baslik": "ProQR Therapeutics hissesi, AX-0811 verileri öncesinde Citizens tarafından tekrar \"Piyasa Üstü Getiri\" notu aldı",
-   "link": "https://tr.investing.com/news/analyst-ratings/proqr-therapeutics-hissesi-ax0811-verileri-oncesinde-citizens-tarafndan-tekrar-piyasa-ustu-getiri-notu-ald-93CH-4205723",
+   "baslik": "Siber saldırlar kurumların güvenlik harcamalarını artırıyor",
+   "link": "https://www.bloomberght.com/siber-saldirlar-kurumlarin-guvenlik-harcamalarini-artiriyor-3799153",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798544624000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "InvestingPro Adil Değer modeli, Türk metal hissesindeki %47’lik düşüşü öngördü",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-adil-deger-modeli-turk-metal-hissesindeki-47lik-dususu-ongordu-93CH-4205750",
    "kaynak": "Investing TR",
-   "ts": 1798540918000,
+   "ts": 1798544489000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Sterlin bugün: Fed beklentileri ve küresel gerilimler kazanımları sınırlıyor",
-   "link": "https://tr.investing.com/news/forex-news/sterlin-bugun-fed-beklentileri-ve-kuresel-gerilimler-kazanmlar-snrlyor-4205721",
+   "baslik": "Spark I Acquisition hissedarları ZincFive Technologies ile birleşmeyi onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/spark-i-acquisition-hissedarlar-zincfive-technologies-ile-birlesmeyi-onaylad-93CH-4205748",
    "kaynak": "Investing TR",
-   "ts": 1798540450000,
+   "ts": 1798544089000,
    "bolge": "tr",
-   "onemli": true,
-   "puan": 3
+   "onemli": false,
+   "puan": 1
   },
   {
-   "baslik": "Telsey, Noel öncesi spor malzemeleri mağazalarını ziyaret etti",
-   "link": "https://tr.investing.com/news/stock-market-news/telsey-noel-oncesi-spor-malzemeleri-magazalarn-ziyaret-etti-93CH-4205718",
+   "baslik": "Surf Air Mobility, Tuvoli’yi 30,7 milyon dolara kadar satın alıyor",
+   "link": "https://tr.investing.com/news/company-news/surf-air-mobility-tuvoliyi-307-milyon-dolara-kadar-satn-alyor-93CH-4205747",
    "kaynak": "Investing TR",
-   "ts": 1798539925000,
+   "ts": 1798544048000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Guggenheim, VS-7375 program güncellemesiyle Verastem hissesi için Al tavsiyesini yineledi",
+   "link": "https://tr.investing.com/news/analyst-ratings/guggenheim-vs7375-program-guncellemesiyle-verastem-hissesi-icin-al-tavsiyesini-yineledi-93CH-4205745",
+   "kaynak": "Investing TR",
+   "ts": 1798543971000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "BTIG, Coinbase hisse fiyat hedefini 170 dolara indirdi",
+   "link": "https://tr.investing.com/news/analyst-ratings/btig-coinbase-hisse-fiyat-hedefini-170-dolara-indirdi-93CH-4205744",
+   "kaynak": "Investing TR",
+   "ts": 1798543939000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Lunai Bioworks, türev dava uzlaşması için ön mahkeme onayı aldı",
+   "link": "https://tr.investing.com/news/sec-filings/lunai-bioworks-turev-dava-uzlasmas-icin-on-mahkeme-onay-ald-93CH-4205741",
+   "kaynak": "Investing TR",
+   "ts": 1798543707000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "News Corp, 1 milyar dolarlık hisse geri alım programını güncelledi",
+   "link": "https://tr.investing.com/news/sec-filings/news-corp-1-milyar-dolarlk-hisse-geri-alm-programn-guncelledi-93CH-4205740",
+   "kaynak": "Investing TR",
+   "ts": 1798543501000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Wells Fargo: \"Noel rallisi kehanet değil\"",
+   "link": "https://tr.investing.com/news/stock-market-news/wells-fargo-noel-rallisi-kehanet-degil-4205738",
+   "kaynak": "Investing TR",
+   "ts": 1798543344000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Tofutti Brands yıllık toplantısında yöneticiler seçildi ve denetçi onaylandı",
+   "link": "https://tr.investing.com/news/sec-filings/tofutti-brands-yllk-toplantsnda-yoneticiler-secildi-ve-denetci-onayland-93CH-4205737",
+   "kaynak": "Investing TR",
+   "ts": 1798543273000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "kaynak": "CNBC",
+   "ts": 1798543170000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Kiora Pharmaceuticals yönetim kurulu üyesi Aron Shapiro yıl sonunda istifa edecek",
+   "link": "https://tr.investing.com/news/sec-filings/kiora-pharmaceuticals-yonetim-kurulu-uyesi-aron-shapiro-yl-sonunda-istifa-edecek-93CH-4205735",
+   "kaynak": "Investing TR",
+   "ts": 1798543075000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Bankacılık sektörünün 11 aylık kârı 963 milyar TL'ye ulaştı",
+   "link": "https://www.bloomberght.com/bankacilik-sektorunun-11-aylik-kri-963-milyar-tlye-ulasti-3799149",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798543012000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Türkiye'de her dört kişiden yalnızca biri emekliliğini planlıyor",
+   "link": "https://www.bloomberght.com/turkiye-de-her-dort-kisiden-yalnizca-biri-emekliligini-planliyor-3799144",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798541777000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1220,60 +1319,6 @@
    "kaynak": "CNBC",
    "ts": 1798539833000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "TD Cowen, Starship Flight 16’nın başarısının ardından SpaceX hisse senedi notunu teyit etti",
-   "link": "https://tr.investing.com/news/analyst-ratings/td-cowen-starship-flight-16nn-basarsnn-ardndan-spacex-hisse-senedi-notunu-teyit-etti-93CH-4205717",
-   "kaynak": "Investing TR",
-   "ts": 1798539758000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Oppenheimer, FDA’nın NDA kabulünün ardından Compass Pathways için Outperform notunu korudu",
-   "link": "https://tr.investing.com/news/analyst-ratings/oppenheimer-fdann-nda-kabulunun-ardndan-compass-pathways-icin-outperform-notunu-korudu-93CH-4205716",
-   "kaynak": "Investing TR",
-   "ts": 1798539744000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "TD Cowen, ExxonMobil için fiyat hedefini 189 dolara indirdi",
-   "link": "https://tr.investing.com/news/analyst-ratings/td-cowen-exxonmobil-icin-fiyat-hedefini-189-dolara-indirdi-93CH-4205715",
-   "kaynak": "Investing TR",
-   "ts": 1798539718000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "CXMT, teknik gerekçeyle ABD askeri listesinden çıkarıldı",
-   "link": "https://tr.investing.com/news/stock-market-news/cxmt-teknik-gerekceyle-abd-askeri-listesinden-ckarld-93CH-4205714",
-   "kaynak": "Investing TR",
-   "ts": 1798539632000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Chime Financial hissesine Texas Capital’dan değerleme revizyonu",
-   "link": "https://tr.investing.com/news/analyst-ratings/chime-financial-hissesine-texas-capitaldan-degerleme-revizyonu-93CH-4205705",
-   "kaynak": "Investing TR",
-   "ts": 1798539358000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "ABD, Küba’daki deniz tersanesini vurdu; Wells Fargo kruvaziyer etkisinin sınırlı olduğunu söylüyor",
-   "link": "https://tr.investing.com/news/stock-market-news/abd-kubadaki-deniz-tersanesini-vurdu-wells-fargo-kruvaziyer-etkisinin-snrl-oldugunu-soyluyor-93CH-4205703",
-   "kaynak": "Investing TR",
-   "ts": 1798538961000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1321,15 +1366,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Küba riskleri azalırken Avro bölgesi tahvil getirileri bir aylık zirvelere yaklaşıyor",
-   "link": "https://tr.investing.com/news/forex-news/kuba-riskleri-azalrken-euro-bolgesi-tahvil-faizleri-bir-aylk-zirveye-yaklast-4205700",
-   "kaynak": "Investing TR",
-   "ts": 1798536884000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Körfez ülkelerinden AB'ye enerji tedarik güvenliği uyarısı",
@@ -1746,15 +1782,6 @@
    "puan": 0
   },
   {
-   "baslik": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "kaynak": "CNBC",
-   "ts": 1798506805000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
    "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
    "kaynak": "CNBC",
@@ -2124,33 +2151,6 @@
    "puan": 3
   },
   {
-   "baslik": "Japonya'da bankalara siber güvenlik önlemlerini artırma çağrısı",
-   "link": "https://www.bloomberght.com/japonyada-bankalara-siber-guvenlik-onlemlerini-artirma-cagrisi-3799049",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798452453000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çin, siber saldırılara karşı ödeme kontrollerini sıkılaştırıyor",
-   "link": "https://www.bloomberght.com/cin-siber-saldirilara-karsi-odeme-kontrollerini-sikilastirdi-3799048",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798451654000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Z kuşağı kısa, Y kuşağı kafa iznini tercih etti",
-   "link": "https://www.bloomberght.com/z-kusagi-kisa-y-kusagi-kafa-iznini-tercih-etti-3799047",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798449860000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "EKK'dan Made in EU mesajı",
    "link": "https://www.bloomberght.com/ekk-toplandi-3799024",
    "kaynak": "Bloomberg HT",
@@ -2227,22 +2227,22 @@
     "sembol": "THYAO",
     "ad": "Türk Hava Yolları",
     "piyasa": "BIST",
-    "fiyat": 334.75,
+    "fiyat": 334.25,
     "para": "TRY",
-    "h1": 0.37,
-    "a1": 6.1,
-    "rsi": 58.4,
-    "sma50": 308.93,
+    "h1": 0.22,
+    "a1": 5.94,
+    "rsi": 58.1,
+    "sma50": 308.92,
     "sma200": 306.54,
-    "zirveUzak": -3.88,
+    "zirveUzak": -4.02,
     "skor": 3.5,
     "gorunum": "Olumlu",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 58: nötr bölge",
-     "Son bir ayda +6,1% (güçlü momentum)",
-     "52 haftalık zirveye yakın (-3,9%)"
+     "Son bir ayda +5,9% (güçlü momentum)",
+     "52 haftalık zirveye yakın (-4,0%)"
     ],
     "vol": 28.2,
     "risk": "Orta",
@@ -2278,14 +2278,14 @@
     "sembol": "TUPRS",
     "ad": "Tüpraş",
     "piyasa": "BIST",
-    "fiyat": 355.0,
+    "fiyat": 354.75,
     "para": "TRY",
-    "h1": 0.78,
-    "a1": 6.93,
-    "rsi": 59.0,
+    "h1": 0.71,
+    "a1": 6.85,
+    "rsi": 58.9,
     "sma50": 340.67,
     "sma200": 312.28,
-    "zirveUzak": -14.92,
+    "zirveUzak": -14.98,
     "skor": 3.0,
     "gorunum": "Olumlu",
     "nedenler": [
@@ -2327,14 +2327,14 @@
     "sembol": "GARAN",
     "ad": "Garanti BBVA",
     "piyasa": "BIST",
-    "fiyat": 142.9,
+    "fiyat": 142.8,
     "para": "TRY",
-    "h1": 2.07,
-    "a1": 1.93,
-    "rsi": 57.3,
-    "sma50": 139.6,
+    "h1": 2.0,
+    "a1": 1.85,
+    "rsi": 57.2,
+    "sma50": 139.59,
     "sma200": 133.83,
-    "zirveUzak": -13.39,
+    "zirveUzak": -13.45,
     "skor": 2.0,
     "gorunum": "Olumlu",
     "nedenler": [
@@ -2342,7 +2342,7 @@
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 57: nötr bölge"
     ],
-    "vol": 23.5,
+    "vol": 23.4,
     "risk": "Düşük",
     "dikkat": []
    },
@@ -2350,23 +2350,23 @@
     "sembol": "BIMAS",
     "ad": "BİM",
     "piyasa": "BIST",
-    "fiyat": 406.5,
+    "fiyat": 407.0,
     "para": "TRY",
-    "h1": 3.83,
-    "a1": 9.64,
-    "rsi": 63.0,
-    "sma50": 378.2,
+    "h1": 3.96,
+    "a1": 9.78,
+    "rsi": 63.2,
+    "sma50": 378.21,
     "sma200": 384.21,
-    "zirveUzak": -6.5,
+    "zirveUzak": -6.38,
     "skor": 1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
      "RSI 63: nötr bölge",
-     "Son bir ayda +9,6% (güçlü momentum)"
+     "Son bir ayda +9,8% (güçlü momentum)"
     ],
-    "vol": 29.4,
+    "vol": 29.5,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2398,23 +2398,23 @@
     "sembol": "ASELS",
     "ad": "Aselsan",
     "piyasa": "BIST",
-    "fiyat": 387.75,
+    "fiyat": 388.5,
     "para": "TRY",
-    "h1": 7.63,
-    "a1": 17.32,
-    "rsi": 72.6,
-    "sma50": 343.0,
+    "h1": 7.84,
+    "a1": 17.55,
+    "rsi": 72.9,
+    "sma50": 343.02,
     "sma200": 367.46,
-    "zirveUzak": -10.66,
+    "zirveUzak": -10.48,
     "skor": 0.5,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
      "RSI 73: aşırı alım bölgesi, düzeltme riski",
-     "Son bir ayda +17,3% (güçlü momentum)"
+     "Son bir ayda +17,5% (güçlü momentum)"
     ],
-    "vol": 36.2,
+    "vol": 36.5,
     "risk": "Orta",
     "dikkat": [
      "RSI aşırı alımda; kısa vadede geri çekilme görülebilir"
@@ -2424,14 +2424,14 @@
     "sembol": "EREGL",
     "ad": "Ereğli Demir Çelik",
     "piyasa": "BIST",
-    "fiyat": 31.56,
+    "fiyat": 31.54,
     "para": "TRY",
-    "h1": 2.87,
-    "a1": -3.37,
-    "rsi": 55.1,
+    "h1": 2.8,
+    "a1": -3.43,
+    "rsi": 55.0,
     "sma50": 31.16,
     "sma200": 35.66,
-    "zirveUzak": -28.6,
+    "zirveUzak": -28.64,
     "skor": 0.0,
     "gorunum": "Nötr",
     "nedenler": [
