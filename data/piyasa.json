@@ -1,47 +1,47 @@
 {
- "guncelleme": "2026-12-30T15:03:08+00:00",
+ "guncelleme": "2026-12-30T15:59:54+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6998,
+   "deger": 51.6995,
    "degisim": 0.09
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0046,
-   "degisim": -0.28
+   "deger": 55.0224,
+   "degisim": -0.25
   },
   {
    "ad": "Gram altın",
-   "deger": 5924.36,
-   "degisim": 0.09
+   "deger": 5927.99,
+   "degisim": 0.15
   },
   {
    "ad": "BIST 100",
-   "deger": 11488.27,
-   "degisim": 0.11
+   "deger": 11516.85,
+   "degisim": 0.36
   },
   {
    "ad": "S&P 500",
-   "deger": 7389.95,
-   "degisim": -0.05
+   "deger": 7364.6,
+   "degisim": -0.39
   },
   {
    "ad": "Nasdaq",
-   "deger": 24961.8,
-   "degisim": 0.1
+   "deger": 24809.37,
+   "degisim": -0.51
   },
   {
    "ad": "Bitcoin",
-   "deger": 49007.64,
-   "degisim": 2.03
+   "deger": 48837.14,
+   "degisim": 1.67
   }
  ],
  "fiyatlar": {
   "AAPL": {
-   "fiyat": 342.09,
+   "fiyat": 339.96,
    "para": "USD",
-   "degisim": -0.38
+   "degisim": -1.0
   },
   "AFYON.IS": {
    "fiyat": 10.0,
@@ -49,204 +49,204 @@
    "degisim": 1.83
   },
   "AMZN": {
-   "fiyat": 273.96,
+   "fiyat": 273.64,
    "para": "USD",
-   "degisim": -0.01
+   "degisim": -0.13
   },
   "ASELS.IS": {
-   "fiyat": 393.5,
+   "fiyat": 394.75,
    "para": "TRY",
-   "degisim": -1.01
+   "degisim": -0.69
   },
   "AVAX-USD": {
-   "fiyat": 5.633,
+   "fiyat": 5.596,
    "para": "USD",
-   "degisim": 2.51
+   "degisim": 1.84
   },
   "BIMAS.IS": {
-   "fiyat": 407.5,
+   "fiyat": 408.75,
    "para": "TRY",
-   "degisim": -0.37
+   "degisim": -0.06
   },
   "BTC-USD": {
-   "fiyat": 49007.64,
+   "fiyat": 48837.14,
    "para": "USD",
-   "degisim": 2.03
+   "degisim": 1.67
   },
   "CCOLA.IS": {
-   "fiyat": 78.35,
+   "fiyat": 78.45,
    "para": "TRY",
-   "degisim": 0.51
-  },
-  "CVKMD.IS": {
-   "fiyat": 10.89,
-   "para": "TRY",
-   "degisim": 0.09
-  },
-  "ENJSA.IS": {
-   "fiyat": 112.2,
-   "para": "TRY",
-   "degisim": 2.19
-  },
-  "ENPRA.IS": {
-   "fiyat": 36.3,
-   "para": "TRY",
-   "degisim": -1.79
-  },
-  "EREGL.IS": {
-   "fiyat": 31.94,
-   "para": "TRY",
-   "degisim": 0.82
-  },
-  "ETH-USD": {
-   "fiyat": 1582.97,
-   "para": "USD",
-   "degisim": 3.04
-  },
-  "EURTRY=X": {
-   "fiyat": 55.0046,
-   "para": "TRY",
-   "degisim": -0.28
-  },
-  "GARAN.IS": {
-   "fiyat": 142.0,
-   "para": "TRY",
-   "degisim": -0.77
-  },
-  "GBPTRY=X": {
-   "fiyat": 65.7594,
-   "para": "TRY",
-   "degisim": -0.42
-  },
-  "GC=F": {
-   "fiyat": 3564.2,
-   "para": "USD",
-   "degisim": 0.0
-  },
-  "GDXW": {
-   "fiyat": 28.04,
-   "para": "USD",
-   "degisim": 0.46
-  },
-  "GOOG": {
-   "fiyat": 279.93,
-   "para": "USD",
-   "degisim": -0.65
-  },
-  "GOOGL": {
-   "fiyat": 283.845,
-   "para": "USD",
-   "degisim": -0.6
-  },
-  "KCHOL.IS": {
-   "fiyat": 183.7,
-   "para": "TRY",
-   "degisim": -0.6
-  },
-  "MASFN.IS": {
-   "fiyat": 29.08,
-   "para": "TRY",
-   "degisim": 3.78
-  },
-  "META": {
-   "fiyat": 711.96,
-   "para": "USD",
-   "degisim": -1.4
-  },
-  "METEN.IS": {
-   "fiyat": 22.4,
-   "para": "TRY",
-   "degisim": 4.87
-  },
-  "MINA-USD": {
-   "fiyat": 0.036097,
-   "para": "USD",
-   "degisim": 4.02
-  },
-  "MSFT": {
-   "fiyat": 464.775,
-   "para": "USD",
    "degisim": 0.64
   },
-  "NVDA": {
-   "fiyat": 138.69,
+  "CVKMD.IS": {
+   "fiyat": 10.9,
+   "para": "TRY",
+   "degisim": 0.18
+  },
+  "ENJSA.IS": {
+   "fiyat": 112.5,
+   "para": "TRY",
+   "degisim": 2.46
+  },
+  "ENPRA.IS": {
+   "fiyat": 37.14,
+   "para": "TRY",
+   "degisim": 0.49
+  },
+  "EREGL.IS": {
+   "fiyat": 32.02,
+   "para": "TRY",
+   "degisim": 1.07
+  },
+  "ETH-USD": {
+   "fiyat": 1575.92,
    "para": "USD",
-   "degisim": -1.01
+   "degisim": 2.58
+  },
+  "EURTRY=X": {
+   "fiyat": 55.0224,
+   "para": "TRY",
+   "degisim": -0.25
+  },
+  "GARAN.IS": {
+   "fiyat": 142.2,
+   "para": "TRY",
+   "degisim": -0.63
+  },
+  "GBPTRY=X": {
+   "fiyat": 65.8157,
+   "para": "TRY",
+   "degisim": -0.34
+  },
+  "GC=F": {
+   "fiyat": 3566.4,
+   "para": "USD",
+   "degisim": 0.06
+  },
+  "GDXW": {
+   "fiyat": 27.8353,
+   "para": "USD",
+   "degisim": -0.27
+  },
+  "GOOG": {
+   "fiyat": 278.12,
+   "para": "USD",
+   "degisim": -1.29
+  },
+  "GOOGL": {
+   "fiyat": 281.773,
+   "para": "USD",
+   "degisim": -1.32
+  },
+  "KCHOL.IS": {
+   "fiyat": 184.2,
+   "para": "TRY",
+   "degisim": -0.32
+  },
+  "MASFN.IS": {
+   "fiyat": 28.94,
+   "para": "TRY",
+   "degisim": 3.28
+  },
+  "META": {
+   "fiyat": 708.62,
+   "para": "USD",
+   "degisim": -1.86
+  },
+  "METEN.IS": {
+   "fiyat": 22.32,
+   "para": "TRY",
+   "degisim": 4.49
+  },
+  "MINA-USD": {
+   "fiyat": 0.035846,
+   "para": "USD",
+   "degisim": 3.3
+  },
+  "MSFT": {
+   "fiyat": 463.2,
+   "para": "USD",
+   "degisim": 0.29
+  },
+  "NVDA": {
+   "fiyat": 137.47,
+   "para": "USD",
+   "degisim": -1.88
   },
   "OKTA": {
-   "fiyat": 259.225,
+   "fiyat": 262.67,
    "para": "USD",
-   "degisim": 6.9
+   "degisim": 8.32
   },
   "SDTTR.IS": {
-   "fiyat": 10.51,
+   "fiyat": 10.53,
    "para": "TRY",
-   "degisim": 0.19
+   "degisim": 0.38
   },
   "SECZ": {
-   "fiyat": 5.04,
+   "fiyat": 5.085,
    "para": "USD",
-   "degisim": -4.55
+   "degisim": -3.69
   },
   "SOL-USD": {
-   "fiyat": 60.36,
+   "fiyat": 59.9,
    "para": "USD",
-   "degisim": 1.82
+   "degisim": 1.05
   },
   "THYAO.IS": {
-   "fiyat": 342.25,
+   "fiyat": 343.0,
    "para": "TRY",
-   "degisim": 1.86
+   "degisim": 2.08
   },
   "TSLA": {
-   "fiyat": 387.02,
+   "fiyat": 385.26,
    "para": "USD",
-   "degisim": 0.72
+   "degisim": 0.27
   },
   "TUPRS.IS": {
-   "fiyat": 357.5,
+   "fiyat": 357.75,
    "para": "TRY",
-   "degisim": -1.24
+   "degisim": -1.17
   },
   "USDTRY=X": {
-   "fiyat": 51.6998,
+   "fiyat": 51.6995,
    "para": "TRY",
    "degisim": 0.09
   },
   "VEYAS.IS": {
-   "fiyat": 82.9,
+   "fiyat": 83.5,
    "para": "TRY",
-   "degisim": 1.1
+   "degisim": 1.83
   },
   "XRP-USD": {
-   "fiyat": 0.7539,
+   "fiyat": 0.7488,
    "para": "USD",
-   "degisim": 0.59
+   "degisim": -0.09
   },
   "XU100.IS": {
-   "fiyat": 11488.27,
+   "fiyat": 11516.85,
    "para": "TRY",
-   "degisim": 0.11
+   "degisim": 0.36
   },
   "YGGYO.IS": {
-   "fiyat": 160.4,
+   "fiyat": 162.9,
    "para": "TRY",
-   "degisim": -0.06
+   "degisim": 1.5
   },
   "^GSPC": {
-   "fiyat": 7389.95,
+   "fiyat": 7364.6,
    "para": "USD",
-   "degisim": -0.05
+   "degisim": -0.39
   },
   "^IXIC": {
-   "fiyat": 24961.8,
+   "fiyat": 24809.37,
    "para": "USD",
-   "degisim": 0.1
+   "degisim": -0.51
   },
   "GRAM_ALTIN": {
-   "fiyat": 5924.36,
+   "fiyat": 5927.99,
    "para": "TRY",
-   "degisim": 0.09
+   "degisim": 0.15
   }
  },
  "usdtry_gecmis": {
@@ -1185,98 +1185,161 @@
   "2026-12-24": 51.6168,
   "2026-12-28": 51.648,
   "2026-12-29": 51.6536,
-  "2026-12-30": 51.6973
+  "2026-12-30": 51.6975
  },
  "haberler": [
   {
-   "baslik": "Mercury General Corp hissesi 52 haftanın en düşüğüne geriledi",
-   "link": "https://tr.investing.com/news/company-news/mercury-general-corp-hissesi-52-haftann-en-dusugune-geriledi-93CH-4206530",
+   "baslik": "Core & Main hissesi 52 haftanın en düşük seviyesi olan 36,98 dolara geriledi",
+   "link": "https://tr.investing.com/news/company-news/core--main-hissesi-52-haftann-en-dusuk-seviyesi-olan-3698-dolara-geriledi-93CH-4206594",
    "kaynak": "Investing TR",
-   "ts": 1798642340000,
+   "ts": 1798645875000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Aptera Motors hissesi, iskontolu 10 milyon dolarlık hisse arzının ardından düştü",
+   "link": "https://tr.investing.com/news/stock-market-news/aptera-motors-hissesi-iskontolu-10-milyon-dolarlk-hisse-arznn-ardndan-dustu-4206596",
+   "kaynak": "Investing TR",
+   "ts": 1798645869000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Ameris Bancorp hissesi 52 haftanın en düşüğüne geriledi: 68,08 dolar",
+   "link": "https://tr.investing.com/news/company-news/ameris-bancorp-hissesi-52-haftann-en-dusugune-geriledi-6808-dolar-93CH-4206592",
+   "kaynak": "Investing TR",
+   "ts": 1798645686000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Appian hissesi 52 haftanın en yüksek seviyesi olan 58,88 dolara ulaştı",
+   "link": "https://tr.investing.com/news/company-news/appian-hissesi-52-haftann-en-yuksek-seviyesi-olan-5888-dolara-ulast-93CH-4206591",
+   "kaynak": "Investing TR",
+   "ts": 1798645660000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Nomura’nın Ashley’i, Laser Digital anlaşmasıyla Marex’e katılıyor",
+   "link": "https://tr.investing.com/news/stock-market-news/nomurann-ashleyi-laser-digital-anlasmasyla-marexe-katlyor-93CH-4206590",
+   "kaynak": "Investing TR",
+   "ts": 1798645655000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "CoreWeave hisseleri neden düşüyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/coreweave-hisseleri-neden-dusuyor-93CH-4206589",
+   "kaynak": "Investing TR",
+   "ts": 1798645457000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Wedbush, ters hisse bölünmesinin ardından Tscan Therapeutics fiyat hedefini 5 dolara yükseltti",
-   "link": "https://tr.investing.com/news/analyst-ratings/wedbush-ters-hisse-bolunmesinin-ardndan-tscan-therapeutics-fiyat-hedefini-5-dolara-yukseltti-93CH-4206528",
+   "baslik": "SGI hissesi 52 haftanın en düşük seviyesi olan 57,0 dolara geriledi",
+   "link": "https://tr.investing.com/news/company-news/sgi-hissesi-52-haftann-en-dusuk-seviyesi-olan-570-dolara-geriledi-93CH-4206588",
    "kaynak": "Investing TR",
-   "ts": 1798642088000,
+   "ts": 1798645449000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Ellington Financial CEO’su Laurence Penn, 116 bin dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/ellington-financial-ceosu-laurence-penn-116-bin-dolarlk-hisse-satn-ald-93CH-4206527",
+   "baslik": "Green Brick Partners hissesi 52 haftanın en düşüğüne geriledi: 47,10 dolar",
+   "link": "https://tr.investing.com/news/company-news/green-brick-partners-hissesi-52-haftann-en-dusugune-geriledi-4710-dolar-93CH-4206582",
    "kaynak": "Investing TR",
-   "ts": 1798642034000,
+   "ts": 1798645393000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Sun Communities yöneticisi Gary Shiffman 637.755 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/sun-communities-yoneticisi-gary-shiffman-637755-dolarlk-hisse-satt-93CH-4206526",
-   "kaynak": "Investing TR",
-   "ts": 1798642029000,
+   "baslik": "Fransa Başbakanı Lecornu: Siber saldırılar eşi benzeri görülmemiş boyutta",
+   "link": "https://www.bloomberght.com/fransa-basbakani-lecornu-siber-saldirilar-esi-benzeri-gorulmemis-boyutta-3799261",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798645360000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "NVR hissesi 52 haftanın en düşüğü olan 4.731,27 dolara geriledi",
-   "link": "https://tr.investing.com/news/company-news/nvr-hissesi-52-haftann-en-dusugu-olan-473127-dolara-geriledi-93CH-4206525",
+   "baslik": "Fortinet hissesi neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/fortinet-hissesi-neden-bugun-yukseliyor-93CH-4206581",
    "kaynak": "Investing TR",
-   "ts": 1798641966000,
+   "ts": 1798645345000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 1
   },
   {
-   "baslik": "Our Bond, 2,75 milyon dolarlık Seri I tercihli hisse senedi özel arzını duyurdu",
-   "link": "https://tr.investing.com/news/sec-filings/our-bond-275-milyon-dolarlk-seri-i-tercihli-hisse-senedi-ozel-arzn-duyurdu-93CH-4206524",
+   "baslik": "Datadog hissesi neden bugün yükseliyor?",
+   "link": "https://tr.investing.com/news/stock-market-news/datadog-hissesi-neden-bugun-yukseliyor-93CH-4206580",
    "kaynak": "Investing TR",
-   "ts": 1798641851000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Check Point Software hissesi 52 haftanın en yüksek seviyesi olan 195,65 dolara ulaştı",
-   "link": "https://tr.investing.com/news/company-news/check-point-software-hissesi-52-haftann-en-yuksek-seviyesi-olan-19565-dolara-ulast-93CH-4206523",
-   "kaynak": "Investing TR",
-   "ts": 1798641765000,
+   "ts": 1798645252000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 1
   },
   {
-   "baslik": "Zscaler hissesi 52 haftanın en yüksek seviyesi olan 309,90 dolara ulaştı",
-   "link": "https://tr.investing.com/news/company-news/zscaler-hissesi-52-haftann-en-yuksek-seviyesi-olan-30990-dolara-ulast-93CH-4206522",
-   "kaynak": "Investing TR",
-   "ts": 1798641487000,
+   "baslik": "Meteksan Savunma, Retinar PTR radarını Afrika'ya ihraç etti",
+   "link": "https://www.aa.com.tr/tr/ekonomi/meteksan-savunma-retinar-ptr-radarini-afrikaya-ihrac-etti/4176061",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798644827000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
-   "baslik": "Qualys hissesi 256,11 dolarlık rekor seviyeye ulaştı",
-   "link": "https://tr.investing.com/news/company-news/qualys-hissesi-25611-dolarlk-rekor-seviyeye-ulast-93CH-4206521",
-   "kaynak": "Investing TR",
-   "ts": 1798641428000,
+   "baslik": "Piyasalarda günün özeti: 30 Aralık 2026 BIST 100'de değişimler ve döviz fiyatları",
+   "link": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-30-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799260",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798644613000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 1
   },
   {
-   "baslik": "Grab hisseleri 52 haftanın en düşük seviyesi olan 2,64 dolara geriledi",
-   "link": "https://tr.investing.com/news/company-news/grab-hisseleri-52-haftann-en-dusuk-seviyesi-olan-264-dolara-geriledi-93CH-4206520",
-   "kaynak": "Investing TR",
-   "ts": 1798641418000,
+   "baslik": "Çin'den 3. çeyrekte cari fazla",
+   "link": "https://www.bloomberght.com/cin-den-3-ceyrekte-cari-fazla-3799258",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798644061000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 0
+  },
+  {
+   "baslik": "Borsa günü yükselişle tamamladı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4176029",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798643931000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Where investors see opportunity in commercial real estate in 2027",
+   "link": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+   "kaynak": "CNBC",
+   "ts": 1798643709000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Restaurant bankruptcies hit record high in 2026",
+   "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "kaynak": "CNBC",
+   "ts": 1798641776000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "Our top 10 things to watch in the stock market Wednesday",
@@ -1756,15 +1819,6 @@
    "puan": 0
   },
   {
-   "baslik": "Borsa güne yükselişle başladı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4175321",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798614004000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "Altın fiyatları: 30 Aralık 2026 Çarşamba gram altın ne kadar oldu? Çeyrek altın kaç TL'den satılıyor?",
    "link": "https://www.bloomberght.com/altin-fiyatlari-30-aralik-2026-carsamba-gram-altin-ne-kadar-oldu-ceyrek-altin-kac-tlden-satiliyor-pkh1-3799221",
    "kaynak": "Bloomberg HT",
@@ -1787,15 +1841,6 @@
    "link": "https://www.bloomberght.com/issizlik-kasim-3799219",
    "kaynak": "Bloomberg HT",
    "ts": 1798613832000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Türkiye-AB yetkilendirilmiş yükümlü programlarının karşılıklı tanınması kararı 1 Ocak'ta yürürlüğe girecek",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ab-yetkilendirilmis-yukumlu-programlarinin-karsilikli-taninmasi-karari-1-ocakta-yururluge-girecek/4175312",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798613321000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2116,15 +2161,6 @@
    "puan": 0
   },
   {
-   "baslik": "Nissan, ABD'de 197 bin aracını geri çağırıyor",
-   "link": "https://www.bloomberght.com/nissan-abd-de-197-bin-aracini-geri-cagiriyor-3799183",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798563577000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
    "link": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
    "kaynak": "CNBC",
@@ -2139,24 +2175,6 @@
    "kaynak": "CNBC",
    "ts": 1798563333000,
    "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çin, ilk kapsamlı yapay zeka yasa taslağını gündemine aldı",
-   "link": "https://www.bloomberght.com/cin-ilk-kapsamli-yapay-zeka-yasa-taslagini-gundemine-aldi-3799182",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798562046000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Tesla'ya kapı kolu soruşturması: 3,7 milyon araç inceleniyor",
-   "link": "https://www.bloomberght.com/tesla-ya-kapi-kolu-sorusturmasi-3-7-milyon-arac-inceleniyor-3799181",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798561668000,
-   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -2224,15 +2242,6 @@
    "puan": 0
   },
   {
-   "baslik": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-   "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-   "kaynak": "CNBC",
-   "ts": 1798478205000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
    "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
    "kaynak": "CNBC",
@@ -2258,15 +2267,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-   "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-   "kaynak": "CNBC",
-   "ts": 1798462841000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 2
   }
  ],
  "analiz": {
@@ -2275,22 +2275,22 @@
     "sembol": "AMZN",
     "ad": "Amazon",
     "piyasa": "ABD",
-    "fiyat": 273.96,
+    "fiyat": 273.64,
     "para": "USD",
-    "h1": 0.41,
-    "a1": 5.88,
-    "rsi": 63.4,
+    "h1": 0.3,
+    "a1": 5.76,
+    "rsi": 62.9,
     "sma50": 258.79,
     "sma200": 251.85,
-    "zirveUzak": -3.54,
+    "zirveUzak": -3.65,
     "skor": 3.5,
     "gorunum": "Olumlu",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 63: nötr bölge",
-     "Son bir ayda +5,9% (güçlü momentum)",
-     "52 haftalık zirveye yakın (-3,5%)"
+     "Son bir ayda +5,8% (güçlü momentum)",
+     "52 haftalık zirveye yakın (-3,7%)"
     ],
     "vol": 33.7,
     "risk": "Orta",
@@ -2300,24 +2300,24 @@
     "sembol": "THYAO",
     "ad": "Türk Hava Yolları",
     "piyasa": "BIST",
-    "fiyat": 342.25,
+    "fiyat": 343.0,
     "para": "TRY",
-    "h1": 0.96,
-    "a1": 7.2,
-    "rsi": 63.4,
-    "sma50": 310.33,
-    "sma200": 306.79,
-    "zirveUzak": -1.72,
+    "h1": 1.18,
+    "a1": 7.44,
+    "rsi": 63.8,
+    "sma50": 310.35,
+    "sma200": 306.8,
+    "zirveUzak": -1.51,
     "skor": 3.5,
     "gorunum": "Olumlu",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 63: nötr bölge",
-     "Son bir ayda +7,2% (güçlü momentum)",
-     "52 haftalık zirveye yakın (-1,7%)"
+     "RSI 64: nötr bölge",
+     "Son bir ayda +7,4% (güçlü momentum)",
+     "52 haftalık zirveye yakın (-1,5%)"
     ],
-    "vol": 28.7,
+    "vol": 28.8,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2325,23 +2325,23 @@
     "sembol": "META",
     "ad": "Meta",
     "piyasa": "ABD",
-    "fiyat": 711.96,
+    "fiyat": 708.62,
     "para": "USD",
-    "h1": -2.74,
-    "a1": 12.39,
-    "rsi": 59.2,
-    "sma50": 649.13,
-    "sma200": 631.08,
-    "zirveUzak": -8.44,
+    "h1": -3.2,
+    "a1": 11.86,
+    "rsi": 58.1,
+    "sma50": 649.07,
+    "sma200": 631.07,
+    "zirveUzak": -8.87,
     "skor": 3.0,
     "gorunum": "Olumlu",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 59: nötr bölge",
-     "Son bir ayda +12,4% (güçlü momentum)"
+     "RSI 58: nötr bölge",
+     "Son bir ayda +11,9% (güçlü momentum)"
     ],
-    "vol": 44.4,
+    "vol": 44.6,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2349,14 +2349,14 @@
     "sembol": "TUPRS",
     "ad": "Tüpraş",
     "piyasa": "BIST",
-    "fiyat": 357.5,
+    "fiyat": 357.75,
     "para": "TRY",
-    "h1": 2.44,
-    "a1": 3.1,
-    "rsi": 59.1,
-    "sma50": 340.72,
+    "h1": 2.51,
+    "a1": 3.17,
+    "rsi": 59.2,
+    "sma50": 340.73,
     "sma200": 312.78,
-    "zirveUzak": -14.32,
+    "zirveUzak": -14.26,
     "skor": 2.0,
     "gorunum": "Olumlu",
     "nedenler": [
@@ -2364,7 +2364,7 @@
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 59: nötr bölge"
     ],
-    "vol": 41.9,
+    "vol": 41.8,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2372,14 +2372,14 @@
     "sembol": "GARAN",
     "ad": "Garanti BBVA",
     "piyasa": "BIST",
-    "fiyat": 142.0,
+    "fiyat": 142.2,
     "para": "TRY",
-    "h1": 1.94,
-    "a1": 0.85,
-    "rsi": 55.0,
+    "h1": 2.08,
+    "a1": 0.99,
+    "rsi": 55.5,
     "sma50": 139.75,
     "sma200": 133.85,
-    "zirveUzak": -13.94,
+    "zirveUzak": -13.82,
     "skor": 2.0,
     "gorunum": "Olumlu",
     "nedenler": [
@@ -2387,7 +2387,7 @@
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 55: nötr bölge"
     ],
-    "vol": 23.1,
+    "vol": 23.0,
     "risk": "Düşük",
     "dikkat": []
    },
@@ -2395,21 +2395,21 @@
     "sembol": "TSLA",
     "ad": "Tesla",
     "piyasa": "ABD",
-    "fiyat": 387.02,
+    "fiyat": 385.26,
     "para": "USD",
-    "h1": -1.31,
-    "a1": -6.46,
-    "rsi": 52.1,
-    "sma50": 384.41,
+    "h1": -1.76,
+    "a1": -6.88,
+    "rsi": 51.3,
+    "sma50": 384.37,
     "sma200": 378.79,
-    "zirveUzak": -14.83,
+    "zirveUzak": -15.22,
     "skor": 1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 52: nötr bölge",
-     "Son bir ayda -6,5% (zayıf momentum)"
+     "RSI 51: nötr bölge",
+     "Son bir ayda -6,9% (zayıf momentum)"
     ],
     "vol": 61.5,
     "risk": "Yüksek",
@@ -2421,95 +2421,94 @@
     "sembol": "BIMAS",
     "ad": "BİM",
     "piyasa": "BIST",
-    "fiyat": 407.5,
+    "fiyat": 408.75,
     "para": "TRY",
-    "h1": 4.42,
-    "a1": 9.69,
-    "rsi": 62.9,
-    "sma50": 378.69,
-    "sma200": 384.49,
-    "zirveUzak": -6.27,
+    "h1": 4.74,
+    "a1": 10.03,
+    "rsi": 63.9,
+    "sma50": 378.71,
+    "sma200": 384.5,
+    "zirveUzak": -5.98,
     "skor": 1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 63: nötr bölge",
-     "Son bir ayda +9,7% (güçlü momentum)"
+     "RSI 64: nötr bölge",
+     "Son bir ayda +10,0% (güçlü momentum)"
     ],
     "vol": 30.1,
     "risk": "Orta",
     "dikkat": []
    },
    {
-    "sembol": "AAPL",
-    "ad": "Apple",
-    "piyasa": "ABD",
-    "fiyat": 342.09,
-    "para": "USD",
-    "h1": 0.16,
-    "a1": -3.36,
-    "rsi": 49.1,
-    "sma50": 345.71,
-    "sma200": 313.66,
-    "zirveUzak": -4.59,
-    "skor": 0.5,
-    "gorunum": "Nötr",
-    "nedenler": [
-     "Fiyat 50 günlük ortalamanın altında",
-     "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 49: nötr bölge",
-     "52 haftalık zirveye yakın (-4,6%)"
-    ],
-    "vol": 19.6,
-    "risk": "Düşük",
-    "dikkat": []
-   },
-   {
     "sembol": "ASELS",
     "ad": "Aselsan",
     "piyasa": "BIST",
-    "fiyat": 393.5,
+    "fiyat": 394.75,
     "para": "TRY",
-    "h1": 9.61,
-    "a1": 16.59,
-    "rsi": 72.2,
-    "sma50": 344.21,
+    "h1": 9.96,
+    "a1": 16.96,
+    "rsi": 73.2,
+    "sma50": 344.24,
     "sma200": 367.83,
-    "zirveUzak": -9.33,
+    "zirveUzak": -9.04,
     "skor": 0.5,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 72: aşırı alım bölgesi, düzeltme riski",
-     "Son bir ayda +16,6% (güçlü momentum)"
+     "RSI 73: aşırı alım bölgesi, düzeltme riski",
+     "Son bir ayda +17,0% (güçlü momentum)"
     ],
-    "vol": 40.7,
+    "vol": 40.6,
     "risk": "Orta",
     "dikkat": [
      "RSI aşırı alımda; kısa vadede geri çekilme görülebilir",
-     "Son bir haftada +9,6%; sert yükselişlerden sonra düzeltme sık görülür"
+     "Son bir haftada +10,0%; sert yükselişlerden sonra düzeltme sık görülür"
     ]
    },
    {
-    "sembol": "MSFT",
-    "ad": "Microsoft",
+    "sembol": "AAPL",
+    "ad": "Apple",
     "piyasa": "ABD",
-    "fiyat": 464.77,
+    "fiyat": 339.96,
     "para": "USD",
-    "h1": 1.28,
-    "a1": -4.6,
-    "rsi": 49.1,
-    "sma50": 491.42,
-    "sma200": 451.44,
-    "zirveUzak": -16.38,
+    "h1": -0.46,
+    "a1": -3.97,
+    "rsi": 46.8,
+    "sma50": 345.66,
+    "sma200": 313.65,
+    "zirveUzak": -5.18,
     "skor": 0.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 49: nötr bölge"
+     "RSI 47: nötr bölge"
+    ],
+    "vol": 19.8,
+    "risk": "Düşük",
+    "dikkat": []
+   },
+   {
+    "sembol": "MSFT",
+    "ad": "Microsoft",
+    "piyasa": "ABD",
+    "fiyat": 463.2,
+    "para": "USD",
+    "h1": 0.93,
+    "a1": -4.93,
+    "rsi": 48.2,
+    "sma50": 491.39,
+    "sma200": 451.43,
+    "zirveUzak": -16.66,
+    "skor": 0.0,
+    "gorunum": "Nötr",
+    "nedenler": [
+     "Fiyat 50 günlük ortalamanın altında",
+     "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
+     "RSI 48: nötr bölge"
     ],
     "vol": 33.6,
     "risk": "Orta",
@@ -2519,14 +2518,14 @@
     "sembol": "EREGL",
     "ad": "Ereğli Demir Çelik",
     "piyasa": "BIST",
-    "fiyat": 31.94,
+    "fiyat": 32.02,
     "para": "TRY",
-    "h1": 3.9,
-    "a1": 4.38,
-    "rsi": 57.6,
+    "h1": 4.16,
+    "a1": 4.64,
+    "rsi": 58.0,
     "sma50": 31.06,
     "sma200": 35.67,
-    "zirveUzak": -27.74,
+    "zirveUzak": -27.56,
     "skor": 0.0,
     "gorunum": "Nötr",
     "nedenler": [
@@ -2542,22 +2541,23 @@
     "sembol": "GOOGL",
     "ad": "Alphabet",
     "piyasa": "ABD",
-    "fiyat": 283.85,
+    "fiyat": 281.77,
     "para": "USD",
-    "h1": -2.1,
-    "a1": -3.83,
-    "rsi": 48.6,
-    "sma50": 289.13,
-    "sma200": 333.64,
-    "zirveUzak": -29.5,
+    "h1": -2.81,
+    "a1": -4.54,
+    "rsi": 47.1,
+    "sma50": 289.09,
+    "sma200": 333.63,
+    "zirveUzak": -30.02,
     "skor": -2.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 49: nötr bölge"
+     "RSI 47: nötr bölge",
+     "52 haftalık zirvenin -30,0% altında"
     ],
-    "vol": 41.7,
+    "vol": 41.8,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2565,20 +2565,20 @@
     "sembol": "KCHOL",
     "ad": "Koç Holding",
     "piyasa": "BIST",
-    "fiyat": 183.7,
+    "fiyat": 184.2,
     "para": "TRY",
-    "h1": 1.89,
-    "a1": -4.72,
-    "rsi": 48.5,
-    "sma50": 191.11,
+    "h1": 2.16,
+    "a1": -4.46,
+    "rsi": 49.2,
+    "sma50": 191.12,
     "sma200": 199.58,
-    "zirveUzak": -18.54,
+    "zirveUzak": -18.31,
     "skor": -2.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 48: nötr bölge"
+     "RSI 49: nötr bölge"
     ],
     "vol": 26.7,
     "risk": "Orta",
@@ -2588,24 +2588,24 @@
     "sembol": "NVDA",
     "ad": "NVIDIA",
     "piyasa": "ABD",
-    "fiyat": 138.69,
+    "fiyat": 137.47,
     "para": "USD",
-    "h1": 2.79,
-    "a1": -9.09,
-    "rsi": 45.2,
-    "sma50": 162.65,
-    "sma200": 197.44,
-    "zirveUzak": -42.03,
+    "h1": 1.88,
+    "a1": -9.89,
+    "rsi": 44.3,
+    "sma50": 162.63,
+    "sma200": 197.43,
+    "zirveUzak": -42.54,
     "skor": -3.0,
     "gorunum": "Zayıf",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
-     "RSI 45: nötr bölge",
-     "Son bir ayda -9,1% (zayıf momentum)",
-     "52 haftalık zirvenin -42,0% altında"
+     "RSI 44: nötr bölge",
+     "Son bir ayda -9,9% (zayıf momentum)",
+     "52 haftalık zirvenin -42,5% altında"
     ],
-    "vol": 119.0,
+    "vol": 119.1,
     "risk": "Yüksek",
     "dikkat": [
      "Yüksek oynaklık (yıllık ~%119); fiyat sert dalgalanabilir"
