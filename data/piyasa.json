@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-30T05:10:38+00:00",
+ "guncelleme": "2026-12-30T06:03:41+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6902,
+   "deger": 51.6873,
    "degisim": 0.07
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0399,
-   "degisim": -0.22
+   "deger": 55.0447,
+   "degisim": -0.21
   },
   {
    "ad": "Gram altın",
-   "deger": 5931.57,
-   "degisim": 0.21
+   "deger": 5941.71,
+   "degisim": 0.38
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48232.71,
-   "degisim": -1.5
+   "deger": 48687.87,
+   "degisim": -0.57
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 9.13
   },
   "AVAX-USD": {
-   "fiyat": 5.533,
+   "fiyat": 5.578,
    "para": "USD",
-   "degisim": -1.75
+   "degisim": -0.95
   },
   "BIMAS.IS": {
    "fiyat": 409.0,
@@ -69,9 +69,9 @@
    "degisim": 4.07
   },
   "BTC-USD": {
-   "fiyat": 48232.71,
+   "fiyat": 48687.87,
    "para": "USD",
-   "degisim": -1.5
+   "degisim": -0.57
   },
   "CCOLA.IS": {
    "fiyat": 77.95,
@@ -99,14 +99,14 @@
    "degisim": 1.47
   },
   "ETH-USD": {
-   "fiyat": 1552.97,
+   "fiyat": 1574.63,
    "para": "USD",
-   "degisim": -1.27
+   "degisim": 0.11
   },
   "EURTRY=X": {
-   "fiyat": 55.0399,
+   "fiyat": 55.0447,
    "para": "TRY",
-   "degisim": -0.22
+   "degisim": -0.21
   },
   "GARAN.IS": {
    "fiyat": 143.1,
@@ -114,14 +114,14 @@
    "degisim": 2.43
   },
   "GBPTRY=X": {
-   "fiyat": 65.8017,
+   "fiyat": 65.8117,
    "para": "TRY",
-   "degisim": -0.36
+   "degisim": -0.34
   },
   "GC=F": {
-   "fiyat": 3569.2,
+   "fiyat": 3575.5,
    "para": "USD",
-   "degisim": 0.14
+   "degisim": 0.32
   },
   "GDXW": {
    "fiyat": 27.911,
@@ -159,9 +159,9 @@
    "degisim": 7.23
   },
   "MINA-USD": {
-   "fiyat": 0.035107,
+   "fiyat": 0.035578,
    "para": "USD",
-   "degisim": -0.36
+   "degisim": 0.97
   },
   "MSFT": {
    "fiyat": 461.84,
@@ -189,9 +189,9 @@
    "degisim": -7.21
   },
   "SOL-USD": {
-   "fiyat": 59.48,
+   "fiyat": 60.19,
    "para": "USD",
-   "degisim": -0.89
+   "degisim": 0.29
   },
   "THYAO.IS": {
    "fiyat": 336.0,
@@ -209,7 +209,7 @@
    "degisim": 4.85
   },
   "USDTRY=X": {
-   "fiyat": 51.6902,
+   "fiyat": 51.6873,
    "para": "TRY",
    "degisim": 0.07
   },
@@ -219,9 +219,9 @@
    "degisim": -3.7
   },
   "XRP-USD": {
-   "fiyat": 0.7529,
+   "fiyat": 0.7567,
    "para": "USD",
-   "degisim": -2.5
+   "degisim": -2.01
   },
   "XU100.IS": {
    "fiyat": 11475.92,
@@ -244,9 +244,9 @@
    "degisim": -0.61
   },
   "GRAM_ALTIN": {
-   "fiyat": 5931.57,
+   "fiyat": 5941.71,
    "para": "TRY",
-   "degisim": 0.21
+   "degisim": 0.38
   }
  },
  "usdtry_gecmis": {
@@ -1185,23 +1185,140 @@
   "2026-12-24": 51.6168,
   "2026-12-28": 51.648,
   "2026-12-29": 51.6536,
-  "2026-12-30": 51.6894
+  "2026-12-30": 51.6892
  },
  "haberler": [
   {
-   "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "baslik": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+   "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
    "kaynak": "CNBC",
-   "ts": 1798606287000,
+   "ts": 1798610401000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Altında gözler Fed tutanaklarında",
+   "link": "https://www.bloomberght.com/altinda-gozler-fed-tutanaklarinda-3799207",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798610256000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 4
+  },
+  {
+   "baslik": "Enerji verimliliğine ilişkin para cezaları artırıldı",
+   "link": "https://www.bloomberght.com/enerji-verimliligi-para-cezalari-artirildi-3799206",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798610151000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Türkiye-AB ticaretinde yeni uygulama",
+   "link": "https://www.bloomberght.com/turkiye-ab-ticaretinde-yeni-uygulama-3799205",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798609620000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "kaynak": "CNBC",
+   "ts": 1798609365000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "baslik": "Petrolde Hürmüz'deki gerilime rağmen ABD stokları öne çıktı",
+   "link": "https://www.bloomberght.com/petrolde-hurmuz-deki-gerilime-ragmen-abd-stoklari-one-cikti-3799204",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798609081000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Johnson & Johnson'dan yılın ilk çeyreğinde 3 milyar dolarlık uzlaşı ödemesi",
+   "link": "https://www.bloomberght.com/johnson-johnson-dan-yilin-ilk-ceyreginde-3-milyar-dolarlik-uzlasi-odemesi-3799203",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798609037000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Küresel piyasalarda siber saldırı endişeleri",
+   "link": "https://www.bloomberght.com/kuresel-piyasalarda-siber-saldiri-endiseleri-3799202",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798608592000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Dolar 2024'ten bu yana en iyi yılına hazırlanıyor",
+   "link": "https://www.bloomberght.com/dolar-2024ten-bu-yana-en-iyi-yilina-hazirlaniyor-3799201",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798608535000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Çin, ABD’nin çip kısıtlamalarının Tayvan’ın tedarik zincirini tehdit ettiğini söyledi",
+   "link": "https://tr.investing.com/news/economy-news/cin-abdnin-cip-kstlamalarnn-tayvann-tedarik-zincirini-tehdit-ettigini-soyledi-4206194",
+   "kaynak": "Investing TR",
+   "ts": 1798608483000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Trump'tan Küba silahlarının İran kaynaklı olduğu iddiası",
+   "link": "https://www.bloomberght.com/trump-tan-kuba-silahlarinin-iran-iran-kaynakli-oldugu-iddiasi-3799200",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798608050000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Alüminyum fiyatları 18 ayın en düşük seviyesinde",
+   "link": "https://www.bloomberght.com/aluminyum-fiyatlari-18-ayin-en-dusuk-seviyesinde-3799199",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798607934000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Ekonomi ve siyaset gündemi- 30 Aralık 2026",
+   "link": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-30-aralik-2026-3799198",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798607460000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Güney Kore, Naver’ın 11 milyar dolarlık kripto borsa satın alımını engelledi",
+   "link": "https://tr.investing.com/news/stock-market-news/guney-kore-navern-11-milyar-dolarlk-kripto-borsa-satn-almn-engelledi-4206192",
+   "kaynak": "Investing TR",
+   "ts": 1798607245000,
+   "bolge": "kripto",
+   "onemli": true,
+   "puan": 3
+  },
+  {
+   "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
    "kaynak": "CNBC",
-   "ts": 1798605487000,
+   "ts": 1798606287000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1295,24 +1412,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Expensify yöneticisi Jason Mills, şirket hisselerinden 11.766 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-jason-mills-sirket-hisselerinden-11766-dolar-degerinde-sats-yapt-93CH-4206176",
-   "kaynak": "Investing TR",
-   "ts": 1798598841000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Expensify yönetim kurulu üyesi şirket hisselerini sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yonetim-kurulu-uyesi-sirket-hisselerini-satt-93CH-4206175",
-   "kaynak": "Investing TR",
-   "ts": 1798598807000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Resmi Gazete'de bugün (30.12.2026)",
@@ -2080,96 +2179,6 @@
    "puan": 0
   },
   {
-   "baslik": "Altında dikkatler jeopolitik gelişmelerde",
-   "link": "https://www.bloomberght.com/altinda-dikkatler-jeopolitik-gelismelerde-3799125",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798530255000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Piyasanın yıl sonu enflasyon beklentisi yüzde 29,81",
-   "link": "https://www.bloomberght.com/piyasanin-yil-sonu-enflasyon-beklentisi-yuzde-29-81-3799124",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798530206000,
-   "bolge": "tr",
-   "onemli": true,
-   "puan": 3
-  },
-  {
-   "baslik": "Göreli yoksulluk arttı",
-   "link": "https://www.bloomberght.com/goreli-yoksulluk-artti-3799123",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798529382000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Turizmin toplam arz içindeki payında ılımlı düşüş",
-   "link": "https://www.bloomberght.com/turizmin-toplam-arz-icindeki-payinda-ilimli-dusus-3799122",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798528652000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "SPK'nın fonlarla ilgili açıklamasına ilişkin detaylar",
-   "link": "https://www.bloomberght.com/spk-nin-fon-aciklamasinin-detaylari-3799121",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798528414000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Alüminyumda jeopolitik baskı",
-   "link": "https://www.bloomberght.com/aluminyumda-jeopolitik-baski-3799113",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798525913000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "İklime Dirençli Şehirler İçin Camın Dönüştürücü Gücü",
-   "link": "https://www.bloomberght.com/iklime-direncli-sehirler-icin-camin-donusturucu-gucu-3799111",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798525674000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Suudi Prens hisse portföyünden 2 milyar dolarlık satış yaptı",
-   "link": "https://www.bloomberght.com/suudi-prens-hisse-portfoyunden-2-milyar-dolarlik-satis-yapti-3799109",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798525306000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Petrol, diplomasinin çıkmaza girmesiyle yükseldi",
-   "link": "https://www.bloomberght.com/petrol-diplomasinin-cikmaza-girmesiyle-yukseldi-3799108",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798525259000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Küresel piyasalarda ABD'nin Küba saldırısı iştahı düşürdü",
-   "link": "https://www.bloomberght.com/kuresel-piyasalarda-abd-nin-kuba-saldirisi-istahi-dusurdu-3799106",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798522637000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
    "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
    "kaynak": "CNBC",
@@ -2199,7 +2208,7 @@
   {
    "baslik": "From AI bets to oil shocks: Turbulent 2026 in six charts",
    "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-   "kaynak": "CNBC",
+   "kaynak": "CNBC Finance",
    "ts": 1798479071000,
    "bolge": "dunya",
    "onemli": false,
@@ -2258,15 +2267,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
-   "link": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
-   "kaynak": "CNBC",
-   "ts": 1798455601000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
