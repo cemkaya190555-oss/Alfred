@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-29T23:49:01+00:00",
+ "guncelleme": "2026-12-30T01:18:43+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6883,
+   "deger": 51.6936,
    "degisim": 0.08
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0452,
-   "degisim": -0.43
+   "deger": 55.0523,
+   "degisim": -0.19
   },
   {
    "ad": "Gram altın",
-   "deger": 5904.6,
-   "degisim": -1.31
+   "deger": 5897.39,
+   "degisim": -1.44
   },
   {
    "ad": "BIST 100",
@@ -33,15 +33,15 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48057.15,
-   "degisim": -1.85
+   "deger": 47985.26,
+   "degisim": -2.0
   }
  ],
  "fiyatlar": {
   "AAPL": {
    "fiyat": 343.4,
    "para": "USD",
-   "degisim": -0.1
+   "degisim": -0.66
   },
   "AFYON.IS": {
    "fiyat": 9.82,
@@ -51,7 +51,7 @@
   "AMZN": {
    "fiyat": 273.99,
    "para": "USD",
-   "degisim": -0.02
+   "degisim": -0.08
   },
   "ASELS.IS": {
    "fiyat": 397.5,
@@ -59,9 +59,9 @@
    "degisim": 9.13
   },
   "AVAX-USD": {
-   "fiyat": 5.494,
+   "fiyat": 5.499,
    "para": "USD",
-   "degisim": -2.44
+   "degisim": -2.35
   },
   "BIMAS.IS": {
    "fiyat": 409.0,
@@ -69,9 +69,9 @@
    "degisim": 4.07
   },
   "BTC-USD": {
-   "fiyat": 48057.15,
+   "fiyat": 47985.26,
    "para": "USD",
-   "degisim": -1.85
+   "degisim": -2.0
   },
   "CCOLA.IS": {
    "fiyat": 77.95,
@@ -99,14 +99,14 @@
    "degisim": 1.47
   },
   "ETH-USD": {
-   "fiyat": 1535.93,
+   "fiyat": 1535.43,
    "para": "USD",
-   "degisim": -2.35
+   "degisim": -2.38
   },
   "EURTRY=X": {
-   "fiyat": 55.0452,
+   "fiyat": 55.0523,
    "para": "TRY",
-   "degisim": -0.43
+   "degisim": -0.19
   },
   "GARAN.IS": {
    "fiyat": 143.1,
@@ -114,29 +114,29 @@
    "degisim": 2.43
   },
   "GBPTRY=X": {
-   "fiyat": 65.8165,
+   "fiyat": 65.8125,
    "para": "TRY",
-   "degisim": -0.38
+   "degisim": -0.34
   },
   "GC=F": {
-   "fiyat": 3553.1,
+   "fiyat": 3548.4,
    "para": "USD",
-   "degisim": -1.39
+   "degisim": -1.52
   },
   "GDXW": {
    "fiyat": 27.911,
    "para": "USD",
-   "degisim": -2.14
+   "degisim": -4.55
   },
   "GOOG": {
    "fiyat": 281.75,
    "para": "USD",
-   "degisim": -1.4
+   "degisim": -2.58
   },
   "GOOGL": {
    "fiyat": 285.55,
    "para": "USD",
-   "degisim": -1.59
+   "degisim": -2.51
   },
   "KCHOL.IS": {
    "fiyat": 184.8,
@@ -151,7 +151,7 @@
   "META": {
    "fiyat": 722.07,
    "para": "USD",
-   "degisim": -0.97
+   "degisim": -2.01
   },
   "METEN.IS": {
    "fiyat": 21.36,
@@ -159,24 +159,24 @@
    "degisim": 7.23
   },
   "MINA-USD": {
-   "fiyat": 0.034654,
+   "fiyat": 0.034765,
    "para": "USD",
-   "degisim": -1.65
+   "degisim": -1.34
   },
   "MSFT": {
    "fiyat": 461.84,
    "para": "USD",
-   "degisim": -0.41
+   "degisim": -1.03
   },
   "NVDA": {
    "fiyat": 140.11,
    "para": "USD",
-   "degisim": -1.23
+   "degisim": -1.21
   },
   "OKTA": {
    "fiyat": 242.5,
    "para": "USD",
-   "degisim": 4.99
+   "degisim": 5.22
   },
   "SDTTR.IS": {
    "fiyat": 10.49,
@@ -186,12 +186,12 @@
   "SECZ": {
    "fiyat": 5.28,
    "para": "USD",
-   "degisim": -7.21
+   "degisim": -11.71
   },
   "SOL-USD": {
-   "fiyat": 59.31,
+   "fiyat": 59.32,
    "para": "USD",
-   "degisim": -1.17
+   "degisim": -1.15
   },
   "THYAO.IS": {
    "fiyat": 336.0,
@@ -201,7 +201,7 @@
   "TSLA": {
    "fiyat": 384.24,
    "para": "USD",
-   "degisim": -0.41
+   "degisim": -2.36
   },
   "TUPRS.IS": {
    "fiyat": 362.0,
@@ -209,7 +209,7 @@
    "degisim": 4.85
   },
   "USDTRY=X": {
-   "fiyat": 51.6883,
+   "fiyat": 51.6936,
    "para": "TRY",
    "degisim": 0.08
   },
@@ -219,9 +219,9 @@
    "degisim": -3.7
   },
   "XRP-USD": {
-   "fiyat": 0.7489,
+   "fiyat": 0.7487,
    "para": "USD",
-   "degisim": -3.02
+   "degisim": -3.05
   },
   "XU100.IS": {
    "fiyat": 11475.92,
@@ -244,9 +244,9 @@
    "degisim": -0.61
   },
   "GRAM_ALTIN": {
-   "fiyat": 5904.6,
+   "fiyat": 5897.39,
    "para": "TRY",
-   "degisim": -1.31
+   "degisim": -1.44
   }
  },
  "usdtry_gecmis": {
@@ -1184,96 +1184,106 @@
   "2026-12-23": 51.4857,
   "2026-12-24": 51.6168,
   "2026-12-28": 51.648,
-  "2026-12-29": 51.6883
+  "2026-12-29": 51.6536,
+  "2026-12-30": 51.6891
  },
  "haberler": [
   {
-   "baslik": "Plato Gold, 645.000 Kanada dolarlık flow-through özel plasmanı tamamladı",
-   "link": "https://tr.investing.com/news/company-news/plato-gold-645000-kanada-dolarlk-flowthrough-ozel-plasman-tamamlad-93CH-4206129",
+   "baslik": "Vance, İsrail güvenlik şefiyle görüştü: Trump’ın İran kararı merakla bekleniyor",
+   "link": "https://tr.investing.com/news/economy-news/vance-israil-guvenlik-sefiyle-gorustu-trumpn-iran-karar-merakla-bekleniyor-4206153",
    "kaynak": "Investing TR",
-   "ts": 1798586475000,
+   "ts": 1798592985000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Petrol düştü: ABD stok artışı Hürmüz risklerini gölgede bıraktı",
+   "link": "https://tr.investing.com/news/commodities-news/petrol-dustu-abd-stok-arts-hurmuz-risklerini-golgede-brakt-4206150",
+   "kaynak": "Investing TR",
+   "ts": 1798592373000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Aviat Networks kredi anlaşmasını değiştirdi, kredi limitini 70 milyon dolara indirdi",
-   "link": "https://tr.investing.com/news/sec-filings/aviat-networks-kredi-anlasmasn-degistirdi-kredi-limitini-70-milyon-dolara-indirdi-93CH-4206128",
+   "baslik": "Expensify yöneticisi Jason Fahr Mills 11.146 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-jason-fahr-mills-11146-dolarlk-hisse-satt-93CH-4206147",
    "kaynak": "Investing TR",
-   "ts": 1798586380000,
+   "ts": 1798591686000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Expensify CEO David Barrett, 17.090 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-ceo-david-barrett-17090-dolarlk-hisse-satt-93CH-4206148",
+   "kaynak": "Investing TR",
+   "ts": 1798591686000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Expensify yöneticisi vergi yükümlülüğü için hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-vergi-yukumlulugu-icin-hisse-satt-93CH-4206146",
+   "kaynak": "Investing TR",
+   "ts": 1798591654000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "NIQ Global Intelligence, Nicole Nahlous’u baş muhasebe sorumlusu olarak atadı",
-   "link": "https://tr.investing.com/news/sec-filings/niq-global-intelligence-nicole-nahlousu-bas-muhasebe-sorumlusu-olarak-atad-93CH-4206127",
+   "baslik": "Expensify yöneticisi Daniel Vidal, şirket hisselerinden 10.259 dolar değerinde satış yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-daniel-vidal-sirket-hisselerinden-10259-dolar-degerinde-sats-yapt-93CH-4206145",
    "kaynak": "Investing TR",
-   "ts": 1798586144000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "XWELL, XpresSpa Holdings ve XpresTest’i Express Wellness Group’a sattı",
-   "link": "https://tr.investing.com/news/sec-filings/xwell-xpresspa-holdings-ve-xprestesti-express-wellness-groupa-satt-93CH-4206126",
-   "kaynak": "Investing TR",
-   "ts": 1798585898000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Jaguar Health, ödeme vadelerini uzatmak için anlaşmalarını revize etti",
-   "link": "https://tr.investing.com/news/sec-filings/jaguar-health-odeme-vadelerini-uzatmak-icin-anlasmalarn-revize-etti-93CH-4206125",
-   "kaynak": "Investing TR",
-   "ts": 1798585610000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Game Your Game, yönetici tazminat programını ve hisse senedi opsiyonlarını güncelledi",
-   "link": "https://tr.investing.com/news/sec-filings/game-your-game-yonetici-tazminat-programn-ve-hisse-senedi-opsiyonlarn-guncelledi-93CH-4206123",
-   "kaynak": "Investing TR",
-   "ts": 1798585376000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Globalstar CFO’su Rebecca Clary, 125.596 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/globalstar-cfosu-rebecca-clary-125596-dolarlk-hisse-satt-93CH-4206122",
-   "kaynak": "Investing TR",
-   "ts": 1798585336000,
+   "ts": 1798591648000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Samsara yöneticisi Adam Eltoukhy, 315.002 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/samsara-yoneticisi-adam-eltoukhy-315002-dolarlk-hisse-satt-93CH-4206121",
+   "baslik": "Expensify CFO’su 8.028 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/expensify-cfosu-8028-dolarlk-hisse-satt-93CH-4206144",
    "kaynak": "Investing TR",
-   "ts": 1798585322000,
+   "ts": 1798591645000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Vivos başkanı şirketten 5.000 dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/vivos-baskan-sirketten-5000-dolarlk-hisse-satn-ald-93CH-4206120",
+   "baslik": "Liftoff Mobile COO, şirkete ait 220.536 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/liftoff-mobile-coo-sirkete-ait-220536-dolarlk-hisse-satt-93CH-4206143",
    "kaynak": "Investing TR",
-   "ts": 1798585293000,
+   "ts": 1798589866000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Dream Finders Homes, Beazer Homes satın alımının ardından güncel finansalları açıkladı",
-   "link": "https://tr.investing.com/news/sec-filings/dream-finders-homes-beazer-homes-satn-almnn-ardndan-guncel-finansallar-acklad-93CH-4206119",
+   "baslik": "Liftoff Mobile COO, 309.672 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/liftoff-mobile-coo-309672-dolarlk-hisse-satt-93CH-4206142",
    "kaynak": "Investing TR",
-   "ts": 1798585175000,
+   "ts": 1798589817000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Tasso Partners, PAVmed hisselerinde 1,01 milyon dolarlık alım yaptı",
+   "link": "https://tr.investing.com/news/insider-trading-news/tasso-partners-pavmed-hisselerinde-101-milyon-dolarlk-alm-yapt-93CH-4206141",
+   "kaynak": "Investing TR",
+   "ts": 1798589793000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "kaynak": "CNBC",
+   "ts": 1798588789000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -2267,11 +2277,11 @@
     "piyasa": "ABD",
     "fiyat": 273.99,
     "para": "USD",
-    "h1": 1.62,
-    "a1": 7.82,
+    "h1": 3.63,
+    "a1": 12.09,
     "rsi": 63.4,
-    "sma50": 258.56,
-    "sma200": 251.54,
+    "sma50": 258.08,
+    "sma200": 251.21,
     "zirveUzak": -3.53,
     "skor": 3.5,
     "gorunum": "Olumlu",
@@ -2279,10 +2289,10 @@
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 63: nötr bölge",
-     "Son bir ayda +7,8% (güçlü momentum)",
+     "Son bir ayda +12,1% (güçlü momentum)",
      "52 haftalık zirveye yakın (-3,5%)"
     ],
-    "vol": 35.2,
+    "vol": 35.3,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2317,11 +2327,11 @@
     "piyasa": "ABD",
     "fiyat": 722.07,
     "para": "USD",
-    "h1": -0.06,
-    "a1": 14.8,
-    "rsi": 63.0,
-    "sma50": 649.0,
-    "sma200": 630.66,
+    "h1": 1.35,
+    "a1": 18.39,
+    "rsi": 63.2,
+    "sma50": 648.61,
+    "sma200": 630.09,
     "zirveUzak": -7.14,
     "skor": 3.0,
     "gorunum": "Olumlu",
@@ -2329,11 +2339,13 @@
      "Fiyat 50 günlük ortalamanın üstünde",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 63: nötr bölge",
-     "Son bir ayda +14,8% (güçlü momentum)"
+     "Son bir ayda +18,4% (güçlü momentum)"
     ],
-    "vol": 44.9,
-    "risk": "Orta",
-    "dikkat": []
+    "vol": 45.6,
+    "risk": "Yüksek",
+    "dikkat": [
+     "Yüksek oynaklık (yıllık ~%46); fiyat sert dalgalanabilir"
+    ]
    },
    {
     "sembol": "TUPRS",
@@ -2365,11 +2377,11 @@
     "piyasa": "ABD",
     "fiyat": 384.24,
     "para": "USD",
-    "h1": -1.86,
-    "a1": -3.94,
+    "h1": -2.31,
+    "a1": 1.08,
     "rsi": 50.8,
-    "sma50": 384.03,
-    "sma200": 378.84,
+    "sma50": 383.4,
+    "sma200": 378.86,
     "zirveUzak": -15.45,
     "skor": 2.0,
     "gorunum": "Olumlu",
@@ -2378,7 +2390,7 @@
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
      "RSI 51: nötr bölge"
     ],
-    "vol": 62.0,
+    "vol": 62.3,
     "risk": "Yüksek",
     "dikkat": [
      "Yüksek oynaklık (yıllık ~%62); fiyat sert dalgalanabilir"
@@ -2437,11 +2449,11 @@
     "piyasa": "ABD",
     "fiyat": 343.4,
     "para": "USD",
-    "h1": 0.41,
-    "a1": -4.22,
+    "h1": 1.67,
+    "a1": -3.43,
     "rsi": 50.6,
     "sma50": 345.72,
-    "sma200": 313.22,
+    "sma200": 312.75,
     "zirveUzak": -4.22,
     "skor": 0.5,
     "gorunum": "Nötr",
@@ -2451,7 +2463,7 @@
      "RSI 51: nötr bölge",
      "52 haftalık zirveye yakın (-4,2%)"
     ],
-    "vol": 19.7,
+    "vol": 19.8,
     "risk": "Düşük",
     "dikkat": []
    },
@@ -2511,21 +2523,21 @@
     "piyasa": "ABD",
     "fiyat": 461.84,
     "para": "USD",
-    "h1": 0.67,
-    "a1": -6.29,
+    "h1": 2.14,
+    "a1": -5.73,
     "rsi": 47.5,
-    "sma50": 492.8,
-    "sma200": 451.11,
+    "sma50": 494.1,
+    "sma200": 450.77,
     "zirveUzak": -16.91,
     "skor": -1.0,
     "gorunum": "Nötr",
     "nedenler": [
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün üstünde (uzun vade trend yukarı)",
-     "RSI 47: nötr bölge",
-     "Son bir ayda -6,3% (zayıf momentum)"
+     "RSI 48: nötr bölge",
+     "Son bir ayda -5,7% (zayıf momentum)"
     ],
-    "vol": 33.6,
+    "vol": 33.7,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2535,11 +2547,11 @@
     "piyasa": "ABD",
     "fiyat": 285.55,
     "para": "USD",
-    "h1": -1.59,
-    "a1": 3.85,
-    "rsi": 50.0,
-    "sma50": 290.34,
-    "sma200": 333.75,
+    "h1": 1.08,
+    "a1": 4.56,
+    "rsi": 50.2,
+    "sma50": 291.35,
+    "sma200": 333.81,
     "zirveUzak": -29.08,
     "skor": -2.0,
     "gorunum": "Zayıf",
@@ -2548,7 +2560,7 @@
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
      "RSI 50: nötr bölge"
     ],
-    "vol": 43.3,
+    "vol": 43.7,
     "risk": "Orta",
     "dikkat": []
    },
@@ -2581,11 +2593,11 @@
     "piyasa": "ABD",
     "fiyat": 140.11,
     "para": "USD",
-    "h1": -0.94,
-    "a1": -6.9,
-    "rsi": 46.2,
-    "sma50": 164.22,
-    "sma200": 197.66,
+    "h1": -0.79,
+    "a1": -6.16,
+    "rsi": 46.3,
+    "sma50": 165.67,
+    "sma200": 197.85,
     "zirveUzak": -41.44,
     "skor": -3.0,
     "gorunum": "Zayıf",
@@ -2593,10 +2605,10 @@
      "Fiyat 50 günlük ortalamanın altında",
      "50 günlük ortalama 200 günlüğün altında (uzun vade trend aşağı)",
      "RSI 46: nötr bölge",
-     "Son bir ayda -6,9% (zayıf momentum)",
+     "Son bir ayda -6,2% (zayıf momentum)",
      "52 haftalık zirvenin -41,4% altında"
     ],
-    "vol": 119.5,
+    "vol": 119.6,
     "risk": "Yüksek",
     "dikkat": [
      "Yüksek oynaklık (yıllık ~%120); fiyat sert dalgalanabilir"
