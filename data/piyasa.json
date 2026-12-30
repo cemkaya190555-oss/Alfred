@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-30T03:01:26+00:00",
+ "guncelleme": "2026-12-30T04:07:59+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6964,
+   "deger": 51.6975,
    "degisim": 0.08
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0455,
-   "degisim": -0.21
+   "deger": 55.0146,
+   "degisim": -0.26
   },
   {
    "ad": "Gram altın",
-   "deger": 5919.32,
-   "degisim": 0.0
+   "deger": 5917.62,
+   "degisim": -0.02
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48183.94,
-   "degisim": -1.6
+   "deger": 47707.01,
+   "degisim": -2.57
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 9.13
   },
   "AVAX-USD": {
-   "fiyat": 5.511,
+   "fiyat": 5.472,
    "para": "USD",
-   "degisim": -2.14
+   "degisim": -2.83
   },
   "BIMAS.IS": {
    "fiyat": 409.0,
@@ -69,9 +69,9 @@
    "degisim": 4.07
   },
   "BTC-USD": {
-   "fiyat": 48183.94,
+   "fiyat": 47707.01,
    "para": "USD",
-   "degisim": -1.6
+   "degisim": -2.57
   },
   "CCOLA.IS": {
    "fiyat": 77.95,
@@ -99,14 +99,14 @@
    "degisim": 1.47
   },
   "ETH-USD": {
-   "fiyat": 1543.21,
+   "fiyat": 1534.59,
    "para": "USD",
-   "degisim": -1.89
+   "degisim": -2.43
   },
   "EURTRY=X": {
-   "fiyat": 55.0455,
+   "fiyat": 55.0146,
    "para": "TRY",
-   "degisim": -0.21
+   "degisim": -0.26
   },
   "GARAN.IS": {
    "fiyat": 143.1,
@@ -114,14 +114,14 @@
    "degisim": 2.43
   },
   "GBPTRY=X": {
-   "fiyat": 65.8046,
+   "fiyat": 65.7704,
    "para": "TRY",
-   "degisim": -0.35
+   "degisim": -0.4
   },
   "GC=F": {
-   "fiyat": 3561.4,
+   "fiyat": 3560.3,
    "para": "USD",
-   "degisim": -0.08
+   "degisim": -0.11
   },
   "GDXW": {
    "fiyat": 27.911,
@@ -159,9 +159,9 @@
    "degisim": 7.23
   },
   "MINA-USD": {
-   "fiyat": 0.034598,
+   "fiyat": 0.034551,
    "para": "USD",
-   "degisim": -1.81
+   "degisim": -1.94
   },
   "MSFT": {
    "fiyat": 461.84,
@@ -189,9 +189,9 @@
    "degisim": -7.21
   },
   "SOL-USD": {
-   "fiyat": 59.37,
+   "fiyat": 58.91,
    "para": "USD",
-   "degisim": -1.07
+   "degisim": -1.84
   },
   "THYAO.IS": {
    "fiyat": 336.0,
@@ -209,7 +209,7 @@
    "degisim": 4.85
   },
   "USDTRY=X": {
-   "fiyat": 51.6964,
+   "fiyat": 51.6975,
    "para": "TRY",
    "degisim": 0.08
   },
@@ -219,9 +219,9 @@
    "degisim": -3.7
   },
   "XRP-USD": {
-   "fiyat": 0.7501,
+   "fiyat": 0.7459,
    "para": "USD",
-   "degisim": -2.87
+   "degisim": -3.41
   },
   "XU100.IS": {
    "fiyat": 11475.92,
@@ -244,9 +244,9 @@
    "degisim": -0.61
   },
   "GRAM_ALTIN": {
-   "fiyat": 5919.32,
+   "fiyat": 5917.62,
    "para": "TRY",
-   "degisim": 0.0
+   "degisim": -0.02
   }
  },
  "usdtry_gecmis": {
@@ -1185,9 +1185,54 @@
   "2026-12-24": 51.6168,
   "2026-12-28": 51.648,
   "2026-12-29": 51.6536,
-  "2026-12-30": 51.6964
+  "2026-12-30": 51.6975
  },
  "haberler": [
+  {
+   "baslik": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "kaynak": "CNBC",
+   "ts": 1798602735000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Yapay zeka endişeleri çip hisselerini baskıladı, Asya borsaları karışık; Fed tutanakları bekleniyor",
+   "link": "https://tr.investing.com/news/stock-market-news/yapay-zeka-endiseleri-cip-hisselerini-basklad-asya-borsalar-karsk-fed-tutanaklar-bekleniyor-4206186",
+   "kaynak": "Investing TR",
+   "ts": 1798601784000,
+   "bolge": "tr",
+   "onemli": true,
+   "puan": 5
+  },
+  {
+   "baslik": "Amazon’un düşük fiyat vaadi mahkemede sınanacak",
+   "link": "https://tr.investing.com/news/stock-market-news/amazonun-dusuk-fiyat-vaadi-mahkemede-snanacak-4206185",
+   "kaynak": "Investing TR",
+   "ts": 1798601459000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "kaynak": "CNBC",
+   "ts": 1798601196000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Oracle, OpenAI’ın çipleri için 16 milyar dolara kadar borçlanmak istiyor",
+   "link": "https://tr.investing.com/news/stock-market-news/oracle-openain-cipleri-icin-16-milyar-dolara-kadar-borclanmak-istiyor-4206181",
+   "kaynak": "Investing TR",
+   "ts": 1798599972000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
   {
    "baslik": "Expensify yöneticisi 13.968 dolarlık hisse sattı",
    "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-13968-dolarlk-hisse-satt-93CH-4206180",
@@ -1250,33 +1295,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Expensify yöneticisi 6.148 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-yoneticisi-6148-dolarlk-hisse-satt-93CH-4206172",
-   "kaynak": "Investing TR",
-   "ts": 1798597109000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Expensify CFO Ryan Schaffer, 8.252 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-cfo-ryan-schaffer-8252-dolarlk-hisse-satt-93CH-4206171",
-   "kaynak": "Investing TR",
-   "ts": 1798597088000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Expensify CEO David Barrett, vergi yükümlülükleri için 6.226 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/expensify-ceo-david-barrett-vergi-yukumlulukleri-icin-6226-dolarlk-hisse-satt-93CH-4206170",
-   "kaynak": "Investing TR",
-   "ts": 1798597071000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
@@ -1356,15 +1374,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1798580979000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-   "kaynak": "CNBC",
-   "ts": 1798579907000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -2157,15 +2166,6 @@
    "kaynak": "Bloomberg HT",
    "ts": 1798522637000,
    "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-   "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-   "kaynak": "CNBC",
-   "ts": 1798519362000,
-   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
