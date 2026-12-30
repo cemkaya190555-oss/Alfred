@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-30T22:53:02+00:00",
+ "guncelleme": "2026-12-30T23:48:08+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.7134,
-   "degisim": 0.12
+   "deger": 51.6731,
+   "degisim": 0.04
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.8173,
-   "degisim": -0.62
+   "deger": 54.8869,
+   "degisim": -0.49
   },
   {
    "ad": "Gram altın",
-   "deger": 5880.7,
-   "degisim": -0.65
+   "deger": 5871.96,
+   "degisim": -0.8
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49599.4,
-   "degisim": 3.26
+   "deger": 49928.68,
+   "degisim": 3.95
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 8.15
   },
   "AVAX-USD": {
-   "fiyat": 5.6,
+   "fiyat": 5.615,
    "para": "USD",
-   "degisim": 1.91
+   "degisim": 2.18
   },
   "BIMAS.IS": {
    "fiyat": 408.75,
@@ -69,9 +69,9 @@
    "degisim": 5.08
   },
   "BTC-USD": {
-   "fiyat": 49599.4,
+   "fiyat": 49928.68,
    "para": "USD",
-   "degisim": 3.26
+   "degisim": 3.95
   },
   "CCOLA.IS": {
    "fiyat": 78.45,
@@ -99,14 +99,14 @@
    "degisim": 3.62
   },
   "ETH-USD": {
-   "fiyat": 1581.36,
+   "fiyat": 1589.87,
    "para": "USD",
-   "degisim": 2.94
+   "degisim": 3.49
   },
   "EURTRY=X": {
-   "fiyat": 54.8173,
+   "fiyat": 54.8869,
    "para": "TRY",
-   "degisim": -0.62
+   "degisim": -0.49
   },
   "GARAN.IS": {
    "fiyat": 142.2,
@@ -114,14 +114,14 @@
    "degisim": 2.82
   },
   "GBPTRY=X": {
-   "fiyat": 65.7079,
+   "fiyat": 65.7774,
    "para": "TRY",
-   "degisim": -0.5
+   "degisim": -0.39
   },
   "GC=F": {
-   "fiyat": 3537.0,
+   "fiyat": 3534.5,
    "para": "USD",
-   "degisim": -0.76
+   "degisim": -0.83
   },
   "GDXW": {
    "fiyat": 27.35,
@@ -159,9 +159,9 @@
    "degisim": 12.96
   },
   "MINA-USD": {
-   "fiyat": 0.035399,
+   "fiyat": 0.035223,
    "para": "USD",
-   "degisim": 2.01
+   "degisim": 1.5
   },
   "MSFT": {
    "fiyat": 462.17,
@@ -189,9 +189,9 @@
    "degisim": -3.98
   },
   "SOL-USD": {
-   "fiyat": 59.84,
+   "fiyat": 60.25,
    "para": "USD",
-   "degisim": 0.95
+   "degisim": 1.64
   },
   "THYAO.IS": {
    "fiyat": 343.0,
@@ -209,9 +209,9 @@
    "degisim": 1.92
   },
   "USDTRY=X": {
-   "fiyat": 51.7134,
+   "fiyat": 51.6731,
    "para": "TRY",
-   "degisim": 0.12
+   "degisim": 0.04
   },
   "VEYAS.IS": {
    "fiyat": 83.5,
@@ -219,9 +219,9 @@
    "degisim": 5.03
   },
   "XRP-USD": {
-   "fiyat": 0.7525,
+   "fiyat": 0.7569,
    "para": "USD",
-   "degisim": 0.4
+   "degisim": 0.99
   },
   "XU100.IS": {
    "fiyat": 11516.85,
@@ -244,9 +244,9 @@
    "degisim": -0.83
   },
   "GRAM_ALTIN": {
-   "fiyat": 5880.7,
+   "fiyat": 5871.96,
    "para": "TRY",
-   "degisim": -0.65
+   "degisim": -0.8
   }
  },
  "usdtry_gecmis": {
@@ -1185,42 +1185,105 @@
   "2026-12-24": 51.6168,
   "2026-12-28": 51.648,
   "2026-12-29": 51.6536,
-  "2026-12-30": 51.7134
+  "2026-12-30": 51.6731
  },
  "haberler": [
   {
-   "baslik": "Global Ship Lease CEO, 1,06 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/global-ship-lease-ceo-106-milyon-dolarlk-hisse-satt-93CH-4206816",
+   "baslik": "Varonis Systems, Proofpoint ile birleşmesini tamamladı ve Nasdaq’tan ayrıldı",
+   "link": "https://tr.investing.com/news/sec-filings/varonis-systems-proofpoint-ile-birlesmesini-tamamlad-ve-nasdaqtan-ayrld-93CH-4206848",
    "kaynak": "Investing TR",
-   "ts": 1798669940000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "FuelCell Energy, CEO’sunun kıdem tazminatı koşullarını artırmak için iş sözleşmesini değiştirdi",
-   "link": "https://tr.investing.com/news/sec-filings/fuelcell-energy-ceosunun-kdem-tazminat-kosullarn-artrmak-icin-is-sozlesmesini-degistirdi-93CH-4206815",
-   "kaynak": "Investing TR",
-   "ts": 1798669744000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Interactive Strength, 1’e 22 ters hisse senedi bölünmesi gerçekleştirdi ve yeni imtiyazlı hisseler oluşturdu",
-   "link": "https://tr.investing.com/news/sec-filings/interactive-strength-1e-22-ters-hisse-senedi-bolunmesi-gerceklestirdi-ve-yeni-imtiyazl-hisseler-olusturdu-93CH-4206812",
-   "kaynak": "Investing TR",
-   "ts": 1798669502000,
+   "ts": 1798673536000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
   },
   {
-   "baslik": "Veea, NovaGen satın alımını tamamladı; 2027’de klinik açmayı hedefliyor",
-   "link": "https://tr.investing.com/news/company-news/veea-novagen-satn-almn-tamamlad-2027de-klinik-acmay-hedefliyor-93CH-4206810",
+   "baslik": "Intellinetics yönetim kurulu üyesi 30.000 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/intellinetics-yonetim-kurulu-uyesi-30000-dolarlk-hisse-satn-ald-93CH-4206847",
    "kaynak": "Investing TR",
-   "ts": 1798669302000,
+   "ts": 1798673501000,
    "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Signature Resources, 702.000 Kanada doları tutarında özel yerleşim turunu kapattı",
+   "link": "https://tr.investing.com/news/company-news/signature-resources-702000-kanada-dolar-tutarnda-ozel-yerlesim-turunu-kapatt-93CH-4206846",
+   "kaynak": "Investing TR",
+   "ts": 1798673370000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Lument Finance Trust, yönetici ve hissedar sahiplik limitlerini güncelledi",
+   "link": "https://tr.investing.com/news/sec-filings/lument-finance-trust-yonetici-ve-hissedar-sahiplik-limitlerini-guncelledi-93CH-4206845",
+   "kaynak": "Investing TR",
+   "ts": 1798673333000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Data Storage Corp hissedarları hisse artışını ve teşvik planı değişikliğini onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/data-storage-corp-hissedarlar-hisse-artsn-ve-tesvik-plan-degisikligini-onaylad-93CH-4206844",
+   "kaynak": "Investing TR",
+   "ts": 1798673096000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Crown PropTech Acquisitions, iş birleşimi süresini uzattı ve senet değişikliğine gitti",
+   "link": "https://tr.investing.com/news/sec-filings/crown-proptech-acquisitions-is-birlesimi-suresini-uzatt-ve-senet-degisikligine-gitti-93CH-4206843",
+   "kaynak": "Investing TR",
+   "ts": 1798672867000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Intapp CEO’su John T. Hall, 125.685 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/intapp-ceosu-john-t-hall-125685-dolarlk-hisse-satt-93CH-4206842",
+   "kaynak": "Investing TR",
+   "ts": 1798672667000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Baker Bros., Kymera Therapeutics hisselerinden 20 milyon dolar satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/baker-bros-kymera-therapeutics-hisselerinden-20-milyon-dolar-satn-ald-93CH-4206841",
+   "kaynak": "Investing TR",
+   "ts": 1798672659000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Satellogic yöneticisi Kelly J. Kennedy 104.800 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/satellogic-yoneticisi-kelly-j-kennedy-104800-dolarlk-hisse-satt-93CH-4206840",
+   "kaynak": "Investing TR",
+   "ts": 1798672635000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Vivani Medical yöneticisi Gregg Williams 22.112 dolarlık hisse satın aldı",
+   "link": "https://tr.investing.com/news/insider-trading-news/vivani-medical-yoneticisi-gregg-williams-22112-dolarlk-hisse-satn-ald-93CH-4206839",
+   "kaynak": "Investing TR",
+   "ts": 1798672614000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "kaynak": "CNBC",
+   "ts": 1798672394000,
+   "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
@@ -1232,60 +1295,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Zhibao Technology, Nasdaq’tan çıkarılma riskiyle karşı karşıya",
-   "link": "https://tr.investing.com/news/company-news/zhibao-technology-nasdaqtan-ckarlma-riskiyle-kars-karsya-93CH-4206809",
-   "kaynak": "Investing TR",
-   "ts": 1798669288000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Enliven, Faz 3 KML denemesinde ilk hastaya relcobatinib dozu verdi",
-   "link": "https://tr.investing.com/news/company-news/enliven-faz-3-kml-denemesinde-ilk-hastaya-relcobatinib-dozu-verdi-93CH-4206808",
-   "kaynak": "Investing TR",
-   "ts": 1798669277000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Aterian hissedarları yönetim kurulu üyelerini seçti ve denetçiyi onayladı",
-   "link": "https://tr.investing.com/news/sec-filings/aterian-hissedarlar-yonetim-kurulu-uyelerini-secti-ve-denetciyi-onaylad-93CH-4206807",
-   "kaynak": "Investing TR",
-   "ts": 1798669244000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Globalstar’ın hukuk direktörü 253.000 dolardan fazla hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/globalstarn-hukuk-direktoru-253000-dolardan-fazla-hisse-satt-93CH-4206806",
-   "kaynak": "Investing TR",
-   "ts": 1798669087000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Bank of New York Mellon yöneticisi yaklaşık 500.000 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/bank-of-new-york-mellon-yoneticisi-yaklask-500000-dolarlk-hisse-satt-93CH-4206805",
-   "kaynak": "Investing TR",
-   "ts": 1798669022000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Aclaris Therapeutics CEO’su Neal Walker 1,5 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/aclaris-therapeutics-ceosu-neal-walker-15-milyon-dolarlk-hisse-satt-93CH-4206804",
-   "kaynak": "Investing TR",
-   "ts": 1798669020000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -1362,7 +1371,7 @@
   {
    "baslik": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "kaynak": "CNBC",
+   "kaynak": "CNBC Finance",
    "ts": 1798659821000,
    "bolge": "dunya",
    "onemli": true,
@@ -2255,15 +2264,6 @@
    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
    "kaynak": "CNBC",
    "ts": 1798543170000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-   "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-   "kaynak": "CNBC Finance",
-   "ts": 1798479071000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
