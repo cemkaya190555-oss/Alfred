@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-30T04:07:59+00:00",
+ "guncelleme": "2026-12-30T05:10:38+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.6975,
-   "degisim": 0.08
+   "deger": 51.6902,
+   "degisim": 0.07
   },
   {
    "ad": "EUR/TRY",
-   "deger": 55.0146,
-   "degisim": -0.26
+   "deger": 55.0399,
+   "degisim": -0.22
   },
   {
    "ad": "Gram altın",
-   "deger": 5917.62,
-   "degisim": -0.02
+   "deger": 5931.57,
+   "degisim": 0.21
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47707.01,
-   "degisim": -2.57
+   "deger": 48232.71,
+   "degisim": -1.5
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 9.13
   },
   "AVAX-USD": {
-   "fiyat": 5.472,
+   "fiyat": 5.533,
    "para": "USD",
-   "degisim": -2.83
+   "degisim": -1.75
   },
   "BIMAS.IS": {
    "fiyat": 409.0,
@@ -69,9 +69,9 @@
    "degisim": 4.07
   },
   "BTC-USD": {
-   "fiyat": 47707.01,
+   "fiyat": 48232.71,
    "para": "USD",
-   "degisim": -2.57
+   "degisim": -1.5
   },
   "CCOLA.IS": {
    "fiyat": 77.95,
@@ -99,14 +99,14 @@
    "degisim": 1.47
   },
   "ETH-USD": {
-   "fiyat": 1534.59,
+   "fiyat": 1552.97,
    "para": "USD",
-   "degisim": -2.43
+   "degisim": -1.27
   },
   "EURTRY=X": {
-   "fiyat": 55.0146,
+   "fiyat": 55.0399,
    "para": "TRY",
-   "degisim": -0.26
+   "degisim": -0.22
   },
   "GARAN.IS": {
    "fiyat": 143.1,
@@ -114,14 +114,14 @@
    "degisim": 2.43
   },
   "GBPTRY=X": {
-   "fiyat": 65.7704,
+   "fiyat": 65.8017,
    "para": "TRY",
-   "degisim": -0.4
+   "degisim": -0.36
   },
   "GC=F": {
-   "fiyat": 3560.3,
+   "fiyat": 3569.2,
    "para": "USD",
-   "degisim": -0.11
+   "degisim": 0.14
   },
   "GDXW": {
    "fiyat": 27.911,
@@ -159,9 +159,9 @@
    "degisim": 7.23
   },
   "MINA-USD": {
-   "fiyat": 0.034551,
+   "fiyat": 0.035107,
    "para": "USD",
-   "degisim": -1.94
+   "degisim": -0.36
   },
   "MSFT": {
    "fiyat": 461.84,
@@ -189,9 +189,9 @@
    "degisim": -7.21
   },
   "SOL-USD": {
-   "fiyat": 58.91,
+   "fiyat": 59.48,
    "para": "USD",
-   "degisim": -1.84
+   "degisim": -0.89
   },
   "THYAO.IS": {
    "fiyat": 336.0,
@@ -209,9 +209,9 @@
    "degisim": 4.85
   },
   "USDTRY=X": {
-   "fiyat": 51.6975,
+   "fiyat": 51.6902,
    "para": "TRY",
-   "degisim": 0.08
+   "degisim": 0.07
   },
   "VEYAS.IS": {
    "fiyat": 82.0,
@@ -219,9 +219,9 @@
    "degisim": -3.7
   },
   "XRP-USD": {
-   "fiyat": 0.7459,
+   "fiyat": 0.7529,
    "para": "USD",
-   "degisim": -3.41
+   "degisim": -2.5
   },
   "XU100.IS": {
    "fiyat": 11475.92,
@@ -244,9 +244,9 @@
    "degisim": -0.61
   },
   "GRAM_ALTIN": {
-   "fiyat": 5917.62,
+   "fiyat": 5931.57,
    "para": "TRY",
-   "degisim": -0.02
+   "degisim": 0.21
   }
  },
  "usdtry_gecmis": {
@@ -1185,14 +1185,50 @@
   "2026-12-24": 51.6168,
   "2026-12-28": 51.648,
   "2026-12-29": 51.6536,
-  "2026-12-30": 51.6975
+  "2026-12-30": 51.6894
  },
  "haberler": [
   {
-   "baslik": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+   "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "kaynak": "CNBC",
+   "ts": 1798606287000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "kaynak": "CNBC",
+   "ts": 1798605487000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "kaynak": "CNBC",
+   "ts": 1798605453000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Yen müdahale seviyelerine yaklaşırken dolar on yılın en iyi yılına gidiyor",
+   "link": "https://tr.investing.com/news/forex-news/yen-mudahale-seviyelerine-yaklasrken-dolar-on-yln-en-iyi-ylna-gidiyor-4206190",
+   "kaynak": "Investing TR",
+   "ts": 1798605020000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
    "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
    "kaynak": "CNBC",
-   "ts": 1798602735000,
+   "ts": 1798603765000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -1216,16 +1252,7 @@
    "puan": 0
   },
   {
-   "baslik": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "kaynak": "CNBC",
-   "ts": 1798601196000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Oracle, OpenAI’ın çipleri için 16 milyar dolara kadar borçlanmak istiyor",
+   "baslik": "Oracle, OpenAI’ın çiplerini satın almak için 16 milyar dolara kadar borç arıyor",
    "link": "https://tr.investing.com/news/stock-market-news/oracle-openain-cipleri-icin-16-milyar-dolara-kadar-borclanmak-istiyor-4206181",
    "kaynak": "Investing TR",
    "ts": 1798599972000,
@@ -1286,33 +1313,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Çinli çip tasarımcıları CVA ve XTX, Hong Kong borsasında güçlü başladı",
-   "link": "https://tr.investing.com/news/stock-market-news/cinli-cip-tasarmclar-cva-ve-xtx-hong-kong-borsasnda-guclu-baslad-4206173",
-   "kaynak": "Investing TR",
-   "ts": 1798598548000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "kaynak": "CNBC",
-   "ts": 1798595172000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "kaynak": "CNBC",
-   "ts": 1798588789000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Resmi Gazete'de bugün (30.12.2026)",
