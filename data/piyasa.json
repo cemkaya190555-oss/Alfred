@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-30T21:54:06+00:00",
+ "guncelleme": "2026-12-30T22:53:02+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.7106,
-   "degisim": 0.11
+   "deger": 51.7134,
+   "degisim": 0.12
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.8312,
-   "degisim": -0.6
+   "deger": 54.8173,
+   "degisim": -0.62
   },
   {
    "ad": "Gram altın",
-   "deger": 5872.73,
-   "degisim": -0.78
+   "deger": 5880.7,
+   "degisim": -0.65
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48880.7,
-   "degisim": 1.76
+   "deger": 49599.4,
+   "degisim": 3.26
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 8.15
   },
   "AVAX-USD": {
-   "fiyat": 5.535,
+   "fiyat": 5.6,
    "para": "USD",
-   "degisim": 0.73
+   "degisim": 1.91
   },
   "BIMAS.IS": {
    "fiyat": 408.75,
@@ -69,9 +69,9 @@
    "degisim": 5.08
   },
   "BTC-USD": {
-   "fiyat": 48880.7,
+   "fiyat": 49599.4,
    "para": "USD",
-   "degisim": 1.76
+   "degisim": 3.26
   },
   "CCOLA.IS": {
    "fiyat": 78.45,
@@ -99,14 +99,14 @@
    "degisim": 3.62
   },
   "ETH-USD": {
-   "fiyat": 1570.15,
+   "fiyat": 1581.36,
    "para": "USD",
-   "degisim": 2.21
+   "degisim": 2.94
   },
   "EURTRY=X": {
-   "fiyat": 54.8312,
+   "fiyat": 54.8173,
    "para": "TRY",
-   "degisim": -0.6
+   "degisim": -0.62
   },
   "GARAN.IS": {
    "fiyat": 142.2,
@@ -114,14 +114,14 @@
    "degisim": 2.82
   },
   "GBPTRY=X": {
-   "fiyat": 65.7125,
+   "fiyat": 65.7079,
    "para": "TRY",
-   "degisim": -0.49
+   "degisim": -0.5
   },
   "GC=F": {
-   "fiyat": 3532.4,
+   "fiyat": 3537.0,
    "para": "USD",
-   "degisim": -0.89
+   "degisim": -0.76
   },
   "GDXW": {
    "fiyat": 27.35,
@@ -159,9 +159,9 @@
    "degisim": 12.96
   },
   "MINA-USD": {
-   "fiyat": 0.034829,
+   "fiyat": 0.035399,
    "para": "USD",
-   "degisim": 0.37
+   "degisim": 2.01
   },
   "MSFT": {
    "fiyat": 462.17,
@@ -189,9 +189,9 @@
    "degisim": -3.98
   },
   "SOL-USD": {
-   "fiyat": 59.33,
+   "fiyat": 59.84,
    "para": "USD",
-   "degisim": 0.09
+   "degisim": 0.95
   },
   "THYAO.IS": {
    "fiyat": 343.0,
@@ -209,9 +209,9 @@
    "degisim": 1.92
   },
   "USDTRY=X": {
-   "fiyat": 51.7106,
+   "fiyat": 51.7134,
    "para": "TRY",
-   "degisim": 0.11
+   "degisim": 0.12
   },
   "VEYAS.IS": {
    "fiyat": 83.5,
@@ -219,9 +219,9 @@
    "degisim": 5.03
   },
   "XRP-USD": {
-   "fiyat": 0.7472,
+   "fiyat": 0.7525,
    "para": "USD",
-   "degisim": -0.3
+   "degisim": 0.4
   },
   "XU100.IS": {
    "fiyat": 11516.85,
@@ -244,9 +244,9 @@
    "degisim": -0.83
   },
   "GRAM_ALTIN": {
-   "fiyat": 5872.73,
+   "fiyat": 5880.7,
    "para": "TRY",
-   "degisim": -0.78
+   "degisim": -0.65
   }
  },
  "usdtry_gecmis": {
@@ -1185,98 +1185,107 @@
   "2026-12-24": 51.6168,
   "2026-12-28": 51.648,
   "2026-12-29": 51.6536,
-  "2026-12-30": 51.6243
+  "2026-12-30": 51.7134
  },
  "haberler": [
   {
-   "baslik": "DexCom yöneticisi Sadie Stern 209.355 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dexcom-yoneticisi-sadie-stern-209355-dolarlk-hisse-satt-93CH-4206769",
+   "baslik": "Global Ship Lease CEO, 1,06 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/global-ship-lease-ceo-106-milyon-dolarlk-hisse-satt-93CH-4206816",
    "kaynak": "Investing TR",
-   "ts": 1798666346000,
+   "ts": 1798669940000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
   },
   {
-   "baslik": "Universal Insurance CEO, 2,24 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/universal-insurance-ceo-224-milyon-dolarlk-hisse-satt-93CH-4206768",
+   "baslik": "FuelCell Energy, CEO’sunun kıdem tazminatı koşullarını artırmak için iş sözleşmesini değiştirdi",
+   "link": "https://tr.investing.com/news/sec-filings/fuelcell-energy-ceosunun-kdem-tazminat-kosullarn-artrmak-icin-is-sozlesmesini-degistirdi-93CH-4206815",
    "kaynak": "Investing TR",
-   "ts": 1798666328000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Blend Labs yöneticisi Nima Ghamsari, 23.271 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/blend-labs-yoneticisi-nima-ghamsari-23271-dolarlk-hisse-satt-93CH-4206767",
-   "kaynak": "Investing TR",
-   "ts": 1798666326000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Core Scientific yöneticisi 114.600 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/core-scientific-yoneticisi-114600-dolarlk-hisse-satt-93CH-4206765",
-   "kaynak": "Investing TR",
-   "ts": 1798666318000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Vitesse Energy CFO, hisse senedi alımı için 131.700 dolar harcadı",
-   "link": "https://tr.investing.com/news/insider-trading-news/vitesse-energy-cfo-hisse-senedi-alm-icin-131700-dolar-harcad-93CH-4206764",
-   "kaynak": "Investing TR",
-   "ts": 1798666308000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Apnimed, tazminat planını onayladı ve etik kurallarını güncelledi",
-   "link": "https://tr.investing.com/news/sec-filings/apnimed-tazminat-plann-onaylad-ve-etik-kurallarn-guncelledi-93CH-4206763",
-   "kaynak": "Investing TR",
-   "ts": 1798666299000,
+   "ts": 1798669744000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "Liberty Energy, 600 MW’lık projeler için enerji hizmetleri anlaşmaları imzaladı",
-   "link": "https://tr.investing.com/news/sec-filings/liberty-energy-600-mwlk-projeler-icin-enerji-hizmetleri-anlasmalar-imzalad-93CH-4206759",
+   "baslik": "Interactive Strength, 1’e 22 ters hisse senedi bölünmesi gerçekleştirdi ve yeni imtiyazlı hisseler oluşturdu",
+   "link": "https://tr.investing.com/news/sec-filings/interactive-strength-1e-22-ters-hisse-senedi-bolunmesi-gerceklestirdi-ve-yeni-imtiyazl-hisseler-olusturdu-93CH-4206812",
    "kaynak": "Investing TR",
-   "ts": 1798666075000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Verano CEO’su George Archos, şirketten 1,29 milyon dolarlık hisse satın aldı",
-   "link": "https://tr.investing.com/news/insider-trading-news/verano-ceosu-george-archos-sirketten-129-milyon-dolarlk-hisse-satn-ald-93CH-4206753",
-   "kaynak": "Investing TR",
-   "ts": 1798665718000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Fermi Inc. kredi anlaşmasını değiştirdi ve ön ödeme süresini uzattı",
-   "link": "https://tr.investing.com/news/sec-filings/fermi-inc-kredi-anlasmasn-degistirdi-ve-on-odeme-suresini-uzatt-93CH-4206752",
-   "kaynak": "Investing TR",
-   "ts": 1798665706000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Atlas Energy, yapay zeka laboratuvarı anlaşmasını genişletti; köprü tesisini 549 milyon dolara yükseltti",
-   "link": "https://tr.investing.com/news/company-news/atlas-energy-yapay-zeka-laboratuvar-anlasmasn-genisletti-kopru-tesisini-549-milyon-dolara-yukseltti-93CH-4206751",
-   "kaynak": "Investing TR",
-   "ts": 1798665681000,
+   "ts": 1798669502000,
    "bolge": "tr",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "Veea, NovaGen satın alımını tamamladı; 2027’de klinik açmayı hedefliyor",
+   "link": "https://tr.investing.com/news/company-news/veea-novagen-satn-almn-tamamlad-2027de-klinik-acmay-hedefliyor-93CH-4206810",
+   "kaynak": "Investing TR",
+   "ts": 1798669302000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "kaynak": "CNBC",
+   "ts": 1798669299000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Zhibao Technology, Nasdaq’tan çıkarılma riskiyle karşı karşıya",
+   "link": "https://tr.investing.com/news/company-news/zhibao-technology-nasdaqtan-ckarlma-riskiyle-kars-karsya-93CH-4206809",
+   "kaynak": "Investing TR",
+   "ts": 1798669288000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Enliven, Faz 3 KML denemesinde ilk hastaya relcobatinib dozu verdi",
+   "link": "https://tr.investing.com/news/company-news/enliven-faz-3-kml-denemesinde-ilk-hastaya-relcobatinib-dozu-verdi-93CH-4206808",
+   "kaynak": "Investing TR",
+   "ts": 1798669277000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Aterian hissedarları yönetim kurulu üyelerini seçti ve denetçiyi onayladı",
+   "link": "https://tr.investing.com/news/sec-filings/aterian-hissedarlar-yonetim-kurulu-uyelerini-secti-ve-denetciyi-onaylad-93CH-4206807",
+   "kaynak": "Investing TR",
+   "ts": 1798669244000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Globalstar’ın hukuk direktörü 253.000 dolardan fazla hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/globalstarn-hukuk-direktoru-253000-dolardan-fazla-hisse-satt-93CH-4206806",
+   "kaynak": "Investing TR",
+   "ts": 1798669087000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Bank of New York Mellon yöneticisi yaklaşık 500.000 dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/bank-of-new-york-mellon-yoneticisi-yaklask-500000-dolarlk-hisse-satt-93CH-4206805",
+   "kaynak": "Investing TR",
+   "ts": 1798669022000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Aclaris Therapeutics CEO’su Neal Walker 1,5 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/aclaris-therapeutics-ceosu-neal-walker-15-milyon-dolarlk-hisse-satt-93CH-4206804",
+   "kaynak": "Investing TR",
+   "ts": 1798669020000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
   },
   {
    "baslik": "Short-term Treasury yields inch lower as investors assess Fed minutes",
@@ -1295,15 +1304,6 @@
    "bolge": "tr",
    "onemli": true,
    "puan": 3
-  },
-  {
-   "baslik": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "kaynak": "CNBC",
-   "ts": 1798664560000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Fed tutanakları yetkililerin çoğunun ilave faiz artışları öngördüğünü gösterdi",
