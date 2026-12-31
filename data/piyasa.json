@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-31T01:15:56+00:00",
+ "guncelleme": "2026-12-31T02:14:32+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.7534,
-   "degisim": 0.12
+   "deger": 51.8304,
+   "degisim": 0.27
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.8808,
-   "degisim": -0.34
+   "deger": 54.8904,
+   "degisim": -0.33
   },
   {
    "ad": "Gram altın",
-   "deger": 5859.62,
-   "degisim": -1.08
+   "deger": 5868.34,
+   "degisim": -0.07
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 51430.27,
-   "degisim": 7.07
+   "deger": 50809.53,
+   "degisim": 5.78
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 8.15
   },
   "AVAX-USD": {
-   "fiyat": 5.821,
+   "fiyat": 5.755,
    "para": "USD",
-   "degisim": 5.93
+   "degisim": 4.73
   },
   "BIMAS.IS": {
    "fiyat": 408.75,
@@ -69,9 +69,9 @@
    "degisim": 5.08
   },
   "BTC-USD": {
-   "fiyat": 51430.27,
+   "fiyat": 50809.53,
    "para": "USD",
-   "degisim": 7.07
+   "degisim": 5.78
   },
   "CCOLA.IS": {
    "fiyat": 78.45,
@@ -99,14 +99,14 @@
    "degisim": 3.62
   },
   "ETH-USD": {
-   "fiyat": 1646.98,
+   "fiyat": 1641.95,
    "para": "USD",
-   "degisim": 7.21
+   "degisim": 6.88
   },
   "EURTRY=X": {
-   "fiyat": 54.8808,
+   "fiyat": 54.8904,
    "para": "TRY",
-   "degisim": -0.34
+   "degisim": -0.33
   },
   "GARAN.IS": {
    "fiyat": 142.2,
@@ -114,14 +114,14 @@
    "degisim": 2.82
   },
   "GBPTRY=X": {
-   "fiyat": 65.7999,
+   "fiyat": 65.7686,
    "para": "TRY",
-   "degisim": -0.26
+   "degisim": -0.31
   },
   "GC=F": {
    "fiyat": 3521.6,
    "para": "USD",
-   "degisim": -1.2
+   "degisim": -0.34
   },
   "GDXW": {
    "fiyat": 27.35,
@@ -159,9 +159,9 @@
    "degisim": 12.96
   },
   "MINA-USD": {
-   "fiyat": 0.036366,
+   "fiyat": 0.036544,
    "para": "USD",
-   "degisim": 4.8
+   "degisim": 5.31
   },
   "MSFT": {
    "fiyat": 462.17,
@@ -189,9 +189,9 @@
    "degisim": -10.9
   },
   "SOL-USD": {
-   "fiyat": 61.67,
+   "fiyat": 61.12,
    "para": "USD",
-   "degisim": 4.03
+   "degisim": 3.11
   },
   "THYAO.IS": {
    "fiyat": 343.0,
@@ -209,9 +209,9 @@
    "degisim": 1.92
   },
   "USDTRY=X": {
-   "fiyat": 51.7534,
+   "fiyat": 51.8304,
    "para": "TRY",
-   "degisim": 0.12
+   "degisim": 0.27
   },
   "VEYAS.IS": {
    "fiyat": 83.5,
@@ -219,9 +219,9 @@
    "degisim": 5.03
   },
   "XRP-USD": {
-   "fiyat": 0.7737,
+   "fiyat": 0.7662,
    "para": "USD",
-   "degisim": 3.23
+   "degisim": 2.23
   },
   "XU100.IS": {
    "fiyat": 11516.85,
@@ -244,9 +244,9 @@
    "degisim": -0.83
   },
   "GRAM_ALTIN": {
-   "fiyat": 5859.62,
+   "fiyat": 5868.34,
    "para": "TRY",
-   "degisim": -1.08
+   "degisim": -0.07
   }
  },
  "usdtry_gecmis": {
@@ -1186,17 +1186,62 @@
   "2026-12-28": 51.648,
   "2026-12-29": 51.6536,
   "2026-12-30": 51.6931,
-  "2026-12-31": 51.747
+  "2026-12-31": 51.8277
  },
  "haberler": [
   {
-   "baslik": "ABD stokları arttı, Hürmüz saldırıları petrolü karıştırdı",
+   "baslik": "China's factory activity contracts for a third straight month",
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "kaynak": "CNBC",
+   "ts": 1798682734000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çin’de fabrika faaliyetleri üst üste 3. ayda da daraldı",
+   "link": "https://tr.investing.com/news/economic-indicators/cinde-fabrika-faaliyetleri-ust-uste-3-ayda-da-darald-4206885",
+   "kaynak": "Investing TR",
+   "ts": 1798681658000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Optimum Communications’ın büyük hissedarı 5,9 milyon dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/optimum-communicationsn-buyuk-hissedar-59-milyon-dolarlk-hisse-satt-93CH-4206883",
+   "kaynak": "Investing TR",
+   "ts": 1798681638000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Microsoft’un yapay zeka şefinden uyarı: 2027’de tıpta büyük atılımlar bekleniyor",
+   "link": "https://tr.investing.com/news/stock-market-news/microsoftun-yapay-zeka-sefinden-uyar-2027de-tpta-buyuk-atlmlar-bekleniyor-4206882",
+   "kaynak": "Investing TR",
+   "ts": 1798681504000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Freenome CEO’su Aaron Elliott, 137 bin dolarlık hisse sattı",
+   "link": "https://tr.investing.com/news/insider-trading-news/freenome-ceosu-aaron-elliott-137-bin-dolarlk-hisse-satt-93CH-4206880",
+   "kaynak": "Investing TR",
+   "ts": 1798680714000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Brent ve WTI, Aralık kayıplarına rağmen 2021’den bu yana en güçlü yıllık kazanımlarına hazırlanıyor",
    "link": "https://tr.investing.com/news/commodities-news/abd-stoklar-artt-hurmuz-saldrlar-petrolu-karstrd-4206879",
    "kaynak": "Investing TR",
    "ts": 1798679089000,
    "bolge": "tr",
    "onemli": false,
-   "puan": 2
+   "puan": 0
   },
   {
    "baslik": "Sweetgreen yöneticisi Nicolas Jammet 521.872 dolarlık hisse sattı",
@@ -1251,42 +1296,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "CrowdStrike CEO George Kurtz, şirkete ait 5,2 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sirkete-ait-52-milyon-dolarlk-hisse-satt-93CH-4206870",
-   "kaynak": "Investing TR",
-   "ts": 1798676281000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Energy Recovery, JPMorgan kredi anlaşmasını değiştirdi; Suudi Arabistan iştiraki kefil olarak eklendi",
-   "link": "https://tr.investing.com/news/sec-filings/energy-recovery-jpmorgan-kredi-anlasmasn-degistirdi-suudi-arabistan-istiraki-kefil-olarak-eklendi-93CH-4206869",
-   "kaynak": "Investing TR",
-   "ts": 1798675992000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Northpointe Bancshares, 25,5 milyon dolarlık imtiyazlı hisse senedi itfasını tamamladı",
-   "link": "https://tr.investing.com/news/sec-filings/northpointe-bancshares-255-milyon-dolarlk-imtiyazl-hisse-senedi-itfasn-tamamlad-93CH-4206868",
-   "kaynak": "Investing TR",
-   "ts": 1798675752000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Barfresh Food Group, Eide Bailly’nin istifasının ardından MaloneBailey’yi yeni denetçi olarak atadı",
-   "link": "https://tr.investing.com/news/sec-filings/barfresh-food-group-eide-baillynin-istifasnn-ardndan-malonebaileyyi-yeni-denetci-olarak-atad-93CH-4206867",
-   "kaynak": "Investing TR",
-   "ts": 1798675512000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "This tiny Asian country is set to be the first to fly tourists in air taxis",
@@ -2256,15 +2265,6 @@
    "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
    "kaynak": "CNBC Finance",
    "ts": 1798555867000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Starbucks to test new food items in 2027 as turnaround gains steam",
-   "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-   "kaynak": "CNBC",
-   "ts": 1798552985000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
