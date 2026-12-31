@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-31T05:09:47+00:00",
+ "guncelleme": "2026-12-31T06:04:33+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.8275,
-   "degisim": 0.26
+   "deger": 51.665,
+   "degisim": -0.05
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.9039,
-   "degisim": -0.3
+   "deger": 54.914,
+   "degisim": -0.28
   },
   {
    "ad": "Gram altın",
-   "deger": 5978.32,
-   "degisim": 0.92
+   "deger": 5959.91,
+   "degisim": 1.48
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 51277.17,
-   "degisim": 6.75
+   "deger": 51312.21,
+   "degisim": 6.83
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 8.15
   },
   "AVAX-USD": {
-   "fiyat": 5.759,
+   "fiyat": 5.756,
    "para": "USD",
-   "degisim": 4.8
+   "degisim": 4.75
   },
   "BIMAS.IS": {
    "fiyat": 408.75,
@@ -69,9 +69,9 @@
    "degisim": 5.08
   },
   "BTC-USD": {
-   "fiyat": 51277.17,
+   "fiyat": 51312.21,
    "para": "USD",
-   "degisim": 6.75
+   "degisim": 6.83
   },
   "CCOLA.IS": {
    "fiyat": 78.45,
@@ -99,14 +99,14 @@
    "degisim": 3.62
   },
   "ETH-USD": {
-   "fiyat": 1645.76,
+   "fiyat": 1650.83,
    "para": "USD",
-   "degisim": 7.13
+   "degisim": 7.46
   },
   "EURTRY=X": {
-   "fiyat": 54.9039,
+   "fiyat": 54.914,
    "para": "TRY",
-   "degisim": -0.3
+   "degisim": -0.28
   },
   "GARAN.IS": {
    "fiyat": 142.2,
@@ -114,14 +114,14 @@
    "degisim": 2.82
   },
   "GBPTRY=X": {
-   "fiyat": 65.8013,
+   "fiyat": 65.7518,
    "para": "TRY",
-   "degisim": -0.26
+   "degisim": -0.33
   },
   "GC=F": {
-   "fiyat": 3587.8,
+   "fiyat": 3588.0,
    "para": "USD",
-   "degisim": 0.66
+   "degisim": 1.54
   },
   "GDXW": {
    "fiyat": 27.35,
@@ -159,9 +159,9 @@
    "degisim": 12.96
   },
   "MINA-USD": {
-   "fiyat": 0.037294,
+   "fiyat": 0.0378,
    "para": "USD",
-   "degisim": 7.47
+   "degisim": 8.93
   },
   "MSFT": {
    "fiyat": 462.17,
@@ -189,9 +189,9 @@
    "degisim": -3.98
   },
   "SOL-USD": {
-   "fiyat": 61.24,
+   "fiyat": 61.32,
    "para": "USD",
-   "degisim": 3.31
+   "degisim": 3.44
   },
   "THYAO.IS": {
    "fiyat": 343.0,
@@ -209,9 +209,9 @@
    "degisim": 1.92
   },
   "USDTRY=X": {
-   "fiyat": 51.8275,
+   "fiyat": 51.665,
    "para": "TRY",
-   "degisim": 0.26
+   "degisim": -0.05
   },
   "VEYAS.IS": {
    "fiyat": 83.5,
@@ -244,9 +244,9 @@
    "degisim": -0.83
   },
   "GRAM_ALTIN": {
-   "fiyat": 5978.32,
+   "fiyat": 5959.91,
    "para": "TRY",
-   "degisim": 0.92
+   "degisim": 1.48
   }
  },
  "usdtry_gecmis": {
@@ -1186,9 +1186,126 @@
   "2026-12-28": 51.648,
   "2026-12-29": 51.6536,
   "2026-12-30": 51.6931,
-  "2026-12-31": 51.7645
+  "2026-12-31": 51.8347
  },
  "haberler": [
+  {
+   "baslik": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+   "kaynak": "CNBC",
+   "ts": 1798696801000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Hazine destekli çiftçi kredilerinde üç yıllık uygulama esasları belirlendi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/hazine-destekli-ciftci-kredilerinde-uc-yillik-uygulama-esaslari-belirlendi/4176388",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798696730000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Sigaranın ÖTV'sinde yeni düzenleme",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sigaranin-otvsinde-yeni-duzenleme/4176387",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798696616000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Hazine faiz destekli esnaf kredilerine kullanım kolaylığı getirildi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/hazine-faiz-destekli-esnaf-kredilerine-kullanim-kolayligi-getirildi/4176384",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798696432000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Otokar'a yeni ihracat sözleşmesi",
+   "link": "https://www.bloomberght.com/otokar-a-yeni-ihracat-sozlesmesi-3799299",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798696078000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "kaynak": "CNBC",
+   "ts": 1798695583000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Küresel piyasalarda yılın son işlem gününde risk iştahı düşük",
+   "link": "https://www.bloomberght.com/kuresel-piyasalarda-yilin-son-islem-gununde-risk-istahi-dusuk-3799298",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798695478000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Akaryakıtta otomatik ÖTV artışı durduruldu",
+   "link": "https://www.aa.com.tr/tr/ekonomi/akaryakitta-otomatik-otv-artisi-durduruldu/4176379",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798695204000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çin’in bakır hisseleri ABD gümrük kararıyla yükselişe geçti",
+   "link": "https://tr.investing.com/news/stock-market-news/cinin-bakr-hisseleri-abd-gumruk-kararyla-yukselise-gecti-4206906",
+   "kaynak": "Investing TR",
+   "ts": 1798695170000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Trump'ın bakır vergisi metal piyasalarını sarstı",
+   "link": "https://www.bloomberght.com/trump-in-bakir-vergisi-metal-piyasalarini-sarsti-3799296",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798695055000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "NYT: Trump, İran'a yönelik yeni saldırıları değerlendiriyor",
+   "link": "https://www.bloomberght.com/nyt-trump-irana-yonelik-yeni-saldirilari-degerlendiriyor-3799295",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798694570000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Çin'den ABD'nin çip kısıtlamalarına sınırlı misilleme beklentisi",
+   "link": "https://www.bloomberght.com/cinden-abdnin-cip-kisitlamalarina-sinirli-misilleme-beklentisi-3799294",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798694246000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Dolar 2015’ten bu yana en iyi yılına koşarken Asya para birimleri karışık seyretti",
+   "link": "https://tr.investing.com/news/forex-news/dolar-2015ten-bu-yana-en-iyi-ylna-kosarken-asya-para-birimleri-karsk-seyretti-4206903",
+   "kaynak": "Investing TR",
+   "ts": 1798693542000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
   {
    "baslik": "Halkbank'ın esnaf kredilerinde ücret ve komisyonlara sınır",
    "link": "https://www.bloomberght.com/halkbank-in-esnaf-kredilerinde-ucret-ve-komisyonlara-sinir-3799292",
@@ -1323,24 +1440,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Çin’de fabrika faaliyetleri üst üste 3. ayda da daraldı",
-   "link": "https://tr.investing.com/news/economic-indicators/cinde-fabrika-faaliyetleri-ust-uste-3-ayda-da-darald-4206885",
-   "kaynak": "Investing TR",
-   "ts": 1798681658000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Optimum Communications’ın büyük hissedarı 5,9 milyon dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/optimum-communicationsn-buyuk-hissedar-59-milyon-dolarlk-hisse-satt-93CH-4206883",
-   "kaynak": "Investing TR",
-   "ts": 1798681638000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
@@ -1973,33 +2072,6 @@
    "puan": 0
   },
   {
-   "baslik": "Türkiye'de doğrudan turizm amaçlı istihdam 5 yılda yüzde 51,5 arttı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-dogrudan-turizm-amacli-istihdam-5-yilda-yuzde-51-5-artti/4175451",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798618096000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Reklam Kurulu gelecek yıl da tüketicileri yanıltan yapay zeka destekli tanıtımları radarına alacak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/reklam-kurulu-gelecek-yil-da-tuketicileri-yaniltan-yapay-zeka-destekli-tanitimlari-radarina-alacak/4175450",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798618087000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Şirketlerin 2027 büyüme stratejilerinde verimlilik ve karlılık öne çıkıyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/sirketlerin-2027-buyume-stratejilerinde-verimlilik-ve-karlilik-one-cikiyor/4175448",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798618070000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "MSB: S-400'ler ülkemizden ayrıldı",
    "link": "https://www.bloomberght.com/msb-s-400-ler-ulkemizden-ayrildi-3799239",
    "kaynak": "Bloomberg HT",
@@ -2022,15 +2094,6 @@
    "link": "https://www.bloomberght.com/deik-baskani-olpak-made-in-turkiye-yaklasimi-gundeme-alinabilir-3799236",
    "kaynak": "Bloomberg HT",
    "ts": 1798616141000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Akkuyu NGS'de yetki belgesi alan Türk mühendisler santralin \"beyninde\" görev yapıyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/akkuyu-ngsde-yetki-belgesi-alan-turk-muhendisler-santralin-beyninde-gorev-yapiyor/4175349",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798615324000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2144,64 +2207,10 @@
    "puan": 4
   },
   {
-   "baslik": "Enerji verimliliğine ilişkin para cezaları artırıldı",
-   "link": "https://www.bloomberght.com/enerji-verimliligi-para-cezalari-artirildi-3799206",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798610151000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Türkiye-AB ticaretinde yeni uygulama",
-   "link": "https://www.bloomberght.com/turkiye-ab-ticaretinde-yeni-uygulama-3799205",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798609620000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Petrolde Hürmüz'deki gerilime rağmen ABD stokları öne çıktı",
-   "link": "https://www.bloomberght.com/petrolde-hurmuz-deki-gerilime-ragmen-abd-stoklari-one-cikti-3799204",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798609081000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Johnson & Johnson'dan yılın ilk çeyreğinde 3 milyar dolarlık uzlaşı ödemesi",
-   "link": "https://www.bloomberght.com/johnson-johnson-dan-yilin-ilk-ceyreginde-3-milyar-dolarlik-uzlasi-odemesi-3799203",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798609037000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Küresel piyasalarda siber saldırı endişeleri",
-   "link": "https://www.bloomberght.com/kuresel-piyasalarda-siber-saldiri-endiseleri-3799202",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798608592000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
    "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
    "kaynak": "CNBC",
    "ts": 1798606287000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-   "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-   "kaynak": "CNBC",
-   "ts": 1798583098000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
@@ -2247,15 +2256,6 @@
    "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
    "kaynak": "CNBC",
    "ts": 1798566997000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
-   "link": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
-   "kaynak": "CNBC",
-   "ts": 1798563372000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
