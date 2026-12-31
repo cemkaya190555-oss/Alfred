@@ -1,20 +1,20 @@
 {
- "guncelleme": "2026-12-31T04:06:23+00:00",
+ "guncelleme": "2026-12-31T05:09:47+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
-   "deger": 51.764,
-   "degisim": 0.14
+   "deger": 51.8275,
+   "degisim": 0.26
   },
   {
    "ad": "EUR/TRY",
-   "deger": 54.9254,
-   "degisim": -0.26
+   "deger": 54.9039,
+   "degisim": -0.3
   },
   {
    "ad": "Gram altın",
-   "deger": 5958.51,
-   "degisim": 1.46
+   "deger": 5978.32,
+   "degisim": 0.92
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 51229.93,
-   "degisim": 6.66
+   "deger": 51277.17,
+   "degisim": 6.75
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 8.15
   },
   "AVAX-USD": {
-   "fiyat": 5.742,
+   "fiyat": 5.759,
    "para": "USD",
-   "degisim": 4.49
+   "degisim": 4.8
   },
   "BIMAS.IS": {
    "fiyat": 408.75,
@@ -69,9 +69,9 @@
    "degisim": 5.08
   },
   "BTC-USD": {
-   "fiyat": 51229.93,
+   "fiyat": 51277.17,
    "para": "USD",
-   "degisim": 6.66
+   "degisim": 6.75
   },
   "CCOLA.IS": {
    "fiyat": 78.45,
@@ -99,14 +99,14 @@
    "degisim": 3.62
   },
   "ETH-USD": {
-   "fiyat": 1645.79,
+   "fiyat": 1645.76,
    "para": "USD",
    "degisim": 7.13
   },
   "EURTRY=X": {
-   "fiyat": 54.9254,
+   "fiyat": 54.9039,
    "para": "TRY",
-   "degisim": -0.26
+   "degisim": -0.3
   },
   "GARAN.IS": {
    "fiyat": 142.2,
@@ -114,14 +114,14 @@
    "degisim": 2.82
   },
   "GBPTRY=X": {
-   "fiyat": 65.7967,
+   "fiyat": 65.8013,
    "para": "TRY",
-   "degisim": -0.27
+   "degisim": -0.26
   },
   "GC=F": {
-   "fiyat": 3580.3,
+   "fiyat": 3587.8,
    "para": "USD",
-   "degisim": 1.32
+   "degisim": 0.66
   },
   "GDXW": {
    "fiyat": 27.35,
@@ -159,9 +159,9 @@
    "degisim": 12.96
   },
   "MINA-USD": {
-   "fiyat": 0.036692,
+   "fiyat": 0.037294,
    "para": "USD",
-   "degisim": 5.74
+   "degisim": 7.47
   },
   "MSFT": {
    "fiyat": 462.17,
@@ -189,9 +189,9 @@
    "degisim": -3.98
   },
   "SOL-USD": {
-   "fiyat": 61.26,
+   "fiyat": 61.24,
    "para": "USD",
-   "degisim": 3.34
+   "degisim": 3.31
   },
   "THYAO.IS": {
    "fiyat": 343.0,
@@ -209,9 +209,9 @@
    "degisim": 1.92
   },
   "USDTRY=X": {
-   "fiyat": 51.764,
+   "fiyat": 51.8275,
    "para": "TRY",
-   "degisim": 0.14
+   "degisim": 0.26
   },
   "VEYAS.IS": {
    "fiyat": 83.5,
@@ -219,9 +219,9 @@
    "degisim": 5.03
   },
   "XRP-USD": {
-   "fiyat": 0.7696,
+   "fiyat": 0.768,
    "para": "USD",
-   "degisim": 2.68
+   "degisim": 2.47
   },
   "XU100.IS": {
    "fiyat": 11516.85,
@@ -244,9 +244,9 @@
    "degisim": -0.83
   },
   "GRAM_ALTIN": {
-   "fiyat": 5958.51,
+   "fiyat": 5978.32,
    "para": "TRY",
-   "degisim": 1.46
+   "degisim": 0.92
   }
  },
  "usdtry_gecmis": {
@@ -1186,9 +1186,72 @@
   "2026-12-28": 51.648,
   "2026-12-29": 51.6536,
   "2026-12-30": 51.6931,
-  "2026-12-31": 51.7637
+  "2026-12-31": 51.7645
  },
  "haberler": [
+  {
+   "baslik": "Halkbank'ın esnaf kredilerinde ücret ve komisyonlara sınır",
+   "link": "https://www.bloomberght.com/halkbank-in-esnaf-kredilerinde-ucret-ve-komisyonlara-sinir-3799292",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798692748000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Akaryakıtta ÖTV ilk 6 ayda otomatik değişmeyecek",
+   "link": "https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798691528000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Devlet tahvili ve kira sertifikalarında %0 stopaj 1 yıl uzatıldı",
+   "link": "https://www.bloomberght.com/devlet-tahvili-ve-kira-sertifikalarinda-0-stopaj-1-yil-uzatildi-3799287",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798691091000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Trump, Çin yapımı araçları ABD pazarından yasaklayan yasayı imzaladı",
+   "link": "https://tr.investing.com/news/economy-news/trump-cin-yapm-araclar-abd-pazarndan-yasaklayan-yasay-imzalad-4206899",
+   "kaynak": "Investing TR",
+   "ts": 1798690850000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Rafine bakır ithalatına yüzde 15 tarife; fiyatlar fırladı",
+   "link": "https://tr.investing.com/news/economy-news/rafine-bakr-ithalatna-yuzde-15-tarife-fiyatlar-frlad-4206898",
+   "kaynak": "Investing TR",
+   "ts": 1798689545000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "Türkiye ile İtalya arasındaki ticaretin 2027'de 30 milyar doları aşması bekleniyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-italya-arasindaki-ticaretin-2027de-30-milyar-dolari-asmasi-bekleniyor/4176369",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798688236000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Türkiye ile Ukrayna ticaretinde yeni dönem başlıyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-ukrayna-ticaretinde-yeni-donem-basliyor/4176368",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798688227000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
   {
    "baslik": "Asya borsaları yılı kazançla kapatıyor ancak yapay zeka endişeleri baskı yaratıyor",
    "link": "https://tr.investing.com/news/stock-market-news/asya-borsalar-yl-kazancla-kapatyor-ancak-yapay-zeka-endiseleri-bask-yaratyor-4206896",
@@ -1275,24 +1338,6 @@
    "link": "https://tr.investing.com/news/insider-trading-news/optimum-communicationsn-buyuk-hissedar-59-milyon-dolarlk-hisse-satt-93CH-4206883",
    "kaynak": "Investing TR",
    "ts": 1798681638000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Microsoft’un yapay zeka şefinden uyarı: 2027’de tıpta büyük atılımlar bekleniyor",
-   "link": "https://tr.investing.com/news/stock-market-news/microsoftun-yapay-zeka-sefinden-uyar-2027de-tpta-buyuk-atlmlar-bekleniyor-4206882",
-   "kaynak": "Investing TR",
-   "ts": 1798681504000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Freenome CEO’su Aaron Elliott, 137 bin dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/freenome-ceosu-aaron-elliott-137-bin-dolarlk-hisse-satt-93CH-4206880",
-   "kaynak": "Investing TR",
-   "ts": 1798680714000,
    "bolge": "tr",
    "onemli": false,
    "puan": 2
@@ -1955,15 +2000,6 @@
    "puan": 2
   },
   {
-   "baslik": "DEİK Başkanı Olpak'tan \"Made in EU\" düzenlemesine ilişkin mütekabiliyet mesajı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/deik-baskani-olpaktan-made-in-eu-duzenlemesine-iliskin-mutekabiliyet-mesaji/4175416",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798617217000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "MSB: S-400'ler ülkemizden ayrıldı",
    "link": "https://www.bloomberght.com/msb-s-400-ler-ulkemizden-ayrildi-3799239",
    "kaynak": "Bloomberg HT",
@@ -1989,15 +2025,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "Borsada bugünkü işlemlerin takası 4 Ocak Pazartesi günü gerçekleşecek",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsada-bugunku-islemlerin-takasi-4-ocak-pazartesi-gunu-gerceklesecek/4175373",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798615995000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Akkuyu NGS'de yetki belgesi alan Türk mühendisler santralin \"beyninde\" görev yapıyor",
@@ -2157,33 +2184,6 @@
    "link": "https://www.bloomberght.com/kuresel-piyasalarda-siber-saldiri-endiseleri-3799202",
    "kaynak": "Bloomberg HT",
    "ts": 1798608592000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Dolar 2024'ten bu yana en iyi yılına hazırlanıyor",
-   "link": "https://www.bloomberght.com/dolar-2024ten-bu-yana-en-iyi-yilina-hazirlaniyor-3799201",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798608535000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Trump'tan Küba silahlarının İran kaynaklı olduğu iddiası",
-   "link": "https://www.bloomberght.com/trump-tan-kuba-silahlarinin-iran-iran-kaynakli-oldugu-iddiasi-3799200",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798608050000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Alüminyum fiyatları 18 ayın en düşük seviyesinde",
-   "link": "https://www.bloomberght.com/aluminyum-fiyatlari-18-ayin-en-dusuk-seviyesinde-3799199",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798607934000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
