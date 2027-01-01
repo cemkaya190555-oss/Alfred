@@ -864,13 +864,17 @@ async function ekPdfOku(dosya,sifre){const lib=await import('https://cdn.jsdeliv
 async function ekDosya(f,sifre){toast('Ekstre okunuyor…');let sat;
  try{sat=await ekPdfOku(f,sifre)}catch(e){if(e&&(e.name==='PasswordException'||/password/i.test(e.message||''))){ac(`<h2>Ekstre şifreli</h2><p class="mut">Bankanın mailinde yazan PDF şifresini gir (çoğu zaman TC kimlik numarasının son 6 hanesi ya da doğum tarihi). Şifre kaydedilmez.</p><label class="f">PDF şifresi<input id="ekP" type="password" autocomplete="off" inputmode="text"></label><div class="btns"><button class="btn pri" data-a="ekSifre">Aç</button><button class="btn" data-a="kapat">Vazgeç</button></div>`);EK={f};return}
   ac(`<h2>Ekstre okunamadı</h2><p class="mut">${esc(e.message||String(e))}</p><p class="mut sm">İnternet bağlantını kontrol et; PDF okuyucu ilk kullanımda indiriliyor.</p><button class="btn" data-a="kapat">Kapat</button>`);return}
- const L=ekSatirlar(sat),kats=katListe('gider'),kartlar=kats.filter(k=>/kart/i.test(k)),mev=new Set(S.butce.islemler.map(x=>x.tarih+'|'+x.tutar+'|'+(x.ekAcik||'')));
+ const ham=sat.join('  '),som=ham.match(/(?<!SONRAKİ |SONRAKI |sonraki )Son [ÖO]deme Tarihi\s*:?\s*(\d{1,2}\s+[A-Za-zÇĞİÖŞÜçğıöşü]+\s+\d{4}|\d{1,2}[./-]\d{1,2}[./-]\d{2,4})/i),hk=ham.match(/Hesap Kesim Tarihi\s*:?\s*(\d{1,2}\s+[A-Za-zÇĞİÖŞÜçğıöşü]+\s+\d{4}|\d{1,2}[./-]\d{1,2}[./-]\d{2,4})/i);
+ const sonOdeme=(som&&ekTarih(som[1]))||(hk&&ekTarih(hk[1])&&ekle(ekTarih(hk[1]),10))||null;
+ const L=ekSatirlar(sat),kats=katListe('gider'),kartlar=kats.filter(k=>/kart/i.test(k)),mev=new Map(S.butce.islemler.filter(x=>x.ekAcik).map(x=>[(x.ekIslem||x.tarih)+'|'+x.tutar+'|'+x.ekAcik,x]));
  const metin=ekNorm(sat.join(' '));const BANKA=[['GARANTI',/GARANTI|SHOP ?& ?FLY|S&F PLATINUM|BONUS ?(CARD|PLATINUM|KART)|MILES ?& ?SMILES/],['IŞ BANKASI',/IŞ ?BANKASI|ISBANK|IŞBANK|MAXIMUM/],['YAPI KREDI',/YAPI ?KREDI|WORLD/],['AKBANK',/AKBANK|AXESS/],['ZIRAAT',/ZIRAAT|BANKKART/],['QNB',/QNB|FINANSBANK|CARDFINANS/],['DENIZBANK',/DENIZBANK|BONUS ?DENIZ/],['HALKBANK',/HALKBANK|PARAF/],['VAKIF',/VAKIF|WORLD/],['ENPARA',/ENPARA/],['ING',/\bING\b/],['TEB',/\bTEB\b/]];
  const bk=BANKA.find(([_,r])=>r.test(metin));const tahmin=(bk&&kartlar.find(k=>ekNorm(k).includes(bk[0].split(' ')[0])))||kartlar[0]||'';
+ // daha önce işlem tarihiyle eklenmiş kayıtları ödeme ayına taşı
+ let tasi=0;if(sonOdeme)L.forEach(x=>{const e=mev.get(x.tarih+'|'+x.tutar+'|'+x.acik);if(e&&e.tarih!==sonOdeme){e.ekIslem=e.ekIslem||e.tarih;e.tarih=sonOdeme;tasi++}});
  const yeni=L.filter(x=>!mev.has(x.tarih+'|'+x.tutar+'|'+x.acik)).map(x=>({...x,kat:ekKatB(x.acik,kats)}));
- EK={L:yeni,kart:tahmin,var:L.length-yeni.length};
+ EK={L:yeni,kart:tahmin,var:L.length-yeni.length,sonOdeme};
  if(!L.length){ac(`<h2>İşlem bulunamadı</h2><p class="mut">Bu PDF'te tarih + tutar satırı bulamadım. Bankan farklı bir düzen kullanıyor olabilir; ekstrenin kişisel bilgilerini karalayıp bir ekran görüntüsünü Claude'a gönder, okuyucuyu o bankaya göre ayarlasın.</p><button class="btn" data-a="kapat">Kapat</button>`);return}
- if(!yeni.length){toast('Bu ekstredeki '+L.length+' işlemin hepsi zaten kayıtlı');EK=null;return}
+ if(!yeni.length){if(tasi){kaydet();render()}toast(tasi?tasi+' işlem ödeme ayına ('+AY[+sonOdeme.slice(5,7)-1]+') taşındı':'Bu ekstredeki '+L.length+' işlemin hepsi zaten kayıtlı');EK=null;return}
  if(!tahmin||yeni.some(x=>!x.kat&&!x.iade))ekSor();else ekEkle()}
 function ekSor(){const kats=katListe('gider'),g={};EK.L.forEach(x=>{if(x.kat||x.iade)return;const k=ekAnahtar(x.acik)||x.acik;(g[k]=g[k]||{ad:x.acik,n:0,t:0}).n++;g[k].t+=x.tutar});EK.G=g;
  const kartlar=kats.filter(k=>/kart/i.test(k));
@@ -881,9 +885,9 @@ function ekSor(){const kats=katListe('gider'),g={};EK.L.forEach(x=>{if(x.kat||x.
  <div class="btns" style="margin-top:10px"><button class="btn pri" data-a="ekTamam">Hepsini ekle</button><button class="btn" data-a="kapat">Vazgeç</button></div>`)}
 function ekEkle(){const kats=katListe('gider'),og=S.butce.ekOgren=S.butce.ekOgren||{};let n=0,top=0;
  EK.L.forEach(x=>{const kat=x.kat||(kats.includes('Diğer')?'Diğer':kats[kats.length-1]);if(!x.iade)og[ekAnahtar(x.acik)]=kat;
-  S.butce.islemler.push({id:uid(),tip:x.iade?'gelir':'gider',kat:x.iade?'İade':kat,tutar:x.tutar,tarih:x.tarih,not:x.acik+(x.taksit?' ('+x.taksit+')':'')+' · '+EK.kart,ekAcik:x.acik,kart:EK.kart});n++;top+=x.iade?-x.tutar:x.tutar});
- S.butce.ekstre=S.butce.ekstre||{};S.butce.ekstre[EK.kart]=bugun();const v=EK.var;EK=null;kaydet();kapat();render();
- toast(`${n} işlem eklendi · ${tl(top)}${v?' · '+v+' işlem zaten kayıtlıydı':''}`)}
+  S.butce.islemler.push({id:uid(),tip:x.iade?'gelir':'gider',kat:x.iade?'İade':kat,tutar:x.tutar,tarih:EK.sonOdeme||x.tarih,ekIslem:x.tarih,not:x.acik+(x.taksit?' ('+x.taksit+')':'')+' · '+tarihYaz(x.tarih)+' · '+EK.kart,ekAcik:x.acik,kart:EK.kart});n++;top+=x.iade?-x.tutar:x.tutar});
+ S.butce.ekstre=S.butce.ekstre||{};S.butce.ekstre[EK.kart]=bugun();const v=EK.var,EK_SO=EK.sonOdeme;EK=null;kaydet();kapat();render();
+ toast(`${n} işlem ${EK_SO?AY[+EK_SO.slice(5,7)-1]+' ayına ':''}eklendi · ${tl(top)}${v?' · '+v+' zaten kayıtlıydı':''}`)}
 function vButce(){P.ay=P.ay||bugun().slice(0,7);const a=P.ay,O=ayOzet(a),lim=S.butce.limitler||{};
  const kat={};O.L.filter(x=>x.tip==='gider').forEach(x=>kat[x.kat]=(kat[x.kat]||0)+x.tutar);const ke=Object.entries(kat).sort((x,y)=>y[1]-x[1]),km=Math.max(1,...ke.map(x=>Math.max(x[1],lim[x[0]]||0)));
  const aylar=[...Array(6)].map((_,i)=>ayEkle(a,i-5)).map(m=>({m,...ayOzet(m)})),am=Math.max(1,...aylar.map(x=>Math.max(x.g,x.c)));
