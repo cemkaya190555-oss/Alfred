@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T13:10:50+00:00",
+ "guncelleme": "2027-01-01T14:07:18+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,7 +33,7 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49432.65,
+   "deger": 49429.53,
    "degisim": 0.22
   }
  ],
@@ -59,9 +59,9 @@
    "degisim": 3.04
   },
   "AVAX-USD": {
-   "fiyat": 5.671,
+   "fiyat": 5.681,
    "para": "USD",
-   "degisim": 2.98
+   "degisim": 3.16
   },
   "BIMAS.IS": {
    "fiyat": 417.0,
@@ -69,7 +69,7 @@
    "degisim": 2.02
   },
   "BTC-USD": {
-   "fiyat": 49432.65,
+   "fiyat": 49429.53,
    "para": "USD",
    "degisim": 0.22
   },
@@ -99,9 +99,9 @@
    "degisim": 1.5
   },
   "ETH-USD": {
-   "fiyat": 1617.3,
+   "fiyat": 1618.42,
    "para": "USD",
-   "degisim": 1.23
+   "degisim": 1.3
   },
   "EURTRY=X": {
    "fiyat": 54.6412,
@@ -159,9 +159,9 @@
    "degisim": 1.34
   },
   "MINA-USD": {
-   "fiyat": 0.040848,
+   "fiyat": 0.041412,
    "para": "USD",
-   "degisim": -1.67
+   "degisim": -0.32
   },
   "MSFT": {
    "fiyat": 457.31,
@@ -189,9 +189,9 @@
    "degisim": -3.35
   },
   "SOL-USD": {
-   "fiyat": 60.83,
+   "fiyat": 60.86,
    "para": "USD",
-   "degisim": 1.79
+   "degisim": 1.84
   },
   "THYAO.IS": {
    "fiyat": 344.0,
@@ -219,9 +219,9 @@
    "degisim": 3.11
   },
   "XRP-USD": {
-   "fiyat": 0.7486,
+   "fiyat": 0.7497,
    "para": "USD",
-   "degisim": 1.28
+   "degisim": 1.43
   },
   "XU100.IS": {
    "fiyat": 11762.39,
@@ -1290,6 +1290,42 @@
  },
  "haberler": [
   {
+   "baslik": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
+   "link": "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-163-sayisi-cikti-3799425",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798811595000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Stifel, Epioxa panelinin ardından Glaukos hissesindeki Al tavsiyesini yineledi",
+   "link": "https://tr.investing.com/news/analyst-ratings/stifel-epioxa-panelinin-ardndan-glaukos-hissesindeki-al-tavsiyesini-yineledi-93CH-4207563",
+   "kaynak": "Investing TR",
+   "ts": 1798810956000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Bakan Şimşek 2027 önceliklerini sıraladı",
+   "link": "https://www.bloomberght.com/bakan-simsek-2027-onceliklerini-siraladi-3799423",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798809158000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Bakan Şimşek: 2027'de önceliklerimiz yatırımı, istihdamı, üretimi ve ihracatı desteklemek",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-onceliklerimiz-yatirimi-istihdami-uretimi-ve-ihracati-desteklemek/4178046",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798808698000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "BYD'den tarihi rekor",
    "link": "https://www.bloomberght.com/byd-den-tarihi-rekor-3799422",
    "kaynak": "Bloomberg HT",
@@ -1483,15 +1519,6 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/ing-turkiye-genel-muduru-gokgoz-tl-likidite-kosullarinda-kademeli-normallesme-ongoruyor/4177773",
    "kaynak": "AA Ekonomi",
    "ts": 1798791780000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çin, ABD’nin otomobil yasağına karşı önlem alacağını duyurdu",
-   "link": "https://tr.investing.com/news/economy-news/cin-abdnin-otomobil-yasagna-kars-onlem-alacagn-duyurdu-4207522",
-   "kaynak": "Investing TR",
-   "ts": 1798791522000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1983,15 +2010,6 @@
    "puan": 0
   },
   {
-   "baslik": "2026 yılında yatırım araçları arasında en fazla kazandıran dolar oldu",
-   "link": "https://www.aa.com.tr/tr/ekonomi/2026-yilinda-yatirim-araclari-arasinda-en-fazla-kazandiran-dolar-oldu/4177291",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798732861000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "2026'nın en çok kazandıran yatırım aracı dolar oldu",
    "link": "https://www.bloomberght.com/2026-nin-en-cok-kazandiran-yatirim-araci-dolar-oldu-3799396",
    "kaynak": "Bloomberg HT",
@@ -2224,24 +2242,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "MSB'den yeni S400 açıklaması",
-   "link": "https://www.bloomberght.com/msb-den-yeni-s400-aciklamasi-3799332",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798708356000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Bitcoin'de kuantum uzlaşısı fiyatı yükseltti",
-   "link": "https://www.bloomberght.com/bitcoin-de-kuantum-uzlasisi-fiyati-yukseltti-3799325",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798707448000,
-   "bolge": "kripto",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
