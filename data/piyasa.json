@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T14:59:49+00:00",
+ "guncelleme": "2027-01-01T15:58:19+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 48894.54,
-   "degisim": -0.87
+   "deger": 49043.04,
+   "degisim": -0.57
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 3.04
   },
   "AVAX-USD": {
-   "fiyat": 5.628,
+   "fiyat": 5.648,
    "para": "USD",
-   "degisim": 2.19
+   "degisim": 2.56
   },
   "BIMAS.IS": {
    "fiyat": 417.0,
@@ -69,9 +69,9 @@
    "degisim": 2.02
   },
   "BTC-USD": {
-   "fiyat": 48894.54,
+   "fiyat": 49043.04,
    "para": "USD",
-   "degisim": -0.87
+   "degisim": -0.57
   },
   "CCOLA.IS": {
    "fiyat": 79.0,
@@ -99,9 +99,9 @@
    "degisim": 1.5
   },
   "ETH-USD": {
-   "fiyat": 1605.42,
+   "fiyat": 1614.25,
    "para": "USD",
-   "degisim": 0.49
+   "degisim": 1.04
   },
   "EURTRY=X": {
    "fiyat": 54.6412,
@@ -159,9 +159,9 @@
    "degisim": 1.34
   },
   "MINA-USD": {
-   "fiyat": 0.041357,
+   "fiyat": 0.041937,
    "para": "USD",
-   "degisim": -0.45
+   "degisim": 0.95
   },
   "MSFT": {
    "fiyat": 457.31,
@@ -189,9 +189,9 @@
    "degisim": -3.35
   },
   "SOL-USD": {
-   "fiyat": 60.35,
+   "fiyat": 60.46,
    "para": "USD",
-   "degisim": 0.98
+   "degisim": 1.17
   },
   "THYAO.IS": {
    "fiyat": 344.0,
@@ -219,9 +219,9 @@
    "degisim": 3.11
   },
   "XRP-USD": {
-   "fiyat": 0.7431,
+   "fiyat": 0.747,
    "para": "USD",
-   "degisim": 0.54
+   "degisim": 1.07
   },
   "XU100.IS": {
    "fiyat": 11762.39,
@@ -1290,6 +1290,42 @@
  },
  "haberler": [
   {
+   "baslik": "Tarım Bakanlığı'ndan beyaz et üretiminin durdurulması ile ilgili açıklama",
+   "link": "https://www.bloomberght.com/tarim-bakanligi-ndan-beyaz-et-uretiminin-durdurulmasi-ile-ilgili-aciklama-3799427",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798818439000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Piyasalarda günün özeti: 1 Ocak 2027 BIST 100'de değişimler ve döviz fiyatları",
+   "link": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-1-ocak-2027-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799426",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798817417000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798817261000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti/4178148",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798816157000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
    "link": "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-163-sayisi-cikti-3799425",
    "kaynak": "Bloomberg HT",
@@ -1965,15 +2001,6 @@
    "puan": 0
   },
   {
-   "baslik": "Trump, Güney Afrika ve Ruanda'yı gümrüksüz ticaret programından çıkardı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/trump-guney-afrika-ve-ruandayi-gumruksuz-ticaret-programindan-cikardi/4177302",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798734209000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Veraset ve intikal vergisinde istisna tutarları artırıldı",
    "link": "https://www.bloomberght.com/veraset-ve-intikal-vergisinde-istisna-tutarlari-artirildi-3799398",
    "kaynak": "Bloomberg HT",
@@ -2032,15 +2059,6 @@
    "link": "https://www.bloomberght.com/ithalatta-gozetim-uygulamasina-yeni-duzenleme-3799394",
    "kaynak": "Bloomberg HT",
    "ts": 1798731485000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Çalışma ve Sosyal Güvenlik Bakanı Işıkhan'dan 2026 değerlendirmesi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/calisma-ve-sosyal-guvenlik-bakani-isikhandan-2026-degerlendirmesi/4177268",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798731236000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -2217,28 +2235,10 @@
    "puan": 0
   },
   {
-   "baslik": "Tarımda 3 yıllık sübvansiyonlu kredi şartları belli oldu",
-   "link": "https://www.bloomberght.com/tarimda-3-yillik-subvansiyonlu-kredi-sartlari-belli-oldu-3799335",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798709149000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Erdoğan: 2027'de ekonomide yakaladığımız ivmeyi sürdürmeyi ümit ediyoruz",
    "link": "https://www.bloomberght.com/erdogan-2027-de-ekonomide-yakaladigimiz-ivmeyi-surdurmeyi-umit-ediyoruz-3799334",
    "kaynak": "Bloomberg HT",
    "ts": 1798708818000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Enerji Bakanı Bayraktar enerjide yeni yıl hedeflerini açıkladı",
-   "link": "https://www.bloomberght.com/enerji-bakani-bayraktar-yeni-yil-hedeflerini-acikladi-3799333",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798708521000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
