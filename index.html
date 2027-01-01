@@ -322,7 +322,7 @@ const bugun=()=>ymd(new Date());
 const tarihYaz=k=>{const d=pYmd(k);return d.getDate()+' '+AY[d.getMonth()].slice(0,3)+' '+GUN[wd(d)-1]};
 const dk=m=>{m=Math.round(m||0);return m>=60?Math.floor(m/60)+' sa '+(m%60?m%60+' dk':''):m+' dk'};
 const sayi=(n,d=2)=>n==null||isNaN(n)?'—':Number(n).toLocaleString('tr-TR',{maximumFractionDigits:d,minimumFractionDigits:0});
-const yuzde=n=>n==null||isNaN(n)?'—':(n>0?'+':'')+Number(n).toLocaleString('tr-TR',{maximumFractionDigits:2})+'%';
+const yuzde=n=>n==null||isNaN(n)?'—':(Math.abs(n)<0.005&&(n=0),n>0?'+':'')+Number(n).toLocaleString('tr-TR',{maximumFractionDigits:2})+'%';
 const once=ts=>{if(!ts)return '';const s=(Date.now()-ts)/1000;if(s<90)return 'az önce';if(s<3600)return Math.round(s/60)+' dk önce';if(s<86400)return Math.round(s/3600)+' sa önce';return Math.round(s/86400)+' gün önce'};
 const IC={check:'<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',ext:'<svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',back:'<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>'};
 
@@ -642,6 +642,9 @@ function fiyatBul(v){const f=D.piyasa?.fiyatlar||{},u=usd(),s=String(v.sembol||'
  return null}
 function kurAt(k){const g=D.piyasa?.usdtry_gecmis;if(!k||!g)return null;const ks=Object.keys(g).sort();if(!ks.length)return null;let r=g[ks[0]];for(const d of ks){if(d<=k)r=g[d];else break}return r}
 const lotUSD=v=>{const c=+v.maliyet||0;if(!c)return 0;if(v.mPara==='USD')return c;const k=+v.kur||kurAt(v.tarih)||usd();return k?c/k:0};
+const lotTRY=x=>{const c=+x.maliyet||0;if(!c)return 0;if(x.mPara!=='USD')return c;const k=+x.kur||kurAt(x.tarih)||usd();return c*(k||0)};
+const maliyetTRY=v=>lotlar(v).reduce((a,x)=>a+lotTRY(x),0);
+const kzTL=()=>S.portfoy.para==='TRY';
 const lotlar=v=>v.alimlar&&v.alimlar.length?v.alimlar:[{miktar:+v.miktar||0,maliyet:v.maliyet,mPara:v.mPara,tarih:v.tarih,kur:v.kur}];
 const anahtar=v=>v.tur==='vadeli'?'vadeli|'+(v.id||Math.random()):[v.sahip,v.sahip==='aile'?(v.kisi||'Aile'):'',v.tur,String(v.sembol).toUpperCase()].join('|');
 function topla(v){const L=v.alimlar;if(!L||!L.length)return v;if(L.length===1){Object.assign(v,L[0]);delete v.alimlar}else{v.miktar=+L.reduce((a,x)=>a+(+x.miktar||0),0).toPrecision(12);const c=L.reduce((a,x)=>a+(+x.maliyet||0),0);v.maliyet=c||'';v.mPara=L[0].mPara;v.tarih=L.map(x=>x.tarih).filter(Boolean).sort()[0]||'';}v.maliyetTip='birim';v.alisFiyat=v.maliyet&&v.miktar?+(v.maliyet/v.miktar).toPrecision(8):'';return v}
@@ -652,10 +655,13 @@ function vadeliHesap(v){const u=usd(),f=fiyatBul({...v,tur:v.dayanak||'kripto'})
  const p=f.tl/u,g=+v.giris||0,lev=Math.max(1,+v.kaldirac||1),yn=v.yon==='short'?-1:1,q=v.birim==='usdt'&&g?(+v.miktar||0)/g:(+v.miktar||0),mar=g*q/lev,pnl=(p-g)*q*yn;
  const liq=g*(yn>0?1-1/lev+0.005:1+1/lev-0.005),gunU=f.deg!=null?yn*q*(p-p/(1+f.deg/100)):0;
  return {p,q,mar,pnl,roe:mar?pnl/mar*100:null,liq:lev>1?liq:null,gunU,deg:f.deg,canli:f.canli,elle:f.elle}}
-function pHesap(L){let top=0,gun=0,kz=0,km=0;const eksik=[];const satir=L.map(v=>{if(v.tur==='vadeli'){const h=vadeliHesap(v),u=usd();if(!h){eksik.push(v);return {v,f:null,deger:null,m:0}}
-  const deger=(h.mar+h.pnl)*u,m=h.mar*u;top+=deger;gun+=h.gunU*u;kz+=deger-m;km+=m;return {v,f:{tl:h.p*u,deg:h.deg,canli:h.canli},deger,m,h}}
- const f=fiyatBul(v),deger=f?f.tl*(+v.miktar||0):null,m=maliyetUSD(v)*usd();
- if(deger==null)eksik.push(v);else{top+=deger;if(f.deg!=null)gun+=deger-deger/(1+f.deg/100);if(m){kz+=deger-m;km+=m}}return {v,f,deger,m}});return {satir,top,gun,kz,km,eksik}}
+function pHesap(L){let top=0,gun=0,kzU=0,kmU=0,kzT=0,kmT=0;const eksik=[],tl=kzTL();
+ // K/Z iki bazda: dolar bazı (maliyet dolar, bugünkü kurla TL'ye) ve TL bazı (maliyet alış günündeki kurla TL). Gösterilen baz seçili para birimine göre.
+ const satir=L.map(v=>{if(v.tur==='vadeli'){const h=vadeliHesap(v),u=usd();if(!h){eksik.push(v);return {v,f:null,deger:null,m:0}}
+  const deger=(h.mar+h.pnl)*u,mU=h.mar*u,mT=h.mar*(kurAt(v.tarih)||u);top+=deger;gun+=h.gunU*u;kzU+=deger-mU;kmU+=mU;kzT+=deger-mT;kmT+=mT;return {v,f:{tl:h.p*u,deg:h.deg,canli:h.canli},deger,m:tl?mT:mU,mU,mT,h}}
+ const f=fiyatBul(v),deger=f?f.tl*(+v.miktar||0):null,mU=maliyetUSD(v)*usd(),mT=maliyetTRY(v);
+ if(deger==null)eksik.push(v);else{top+=deger;if(f.deg!=null)gun+=deger-deger/(1+f.deg/100);if(mU){kzU+=deger-mU;kmU+=mU}if(mT){kzT+=deger-mT;kmT+=mT}}return {v,f,deger,m:tl?mT:mU,mU,mT}});
+ return {satir,top,gun,kz:tl?kzT:kzU,km:tl?kmT:kmU,kzU,kmU,kzT,kmT,eksik}}
 const AED=3.6725;
 const para=n=>{if(n==null||isNaN(n))return '—';const u=usd(),m=S.portfoy.para;if(m==='USD'&&u)return '$'+Math.round(n/u).toLocaleString('tr-TR');if(m==='AED'&&u)return Math.round(n/u*AED).toLocaleString('tr-TR')+' AED';return Math.round(n).toLocaleString('tr-TR')+' ₺'};
 const isaret=n=>(n>0?'+':n<0?'−':'')+para(Math.abs(n));
@@ -704,7 +710,7 @@ function vPort(sahip){const L=S.portfoy.varliklar.filter(v=>v.sahip===sahip),H=p
  liste=`<h2 class="row">Varlıklar<button class="lnk sm" data-a="grpHep" data-s="${sahip}">${Object.keys(S.portfoy.kapali||{}).some(k=>k.startsWith(sahip+'|'))?'Tümünü aç':'Tümünü kapat'}</button></h2>`+liste;
  return (sahip==='ben'?raporKartP():'')+`<div class="card k-spor" style="margin-top:8px"><div class="row"><span class="mut sm">${sahip==='ben'?'Toplam portföyüm':'Aile varlıkları'}</span><button class="btn" style="min-height:36px;padding:6px 12px" data-a="pPara">${{TRY:'₺',USD:'$',AED:'AED'}[S.portfoy.para]||'₺'} değiştir</button></div>
  <div class="big" style="font-size:clamp(34px,10vw,48px);margin-top:4px">${para(H.top)}</div>
- <div class="kv" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div>Bugün<b class="${H.gun>=0?'up':'dn'}">${isaret(H.gun)}</b></div><div>Toplam K/Z ($ bazında)<b class="${H.kz>=0?'up':'dn'}">${H.km?isaret(H.kz):'—'}</b>${H.km?`<span class="${H.kz>=0?'up':'dn'}">${yuzde(H.kz/H.km*100)}</span>`:''}</div></div>${dagBar(H)}</div>
+ <div class="kv" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div>Bugün<b class="${H.gun>=0?'up':'dn'}">${isaret(H.gun)}</b></div><div>Toplam K/Z (${kzTL()?'TL':'$'} bazında)<b class="${H.kz>=0?'up':'dn'}">${H.km?isaret(H.kz):'—'}</b>${H.km?`<span class="${H.kz>=0?'up':'dn'}">${yuzde(H.kz/H.km*100)}</span>`:''}${(kzTL()?H.kmU:H.kmT)?`<small class="mut" style="display:block;margin-top:2px">${kzTL()?'$':'TL'} bazında: <span class="${(kzTL()?H.kzU:H.kzT)>=0?'up':'dn'}">${yuzde((kzTL()?H.kzU/H.kmU:H.kzT/H.kmT)*100)}</span></small>`:''}</div></div>${dagBar(H)}</div>
  ${H.eksik.length?`<div class="note"><span><b>Fiyatı bulunamayan:</b> ${H.eksik.map(v=>esc(vAd(v))).join(', ')}. Listeyi kopyalayıp Claude’a gönder; fiyat listesine ekleyeyim. Ya da kaydı açıp fiyatı elle gir.</span><button class="btn" data-a="eksikKop" data-s="${sahip}">Listeyi kopyala</button></div>`:''}
  ${L.length?liste:'<div class="empty" style="margin-top:14px">Henüz varlık yok.</div>'}
  <div class="btns" style="margin-top:14px"><button class="btn pri full" data-a="vYeni" data-s="${sahip}">+ ${sahip==='ben'?'Varlık ekle':'Aile varlığı ekle'}</button></div>
