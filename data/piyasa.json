@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T06:10:02+00:00",
+ "guncelleme": "2027-01-01T07:28:54+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49109.56,
-   "degisim": -1.66
+   "deger": 49264.15,
+   "degisim": -0.12
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 2.33
   },
   "AVAX-USD": {
-   "fiyat": 5.514,
+   "fiyat": 5.536,
    "para": "USD",
-   "degisim": -1.96
+   "degisim": 0.52
   },
   "BIMAS.IS": {
    "fiyat": 417.0,
@@ -69,9 +69,9 @@
    "degisim": 1.96
   },
   "BTC-USD": {
-   "fiyat": 49109.56,
+   "fiyat": 49264.15,
    "para": "USD",
-   "degisim": -1.66
+   "degisim": -0.12
   },
   "CCOLA.IS": {
    "fiyat": 79.0,
@@ -99,9 +99,9 @@
    "degisim": 2.59
   },
   "ETH-USD": {
-   "fiyat": 1592.6,
+   "fiyat": 1596.6,
    "para": "USD",
-   "degisim": -0.12
+   "degisim": -0.06
   },
   "EURTRY=X": {
    "fiyat": 54.6412,
@@ -159,9 +159,9 @@
    "degisim": 5.9
   },
   "MINA-USD": {
-   "fiyat": 0.039942,
+   "fiyat": 0.0405,
    "para": "USD",
-   "degisim": 13.09
+   "degisim": -2.51
   },
   "MSFT": {
    "fiyat": 457.31,
@@ -189,9 +189,9 @@
    "degisim": -3.35
   },
   "SOL-USD": {
-   "fiyat": 59.84,
+   "fiyat": 60.04,
    "para": "USD",
-   "degisim": -0.87
+   "degisim": 0.47
   },
   "THYAO.IS": {
    "fiyat": 344.0,
@@ -219,9 +219,9 @@
    "degisim": 5.0
   },
   "XRP-USD": {
-   "fiyat": 0.7405,
+   "fiyat": 0.7408,
    "para": "USD",
-   "degisim": -2.17
+   "degisim": 0.23
   },
   "XU100.IS": {
    "fiyat": 11762.39,
@@ -1290,6 +1290,105 @@
  },
  "haberler": [
   {
+   "baslik": "Quick Sigorta, MHRGY’deki pay oranını %67,23’e yükseltti",
+   "link": "https://tr.investing.com/news/global-filings/quick-sigorta-mhrgydeki-pay-orann-6723e-yukseltti-93CH-4207499",
+   "kaynak": "Investing TR",
+   "ts": 1798787540000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Mediazz, Mackolik’teki doğrudan pay oranını %51’den %47’ye düşürdü",
+   "link": "https://tr.investing.com/news/global-filings/mediazz-mackolikteki-dogrudan-pay-orann-51den-47ye-dusurdu-93CH-4207498",
+   "kaynak": "Investing TR",
+   "ts": 1798787452000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "[Son Dakika] Kafein Yazılım, Türk Telekom sözleşmesi sona erdi; %18 gelir",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-kafein-yazlm-turk-telekom-sozlesmesi-sona-erdi-18-gelir-93CH-4207497",
+   "kaynak": "Investing TR",
+   "ts": 1798787312000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "[Son Dakika] Mackolik, MynetSPV’yi 450,18 milyon TL’ye satın aldı",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-mackolik-mynetspvyi-45018-milyon-tlye-satn-ald-93CH-4207496",
+   "kaynak": "Investing TR",
+   "ts": 1798787218000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Kalyon PV, Yönetim Kurulu’na Mustafa Koçar’ı atadı",
+   "link": "https://tr.investing.com/news/global-filings/kalyon-pv-yonetim-kuruluna-mustafa-kocar-atad-93CH-4207495",
+   "kaynak": "Investing TR",
+   "ts": 1798787107000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "[Son Dakika] Papilon Savunma 4 Ocak’tan Yakın İzleme’ye alınıyor",
+   "link": "https://tr.investing.com/news/global-filings/son-dakika-papilon-savunma-4-ocaktan-yakn-izlemeye-alnyor-93CH-4207494",
+   "kaynak": "Investing TR",
+   "ts": 1798787040000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Güncel altın fiyatları: 1 Ocak 2027 Cuma gram ve çeyrek altın ne kadar oldu?",
+   "link": "https://www.bloomberght.com/guncel-altin-fiyatlari-1-ocak-2027-cuma-gram-ve-ceyrek-altin-ne-kadar-oldu-pkh1-3799416",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798786870000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Otoyol ve köprü geçiş ücretlerine zam",
+   "link": "https://www.bloomberght.com/otoyol-ve-kopru-gecis-ucretlerine-zam-3799415",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798786857000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Dolar ne kadar oldu? 1 Ocak 2027, Dolar kurunda son durum ne?",
+   "link": "https://www.bloomberght.com/dolar-ne-kadar-oldu-1-ocak-2027-dolar-kurunda-son-durum-ne-pkh2-3799414",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798785045000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "AB dönem başkanlığı Litvanya'ya geçti",
+   "link": "https://www.bloomberght.com/ab-donem-baskanligi-litvanya-ya-gecti-3799413",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798784942000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Trump'tan \"Komünist Kontrol Yasası\"nın uygulanması için kararname",
+   "link": "https://www.bloomberght.com/trump-tan-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-3799412",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798783582000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "NIO, Aralık ayı EV teslimatlarının yüzde 26 düştüğünü açıkladı",
    "link": "https://tr.investing.com/news/stock-market-news/nio-aralk-ay-ev-teslimatlarnn-yuzde-26-dustugunu-acklad-93CH-4207491",
    "kaynak": "Investing TR",
@@ -1324,60 +1423,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 0
-  },
-  {
-   "baslik": "SailPoint yöneticisi James Hagan, 378.450 dolarlık hisse sattı",
-   "link": "https://tr.investing.com/news/insider-trading-news/sailpoint-yoneticisi-james-hagan-378450-dolarlk-hisse-satt-93CH-4207483",
-   "kaynak": "Investing TR",
-   "ts": 1798772525000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "DSS yöneticisi Chan Heng Fai Ambrose’un hisse işlemleri raporlandı",
-   "link": "https://tr.investing.com/news/insider-trading-news/dss-yoneticisi-chan-heng-fai-ambroseun-hisse-islemleri-raporland-93CH-4207482",
-   "kaynak": "Investing TR",
-   "ts": 1798771638000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Walmart yöneticisi şirket hisselerinden 142.600 dolar değerinde satış yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/walmart-yoneticisi-sirket-hisselerinden-142600-dolar-degerinde-sats-yapt-93CH-4207481",
-   "kaynak": "Investing TR",
-   "ts": 1798771614000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Cathie Wood’un ARK’ı Amazon hissesi sattı, Bullish ve Coinbase aldı",
-   "link": "https://tr.investing.com/news/company-news/cathie-woodun-ark-amazon-hissesi-satt-bullish-ve-coinbase-ald-93CH-4207480",
-   "kaynak": "Investing TR",
-   "ts": 1798766331000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "Glenbrook Capital, SenesTech hisselerinde 41.454 dolar değerinde alım yaptı",
-   "link": "https://tr.investing.com/news/insider-trading-news/glenbrook-capital-senestech-hisselerinde-41454-dolar-degerinde-alm-yapt-93CH-4207479",
-   "kaynak": "Investing TR",
-   "ts": 1798766237000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
-   "baslik": "Seabridge Gold’un KSM ortak girişim görüşmeleri çöktü, kredi uzatıldı",
-   "link": "https://tr.investing.com/news/company-news/seabridge-goldun-ksm-ortak-girisim-gorusmeleri-coktu-kredi-uzatld-93CH-4207478",
-   "kaynak": "Investing TR",
-   "ts": 1798765774000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
   },
   {
    "baslik": "Ulaştırma ve Altyapı Bakanı Uraloğlu: 2026'da toplam 584,3 milyar lira yatırım bedeline sahip 148 projeyi tamamladık",
@@ -2179,51 +2224,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Dünya Bankası 2027'de tarım emtia piyasasında yükseliş bekliyor",
-   "link": "https://www.bloomberght.com/dunya-bankasi-2027-de-de-tarim-emtia-piyasasinda-yukselis-bekliyor-3799318",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798703310000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Garanti BBVA ve IFC'den sentetik seküritizasyon işlemi",
-   "link": "https://www.bloomberght.com/garanti-bbva-ve-ifc-den-sentetik-sekuritizasyon-islemi-3799317",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798703241000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "100 ve üzeri çalışanı bulunan iş yerlerine otomatik şok cihazı zorunluluğu",
-   "link": "https://www.bloomberght.com/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-3799316",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798701140000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "ABD'den Çinli otomobillere 15 yıllık yasak",
-   "link": "https://www.bloomberght.com/abdden-cinli-otomobillere-15-yillik-yasak-3799315",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798700978000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Dış ticaret açığı Kasım'da yüzde 30 arttı",
-   "link": "https://www.bloomberght.com/dis-ticaret-acigi-kasim-da-yuzde-30-artti-3799311",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798700561000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
