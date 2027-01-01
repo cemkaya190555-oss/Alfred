@@ -734,7 +734,7 @@ function agEt(x,mod,uzun){const [y,m,d]=x.k.split('-');if(mod==='ay')return uzun
  if(mod==='hafta'){const [y2,m2,d2]=x.a.split('-');return uzun?(+d2)+' '+AY[+m2-1].slice(0,3)+' haftası':(+d2)+' '+AY[+m2-1].slice(0,3)}
  return uzun?(+d)+' '+AY[+m-1]+' '+y:(+d)+' '+AY[+m-1].slice(0,3)}
 function ayKart(sahip){kurDoldur();const mod=P.agMod||'ay';
- if(S.portfoy.ayGizliV!==1){S.portfoy.ayGizli=Object.fromEntries(Object.keys(VT).map(t=>[t,1]));S.portfoy.ayGizliV=1}
+ if(S.portfoy.ayGizliV!==2){S.portfoy.ayGizli={};S.portfoy.ayGizliV=2}
  const A=ayVeri(sahip,mod),gz=S.portfoy.ayGizli||{};
  const sekme=`<div class="agm">${Object.entries(AGM).map(([k,v])=>`<button class="${k===mod?'on':''}" data-a="agMod" data-s="${k}">${v}</button>`).join('')}</div>`;
  if(!A.length)return `<h2 class="agh">Gelişim${sekme}</h2><div class="card"><div class="empty">Henüz kayıt yok. Portföy değeri her gün uygulamayı açtığında kaydedilir.</div></div>`;
@@ -744,17 +744,17 @@ function ayKart(sahip){kurDoldur();const mod=P.agMod||'ay';
  const bas=A[0],son=A[A.length-1],top_d=A.length>1?(son.top/bas.top-1)*100:null;
  return `<h2 class="agh">Gelişim${sekme}</h2><div class="card"><div class="lgs">${leg}</div>
  ${top_d!=null?`<div class="mut sm" style="margin:2px 0 6px">${agEt(bas,mod,true)} → ${agEt(son,mod,true)}: <b class="${top_d>=0?'up':'dn'}">${yuzde(top_d)}</b> <span class="mut">(${isaret(son.top-bas.top)})</span></div>`:''}
- <div class="fig" id="afig" style="height:210px;position:relative;touch-action:pan-y" data-s="${sahip}"><svg></svg><div class="agt" hidden></div></div>
+ <div class="fig" id="afig" style="height:240px;position:relative;touch-action:pan-y" data-s="${sahip}"><svg></svg><div class="agt" hidden></div></div>
  <p class="mut sm" style="margin:6px 0 0">${A.length<2?'Tek kayıt var; çizgi ikinci kayıttan itibaren oluşur.':'Bir noktanın değerini görmek için grafiğe dokun ya da parmağını kaydır.'}</p>
  <div style="margin-top:10px">${satir}</div></div>`}
 function aGrafik(){const f=$('#afig');if(!f)return;const s=f.querySelector('svg'),tip=f.querySelector('.agt'),sh=f.dataset.s,mod=P.agMod||'ay',A=ayVeri(sh,mod),gz=S.portfoy.ayGizli||{};
  const tur=[...new Set(A.flatMap(x=>Object.keys(x.t||{})))].filter(t=>VT[t]&&!gz[t]);
- let ser=[...(gz.top?[]:[{c:'var(--ink)',w:2.5,v:A.map(x=>x.top),ad:'Toplam'}]),...tur.map(t=>({c:VT[t][1],w:1.8,v:A.map(x=>x.t?(x.t[t]||0):null),ad:VT[t][0]}))];
+ let ser=[...(gz.top?[]:[{c:'var(--ink)',w:2.5,v:A.map(x=>x.top),ad:'Toplam'}]),...tur.map(t=>({c:VT[t][1],w:1.8,v:A.map(x=>x.t&&x.t[t]!=null?x.t[t]:null),ad:VT[t][0]}))];
  if(!ser.length)ser=[{c:'var(--ink)',w:2.5,v:A.map(x=>x.top),ad:'Toplam'}];
  let sec=-1,geo=null;
- const ks=v=>{const u=usd(),m=S.portfoy.para;let n=v,s=' ₺',o='';if(m==='USD'&&u){n=v/u;s='';o='$'}else if(m==='AED'&&u){n=v/u*AED;s=' AED'}return o+(n>=1e6?(n/1e6).toLocaleString('tr-TR',{maximumFractionDigits:2})+' Mn':(n/1e3).toLocaleString('tr-TR',{maximumFractionDigits:1})+' B')+s};
+ const ks=v=>{const u=usd(),m=S.portfoy.para;let n=v,s=' ₺',o='';if(m==='USD'&&u){n=v/u;s='';o='$'}else if(m==='AED'&&u){n=v/u*AED;s=' AED'}if(Math.abs(n)<1)return o+'0'+(s&&!o?s:'');return o+(n>=1e6?(n/1e6).toLocaleString('tr-TR',{maximumFractionDigits:2})+' Mn':(n/1e3).toLocaleString('tr-TR',{maximumFractionDigits:1})+' B')+s};
  const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;const all=ser.flatMap(z=>z.v).filter(v=>v!=null);if(!all.length){s.innerHTML='';return}
-  const mn0=Math.min(...all),mx0=Math.max(...all),pd=Math.max((mx0-mn0)*.15,mx0*.01,1),lo=Math.max(0,mn0-pd),hi=mx0+pd,L=56,R=10,T=10,B=22,n=A.length;
+  const mn0=Math.min(...all),mx0=Math.max(...all),pd=Math.max((mx0-mn0)*.15,mx0*.01,1),lo=Math.max(0,mn0-pd),hi=mx0+pd,R=10,T=10,B=22,n=A.length,L=Math.max(...[lo,(lo+hi)/2,hi].map(v=>ks(v).length))*6.3+10;
   const x=i=>n<2?(W+L)/2:L+i*(W-L-R)/(n-1),y=v=>T+(1-(v-lo)/(hi-lo||1))*(H-T-B);geo={x,n,L,R,W};
   let g='';[lo,(lo+hi)/2,hi].forEach((v,j)=>{g+=`<line x1="${L}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" ${j?'stroke-dasharray="2 4"':''}/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${esc(ks(v))}</text>`});
   ser.forEach(z=>{let d='',st=false;z.v.forEach((v,i)=>{if(v==null){st=false;return}d+=(st?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);st=true});
