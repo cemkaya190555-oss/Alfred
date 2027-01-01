@@ -697,7 +697,7 @@ function raporKartP(){const L=D.prapor;const bag=!!(sAyar().token);
   ${x.not?`<p class="mut sm" style="margin:10px 0 0">${esc(x.not)}</p>`:''}</div></details></div>`;
  return `<details class="kat" style="margin-top:6px"${localStorage.getItem('alfred.raporAcik')==='1'?' open':''} ontoggle="localStorage.setItem('alfred.raporAcik',this.open?'1':'0')"><summary>Haftalık rapor · ${esc(tarihYaz((r.tarih||'').slice(0,10)))}${r.risk_puani!=null?' · risk '+r.risk_puani:''}</summary>`+ic(r)+(L.length>1?`<details class="kat"><summary>Önceki raporlar (${L.length-1})</summary>${L.slice(1).map(ic).join('')}</details>`:'')+'</details>'}
 function vPort(sahip){const L=S.portfoy.varliklar.filter(v=>v.sahip===sahip),H=pHesap(L);
- if(!D.piyasaOrnek&&H.top>0&&!H.eksik.length){const g=S.portfoy.gecmis[bugun()]||{};if(g.ornek)delete g.ornek;g[sahip]=Math.round(H.top);const tt={};H.satir.forEach(r=>{if(r.deger)tt[r.v.tur]=Math.round((tt[r.v.tur]||0)+r.deger)});g[sahip+'T']=tt;S.portfoy.gecmis[bugun()]=g;kaydet()}
+ if(!D.piyasaOrnek&&H.top>0&&!H.eksik.length){let g=S.portfoy.gecmis[bugun()]||{};if(g.ornek)g={};g[sahip]=Math.round(H.top);if(usd())g.u=usd();const tt={};H.satir.forEach(r=>{if(r.deger)tt[r.v.tur]=Math.round((tt[r.v.tur]||0)+r.deger)});g[sahip+'T']=tt;S.portfoy.gecmis[bugun()]=g;kaydet()}
  let liste='';
  if(sahip==='aile'){const kisiler=[...new Set(L.map(v=>v.kisi||'Aile'))];liste=kisiler.map(k=>grup(sahip+'|k|'+k,esc(k),'var(--mut)',H.satir.filter(r=>(r.v.kisi||'Aile')===k),H.top)).join('')}
  else liste=Object.keys(VT).map(t=>{const R2=H.satir.filter(r=>r.v.tur===t);return R2.length?grup(sahip+'|t|'+t,VT[t][0],VT[t][1],R2,H.top):''}).join('');
@@ -712,7 +712,10 @@ function vPort(sahip){const L=S.portfoy.varliklar.filter(v=>v.sahip===sahip),H=p
  ${ayKart(sahip)}`}
 function grup(key,ad,renk,R2,T){const kp=!!(S.portfoy.kapali||{})[key],t=R2.reduce((a,r)=>a+(r.deger||0),0),m=R2.reduce((a,r)=>a+(r.deger!=null?r.m||0:0),0),kz=R2.reduce((a,r)=>a+(r.deger!=null&&r.m?r.deger-r.m:0),0);
  return `<div class="grp${kp?' kp':''}"><button class="gh" data-a="grpAc" data-k="${esc(key)}" aria-expanded="${!kp}"><i style="background:${renk}"></i><span><b>${ad}</b><small>${T&&t?'%'+sayi(t/T*100,1)+' · ':''}${R2.length} varlık</small></span><span class="r"><b>${para(t)}</b><small>${m?`K/Z <span class="${kz>=0?'up':'dn'}">${yuzde(kz/m*100)}</span>`:''}</small></span><em>›</em></button>${kp?'':`<div class="gb">${R2.sort((a,b)=>(b.deger||0)-(a.deger||0)).map(vRow).join('')}</div>`}</div>`}
-function ayVeri(sahip){const G=S.portfoy.gecmis,ay={};Object.keys(G).sort().forEach(k=>{const g=G[k];if(g&&g[sahip]>0)ay[k.slice(0,7)]=g});return Object.keys(ay).sort().slice(-12).map(a=>({a,top:ay[a][sahip],t:ay[a][sahip+'T']||null}))}
+function ayVeri(sahip){const G=S.portfoy.gecmis,ay={};Object.keys(G).sort().forEach(k=>{const g=G[k];if(g&&!g.ornek&&g[sahip]>0)ay[k.slice(0,7)]=g});
+ // Değerler TL olarak saklanır; dolar/AED gösteriminde her ay kendi günündeki kurla çevrilir (bugünkü kurla değil), yoksa TL'deki değer kaybı sahte bir artış/düşüş gibi görünür.
+ const u=usd(),m=S.portfoy.para,cv=(v,g)=>v==null?null:(m!=='TRY'&&u&&g.u)?v/g.u*u:v;
+ return Object.keys(ay).sort().slice(-12).map(a=>{const g=ay[a],t=g[sahip+'T'];return {a,top:cv(g[sahip],g),t:t?Object.fromEntries(Object.entries(t).map(([k,v])=>[k,cv(v,g)])):null}})}
 function ayKart(sahip){const A=ayVeri(sahip);if(!A.length)return '';const tur=[...new Set(A.flatMap(x=>Object.keys(x.t||{})))].filter(t=>VT[t]);const gz=S.portfoy.ayGizli||{};
  const leg=[['top','Toplam','var(--ink)'],...tur.map(t=>[t,VT[t][0],VT[t][1]])].map(([k,ad,c])=>`<button class="lg${gz[k]?' off':''}" data-a="ayLg" data-k="${k}"><i style="background:${c}"></i>${ad}</button>`).join('');
  const satir=[...A].reverse().map((x,i,R)=>{const o=R[i+1],d=o?(x.top/o.top-1)*100:null,[y,m]=x.a.split('-');return `<div class="row ayr"><span>${AY[+m-1]} ${y}</span><b>${para(x.top)} ${d!=null?`<span class="sm ${d>=0?'up':'dn'}">${yuzde(d)}</span>`:''}</b></div>`}).join('');
@@ -724,7 +727,7 @@ function aGrafik(){const f=$('#afig');if(!f)return;const s=f.querySelector('svg'
   const L=6,R=6,T=10,B=22,mx=Math.max(...all)*1.05||1,n=A.length,x=i=>n<2?W/2:L+i*(W-L-R)/(n-1),y=v=>T+(1-v/mx)*(H-T-B);
   let h=`<line x1="0" x2="${W}" y1="${H-B}" y2="${H-B}" stroke="var(--line)"/>`;
   ser.forEach(z=>{let d='',st=false;z.v.forEach((v,i)=>{if(v==null){st=false;return}d+=(st?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);st=true});h+=`<path d="${d}" fill="none" stroke="${z.c}" stroke-width="${z.w}" stroke-linejoin="round" stroke-linecap="round"/>`+z.v.map((v,i)=>v==null?'':`<circle cx="${x(i)}" cy="${y(v)}" r="${z.w+0.5}" fill="${z.c}"/>`).join('')});
-  const ad=a=>AY[+a.slice(5)-1].slice(0,3);
+  const ad=a=>AY[+a.slice(5)-1].slice(0,3)+(a.slice(5)==='01'?' ’'+a.slice(2,4):'');
   A.forEach((p,i)=>{if(n<=6||i%2===(n-1)%2)h+=`<text x="${x(i)}" y="${H-4}" text-anchor="${n<2?'middle':i===0?'start':i===n-1?'end':'middle'}">${ad(p.a)}</text>`});
   s.innerHTML=h};
  draw();if(window._ro3)window._ro3.disconnect();window._ro3=new ResizeObserver(draw);window._ro3.observe(s)}
