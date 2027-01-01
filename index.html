@@ -821,29 +821,40 @@ function ayIslem(a){const son=new Date(+a.slice(0,4),+a.slice(5),0).getDate();
 function ayOzet(a){const L=ayIslem(a),g=L.filter(x=>x.tip==='gelir').reduce((s,x)=>s+x.tutar,0),c=L.filter(x=>x.tip==='gider').reduce((s,x)=>s+x.tutar,0);return {L,g,c,n:g-c}}
 
 /* ---------- kredi kartı ekstresi (PDF telefonda okunur, hiçbir yere gönderilmez) ---------- */
-const EK_KURAL=[['Market',/MIGROS|A101|A-101|\bBIM\b|BİM|\bSOK\b|ŞOK|CARREFOUR|MACRO ?CENTER|METRO GROSS|FILE MARKET|HAKMAR|KIPA|TARIM KREDI|GETIR|ISTEGELSIN|MARKET|BAKKAL|MANAV|KASAP|SPAR|LULU|CARREFOUR|WAITROSE|NOON MINUTES/i],
- ['Yemek',/YEMEKSEPETI|YEMEK ?SEPETI|TRENDYOL ?YEMEK|GETIR ?YEMEK|MIGROS ?YEMEK|STARBUCKS|KAHVE|COFFEE|CAFE|KAFE|BURGER|PIZZA|DOMINO|MC ?DONALD|KFC|POPEYES|SIMIT|BAKLAVA|PASTANE|LOKANTA|RESTORAN|RESTAURANT|KEBAP|DONER|DÖNER|TALABAT|DELIVEROO|CAREEM ?FOOD/i],
- ['Ulaşım',/SHELL|OPET|\bBP\b|PETROL OFISI|PETROL|TOTAL ?ENERGIES|AYTEMIZ|ALPET|AKARYAKIT|UBER|BITAKSI|TAKSI|CAREEM|ANKARAKART|EGO|ISTANBULKART|METRO|OTOPARK|HGS|OGS|THY|TURK HAVA|PEGASUS|AJET|ANADOLUJET|OBILET|BILET|TCDD|SALIK|RTA|ENOC|ADNOC|EMARAT/i],
+const EK_KURAL=[['Market',/GIDA|KURUYEM|BÜFE|BUFE|MIGROS|A101|A-101|\bBIM\b|BİM|\bSOK\b|ŞOK|CARREFOUR|MACRO ?CENTER|METRO GROSS|FILE MARKET|HAKMAR|KIPA|TARIM KREDI|GETIR|ISTEGELSIN|MARKET|BAKKAL|MANAV|KASAP|SPAR|LULU|CARREFOUR|WAITROSE|NOON MINUTES/i],
+ ['Yemek',/UBER ?EATS|SBX|SBUX|ESPRESSO|COFFEE|KITCHEN|FOOD|HAZIR YEMEK|RESTORANT|USTA\b|YHT CAFE|YEMEKSEPETI|YEMEK ?SEPETI|TRENDYOL ?YEMEK|GETIR ?YEMEK|MIGROS ?YEMEK|STARBUCKS|KAHVE|COFFEE|CAFE|KAFE|BURGER|PIZZA|DOMINO|MC ?DONALD|KFC|POPEYES|SIMIT|BAKLAVA|PASTANE|LOKANTA|RESTORAN|RESTAURANT|KEBAP|DONER|DÖNER|TALABAT|DELIVEROO|CAREEM ?FOOD/i],
+ ['Ulaşım',/SHELL|OPET|\bBP\b|PETROL OFISI|PETROL|TOTAL ?ENERGIES|AYTEMIZ|ALPET|AKARYAKIT|UBER|BITAKSI|TAKSI|CAREEM|ANKARAKART|EGO|ISTANBULKART|METRO|OTOPARK|HGS|OGS|THY|TURK HAVA|PEGASUS|AJET|ANADOLUJET|OBILET|BILET|TCDD|SALIK|\bRTA\b|ENOC|ADNOC|EMARAT/i],
  ['Faturalar',/TURKCELL|VODAFONE|TURK ?TELEKOM|TÜRK ?TELEKOM|SUPERONLINE|ENERJISA|CK ?ENERJI|BASKENTGAZ|BAŞKENTGAZ|IGDAS|İGDAŞ|ASKI|ASKİ|ISKI|İSKİ|ELEKTRIK|DOGALGAZ|FATURA|DEWA|ETISALAT|\bDU\b/i],
  ['Abonelik',/NETFLIX|SPOTIFY|YOUTUBE|APPLE\.COM|APPLE COM|ITUNES|GOOGLE|AMAZON ?PRIME|PRIME ?VIDEO|DISNEY|EXXEN|BLUTV|BLU TV|GAIN|TOD\b|DIGITURK|ICLOUD|CHATGPT|OPENAI|ANTHROPIC|CLAUDE|MICROSOFT|ADOBE|CANVA|GITHUB/i],
- ['Sağlık',/ECZANE|ECZA|HASTANE|HOSPITAL|MEDICAL|MEDIKAL|KLINIK|CLINIC|DIS ?HEKIM|LABORATUVAR|OPTIK|LIV |ACIBADEM|MEDICANA|MEMORIAL/i],
- ['Giyim',/ZARA|LC ?WAIKIKI|LCW|KOTON|DEFACTO|H&M|H ?& ?M|MAVI|BOYNER|NIKE|ADIDAS|PUMA|COLINS|LTB|PULL ?& ?BEAR|BERSHKA|MANGO|MASSIMO|FLO |INSTREET|SKECHERS|DECATHLON|UNIQLO|NETWORK|BEYMEN|VAKKO/i],
+ ['Sağlık',/POL[Iİ]KL[Iİ]N|SIGORTA|SİGORTA|ECZANE|ECZA|HASTANE|HOSPITAL|MEDICAL|MEDIKAL|KLINIK|CLINIC|DIS ?HEKIM|LABORATUVAR|OPTIK|LIV |ACIBADEM|MEDICANA|MEMORIAL/i],
+ ['Giyim',/SUPERSTEP|PARFUM|PARFÜM|ZARA|LC ?WAIKIKI|LCW|KOTON|DEFACTO|H&M|H ?& ?M|MAVI|BOYNER|NIKE|ADIDAS|PUMA|COLINS|LTB|PULL ?& ?BEAR|BERSHKA|MANGO|MASSIMO|FLO |INSTREET|SKECHERS|DECATHLON|UNIQLO|NETWORK|BEYMEN|VAKKO/i],
  ['Spor',/MACFIT|FITNESS|\bGYM\b|SPOR SALONU|SPORTS ?INTERNATIONAL|FITNESS ?FIRST/i],
  ['Eğitim',/UDEMY|COURSERA|KITAP|D&R|KIRTASIYE|OKUL|UNIVERSITE|ÜNİVERSİTE|YTU|YILDIZ TEKNIK|KURS|AKADEMI/i],
- ['Eğlence',/SINEMA|CINEMA|CINEMAXIMUM|PARIBU ?CINEMAS|BILETIX|PASSO|STEAM|PLAYSTATION|XBOX|KONSER|MUZE|MÜZE|OYUN/i]];
-let EK=null;
+ ['Eğlence',/PUB|DUBH|SINEMA|CINEMA|CINEMAXIMUM|PARIBU ?CINEMAS|BILETIX|PASSO|STEAM|PLAYSTATION|XBOX|KONSER|MUZE|MÜZE|OYUN/i]];
+let EK=null;window._ek=()=>EK;
 const ekNorm=s=>s.toUpperCase().replace(/İ/g,'I').replace(/[^A-Z0-9ÇĞÖŞÜ&. ]/g,' ').replace(/\s+/g,' ').trim();
 const ekAnahtar=s=>ekNorm(s).split(' ').filter(w=>w.length>2&&!/^\d+$/.test(w)).slice(0,2).join(' ');
 function ekKat(acik,kats){const og=(S.butce.ekOgren||{})[ekAnahtar(acik)];if(og&&kats.includes(og))return og;const n=ekNorm(acik);for(const [k,r] of EK_KURAL)if(r.test(n)&&kats.includes(k))return k;return kats.includes('Diğer')?'Diğer':kats[kats.length-1]}
 const ekTutar=s=>{s=s.replace(/\s/g,'').replace(/TL|₺|TRY/gi,'');const neg=/^-|-$|\(.*\)/.test(s)||/\+$/.test(s)&&false;const m=s.match(/\d{1,3}(?:\.\d{3})*,\d{2}|\d+,\d{2}|\d{1,3}(?:,\d{3})*\.\d{2}/);if(!m)return null;let t=m[0];t=/,\d{2}$/.test(t)?t.replace(/\./g,'').replace(',','.'):t.replace(/,/g,'');return {v:+t,neg}};
-const ekTarih=s=>{const m=s.match(/\b(\d{1,2})[./-](\d{1,2})[./-](\d{2,4})\b/);if(!m)return null;let [_,d,mo,y]=m;y=y.length===2?'20'+y:y;if(+mo<1||+mo>12||+d<1||+d>31)return null;return y+'-'+pad(+mo)+'-'+pad(+d)};
-function ekSatirlar(satirlar){const out=[],ATLA=/ÖDEME|ODEME|ÖDEMENİZ|TAHSILAT|TAHSİLAT|HESAP KESİM|HESAP KESIM|SON ÖDEME|SON ODEME|ASGARİ|ASGARI|DÖNEM BORCU|DONEM BORCU|TOPLAM|KALAN|DEVREDEN|ÖNCEKİ DÖNEM|ONCEKI DONEM|KART LİMİTİ|KART LIMITI|KULLANILABİLİR|FAİZ ORANI|FAIZ ORANI|BONUS|PUAN|MİL|KAZANILAN/i;
- satirlar.forEach(s=>{const tr=ekTarih(s);if(!tr)return;const tutarlar=[...s.matchAll(/-?\s?\d{1,3}(?:\.\d{3})*,\d{2}\s?-?(?:\s?(?:TL|₺))?/g)].map(m=>m[0]);if(!tutarlar.length)return;
-  const ham=tutarlar[tutarlar.length-1],t=ekTutar(ham);if(!t||!t.v)return;const neg=/-/.test(ham)||/\bİADE\b|\bIADE\b|\bREFUND\b/i.test(s);
-  let acik=s.replace(/\b\d{1,2}[./-]\d{1,2}[./-]\d{2,4}\b/g,' ');tutarlar.forEach(x=>{acik=acik.replace(x,' ')});acik=acik.replace(/\s+/g,' ').trim();
-  if(ATLA.test(acik)&&!/TAKSIT|TAKSİT/i.test(acik))return;if(neg&&!/İADE|IADE|REFUND/i.test(s))return;
-  const tk=acik.match(/(\d{1,2})\s?\/\s?(\d{1,2})\s?(?:TAKS|TKS)?/i);
-  out.push({tarih:tr,acik:acik.slice(0,80)||'İşlem',tutar:t.v,iade:neg,taksit:tk&&/TAKS|TKS/i.test(acik)?tk[1]+'/'+tk[2]:''})});return out}
+const EK_AY={OCAK:1,ŞUBAT:2,SUBAT:2,MART:3,NISAN:4,NİSAN:4,MAYIS:5,HAZIRAN:6,HAZİRAN:6,TEMMUZ:7,AĞUSTOS:8,AGUSTOS:8,EYLÜL:9,EYLUL:9,EKIM:10,EKİM:10,KASIM:11,ARALIK:12};
+const ekTarih=s=>{const a=s.match(/\b(\d{1,2})\s+(Ocak|Şubat|Subat|Mart|Nisan|Mayıs|Mayis|Haziran|Temmuz|Ağustos|Agustos|Eylül|Eylul|Ekim|Kasım|Kasim|Aralık|Aralik)\s+(\d{4})\b/i);if(a){const mo=EK_AY[a[2].toLocaleUpperCase('tr-TR')]||EK_AY[a[2].toUpperCase()];if(mo)return a[3]+'-'+pad(mo)+'-'+pad(+a[1])}const m=s.match(/\b(\d{1,2})[./-](\d{1,2})[./-](\d{2,4})\b/);if(!m)return null;let [_,d,mo,y]=m;y=y.length===2?'20'+y:y;if(+mo<1||+mo>12||+d<1||+d>31)return null;return y+'-'+pad(+mo)+'-'+pad(+d)};
+function ekSatirlar(satirlar){const out=[];
+ const OZET=/HESAP KES[İI]M|SON ÖDEME TAR|SON ODEME TAR|ASGAR[İI]|M[İI]N[İI]MUM ÖDEME|DÖNEM BORCU|DONEM BORCU|GENEL TOPLAM|KART TOPLAM|\bTOPLAM\b|DEV[İI]R|ÖNCEK[İI] DÖNEM|ONCEKI DONEM|L[İI]M[İI]T[İI]|KULLANILAB[İI]L[İI]R|FA[İI]Z ORANI|SONRAKİ HESAP|SONRAKI HESAP/i;
+ const ODEME=/TEŞEKKÜR|TESEKKUR|ÖDEMEN[İI]Z|ODEMENIZ|HESABA ÖDEME|KARTA ÖDEME|OTOMAT[İI]K ÖDEME|TAHS[İI]LAT/i;
+ const AYR=/(\d{1,2}\s+(?:Ocak|Şubat|Subat|Mart|Nisan|Mayıs|Mayis|Haziran|Temmuz|Ağustos|Agustos|Eylül|Eylul|Ekim|Kasım|Kasim|Aralık|Aralik)\s+\d{4})|\b\d{1,2}[./-]\d{1,2}[./-]\d{2,4}\b/gi;
+ satirlar.forEach(s=>{const tr=ekTarih(s);if(!tr)return;
+  const tutarlar=[...s.matchAll(/[-+]?\s?\d{1,3}(?:\.\d{3})*,\d{2}(?:\s?(?:TL|₺))?\s?[-+]?/g)].map(m=>m[0]);if(!tutarlar.length)return;
+  const ham=tutarlar[tutarlar.length-1],t=ekTutar(ham);if(!t||!t.v)return;
+  const alacak=/\+\s*$/.test(ham.trim())||/^\s*-/.test(ham)||/-\s*$/.test(ham.trim());
+  let acik=s.replace(AYR,' ');
+  const tk=acik.match(/x\s?(\d{1,2})\s?=.*?(\d{1,2})\.\s?Taksit/i)||acik.match(/(\d{1,2})\s?\/\s?(\d{1,2})\s?TAKS/i);
+  const taksit=tk?(tk[0].toLowerCase().includes('x')?tk[2]+'/'+tk[1]:tk[1]+'/'+tk[2]):'';
+  acik=acik.replace(/\d{1,3}(?:\.\d{3})*,\d{2}\s?x\s?\d{1,2}\s?=\s?\d{1,3}(?:\.\d{3})*,\d{2}/g,' ').replace(/\d{1,2}\.\s?Taksit/ig,' ');
+  tutarlar.forEach(x=>{acik=acik.replace(x,' ')});
+  acik=acik.replace(/\b\d{1,3}(?:\.\d{3})*,\d{2}\s?(USD|EUR|GBP|AED)\b/g,' ').replace(/\s(?:\d{1,3}(?:\.\d{3})+|\d{1,5})(?=\s|$)/g,' ').replace(/\b(TL|USD|EUR)\b/g,' ').replace(/[-+]\s*$/,'').replace(/\s+/g,' ').trim();
+  if(OZET.test(acik))return;
+  if(ODEME.test(acik))return;              // karta yapılan ödeme: harcama değil
+  out.push({tarih:tr,acik:acik.slice(0,80)||'İşlem',tutar:t.v,iade:alacak,taksit})});return out}
 async function ekPdfOku(dosya,sifre){const lib=await import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/legacy/build/pdf.min.mjs');lib.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/legacy/build/pdf.worker.min.mjs';
  const buf=new Uint8Array(await dosya.arrayBuffer());const doc=await lib.getDocument({data:buf,password:sifre||undefined}).promise;const sat=[];
  for(let i=1;i<=doc.numPages;i++){const pg=await doc.getPage(i),tc=await pg.getTextContent(),sira={};tc.items.forEach(it=>{if(!it.str||!it.str.trim())return;const y=Math.round(it.transform[5]/3)*3;(sira[y]=sira[y]||[]).push(it)});
@@ -853,7 +864,7 @@ async function ekDosya(f,sifre){toast('Ekstre okunuyor…');let sat;
  try{sat=await ekPdfOku(f,sifre)}catch(e){if(e&&(e.name==='PasswordException'||/password/i.test(e.message||''))){ac(`<h2>Ekstre şifreli</h2><p class="mut">Bankanın mailinde yazan PDF şifresini gir (çoğu zaman TC kimlik numarasının son 6 hanesi ya da doğum tarihi). Şifre kaydedilmez.</p><label class="f">PDF şifresi<input id="ekP" type="password" autocomplete="off" inputmode="text"></label><div class="btns"><button class="btn pri" data-a="ekSifre">Aç</button><button class="btn" data-a="kapat">Vazgeç</button></div>`);EK={f};return}
   ac(`<h2>Ekstre okunamadı</h2><p class="mut">${esc(e.message||String(e))}</p><p class="mut sm">İnternet bağlantını kontrol et; PDF okuyucu ilk kullanımda indiriliyor.</p><button class="btn" data-a="kapat">Kapat</button>`);return}
  const L=ekSatirlar(sat),kats=katListe('gider'),kartlar=kats.filter(k=>/kart/i.test(k)),mev=new Set(S.butce.islemler.map(x=>x.tarih+'|'+x.tutar+'|'+(x.ekAcik||'')));
- const metin=ekNorm(sat.slice(0,40).join(' '));const BANKA=[['GARANTI',/GARANTI/],['IŞ BANKASI',/IŞ ?BANKASI|ISBANK|IŞBANK|MAXIMUM/],['YAPI KREDI',/YAPI ?KREDI|WORLD/],['AKBANK',/AKBANK|AXESS/],['ZIRAAT',/ZIRAAT|BANKKART/],['QNB',/QNB|FINANSBANK|CARDFINANS/],['DENIZBANK',/DENIZBANK|BONUS ?DENIZ/],['HALKBANK',/HALKBANK|PARAF/],['VAKIF',/VAKIF|WORLD/],['ENPARA',/ENPARA/],['ING',/\bING\b/],['TEB',/\bTEB\b/]];
+ const metin=ekNorm(sat.join(' '));const BANKA=[['GARANTI',/GARANTI|SHOP ?& ?FLY|S&F PLATINUM|BONUS ?(CARD|PLATINUM|KART)|MILES ?& ?SMILES/],['IŞ BANKASI',/IŞ ?BANKASI|ISBANK|IŞBANK|MAXIMUM/],['YAPI KREDI',/YAPI ?KREDI|WORLD/],['AKBANK',/AKBANK|AXESS/],['ZIRAAT',/ZIRAAT|BANKKART/],['QNB',/QNB|FINANSBANK|CARDFINANS/],['DENIZBANK',/DENIZBANK|BONUS ?DENIZ/],['HALKBANK',/HALKBANK|PARAF/],['VAKIF',/VAKIF|WORLD/],['ENPARA',/ENPARA/],['ING',/\bING\b/],['TEB',/\bTEB\b/]];
  const bk=BANKA.find(([_,r])=>r.test(metin));const tahmin=(bk&&kartlar.find(k=>ekNorm(k).includes(bk[0].split(' ')[0])))||kartlar[0]||'';
  EK={L:L.map(x=>({...x,kat:ekKat(x.acik,kats),sec:!mev.has(x.tarih+'|'+x.tutar+'|'+x.acik),var:mev.has(x.tarih+'|'+x.tutar+'|'+x.acik)})),kart:tahmin};
  if(!EK.L.length){ac(`<h2>İşlem bulunamadı</h2><p class="mut">Bu PDF'te tarih + tutar satırı bulamadım. Bankan farklı bir düzen kullanıyor olabilir; ekstrenin kişisel bilgilerini karalayıp bir ekran görüntüsünü Claude'a gönder, okuyucuyu o bankaya göre ayarlasın.</p><button class="btn" data-a="kapat">Kapat</button>`);return}
