@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T10:57:43+00:00",
+ "guncelleme": "2027-01-01T11:53:16+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49495.28,
-   "degisim": 0.35
+   "deger": 49430.51,
+   "degisim": 0.22
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 3.04
   },
   "AVAX-USD": {
-   "fiyat": 5.599,
+   "fiyat": 5.613,
    "para": "USD",
-   "degisim": 1.67
+   "degisim": 1.92
   },
   "BIMAS.IS": {
    "fiyat": 417.0,
@@ -69,9 +69,9 @@
    "degisim": 2.02
   },
   "BTC-USD": {
-   "fiyat": 49495.28,
+   "fiyat": 49430.51,
    "para": "USD",
-   "degisim": 0.35
+   "degisim": 0.22
   },
   "CCOLA.IS": {
    "fiyat": 79.0,
@@ -99,9 +99,9 @@
    "degisim": 1.5
   },
   "ETH-USD": {
-   "fiyat": 1616.2,
+   "fiyat": 1612.45,
    "para": "USD",
-   "degisim": 1.16
+   "degisim": 0.93
   },
   "EURTRY=X": {
    "fiyat": 54.6412,
@@ -159,9 +159,9 @@
    "degisim": 1.34
   },
   "MINA-USD": {
-   "fiyat": 0.04013,
+   "fiyat": 0.040424,
    "para": "USD",
-   "degisim": -3.4
+   "degisim": -2.69
   },
   "MSFT": {
    "fiyat": 457.31,
@@ -189,9 +189,9 @@
    "degisim": -3.35
   },
   "SOL-USD": {
-   "fiyat": 60.91,
+   "fiyat": 60.65,
    "para": "USD",
-   "degisim": 1.92
+   "degisim": 1.49
   },
   "THYAO.IS": {
    "fiyat": 344.0,
@@ -219,9 +219,9 @@
    "degisim": 3.11
   },
   "XRP-USD": {
-   "fiyat": 0.7497,
+   "fiyat": 0.7489,
    "para": "USD",
-   "degisim": 1.43
+   "degisim": 1.32
   },
   "XU100.IS": {
    "fiyat": 11762.39,
@@ -1290,6 +1290,51 @@
  },
  "haberler": [
   {
+   "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık kapasite mekanizması desteği",
+   "link": "https://www.aa.com.tr/tr/ekonomi/elektrik-santrallerine-kasimda-1-09-milyar-liralik-kapasite-mekanizmasi-destegi/4177973",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798803218000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Geçen yıl 21 tünel ve 161 köprü tamamlandı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798803204000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Tecnoglass, InvestingPro’nun adil değer sinyalinin ardından yüzde 62 yükseldi",
+   "link": "https://tr.investing.com/news/investment-ideas/tecnoglass-investingpronun-adil-deger-sinyalinin-ardndan-yuzde-62-yukseldi-93CH-4207556",
+   "kaynak": "Investing TR",
+   "ts": 1798801929000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "InvestingPro, Vicor hissesinin %50 düşmeden önce aşırı değerli olduğunu tespit etti",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-vicor-hissesinin-50-dusmeden-once-asr-degerli-oldugunu-tespit-etti-93CH-4207554",
+   "kaynak": "Investing TR",
+   "ts": 1798801479000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
+   "baslik": "Yeni Yıl İndirimi: Ocak’ın yapay zeka hisse önerileri yayında, %55 indirimle erişin",
+   "link": "https://tr.investing.com/news/stock-market-news/yeni-yl-indirimi-ocak-aynn-yapay-zeka-hisse-onerileri-yaynda-4207555",
+   "kaynak": "Investing TR",
+   "ts": 1798801216000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
    "baslik": "\"ABD, İran'ı 5 küçük ülkeye bölerek ele geçirmek istiyor\"",
    "link": "https://www.bloomberght.com/abd-iran-i-5-kucuk-ulkeye-bolerek-ele-gecirmek-istiyor-3799420",
    "kaynak": "Bloomberg HT",
@@ -1492,33 +1537,6 @@
    "link": "https://tr.investing.com/news/global-filings/ozderici-gyo-genel-muduru-orhan-aksutun-istifasn-kabul-etti-93CH-4207518",
    "kaynak": "Investing TR",
    "ts": 1798789161000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Birleşim Mühendislik’te Genel Müdür Sinan Şahin emekliliğe ayrıldı",
-   "link": "https://tr.investing.com/news/global-filings/birlesim-muhendislikte-genel-mudur-sinan-sahin-emeklilige-ayrld-93CH-4207517",
-   "kaynak": "Investing TR",
-   "ts": 1798789091000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Gedik Yatırım’da Kıdemli GMY Ergün Koşucu görevinden ayrıldı",
-   "link": "https://tr.investing.com/news/global-filings/gedik-yatrmda-kdemli-gmy-ergun-kosucu-gorevinden-ayrld-93CH-4207516",
-   "kaynak": "Investing TR",
-   "ts": 1798789025000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Gedik Yatırım, 7 şubesini kapatma kararı aldı",
-   "link": "https://tr.investing.com/news/global-filings/gedik-yatrm-7-subesini-kapatma-karar-ald-93CH-4207515",
-   "kaynak": "Investing TR",
-   "ts": 1798788968000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1969,24 +1987,6 @@
    "link": "https://www.bloomberght.com/ithalatta-gozetim-uygulamasina-yeni-duzenleme-3799394",
    "kaynak": "Bloomberg HT",
    "ts": 1798731485000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Bakan Yumaklı, çiftçilere 286,3 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-286-3-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4177271",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798731315000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Gelecek yıl ithal edilecek bazı ürünlere ilişkin denetim tebliğleri yayımlandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/gelecek-yil-ithal-edilecek-bazi-urunlere-iliskin-denetim-tebligleri-yayimlandi/4177269",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798731250000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
