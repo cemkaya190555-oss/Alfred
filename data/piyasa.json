@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T11:53:16+00:00",
+ "guncelleme": "2027-01-01T13:10:50+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,7 +33,7 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 49430.51,
+   "deger": 49432.65,
    "degisim": 0.22
   }
  ],
@@ -59,9 +59,9 @@
    "degisim": 3.04
   },
   "AVAX-USD": {
-   "fiyat": 5.613,
+   "fiyat": 5.671,
    "para": "USD",
-   "degisim": 1.92
+   "degisim": 2.98
   },
   "BIMAS.IS": {
    "fiyat": 417.0,
@@ -69,7 +69,7 @@
    "degisim": 2.02
   },
   "BTC-USD": {
-   "fiyat": 49430.51,
+   "fiyat": 49432.65,
    "para": "USD",
    "degisim": 0.22
   },
@@ -99,9 +99,9 @@
    "degisim": 1.5
   },
   "ETH-USD": {
-   "fiyat": 1612.45,
+   "fiyat": 1617.3,
    "para": "USD",
-   "degisim": 0.93
+   "degisim": 1.23
   },
   "EURTRY=X": {
    "fiyat": 54.6412,
@@ -159,9 +159,9 @@
    "degisim": 1.34
   },
   "MINA-USD": {
-   "fiyat": 0.040424,
+   "fiyat": 0.040848,
    "para": "USD",
-   "degisim": -2.69
+   "degisim": -1.67
   },
   "MSFT": {
    "fiyat": 457.31,
@@ -189,9 +189,9 @@
    "degisim": -3.35
   },
   "SOL-USD": {
-   "fiyat": 60.65,
+   "fiyat": 60.83,
    "para": "USD",
-   "degisim": 1.49
+   "degisim": 1.79
   },
   "THYAO.IS": {
    "fiyat": 344.0,
@@ -219,9 +219,9 @@
    "degisim": 3.11
   },
   "XRP-USD": {
-   "fiyat": 0.7489,
+   "fiyat": 0.7486,
    "para": "USD",
-   "degisim": 1.32
+   "degisim": 1.28
   },
   "XU100.IS": {
    "fiyat": 11762.39,
@@ -1290,6 +1290,60 @@
  },
  "haberler": [
   {
+   "baslik": "BYD'den tarihi rekor",
+   "link": "https://www.bloomberght.com/byd-den-tarihi-rekor-3799422",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798807273000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Pekin'den ABD'nin Çin otomobillerini yasak kararına tedbir açıklaması",
+   "link": "https://www.bloomberght.com/pekin-den-abd-nin-cin-otomobillerini-yasak-yasasina-karsi-hamle-3799421",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798805023000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Kuştur’da yönetim değişikliği: Süha Koç Genel Müdür oldu",
+   "link": "https://tr.investing.com/news/global-filings/kusturda-yonetim-degisikligi-suha-koc-genel-mudur-oldu-93CH-4207560",
+   "kaynak": "Investing TR",
+   "ts": 1798804960000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Kuştur, Muhasebe Müdürü ve Yatırımcı İlişkileri Yöneticisi’ni değiştirdi",
+   "link": "https://tr.investing.com/news/global-filings/kustur-muhasebe-muduru-ve-yatrmc-iliskileri-yoneticisini-degistirdi-93CH-4207559",
+   "kaynak": "Investing TR",
+   "ts": 1798804882000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "InvestingPro’nun adil değer modeli BIENY’deki %50 yükselişi nasıl yakaladı",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpronun-adil-deger-modeli-bienydeki-50-yukselisi-nasl-yakalad-93CH-4207558",
+   "kaynak": "Investing TR",
+   "ts": 1798803901000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "InvestingPro, 2024’te KZGYO’yu aşırı değerli ilan etti — hisse yüzde 39 düştü",
+   "link": "https://tr.investing.com/news/investment-ideas/investingpro-2024te-kzgyoyu-asr-degerli-ilan-etti--hisse-yuzde-39-dustu-93CH-4207557",
+   "kaynak": "Investing TR",
+   "ts": 1798803597000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 1
+  },
+  {
    "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık kapasite mekanizması desteği",
    "link": "https://www.aa.com.tr/tr/ekonomi/elektrik-santrallerine-kasimda-1-09-milyar-liralik-kapasite-mekanizmasi-destegi/4177973",
    "kaynak": "AA Ekonomi",
@@ -1333,6 +1387,15 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
+  },
+  {
+   "baslik": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "kaynak": "CNBC",
+   "ts": 1798801201000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
   },
   {
    "baslik": "\"ABD, İran'ı 5 küçük ülkeye bölerek ele geçirmek istiyor\"",
@@ -1504,42 +1567,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "İş Yatırım, İş Portföy’deki payını %72’ye taşıdı: 463,4 milyon TL",
-   "link": "https://tr.investing.com/news/global-filings/is-yatrm-is-portfoydeki-payn-72ye-tasd-4634-milyon-tl-93CH-4207521",
-   "kaynak": "Investing TR",
-   "ts": 1798789378000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Derlüks Yatırım Holding, Yönetim Kurulu Başkan Yardımcısı’nı değiştirdi",
-   "link": "https://tr.investing.com/news/global-filings/derluks-yatrm-holding-yonetim-kurulu-baskan-yardmcsn-degistirdi-93CH-4207520",
-   "kaynak": "Investing TR",
-   "ts": 1798789286000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Info Yatırım, Yönetim Kurulu Üyesi Bülent Kırımlı’nın istifasını duyurdu",
-   "link": "https://tr.investing.com/news/global-filings/info-yatrm-yonetim-kurulu-uyesi-bulent-krmlnn-istifasn-duyurdu-93CH-4207519",
-   "kaynak": "Investing TR",
-   "ts": 1798789222000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Özderici GYO, Genel Müdürü Orhan Aksüt’ün istifasını kabul etti",
-   "link": "https://tr.investing.com/news/global-filings/ozderici-gyo-genel-muduru-orhan-aksutun-istifasn-kabul-etti-93CH-4207518",
-   "kaynak": "Investing TR",
-   "ts": 1798789161000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Güncel altın fiyatları: 1 Ocak 2027 Cuma gram ve çeyrek altın ne kadar oldu?",
@@ -2217,24 +2244,6 @@
    "puan": 1
   },
   {
-   "baslik": "ODMD'den \"Made in EU\" değerlendirmesi",
-   "link": "https://www.bloomberght.com/odmd-den-made-in-eu-degerlendirmesi-3799324",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798707209000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Avrupa 2026'yı 4 yılın en pahalı elektrik fiyatlarıyla kapatıyor",
-   "link": "https://www.bloomberght.com/avrupa-yili-4-yilin-en-pahali-elektrik-fiyatlariyla-kapatiyor-3799323",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798706524000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
    "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
    "kaynak": "CNBC",
@@ -2341,15 +2350,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "kaynak": "CNBC",
-   "ts": 1798617023000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
