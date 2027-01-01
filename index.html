@@ -286,7 +286,7 @@ body.hudon,body.hudon main{background:#070a12}body.hudon nav.nav{background:rgba
 .lg2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:left}
 .prg{background:var(--card);border-radius:16px;padding:12px 14px;margin-bottom:8px}
 .prg small{color:var(--mut)}
-.hava{margin-top:5px;font-family:var(--hud),monospace;font-size:10.5px;letter-spacing:.14em;color:var(--mut)}.hava .ht{color:var(--ink)}.hdf{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.hdf span{font-family:var(--hud),monospace;font-size:10px;letter-spacing:.04em;color:var(--mut);border:1px solid var(--line);border-radius:4px;padding:3px 6px}.hdf span b{color:var(--ink);font-weight:600}.hdf .ok{color:#2bd47d;border-color:rgba(43,212,125,.35)}i.kz{font-style:normal;font-size:9px;letter-spacing:.08em;color:#2bd47d;border:1px solid rgba(43,212,125,.35);border-radius:3px;padding:0 4px;margin-left:4px}</style>
+.hava{margin-top:5px;font-family:var(--hud),monospace;font-size:10.5px;letter-spacing:.14em;color:var(--mut)}.hava .ht{color:var(--ink)}.hdf{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.hdf span{font-family:var(--hud),monospace;font-size:10px;letter-spacing:.04em;color:var(--mut);border:1px solid var(--line);border-radius:4px;padding:3px 6px}.hdf span b{color:var(--ink);font-weight:600}.hdf .ok{color:#2bd47d;border-color:rgba(43,212,125,.35)}i.kz{font-style:normal;font-size:9px;letter-spacing:.08em;color:#2bd47d;border:1px solid rgba(43,212,125,.35);border-radius:3px;padding:0 4px;margin-left:4px}.agh{display:flex;align-items:center;justify-content:space-between}.agm{display:flex;gap:2px;border:1px solid var(--line);border-radius:7px;padding:2px}.agm button{font-family:var(--hud),monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;background:none;border:0;color:var(--mut);padding:4px 9px;border-radius:5px;cursor:pointer}.agm button.on{background:var(--line);color:var(--ink)}.agt{position:absolute;top:2px;pointer-events:none;background:rgba(8,12,22,.92);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:11px;line-height:1.45;white-space:nowrap;z-index:2}.agt i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px}</style>
 
 <main id="v" aria-live="polite"></main>
 
@@ -712,24 +712,63 @@ function vPort(sahip){const L=S.portfoy.varliklar.filter(v=>v.sahip===sahip),H=p
  ${ayKart(sahip)}`}
 function grup(key,ad,renk,R2,T){const kp=!!(S.portfoy.kapali||{})[key],t=R2.reduce((a,r)=>a+(r.deger||0),0),m=R2.reduce((a,r)=>a+(r.deger!=null?r.m||0:0),0),kz=R2.reduce((a,r)=>a+(r.deger!=null&&r.m?r.deger-r.m:0),0);
  return `<div class="grp${kp?' kp':''}"><button class="gh" data-a="grpAc" data-k="${esc(key)}" aria-expanded="${!kp}"><i style="background:${renk}"></i><span><b>${ad}</b><small>${T&&t?'%'+sayi(t/T*100,1)+' · ':''}${R2.length} varlık</small></span><span class="r"><b>${para(t)}</b><small>${m?`K/Z <span class="${kz>=0?'up':'dn'}">${yuzde(kz/m*100)}</span>`:''}</small></span><em>›</em></button>${kp?'':`<div class="gb">${R2.sort((a,b)=>(b.deger||0)-(a.deger||0)).map(vRow).join('')}</div>`}</div>`}
-function ayVeri(sahip){const G=S.portfoy.gecmis,ay={};Object.keys(G).sort().forEach(k=>{const g=G[k];if(g&&!g.ornek&&g[sahip]>0)ay[k.slice(0,7)]=g});
- // Değerler TL olarak saklanır; dolar/AED gösteriminde her ay kendi günündeki kurla çevrilir (bugünkü kurla değil), yoksa TL'deki değer kaybı sahte bir artış/düşüş gibi görünür.
+let kurIstek=false;
+async function kurDoldur(){if(kurIstek)return;const G=S.portfoy.gecmis,bg=bugun();
+ const eksik=Object.keys(G).filter(k=>G[k]&&!G[k].ornek&&!G[k].u&&k<bg&&(G[k].ben>0||G[k].aile>0)).sort();if(!eksik.length)return;
+ kurIstek=true;let ok=false;const bas=ekle(eksik[0],-5),son=eksik[eksik.length-1];
+ // Avrupa Merkez Bankası kurları (ücretsiz, tek istekte tarih aralığı); hafta sonları için bir önceki iş gününün kuru kullanılır.
+ for(const url of [`https://api.frankfurter.dev/v1/${bas}..${son}?base=USD&symbols=TRY`,`https://api.frankfurter.app/${bas}..${son}?from=USD&to=TRY`]){
+  try{const j=await (await fetch(url)).json(),R=j&&j.rates;if(!R)continue;const gunler=Object.keys(R).sort();
+   eksik.forEach(k=>{let d=null;for(const x of gunler){if(x<=k)d=x;else break}if(d&&R[d].TRY>0){G[k].u=R[d].TRY;ok=true}});break}catch(e){}}
+ kurIstek=false;if(ok){kaydet();if(V==='piyasa')render(true)}}
+function ayVeri(sahip,mod){const G=S.portfoy.gecmis,gun={};mod=mod||'ay';
+ Object.keys(G).sort().forEach(k=>{const g=G[k];if(g&&!g.ornek&&g[sahip]>0)gun[k]=g});
+ // Değerler TL saklanır; dolar/AED gösteriminde her nokta kendi günündeki kurla çevrilir, böylece TL kârı dolar bazında zarar olarak da görünebilir.
  const u=usd(),m=S.portfoy.para,cv=(v,g)=>v==null?null:(m!=='TRY'&&u&&g.u)?v/g.u*u:v;
- return Object.keys(ay).sort().slice(-12).map(a=>{const g=ay[a],t=g[sahip+'T'];return {a,top:cv(g[sahip],g),t:t?Object.fromEntries(Object.entries(t).map(([k,v])=>[k,cv(v,g)])):null}})}
-function ayKart(sahip){const A=ayVeri(sahip);if(!A.length)return '';const tur=[...new Set(A.flatMap(x=>Object.keys(x.t||{})))].filter(t=>VT[t]);const gz=S.portfoy.ayGizli||{};
+ const grup={},anahtar=k=>mod==='gun'?k:mod==='hafta'?pzt(k):k.slice(0,7);
+ Object.keys(gun).forEach(k=>{grup[anahtar(k)]={k,g:gun[k]}});
+ const lim=mod==='gun'?30:mod==='hafta'?16:12;
+ return Object.keys(grup).sort().slice(-lim).map(a=>{const {k,g}=grup[a],t=g[sahip+'T'];return {a,k,top:cv(g[sahip],g),t:t?Object.fromEntries(Object.entries(t).map(([q,v])=>[q,cv(v,g)])):null}})}
+const AGM={gun:'Gün',hafta:'Hafta',ay:'Ay'};
+function agEt(x,mod,uzun){const [y,m,d]=x.k.split('-');if(mod==='ay')return uzun?AY[+m-1]+' '+y:AY[+m-1].slice(0,3)+(m==='01'?' ’'+y.slice(2):'');
+ if(mod==='hafta'){const [y2,m2,d2]=x.a.split('-');return uzun?(+d2)+' '+AY[+m2-1].slice(0,3)+' haftası':(+d2)+' '+AY[+m2-1].slice(0,3)}
+ return uzun?(+d)+' '+AY[+m-1]+' '+y:(+d)+' '+AY[+m-1].slice(0,3)}
+function ayKart(sahip){kurDoldur();const mod=P.agMod||'ay';
+ if(S.portfoy.ayGizliV!==1){S.portfoy.ayGizli=Object.fromEntries(Object.keys(VT).map(t=>[t,1]));S.portfoy.ayGizliV=1}
+ const A=ayVeri(sahip,mod),gz=S.portfoy.ayGizli||{};
+ const sekme=`<div class="agm">${Object.entries(AGM).map(([k,v])=>`<button class="${k===mod?'on':''}" data-a="agMod" data-s="${k}">${v}</button>`).join('')}</div>`;
+ if(!A.length)return `<h2 class="agh">Gelişim${sekme}</h2><div class="card"><div class="empty">Henüz kayıt yok. Portföy değeri her gün uygulamayı açtığında kaydedilir.</div></div>`;
+ const tur=[...new Set(A.flatMap(x=>Object.keys(x.t||{})))].filter(t=>VT[t]);
  const leg=[['top','Toplam','var(--ink)'],...tur.map(t=>[t,VT[t][0],VT[t][1]])].map(([k,ad,c])=>`<button class="lg${gz[k]?' off':''}" data-a="ayLg" data-k="${k}"><i style="background:${c}"></i>${ad}</button>`).join('');
- const satir=[...A].reverse().map((x,i,R)=>{const o=R[i+1],d=o?(x.top/o.top-1)*100:null,[y,m]=x.a.split('-');return `<div class="row ayr"><span>${AY[+m-1]} ${y}</span><b>${para(x.top)} ${d!=null?`<span class="sm ${d>=0?'up':'dn'}">${yuzde(d)}</span>`:''}</b></div>`}).join('');
- return `<h2>Aylık gelişim</h2><div class="card"><div class="lgs">${leg}</div><div class="fig" id="afig" style="height:200px" data-s="${sahip}"><svg></svg></div>${A.length<2?'<p class="mut sm" style="margin:6px 0 0">Her ayın son değeri bir nokta olur; çizgiler ikinci aydan itibaren oluşur.</p>':''}<div style="margin-top:10px">${satir}</div></div>`}
-function aGrafik(){const f=$('#afig');if(!f)return;const s=f.querySelector('svg'),sh=f.dataset.s,A=ayVeri(sh),gz=S.portfoy.ayGizli||{};
+ const satir=[...A].reverse().slice(0,8).map((x,i,R)=>{const o=R[i+1],d=o?(x.top/o.top-1)*100:null;return `<div class="row ayr"><span>${agEt(x,mod,true)}</span><b>${para(x.top)} ${d!=null?`<span class="sm ${d>=0?'up':'dn'}">${yuzde(d)}</span>`:''}</b></div>`}).join('');
+ const bas=A[0],son=A[A.length-1],top_d=A.length>1?(son.top/bas.top-1)*100:null;
+ return `<h2 class="agh">Gelişim${sekme}</h2><div class="card"><div class="lgs">${leg}</div>
+ ${top_d!=null?`<div class="mut sm" style="margin:2px 0 6px">${agEt(bas,mod,true)} → ${agEt(son,mod,true)}: <b class="${top_d>=0?'up':'dn'}">${yuzde(top_d)}</b> <span class="mut">(${isaret(son.top-bas.top)})</span></div>`:''}
+ <div class="fig" id="afig" style="height:210px;position:relative;touch-action:pan-y" data-s="${sahip}"><svg></svg><div class="agt" hidden></div></div>
+ <p class="mut sm" style="margin:6px 0 0">${A.length<2?'Tek kayıt var; çizgi ikinci kayıttan itibaren oluşur.':'Bir noktanın değerini görmek için grafiğe dokun ya da parmağını kaydır.'}</p>
+ <div style="margin-top:10px">${satir}</div></div>`}
+function aGrafik(){const f=$('#afig');if(!f)return;const s=f.querySelector('svg'),tip=f.querySelector('.agt'),sh=f.dataset.s,mod=P.agMod||'ay',A=ayVeri(sh,mod),gz=S.portfoy.ayGizli||{};
  const tur=[...new Set(A.flatMap(x=>Object.keys(x.t||{})))].filter(t=>VT[t]&&!gz[t]);
- const ser=[...(gz.top?[]:[{c:'var(--ink)',w:3,v:A.map(x=>x.top)}]),...tur.map(t=>({c:VT[t][1],w:2,v:A.map(x=>x.t?(x.t[t]||0):null)}))];
- const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const all=ser.flatMap(z=>z.v).filter(v=>v!=null);if(!all.length){s.innerHTML='';return}
-  const L=6,R=6,T=10,B=22,mx=Math.max(...all)*1.05||1,n=A.length,x=i=>n<2?W/2:L+i*(W-L-R)/(n-1),y=v=>T+(1-v/mx)*(H-T-B);
-  let h=`<line x1="0" x2="${W}" y1="${H-B}" y2="${H-B}" stroke="var(--line)"/>`;
-  ser.forEach(z=>{let d='',st=false;z.v.forEach((v,i)=>{if(v==null){st=false;return}d+=(st?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);st=true});h+=`<path d="${d}" fill="none" stroke="${z.c}" stroke-width="${z.w}" stroke-linejoin="round" stroke-linecap="round"/>`+z.v.map((v,i)=>v==null?'':`<circle cx="${x(i)}" cy="${y(v)}" r="${z.w+0.5}" fill="${z.c}"/>`).join('')});
-  const ad=a=>AY[+a.slice(5)-1].slice(0,3)+(a.slice(5)==='01'?' ’'+a.slice(2,4):'');
-  A.forEach((p,i)=>{if(n<=6||i%2===(n-1)%2)h+=`<text x="${x(i)}" y="${H-4}" text-anchor="${n<2?'middle':i===0?'start':i===n-1?'end':'middle'}">${ad(p.a)}</text>`});
-  s.innerHTML=h};
+ let ser=[...(gz.top?[]:[{c:'var(--ink)',w:2.5,v:A.map(x=>x.top),ad:'Toplam'}]),...tur.map(t=>({c:VT[t][1],w:1.8,v:A.map(x=>x.t?(x.t[t]||0):null),ad:VT[t][0]}))];
+ if(!ser.length)ser=[{c:'var(--ink)',w:2.5,v:A.map(x=>x.top),ad:'Toplam'}];
+ let sec=-1,geo=null;
+ const ks=v=>{const u=usd(),m=S.portfoy.para;let n=v,s=' ₺',o='';if(m==='USD'&&u){n=v/u;s='';o='$'}else if(m==='AED'&&u){n=v/u*AED;s=' AED'}return o+(n>=1e6?(n/1e6).toLocaleString('tr-TR',{maximumFractionDigits:2})+' Mn':(n/1e3).toLocaleString('tr-TR',{maximumFractionDigits:1})+' B')+s};
+ const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;const all=ser.flatMap(z=>z.v).filter(v=>v!=null);if(!all.length){s.innerHTML='';return}
+  const mn0=Math.min(...all),mx0=Math.max(...all),pd=Math.max((mx0-mn0)*.15,mx0*.01,1),lo=Math.max(0,mn0-pd),hi=mx0+pd,L=56,R=10,T=10,B=22,n=A.length;
+  const x=i=>n<2?(W+L)/2:L+i*(W-L-R)/(n-1),y=v=>T+(1-(v-lo)/(hi-lo||1))*(H-T-B);geo={x,n,L,R,W};
+  let g='';[lo,(lo+hi)/2,hi].forEach((v,j)=>{g+=`<line x1="${L}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" ${j?'stroke-dasharray="2 4"':''}/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${esc(ks(v))}</text>`});
+  ser.forEach(z=>{let d='',st=false;z.v.forEach((v,i)=>{if(v==null){st=false;return}d+=(st?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);st=true});
+   g+=`<path d="${d}" fill="none" stroke="${z.c}" stroke-width="${z.w}" stroke-linejoin="round" stroke-linecap="round"/>`;
+   if(n<=16)g+=z.v.map((v,i)=>v==null?'':`<circle cx="${x(i)}" cy="${y(v)}" r="${z.w}" fill="${z.c}"/>`).join('')});
+  const adim=Math.max(1,Math.ceil(n/Math.max(2,Math.floor((W-L-R)/58))));A.forEach((p,i)=>{if(i%adim===0||i===n-1){if(i!==n-1&&n-1-i<adim)return;g+=`<text x="${x(i)}" y="${H-4}" text-anchor="${n<2?'middle':i===0?'start':i===n-1?'end':'middle'}">${esc(agEt(p,mod,false))}</text>`}});
+  if(sec>=0&&sec<n){const X=x(sec);g+=`<line x1="${X}" x2="${X}" y1="${T}" y2="${H-B}" stroke="var(--mut)" stroke-dasharray="3 3"/>`;ser.forEach(z=>{const v=z.v[sec];if(v!=null)g+=`<circle cx="${X}" cy="${y(v)}" r="${z.w+2.5}" fill="var(--card)" stroke="${z.c}" stroke-width="2"/>`});
+   const p=A[sec],o=A[sec-1],dd=o?(p.top/o.top-1)*100:null;
+   tip.innerHTML=`<b>${esc(agEt(p,mod,true))}</b><div>${para(p.top)}${dd!=null?` <span class="${dd>=0?'up':'dn'}">${yuzde(dd)}</span>`:''}</div>${ser.filter(z=>z.ad!=='Toplam').map(z=>z.v[sec]!=null?`<div class="mut"><i style="background:${z.c}"></i>${esc(z.ad)} ${para(z.v[sec])}</div>`:'').join('')}`;
+   tip.hidden=false;const tw=tip.offsetWidth,th=tip.offsetHeight,py=y(ser[0].v[sec]??lo);tip.style.left=Math.min(Math.max(X-tw/2,L),W-tw)+'px';tip.style.top=(py<th+14?Math.min(H-B-th-4,py+14):2)+'px'}else tip.hidden=true;
+  s.innerHTML=g};
+ const sec_=e=>{if(!geo||geo.n<1)return;const r=s.getBoundingClientRect(),px=e.clientX-r.left;let bi=0,bd=1e9;for(let i=0;i<geo.n;i++){const d=Math.abs(geo.x(i)-px);if(d<bd){bd=d;bi=i}}if(bi!==sec){sec=bi;draw()}};
+ s.onpointerdown=e=>{sec_(e)};s.onpointermove=e=>{if(e.buttons||e.pointerType==='touch')sec_(e)};
+ s.onclick=e=>{sec_(e)};
  draw();if(window._ro3)window._ro3.disconnect();window._ro3=new ResizeObserver(draw);window._ro3.observe(s)}
 function toplamKart(){const B=pHesap(S.portfoy.varliklar.filter(v=>v.sahip==='ben')),A=pHesap(S.portfoy.varliklar.filter(v=>v.sahip==='aile')),T=B.top+A.top,km=B.km+A.km,kz=B.kz+A.kz;
  const g={};[...B.satir,...A.satir].forEach(r=>{if(r.deger)g[r.v.tur]=(g[r.v.tur]||0)+r.deger});const e=Object.entries(g).sort((a,b)=>b[1]-a[1]);
@@ -1132,7 +1171,7 @@ const A={
  ac(`<h2>Son adım: GitHub’a ekle</h2><p class="mut">Bu kod, bildirimlerin bu cihaza gelmesini sağlar. Kopyala ve GitHub’da <b>WEBPUSH_SUBS</b> secret’ına yapıştır. İkinci cihaz için oradaki koda yeni satır olarak ekle.</p><textarea readonly style="width:100%;height:120px;font-size:12px">${esc(j)}</textarea><div class="btns"><button class="btn pri" data-a="pushKop">Kodu kopyala</button><a class="btn" href="https://github.com/cemkaya190555-oss/Alfred/settings/secrets/actions" target="_blank" rel="noopener">GitHub’ı aç</a><button class="btn" data-a="kapat">Kapat</button></div>`);
  }catch(e){toast('Bildirim açılamadı: '+(e.message||e))}},
 pushKop:async()=>{try{await navigator.clipboard.writeText(P.pushJson);toast('Kopyalandı')}catch(e){toast('Kopyalanamadı; kutudaki yazıyı seçip kopyala')}},
-snkBagla:async()=>{const repo=$('#sR').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/$/,''),token=$('#sT').value.trim(),sifre=$('#sP').value;if(!/^[\w.-]+\/[\w.-]+$/.test(repo)||!token||sifre.length<6){toast('Depo, anahtar ve en az 6 karakterli şifre gerekli.');return}sYaz({repo,token,sifre});toast('Bağlanıyor…');await senkron(true);if(SY.hata){toast(SY.hata);sYaz({repo})}else toast('Senkron açık.');render(true)},snkSimdi:async()=>{await senkron(false);toast(SY.hata||'Senkronlandı.')},snkKes:()=>{const a=sAyar();sYaz({repo:a.repo});SY.hata='';render(true);toast('Bu cihazda senkron kapatıldı; veriler cihazda kaldı.')},yErtele:()=>{S.ayar.yedekErtele=Date.now()+7*864e5;kaydet();render(true)},odemeYap:d=>formTx({tip:'gider',kat:d.s,tutar:'',tarih:bugun(),not:''}),odGun:()=>{const g=S.butce.odemeGun||{};ac(`<h2>Ödeme günleri</h2><p class="mut">Kart ve taksitlerin son ödeme gününü yaz; ödemeye 7 gün kala Ana Sayfa’da YAKLAŞAN’da çıkar. O kategoride gider girince listeden düşer.</p>${katListe('gider').map(k=>`<label class="f odg"><span>${esc(k)}</span><input type="number" min="1" max="31" inputmode="numeric" data-k="${esc(k)}" value="${g[k]||''}" placeholder="gün"></label>`).join('')}<div class="btns"><button class="btn pri" data-a="odKaydet">Kaydet</button><button class="btn" data-a="kapat">Kapat</button></div>`)},odKaydet:()=>{const g={};document.querySelectorAll('.odg input').forEach(i=>{const v=parseInt(i.value);if(v>=1&&v<=31)g[i.dataset.k]=v});S.butce.odemeGun=g;kaydet();kapat();render(true);toast('Ödeme günleri kaydedildi.')},grpAc:d=>{const k=S.portfoy.kapali=S.portfoy.kapali||{};if(k[d.k])delete k[d.k];else k[d.k]=1;kaydet();render(true)},grpHep:d=>{const k=S.portfoy.kapali=S.portfoy.kapali||{},ks=[...document.querySelectorAll('.gh')].map(b=>b.dataset.k);if(Object.keys(k).some(x=>x.startsWith(d.s+'|')))ks.forEach(x=>delete k[x]);else ks.forEach(x=>k[x]=1);kaydet();render(true)},ayLg:d=>{const g=S.portfoy.ayGizli=S.portfoy.ayGizli||{};if(g[d.k])delete g[d.k];else g[d.k]=1;kaydet();render(true)},bEkle:()=>formItem(null,'plan',bugun()),
+snkBagla:async()=>{const repo=$('#sR').value.trim().replace(/^https?:\/\/github\.com\//,'').replace(/\/$/,''),token=$('#sT').value.trim(),sifre=$('#sP').value;if(!/^[\w.-]+\/[\w.-]+$/.test(repo)||!token||sifre.length<6){toast('Depo, anahtar ve en az 6 karakterli şifre gerekli.');return}sYaz({repo,token,sifre});toast('Bağlanıyor…');await senkron(true);if(SY.hata){toast(SY.hata);sYaz({repo})}else toast('Senkron açık.');render(true)},snkSimdi:async()=>{await senkron(false);toast(SY.hata||'Senkronlandı.')},snkKes:()=>{const a=sAyar();sYaz({repo:a.repo});SY.hata='';render(true);toast('Bu cihazda senkron kapatıldı; veriler cihazda kaldı.')},yErtele:()=>{S.ayar.yedekErtele=Date.now()+7*864e5;kaydet();render(true)},odemeYap:d=>formTx({tip:'gider',kat:d.s,tutar:'',tarih:bugun(),not:''}),odGun:()=>{const g=S.butce.odemeGun||{};ac(`<h2>Ödeme günleri</h2><p class="mut">Kart ve taksitlerin son ödeme gününü yaz; ödemeye 7 gün kala Ana Sayfa’da YAKLAŞAN’da çıkar. O kategoride gider girince listeden düşer.</p>${katListe('gider').map(k=>`<label class="f odg"><span>${esc(k)}</span><input type="number" min="1" max="31" inputmode="numeric" data-k="${esc(k)}" value="${g[k]||''}" placeholder="gün"></label>`).join('')}<div class="btns"><button class="btn pri" data-a="odKaydet">Kaydet</button><button class="btn" data-a="kapat">Kapat</button></div>`)},odKaydet:()=>{const g={};document.querySelectorAll('.odg input').forEach(i=>{const v=parseInt(i.value);if(v>=1&&v<=31)g[i.dataset.k]=v});S.butce.odemeGun=g;kaydet();kapat();render(true);toast('Ödeme günleri kaydedildi.')},grpAc:d=>{const k=S.portfoy.kapali=S.portfoy.kapali||{};if(k[d.k])delete k[d.k];else k[d.k]=1;kaydet();render(true)},grpHep:d=>{const k=S.portfoy.kapali=S.portfoy.kapali||{},ks=[...document.querySelectorAll('.gh')].map(b=>b.dataset.k);if(Object.keys(k).some(x=>x.startsWith(d.s+'|')))ks.forEach(x=>delete k[x]);else ks.forEach(x=>k[x]=1);kaydet();render(true)},agMod:d=>{P.agMod=d.s;render(true)},ayLg:d=>{const g=S.portfoy.ayGizli=S.portfoy.ayGizli||{};if(g[d.k])delete g[d.k];else g[d.k]=1;kaydet();render(true)},bEkle:()=>formItem(null,'plan',bugun()),
  ozKop:async()=>{const tA=$('#ozT');try{await navigator.clipboard.writeText(tA.value);toast('Kopyalandı')}catch(e){tA.focus();tA.select();toast('Metni seçip kopyala')}},hseg:d=>{P.hseg=d.s;render()},
  ay:d=>{P.ay=ayEkle(P.ay,+d.n);render()},butceAc:()=>{P.pseg='butce';location.hash='#piyasa';render()},
  txYeni:d=>formTx(null,d.s),txDuz:d=>{const x=S.butce.islemler.find(y=>y.id===d.id);if(x)formTx(x)},sbDuz:d=>{const x=S.butce.sabit.find(y=>y.id===d.id);if(x)formTx(x)},
@@ -1217,7 +1256,7 @@ function head(t,s){$('#ttl').textContent=t;$('#stl').textContent=s||''}
 function rozet(){const n=yeniSay(),b=$('#bdg');b.hidden=!n||(V==='piyasa'&&P.pseg==='trade');b.textContent=n}
 function render(sessiz){if(sessiz&&$('#ov').hidden===false)return;const y=window.scrollY;
  document.body.classList.toggle('hudon',V==='bugun');$('#v').innerHTML=(VIEWS[V]||vBugun)();$$('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===V));
- $('#fab').hidden=V!=='plan';rozet();if(V==='spor'&&!S.aktif)grafik();if(V==='piyasa'){cGrafik();aGrafik()}if(V==='bugun')kdBaslat();tik();if(sessiz)window.scrollTo(0,y)}
+ $('#fab').hidden=V!=='plan';rozet();if(V==='spor'&&!S.aktif)grafik();if(V==='piyasa'){try{cGrafik()}catch(e){console.error(e)}try{aGrafik()}catch(e){console.error(e)}}if(V==='bugun')kdBaslat();tik();if(sessiz)window.scrollTo(0,y)}
 function tik(){const t=$('#tmr');if(!t||!S.aktif)return;const k=S.aktif.dinlenme-Date.now();if(k<=0){if(!t.hidden){t.hidden=true;try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}}return}t.hidden=false;$('#tmrS').textContent=Math.floor(k/6e4)+':'+pad(Math.floor(k/1e3)%60)}
 function rota(){let h=location.hash.slice(1);if(h==='trade'||h==='rapor'){P.pseg=h==='rapor'?'portfoy':'trade';if(h==='rapor')raporOku();h='piyasa';try{history.replaceState(null,'','#piyasa')}catch(e){}}V=VIEWS[h]?h:'bugun';kapat();render();window.scrollTo(0,0)}
 window.addEventListener('hashchange',rota);
