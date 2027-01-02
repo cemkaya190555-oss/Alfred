@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T07:12:48+00:00",
+ "guncelleme": "2027-01-02T08:03:30+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46883.75,
-   "degisim": -0.98
+   "deger": 46824.06,
+   "degisim": -1.1
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 3.04
   },
   "AVAX-USD": {
-   "fiyat": 5.339,
+   "fiyat": 5.308,
    "para": "USD",
-   "degisim": -1.25
+   "degisim": -1.83
   },
   "BIMAS.IS": {
    "fiyat": 417.0,
@@ -69,9 +69,9 @@
    "degisim": 2.02
   },
   "BTC-USD": {
-   "fiyat": 46883.75,
+   "fiyat": 46824.06,
    "para": "USD",
-   "degisim": -0.98
+   "degisim": -1.1
   },
   "CCOLA.IS": {
    "fiyat": 79.0,
@@ -99,9 +99,9 @@
    "degisim": 1.5
   },
   "ETH-USD": {
-   "fiyat": 1523.64,
+   "fiyat": 1519.95,
    "para": "USD",
-   "degisim": -1.62
+   "degisim": -1.86
   },
   "EURTRY=X": {
    "fiyat": 54.6412,
@@ -159,9 +159,9 @@
    "degisim": 1.34
   },
   "MINA-USD": {
-   "fiyat": 0.037495,
+   "fiyat": 0.037537,
    "para": "USD",
-   "degisim": -6.95
+   "degisim": -6.85
   },
   "MSFT": {
    "fiyat": 457.31,
@@ -189,9 +189,9 @@
    "degisim": -3.35
   },
   "SOL-USD": {
-   "fiyat": 57.4,
+   "fiyat": 57.16,
    "para": "USD",
-   "degisim": -2.0
+   "degisim": -2.41
   },
   "THYAO.IS": {
    "fiyat": 344.0,
@@ -219,9 +219,9 @@
    "degisim": 3.11
   },
   "XRP-USD": {
-   "fiyat": 0.7169,
+   "fiyat": 0.7148,
    "para": "USD",
-   "degisim": -1.71
+   "degisim": -2.0
   },
   "XU100.IS": {
    "fiyat": 11762.39,
@@ -1293,8 +1293,53 @@
    "baslik": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "kaynak": "CNBC",
-   "ts": 1798873900000,
+   "ts": 1798876935000,
    "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İran, Körfez'deki petrol terminallerine tankerlerin yanaşmasını yasakladı",
+   "link": "https://www.bloomberght.com/iran-korfez-deki-petrol-terminallerine-tankerlerin-yanasmasini-yasakladi-3799435",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798875662000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 2
+  },
+  {
+   "baslik": "ABD, Orta Doğu'daki 7 ülkeye seyahat uyarısını en üst seviyeye çıkardı",
+   "link": "https://www.bloomberght.com/abd-orta-dogu-daki-7-ulkeye-yonelik-seyahat-uyarisini-en-ust-seviyeye-cikardi-3799434",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798875109000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ABD ordusu: İran'a saldırıda yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
+   "link": "https://www.bloomberght.com/abd-ordusu-iran-a-saldirida-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi-3799433",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798874534000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi saldırıya uğradı",
+   "link": "https://www.bloomberght.com/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-saldiriya-ugradi-3799432",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798874022000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Sermaye piyasaları için tarihe geçecek bir yılı geride bıraktık",
+   "link": "https://www.bloomberght.com/sermaye-piyasalari-icin-tarihe-gececek-bir-yili-geride-biraktik-3799431",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798873740000,
+   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -2190,51 +2235,6 @@
    "puan": 3
   },
   {
-   "baslik": "Döviz mevduatlarında artış devam etti",
-   "link": "https://www.bloomberght.com/doviz-mevduatlarinda-artis-devam-etti-3799343",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798716533000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Yabancı yatırımcı hisse alımını 3. haftaya taşıdı",
-   "link": "https://www.bloomberght.com/yabanci-yatirimci-hisse-alimini-3-haftaya-tasidi-3799342",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798716393000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
-   "baslik": "ABD'nin Ankara Büyükelçiliği'nden S-400'lere ilişkin paylaşım",
-   "link": "https://www.bloomberght.com/abd-nin-ankara-buyukelciligi-nden-s-400-lere-iliskin-paylasim-3799341",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798714372000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Nissan borç yüküne karşı sermaye arayışında",
-   "link": "https://www.bloomberght.com/nissan-borc-yukune-karsi-sermaye-arayisinda-3799340",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798713780000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Protein çılgınlığı süt tozu fiyatlarını yüzde 70 artırdı",
-   "link": "https://www.bloomberght.com/protein-cilginligi-sut-tozu-fiyatlarini-yuzde-70-artirdi-3799339",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798713672000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
    "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
    "kaynak": "CNBC",
@@ -2341,15 +2341,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "kaynak": "CNBC",
-   "ts": 1798617023000,
-   "bolge": "dunya",
-   "onemli": false,
-   "puan": 0
   }
  ],
  "analiz": {
