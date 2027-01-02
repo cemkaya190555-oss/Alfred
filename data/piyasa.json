@@ -1,20 +1,20 @@
 {
- "guncelleme": "2027-01-01T23:46:02+00:00",
+ "guncelleme": "2027-01-02T01:15:56+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
    "deger": 51.8364,
-   "degisim": 0.09
+   "degisim": 0.28
   },
   {
    "ad": "EUR/TRY",
    "deger": 54.6412,
-   "degisim": -0.4
+   "degisim": -0.78
   },
   {
    "ad": "Gram altın",
    "deger": 5981.18,
-   "degisim": 1.66
+   "degisim": 1.85
   },
   {
    "ad": "BIST 100",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 47227.95,
-   "degisim": -4.25
+   "deger": 46902.11,
+   "degisim": -4.91
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 3.04
   },
   "AVAX-USD": {
-   "fiyat": 5.392,
+   "fiyat": 5.343,
    "para": "USD",
-   "degisim": -2.09
+   "degisim": -2.98
   },
   "BIMAS.IS": {
    "fiyat": 417.0,
@@ -69,9 +69,9 @@
    "degisim": 2.02
   },
   "BTC-USD": {
-   "fiyat": 47227.95,
+   "fiyat": 46902.11,
    "para": "USD",
-   "degisim": -4.25
+   "degisim": -4.91
   },
   "CCOLA.IS": {
    "fiyat": 79.0,
@@ -99,14 +99,14 @@
    "degisim": 1.5
   },
   "ETH-USD": {
-   "fiyat": 1545.68,
+   "fiyat": 1539.31,
    "para": "USD",
-   "degisim": -3.25
+   "degisim": -3.65
   },
   "EURTRY=X": {
    "fiyat": 54.6412,
    "para": "TRY",
-   "degisim": -0.4
+   "degisim": -0.78
   },
   "GARAN.IS": {
    "fiyat": 142.0,
@@ -116,7 +116,7 @@
   "GBPTRY=X": {
    "fiyat": 65.7106,
    "para": "TRY",
-   "degisim": -0.05
+   "degisim": -0.4
   },
   "GC=F": {
    "fiyat": 3588.9,
@@ -159,9 +159,9 @@
    "degisim": 1.34
   },
   "MINA-USD": {
-   "fiyat": 0.040221,
+   "fiyat": 0.03833,
    "para": "USD",
-   "degisim": -3.18
+   "degisim": -7.73
   },
   "MSFT": {
    "fiyat": 457.31,
@@ -189,9 +189,9 @@
    "degisim": -3.35
   },
   "SOL-USD": {
-   "fiyat": 58.47,
+   "fiyat": 57.76,
    "para": "USD",
-   "degisim": -2.16
+   "degisim": -3.35
   },
   "THYAO.IS": {
    "fiyat": 344.0,
@@ -211,7 +211,7 @@
   "USDTRY=X": {
    "fiyat": 51.8364,
    "para": "TRY",
-   "degisim": 0.09
+   "degisim": 0.28
   },
   "VEYAS.IS": {
    "fiyat": 86.1,
@@ -219,9 +219,9 @@
    "degisim": 3.11
   },
   "XRP-USD": {
-   "fiyat": 0.7281,
+   "fiyat": 0.7178,
    "para": "USD",
-   "degisim": -1.49
+   "degisim": -2.88
   },
   "XU100.IS": {
    "fiyat": 11762.39,
@@ -246,7 +246,7 @@
   "GRAM_ALTIN": {
    "fiyat": 5981.18,
    "para": "TRY",
-   "degisim": 1.66
+   "degisim": 1.85
   }
  },
  "usdtry_gecmis": {
@@ -1293,13 +1293,13 @@
    "baslik": "Trump says the U.S. has launched airstrikes against Iran",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "kaynak": "CNBC",
-   "ts": 1798846722000,
+   "ts": 1798852211000,
    "bolge": "dunya",
    "onemli": false,
    "puan": 0
   },
   {
-   "baslik": "ABD ve İsrail’in İran’a saldırı düzenlediği bildirildi",
+   "baslik": "ABD ve İsrail İran’a büyük saldırı başlattı; Hamaney hedef alındı",
    "link": "https://tr.investing.com/news/general-news/abd-ve-israilin-irana-saldr-duzenledigi-bildirildi-4207598",
    "kaynak": "Investing TR",
    "ts": 1798844450000,
