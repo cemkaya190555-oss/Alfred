@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-02T08:55:49+00:00",
+ "guncelleme": "2027-01-02T09:51:57+00:00",
  "ozet": [
   {
    "ad": "USD/TRY",
@@ -33,8 +33,8 @@
   },
   {
    "ad": "Bitcoin",
-   "deger": 46845.47,
-   "degisim": -1.06
+   "deger": 46975.93,
+   "degisim": -0.78
   }
  ],
  "fiyatlar": {
@@ -59,9 +59,9 @@
    "degisim": 3.04
   },
   "AVAX-USD": {
-   "fiyat": 5.3,
+   "fiyat": 5.294,
    "para": "USD",
-   "degisim": -1.98
+   "degisim": -2.09
   },
   "BIMAS.IS": {
    "fiyat": 417.0,
@@ -69,9 +69,9 @@
    "degisim": 2.02
   },
   "BTC-USD": {
-   "fiyat": 46845.47,
+   "fiyat": 46975.93,
    "para": "USD",
-   "degisim": -1.06
+   "degisim": -0.78
   },
   "CCOLA.IS": {
    "fiyat": 79.0,
@@ -99,9 +99,9 @@
    "degisim": 1.5
   },
   "ETH-USD": {
-   "fiyat": 1520.2,
+   "fiyat": 1523.59,
    "para": "USD",
-   "degisim": -1.84
+   "degisim": -1.63
   },
   "EURTRY=X": {
    "fiyat": 54.6412,
@@ -159,9 +159,9 @@
    "degisim": 1.34
   },
   "MINA-USD": {
-   "fiyat": 0.03788,
+   "fiyat": 0.037577,
    "para": "USD",
-   "degisim": -5.99
+   "degisim": -6.75
   },
   "MSFT": {
    "fiyat": 457.31,
@@ -189,9 +189,9 @@
    "degisim": -3.35
   },
   "SOL-USD": {
-   "fiyat": 57.41,
+   "fiyat": 57.43,
    "para": "USD",
-   "degisim": -1.98
+   "degisim": -1.95
   },
   "THYAO.IS": {
    "fiyat": 344.0,
@@ -219,9 +219,9 @@
    "degisim": 3.11
   },
   "XRP-USD": {
-   "fiyat": 0.7161,
+   "fiyat": 0.7175,
    "para": "USD",
-   "degisim": -1.82
+   "degisim": -1.63
   },
   "XU100.IS": {
    "fiyat": 11762.39,
@@ -1290,6 +1290,51 @@
  },
  "haberler": [
   {
+   "baslik": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "kaynak": "CNBC",
+   "ts": 1798882675000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "MTV'nin bu yıla ait ilk taksit ödeme dönemi başladı",
+   "link": "https://www.bloomberght.com/mtv-nin-bu-yila-ait-ilk-taksit-odeme-donemi-basladi-3799441",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798881837000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
+   "link": "https://www.bloomberght.com/rusya-ile-ukrayna-arasindaki-gecici-ateskes-sona-erdi-3799440",
+   "kaynak": "Bloomberg HT",
+   "ts": 1798881331000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "kaynak": "CNBC",
+   "ts": 1798880180000,
+   "bolge": "dunya",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "ABD'de gelişmiş çip ihracatına yönelik kısıtlamaları sıkılaştıran tasarı yasalaştı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abdde-gelismis-cip-ihracatina-yonelik-kisitlamalari-sikilastiran-tasari-yasalasti/4179498",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798880145000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
    "baslik": "Bloomberg analizi: Savaş tırmanırsa petrol 130 doları görebilir",
    "link": "https://www.bloomberght.com/bloomberg-analizi-savas-tirmanirsa-petrol-130-dolari-gorebilir-3799439",
    "kaynak": "Bloomberg HT",
@@ -1308,11 +1353,11 @@
    "puan": 0
   },
   {
-   "baslik": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "kaynak": "CNBC",
-   "ts": 1798877815000,
-   "bolge": "dunya",
+   "baslik": "Teşvik bedelinin yükseltilmesi pilot il Sakarya'da toplanan içecek ambalajı miktarını artırdı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tesvik-bedelinin-yukseltilmesi-pilot-il-sakaryada-toplanan-icecek-ambalaji-miktarini-artirdi/4179384",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798877362000,
+   "bolge": "tr",
    "onemli": false,
    "puan": 0
   },
@@ -1330,6 +1375,15 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-2027de-ilk-deniz-ustu-ruzgar-enerjisi-santrali-ihalesine-hazirlaniyor/4179377",
    "kaynak": "AA Ekonomi",
    "ts": 1798877155000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "Antalya 2026'da 41 \"yüzen otelin\" rotasında yer aldı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/antalya-2026da-41-yuzen-otelin-rotasinda-yer-aldi/4179375",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798877144000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1366,6 +1420,15 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligi-otbde-hedef-buyuttu/4179367",
    "kaynak": "AA Ekonomi",
    "ts": 1798877054000,
+   "bolge": "tr",
+   "onemli": false,
+   "puan": 0
+  },
+  {
+   "baslik": "İstanbul'daki gıda toptancıları ramazan ayı boyunca fiyatları sabitledi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/istanbuldaki-gida-toptancilari-ramazan-ayi-boyunca-fiyatlari-sabitledi/4179365",
+   "kaynak": "AA Ekonomi",
+   "ts": 1798877034000,
    "bolge": "tr",
    "onemli": false,
    "puan": 0
@@ -1848,15 +1911,6 @@
    "puan": 0
   },
   {
-   "baslik": "ABD, Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkaracak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abd-kanada-menseli-binek-araclara-yonelik-gumruk-vergisini-yuzde-35e-cikaracak/4177593",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798760470000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
-  },
-  {
    "baslik": "Trump hikes Canada auto tariffs to 35%",
    "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
    "kaynak": "CNBC",
@@ -1864,24 +1918,6 @@
    "bolge": "dunya",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "FAA, hava sahası yönetimini modernize etmek için anlaşma imzaladı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/faa-hava-sahasi-yonetimini-modernize-etmek-icin-anlasma-imzaladi/4177562",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798756460000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
-   "baslik": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798748732000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Patent başvurularında 2027 ücretleri belli oldu",
@@ -1947,15 +1983,6 @@
    "puan": 0
   },
   {
-   "baslik": "Avrupa borsaları yılın son işlem gününü karışık seyirle tamamladı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avrupa-borsalari-yilin-son-islem-gununu-karisik-seyirle-tamamladi/4177408",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798742662000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 1
-  },
-  {
    "baslik": "ABD, İran bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
    "link": "https://www.bloomberght.com/abd-iran-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu-3799407",
    "kaynak": "Bloomberg HT",
@@ -1963,15 +1990,6 @@
    "bolge": "tr",
    "onemli": false,
    "puan": 1
-  },
-  {
-   "baslik": "Yeni yılda uygulanacak gelir vergisi tarifesi ile vergi ve harç tutarları açıklandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/yeni-yilda-uygulanacak-gelir-vergisi-tarifesi-ile-vergi-ve-harc-tutarlari-aciklandi-/4177386",
-   "kaynak": "AA Ekonomi",
-   "ts": 1798740790000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 2
   },
   {
    "baslik": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
@@ -2199,15 +2217,6 @@
    "puan": 2
   },
   {
-   "baslik": "İthalat rejimi ve ilave gümrük vergilerine güncelleme",
-   "link": "https://www.bloomberght.com/ithalat-rejimi-ve-ilave-gumruk-vergilerine-guncelleme-3799354",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798723703000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
-  },
-  {
    "baslik": "Nike: Just buy it — for less, says Mike Khouw",
    "link": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
    "kaynak": "CNBC",
@@ -2224,15 +2233,6 @@
    "bolge": "kripto",
    "onemli": false,
    "puan": 2
-  },
-  {
-   "baslik": "TREPAŞ'tan 'Yeşil Fatura' işbirliği",
-   "link": "https://www.bloomberght.com/trepas-tan-yesil-fatura-isbirligi-3799353",
-   "kaynak": "Bloomberg HT",
-   "ts": 1798719962000,
-   "bolge": "tr",
-   "onemli": false,
-   "puan": 0
   },
   {
    "baslik": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
